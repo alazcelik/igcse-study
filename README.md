@@ -27,30 +27,44 @@ It runs in the browser and saves everything on your device. The design is the li
 
 It opens full-screen with its own icon and works offline. On Android you can also just open `IGCSE-Study.html` in Chrome.
 
-**Moving progress between devices:** link your Google Drive during setup or in **Settings** (`IGCSE-Study/`), or use Settings → Export backup file / Restore.
+**Moving progress between devices:** sign in with Google (see below), or use Settings → Export backup file / Restore.
 
-## Auto Paper Downloader, Web Scraper & Google Drive Sync
+## Sign in with Google: progress and papers on every device
 
-During startup setup (**Step 3: Auto Paper Downloader**) or anytime from **Papers → Auto-download** (`#downloader`):
+Sign in on the welcome screen or in **Settings → Account & sync**. The app saves your progress to a folder called `IGCSE-Study` in your own Google Drive.
+- **Every device you sign in on** merges its progress with that copy. Flashcard reviews, scores and notes from different devices are combined, not overwritten.
+- **Sign-ins last about an hour.** After that the app shows a **Sync** button: one tap and you're synced again.
+- **Your past papers stay in your Drive.** Make the zips with [paperfetch](paperfetch/) on a computer and put them in Google Drive. Then tap **Choose zips from Google Drive** (on the Papers page or in Settings). Each paper is read straight out of its zip the first time you open it, then kept on that device for offline use. **Save my papers on this device for offline** downloads all of them at once.
+- **Importing a zip from the device while signed in** copies it to your Drive once, so your other devices get it too.
 
-1. **Choose your syllabuses and tiers** in setup (e.g. `0580` Extended, `0610` Extended).
-2. **Paste your paper sources** (such as your school's paper portal page `https://papers.example-school.org/igcse/` or URL templates like `https://papers.example-school.org/{code}/{file}.pdf`) and click **Scan & Find Papers**.
-   - The built-in scraper crawls matching links for your chosen syllabuses, tiers, years, and sessions, verifying real `%PDF` files (`> 10 KB`).
-3. **Link Google Drive to save automatically:** once papers are found, the app prompts you to link your Google Drive so every PDF is saved straight into your private **`IGCSE-Study/pdfs/`** folder (alongside `igcse-study-sync.json` for your progress). Other devices stream those PDFs directly from your Drive without storing copyrighted files in GitHub or taking up phone storage.
+The app can only see files it created itself or files you picked, not the rest of your Drive.
 
-> **Copyright Notice:** Cambridge IGCSE past papers and mark schemes are **© Cambridge University Press & Assessment**. This repository contains **zero** copyrighted PDFs and no hard-coded third-party paper sites—all scraped PDFs stay privately in each student's own Google Drive (or local device).
+### Set up Google sign-in (one time, about 10 minutes, free)
 
-### One-time site-owner setup (optional, recommended for hosted sites)
+Do this once, in a browser on a computer, signed in to the Google account you'll use.
 
-Before running `python3 build.py` and publishing `docs/`, you can pre-configure [site-config.json](site-config.json) so visitors get 1-click Google Drive linking and cross-origin web scraping without entering any advanced IDs:
+1. Go to [console.cloud.google.com](https://console.cloud.google.com/) and create a project, for example **IGCSE Study**.
+2. **APIs & Services → Library:** search for and **Enable** both **Google Drive API** and **Google Picker API**.
+3. **Google Auth Platform** (or **OAuth consent screen**) → **Get started**:
+   - App name **IGCSE Study**, with your email.
+   - Audience **External**, then **Create**.
+   - Under **Audience → Test users**, add your own Gmail address.
+4. **Google Auth Platform → Clients → Create client:**
+   - Type **Web application**.
+   - Under **Authorized JavaScript origins**, add `https://alazcelik.github.io`.
+   - **Create**, then copy the **Client ID**.
+5. **APIs & Services → Credentials → Create credentials → API key:**
+   - Edit the key. Under **Application restrictions**, choose **Websites** and add `https://alazcelik.github.io/*`.
+   - Under **API restrictions**, choose **Google Picker API**.
+   - Save, then copy the key.
+6. **IAM & Admin → Settings:** copy the **Project number**.
+7. Put the three values in `site-config.json` (`googleClientId`, `googleApiKey`, `googleProjectNumber`) and run `python3 build.py`. To try them on one device first, use **Settings → Account & sync → Set up Google sign-in** instead.
 
-1. **`googleClientId` (Google Cloud Console, free):**
-   - Create a project → enable **Google Drive API**.
-   - Create an **OAuth client ID → Web application** (`drive.file` scope).
-   - Add your hosted origin (e.g. `https://yourusername.github.io`) to **Authorized JavaScript origins** and put the Client ID into `site-config.json`.
-2. **`scraperProxyUrl` (Cloudflare Workers free tier, optional):**
-   - Browsers block direct `fetch()` to external domains that don't send CORS headers. Deploy [worker/cors-relay.js](worker/cors-relay.js) as a Cloudflare Worker and put its URL (e.g. `https://your-relay.workers.dev/?url={url}`) into `site-config.json`. The worker is stateless and blocks private/internal IP ranges.
-3. Rebuild with `python3 build.py`.
+These three values aren't passwords. Any website that uses Google sign-in shows them, and the restrictions above mean they only work on your site. While the app is in Testing mode, Google shows "Google hasn't verified this app" when you sign in: tap **Continue**. Only the test users you added can sign in.
+
+### Optional: web scraper
+
+There's also a web-scraper page at `#downloader`. It needs a CORS relay (`worker/cors-relay.js` on Cloudflare Workers) put in `site-config.json` as `scraperProxyUrl`. paperfetch is the simpler way to get papers.
 
 ## Interactive past papers
 

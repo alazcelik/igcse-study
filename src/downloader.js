@@ -46,232 +46,6 @@ function dlSubjectSlug(c) {
   return nm.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '-' + c;
 }
 
-/* ---------------- Google Drive Sync & Storage ---------------- */
-const gd = {
-  _gis: null,
-  isConnected() { return !!(U.gd.token && Date.now() < U.gd.exp - 30000); },
-  loadGis() {
-    if (window.google && google.accounts && google.accounts.oauth2) return Promise.resolve();
-    if (this._gis) return this._gis;
-    this._gis = new Promise((res, rej) => {
-      const s = document.createElement('script');
-      s.src = 'https://accounts.google.com/gsi/client';
-      s.async = true;
-      s.onload = res;
-      s.onerror = () => rej(new Error('Could not load Google Sign-In script'));
-      document.head.appendChild(s);
-    });
-    return this._gis;
-  },
-  async connect(clientId, prompt = 'consent') {
-    const cid = (clientId || gdClientId()).trim();
-    if (!cid) throw new Error('Enter a Google OAuth Client ID first (see Advanced setup)');
-    if (clientId && clientId.trim() !== (SITE_CFG.googleClientId || '').trim()) {
-      S.settings.gdClientId = clientId.trim();
-    }
-    await this.loadGis();
-    await new Promise((res, rej) => {
-      const tc = google.accounts.oauth2.initTokenClient({
-        client_id: cid,
-        scope: 'https://www.googleapis.com/auth/drive.file',
-        callback: r => {
-          if (r.error) return rej(new Error(r.error_description || r.error));
-          U.gd.token = r.access_token;
-          U.gd.exp = Date.now() + ((r.expires_in || 3600) * 1000);
-          S.settings.gdConnected = true;
-          res();
-        }
-      });
-      tc.requestAccessToken({ prompt });
-    });
-    await this.ensureFolders();
-    await this.listPdfs();
-  },
-  async token() {
-    if (this.isConnected()) return U.gd.token;
-    const cid = gdClientId();
-    if (!cid) throw new Error('Google Drive not linked');
-    await this.connect(cid, '');
-    return U.gd.token;
-  },
-  async api(path, opts = {}) {
-    const tok = await this.token();
-    const headers = Object.assign({ Authorization: 'Bearer ' + tok }, opts.headers || {});
-    const res = await fetch('https://www.googleapis.com/drive/v3/' + path, Object.assign({}, opts, { headers }));
-    if (!res.ok) throw new Error(`Drive API ${res.status}`);
-    return res;
-  },
-  async findOrCreateFolder(name, parentId) {
-    const q = encodeURIComponent(`mimeType='application/vnd.google-apps.folder' and name='${name}' and trashed=false` + (parentId ? ` and '${parentId}' in parents` : ` and 'root' in parents`));
-    const d = await (await this.api(`files?q=${q}&fields=files(id,name)&spaces=drive`)).json();
-    if (d.files && d.files.length) return d.files[0].id;
-    const body = { name, mimeType: 'application/vnd.google-apps.folder' };
-    if (parentId) body.parents = [parentId];
-    const cr = await (await this.api('files?fields=id', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })).json();
-    return cr.id;
-  },
-  async ensureFolders() {
-    if (!U.gd.folderId) U.gd.folderId = await this.findOrCreateFolder('IGCSE-Study');
-    if (!U.gd.pdfsId) U.gd.pdfsId = await this.findOrCreateFolder('pdfs', U.gd.folderId);
-  },
-  async listPdfs() {
-    await this.ensureFolders();
-    const map = {};
-    let pt = '';
-    do {
-      const q = encodeURIComponent(`'${U.gd.pdfsId}' in parents and trashed=false`);
-      const d = await (await this.api(`files?q=${q}&fields=nextPageToken,files(id,name)&pageSize=1000${pt ? '&pageToken=' + encodeURIComponent(pt) : ''}`)).json();
-      (d.files || []).forEach(f => {
-        if (f.name.toLowerCase().endsWith('.pdf')) {
-          const stem = f.name.slice(0, -4);
-          map[stem] = f.id;
-          S.pdfs[stem] = 1;
-        }
-      });
-      pt = d.nextPageToken || '';
-    } while (pt);
-    U.gd.files = map;
-    save(true);
-    return map;
-  },
-  async getPdf(stem) {
-    if (U.pdfMem && U.pdfMem.has(stem)) return U.pdfMem.get(stem);
-    await this.ensureFolders();
-    let id = U.gd.files[stem];
-    if (!id) {
-      const q = encodeURIComponent(`'${U.gd.pdfsId}' in parents and name='${stem}.pdf' and trashed=false`);
-      const d = await (await this.api(`files?q=${q}&fields=files(id)`)).json();
-      if (d.files && d.files.length) { id = d.files[0].id; U.gd.files[stem] = id; }
-    }
-    if (!id) return null;
-    const res = await this.api(`files/${id}?alt=media`);
-    const blob = await res.blob();
-    if (U.pdfMem) U.pdfMem.set(stem, blob);
-    return blob;
-  },
-  async uploadPdf(stem, blob) {
-    await this.ensureFolders();
-    const tok = await this.token();
-    let id = U.gd.files[stem];
-    if (id) {
-      const res = await fetch(`https://www.googleapis.com/upload/drive/v3/files/${id}?uploadType=media`, {
-        method: 'PATCH', headers: { Authorization: 'Bearer ' + tok, 'Content-Type': 'application/pdf' }, body: blob
-      });
-      if (!res.ok) throw new Error(`Drive upload ${res.status}`);
-      S.pdfs[stem] = 1;
-      if (U.pdfMem) U.pdfMem.set(stem, blob);
-      return id;
-    }
-    const meta = new Blob([JSON.stringify({ name: stem + '.pdf', parents: [U.gd.pdfsId] })], { type: 'application/json' });
-    const form = new FormData();
-    form.append('metadata', meta);
-    form.append('file', blob, stem + '.pdf');
-    const res = await fetch('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id', {
-      method: 'POST', headers: { Authorization: 'Bearer ' + tok }, body: form
-    });
-    if (!res.ok) throw new Error(`Drive upload ${res.status}`);
-    const d = await res.json();
-    U.gd.files[stem] = d.id;
-    S.pdfs[stem] = 1;
-    if (U.pdfMem) U.pdfMem.set(stem, blob);
-    return d.id;
-  },
-  async syncState(mode = 'auto') {
-    await this.ensureFolders();
-    const tok = await this.token();
-    if (!U.gd.syncId) {
-      const q = encodeURIComponent(`'${U.gd.folderId}' in parents and name='igcse-study-sync.json' and trashed=false`);
-      const d = await (await this.api(`files?q=${q}&fields=files(id)`)).json();
-      if (d.files && d.files.length) U.gd.syncId = d.files[0].id;
-    }
-    let remote = null;
-    if (U.gd.syncId && mode !== 'push') {
-      try { remote = await (await this.api(`files/${U.gd.syncId}?alt=media`)).json(); } catch (e) {}
-    }
-    if (mode === 'pull-only' && !remote) {
-      U.gd.status = 'No backup found in Google Drive yet';
-      return 'empty';
-    }
-    if (remote && (mode === 'pull' || mode === 'pull-only' || (mode === 'auto' && (remote.updatedAt || 0) > (S.updatedAt || 0)))) {
-      const keepCid = S.settings.gdClientId;
-      const keepProxy = S.settings.proxyUrl;
-      S = Object.assign(defaults(), remote);
-      S.settings = Object.assign(
-        defaults().settings,
-        remote.settings || {},
-        {
-          gdClientId: keepCid || (remote.settings && remote.settings.gdClientId) || '',
-          proxyUrl: keepProxy || (remote.settings && remote.settings.proxyUrl) || '',
-          gdConnected: true
-        }
-      );
-      Object.keys(U.gd.files).forEach(k => { S.pdfs[k] = 1; });
-      save(true);
-      U.gd.status = 'Synced from Google Drive';
-      return 'pulled';
-    }
-    const drivePdfs = {};
-    Object.keys(U.gd.files).forEach(k => { drivePdfs[k] = 1; });
-    const payloadObj = Object.assign({}, S, { pdfs: drivePdfs });
-    const payload = new Blob([JSON.stringify(payloadObj)], { type: 'application/json' });
-    if (U.gd.syncId) {
-      await fetch(`https://www.googleapis.com/upload/drive/v3/files/${U.gd.syncId}?uploadType=media`, {
-        method: 'PATCH', headers: { Authorization: 'Bearer ' + tok, 'Content-Type': 'application/json' }, body: payload
-      });
-    } else {
-      const form = new FormData();
-      form.append('metadata', new Blob([JSON.stringify({ name: 'igcse-study-sync.json', parents: [U.gd.folderId] })], { type: 'application/json' }));
-      form.append('file', payload, 'igcse-study-sync.json');
-      const r = await (await fetch('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id', {
-        method: 'POST', headers: { Authorization: 'Bearer ' + tok }, body: form
-      })).json();
-      U.gd.syncId = r.id;
-    }
-    U.gd.status = 'Synced to Google Drive';
-    return 'pushed';
-  }
-};
-
-async function getPdfBlob(file) {
-  if (U.pdfMem && U.pdfMem.has(file)) return U.pdfMem.get(file);
-  try { const local = await idb.get(file); if (local) return local; } catch (e) {}
-  if (S.settings.gdConnected || gd.isConnected()) {
-    try { return await gd.getPdf(file); } catch (e) { toast('Reconnect Google Drive to load this PDF'); }
-  }
-  return null;
-}
-
-async function savePdfTarget(target, blob) {
-  if (gd.isConnected()) {
-    await gd.uploadPdf(target, blob);
-  } else {
-    await idb.put(target, blob);
-    S.pdfs[target] = 1;
-  }
-}
-
-function gdReconnectBanner() {
-  if (!S.settings.gdConnected || gd.isConnected()) return '';
-  return `<div class="alert blu row sp wrap" style="margin-bottom:14px"><span>Google Drive session expired — reconnect to sync progress and stream your Drive PDFs.</span><button class="btn sm pri" data-act="gdconnect">Reconnect Google Drive</button></div>`;
-}
-
-function gdCardHtml(isSetup = false) {
-  const connected = gd.isConnected();
-  const hasSiteCid = !!(SITE_CFG.googleClientId && SITE_CFG.googleClientId.trim());
-  const cidInput = `<label class="f">Google OAuth Client ID<input class="in" id="gd-cid" placeholder="123456789-abc.apps.googleusercontent.com" value="${esc(S.settings.gdClientId)}"></label>
-    <details class="xs mu"><summary style="cursor:pointer">How to get a free Google Client ID (2 min) ▾</summary><ol style="padding-left:18px;margin:6px 0 0;line-height:1.55"><li>Open <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">Google Cloud Console</a> → create a project → enable <b>Google Drive API</b>.</li><li>Go to <b>APIs &amp; Services → Credentials → Create Credentials → OAuth client ID → Web application</b>.</li><li>Add this site's origin (<code>${esc(location.origin)}</code>) to <b>Authorized JavaScript origins</b> and paste the Client ID above.</li></ol></details>`;
-  return `<div class="card col" style="gap:10px">
-    <div class="row sp wrap"><h2 style="margin:0">Google Drive sync</h2><span class="tag ${connected ? 'grn' : ''}">${connected ? 'Connected ✓' : S.settings.gdConnected ? 'Reconnect needed' : 'Not linked'}</span></div>
-    <p class="sm mu" style="line-height:1.5">Link your Google Drive so your progress, flashcards, and past paper PDFs stay in your own <code>IGCSE-Study</code> folder and stream across all your devices.</p>
-    ${hasSiteCid ? `<details class="xs mu"><summary style="cursor:pointer">Custom Google Client ID ▾</summary><div class="col" style="margin-top:8px">${cidInput}</div></details>` : cidInput}
-    <div class="row wrap" style="gap:8px">
-      <button class="btn ${connected ? '' : 'pri'}" data-act="gdconnect">${connected ? 'Reconnect Google Drive' : 'Link Google Drive'}</button>
-      ${connected ? `<button class="btn" data-act="gdsync">Sync now</button>${isSetup ? '' : '<button class="btn" data-act="gdpull">Pull from Drive</button>'}` : ''}
-    </div>
-    ${U.gd.status ? `<p class="xs mu">${esc(U.gd.status)}</p>` : ''}
-  </div>`;
-}
-
 /* ---------------- Cambridge Naming & Web Scraper Engine ---------------- */
 function dlBuildStem(code, session, year, docType, paper, variant) {
   const yy = z2(Number(year) % 100);
@@ -696,11 +470,8 @@ async function dlSaveDiscovered(dest = 'drive', customOpts) {
   }
 
   if (dest === 'drive' && !gd.isConnected()) {
-    const cid = ($('#gd-cid') && $('#gd-cid').value.trim()) || gdClientId();
-    if (!cid) {
-      const adv = $('#dl-adv');
-      if (adv) adv.open = true;
-      U.dl.status = 'Enter your Google OAuth Client ID below to link Google Drive.';
+    if (!canSignIn()) {
+      U.dl.status = 'Google sign-in isn\'t set up yet. See Settings → Account.';
       toast(U.dl.status);
       dlUpdateLiveUI();
       return null;
@@ -708,8 +479,8 @@ async function dlSaveDiscovered(dest = 'drive', customOpts) {
     try {
       U.dl.status = 'Connecting Google Drive…';
       dlUpdateLiveUI();
-      await gd.connect(cid);
-      await gd.syncState('pull-only').catch(() => {});
+      await gd.signIn();
+      await syncNow({ full: true });
       U.dl.discovered.forEach(d => { d.alreadySaved = !!S.pdfs[d.spec.file]; });
     } catch (e) {
       U.dl.status = e.message || 'Could not link Google Drive';
@@ -791,7 +562,7 @@ async function dlSaveDiscovered(dest = 'drive', customOpts) {
   U.dl.summary = stats;
   save(dest === 'drive');
   if (dest === 'drive' && gd.isConnected() && S.onboarded) {
-    await gd.syncState('push').catch(() => {});
+    await syncNow().catch(() => {});
   }
   const totals = Object.values(stats).reduce((a, x) => ({
     saved: a.saved + x.saved, already: a.already + x.already, notFound: a.notFound + x.notFound
@@ -928,30 +699,6 @@ function vDownloader() {
 }
 
 Object.assign(ACT, {
-  gdconnect: async el => {
-    const cid = $('#gd-cid') ? $('#gd-cid').value.trim() : gdClientId();
-    const isRestore = el && el.dataset && el.dataset.mode === 'restore';
-    try {
-      await gd.connect(cid);
-      if (isRestore) {
-        const res = await gd.syncState('pull-only');
-        if (res === 'empty') {
-          toast('Google Drive linked, but no saved IGCSE-Study backup was found yet');
-        } else {
-          toast('Restored your data & PDFs from Google Drive ✓');
-          if (S.onboarded) { U.pick = null; location.hash = '#home'; }
-        }
-      } else if (S.onboarded) {
-        const res = await gd.syncState('auto');
-        toast(res === 'pulled' ? 'Synced latest from Google Drive ✓' : 'Google Drive connected ✓');
-      } else {
-        toast('Google Drive connected ✓');
-      }
-      rerender();
-    } catch (e) { toast(e.message || 'Could not connect Google Drive'); }
-  },
-  gdsync: async () => { try { await gd.listPdfs(); await gd.syncState('auto'); toast('Synced with Google Drive ✓'); rerender(); } catch (e) { toast(e.message || 'Sync failed'); } },
-  gdpull: async () => { try { await gd.listPdfs(); await gd.syncState('pull'); toast('Pulled latest from Google Drive ✓'); rerender(); } catch (e) { toast(e.message || 'Pull failed'); } },
   dlscan: () => { dlScanSources(); },
   dlsavedrive: () => { dlSaveDiscovered('drive'); },
   dlsavelocal: () => { dlSaveDiscovered('local'); },

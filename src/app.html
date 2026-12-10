@@ -85,6 +85,9 @@ main{flex:1;min-width:0;padding:calc(20px + var(--st)) 18px calc(96px + var(--sb
 .bar{height:8px;border-radius:4px;background:var(--s3);overflow:hidden}.bar>i{display:block;height:100%;background:var(--ac);border-radius:4px}
 .alert{border-radius:14px;padding:12px 14px;background:var(--ambbg);color:var(--amb);font-size:14px;line-height:1.5}
 .alert.blu{background:var(--blubg);color:var(--blu)}
+.gbtn{background:#fff;color:#1f1f1f;border:1px solid #c4c7c5;font-weight:600;gap:10px}
+[data-theme=dark] .gbtn{background:#131314;color:#e3e3e3;border-color:#8e918f}
+.avatar{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--ac);color:#fff;font-weight:700}
 .list{display:flex;flex-direction:column}
 .li{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
 .li:first-child{border-top:0}
@@ -246,14 +249,10 @@ function defaults() {
 let S;
 try { S = Object.assign(defaults(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = defaults(); }
 S.settings = Object.assign(defaults().settings, S.settings || {});
-let GD_SYNC_T = null;
 function save(skipSync = false) {
   S.updatedAt = Date.now();
-  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Could not save — device storage is full'); }
-  if (!skipSync && typeof gd !== 'undefined' && gd.isConnected()) {
-    clearTimeout(GD_SYNC_T);
-    GD_SYNC_T = setTimeout(() => gd.syncState('push').catch(() => {}), 3000);
-  }
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Could not save. Device storage is full.'); }
+  if (!skipSync) { try { queueSync(); } catch (e) {} }
 }
 const U = {
   pc: null, nc: null, pf: { sess: 'all', comp: 'all', from: 2018 }, open: {}, pick: null, obStep: 0, study: null,
@@ -328,7 +327,8 @@ function sched(st, g, now) {
     else if (g === 3) { st.ivl = Math.max(st.ivl + 1, Math.round(st.ivl * st.ease)); st.due = now + st.ivl * DAY; }
     else { st.ease += 0.15; st.ivl = Math.max(st.ivl + 2, Math.round(st.ivl * st.ease * 1.3)); st.due = now + st.ivl * DAY; }
   }
-  st.reps++; st.last = now; return st;
+  st.reps++; st.last = now; st.at = now;
+  return st;
 }
 function fmtIvl(ms) {
   const m = Math.round(ms / MIN);
@@ -394,7 +394,7 @@ const idb = {
 async function openFile(file) {
   if (S.pdfs[file]) {
     try { const b = await getPdfBlob(file); if (b) { const w = window.open(URL.createObjectURL(b), '_blank'); if (!w) toast('Allow pop-ups to open the PDF'); return; } } catch (e) {}
-    if (!gd.isConnected()) { delete S.pdfs[file]; save(); }
+    if (!S.dfiles[file]) { delete S.pdfs[file]; save(); }
   }
   window.open(paperUrl(file), '_blank', 'noopener');
 }
@@ -426,7 +426,7 @@ async function extractZipPdfs(zipFile) {
       const stream = new Blob([slice]).stream().pipeThrough(ds);
       blob = new Blob([await new Response(stream).arrayBuffer()], { type: 'application/pdf' });
     }
-    if (blob) out.push({ name: name.split('/').pop(), blob });
+    if (blob) out.push({ name: name.split('/').pop(), blob, o: lfhOff, n: compSz, m: method, fl: fnLen });
   }
   return out;
 }
@@ -437,18 +437,27 @@ async function importPdfs(files) {
       ? await extractZipPdfs(raw).catch(() => [])
       : [{ name: raw.name, blob: raw }];
     if (!entries.length && raw.name.toLowerCase().endsWith('.zip')) { bad.push(raw.name); continue; }
+    const isZip = raw.name.toLowerCase().endsWith('.zip') && !U.attachTo;
+    if (isZip) toast(`Adding ${raw.name}…`);
     for (const f of entries) {
       const m = f.name.toLowerCase().match(/(\d{4})_([msw])(\d{2})_(qp|ms|er|in|gt|ci)(?:_(\d{1,2}))?/);
       const target = U.attachTo || (m ? (m[4] === 'er' || m[4] === 'gt' ? `${m[1]}_${m[2]}${m[3]}_${m[4]}` : `${m[1]}_${m[2]}${m[3]}_${m[4]}_${m[5] || ''}`) : null);
       if (!target) { bad.push(f.name); continue; }
-      try { await savePdfTarget(target, f.blob); ok++; } catch (e) { bad.push(f.name); }
+      try {
+        if (isZip) { await idb.put(target, f.blob); S.pdfs[target] = 1; U.pdfMem.delete(target); } else await savePdfTarget(target, f.blob);
+        ok++;
+      } catch (e) { bad.push(f.name); }
       if (U.attachTo) break;
+    }
+    if (isZip && gd.isConnected()) {
+      toast(`Saving ${raw.name} to your Google Drive…`);
+      try { await uploadZipToDrive(raw, entries); } catch (e) { toast('Saved on this device, but couldn\'t copy it to Google Drive: ' + e.message); }
     }
     if (U.attachTo) break;
   }
   U.attachTo = null; save();
   if (U.afterAttach) { const f = U.afterAttach; U.afterAttach = null; f(); }
-  toast(ok ? `Saved ${ok} PDF${ok > 1 ? 's' : ''}` + (gd.isConnected() ? ' to Google Drive' : ' on this device') + (bad.length ? ` · ${bad.length} not recognised` : '') : 'Couldn\'t recognise the file name — use “Attach” on a paper instead');
+  toast(ok ? `Saved ${ok} PDF${ok > 1 ? 's' : ''}` + (gd.isConnected() ? ' and synced to Google Drive' : ' on this device') + (bad.length ? ` · ${bad.length} not recognised` : '') : 'Couldn\'t recognise the file name — use “Attach” on a paper instead');
   rerender();
 }
 
@@ -533,16 +542,11 @@ function tierHtml() {
 function vOnboard() {
   if (!U.pick) { U.pick = {}; Object.keys(S.subjects).forEach(c => U.pick[c] = tierOf(c)); }
   const st = U.obStep, n = Object.keys(U.pick).length;
-  const hasSiteCid = !!(SITE_CFG.googleClientId && SITE_CFG.googleClientId.trim());
-  const restoreCidHtml = `<label class="f">Google OAuth Client ID<input class="in" id="gd-cid" placeholder="123456789-abc.apps.googleusercontent.com" value="${esc(S.settings.gdClientId)}"></label>`;
   const steps = [
-    () => `<div class="col" style="gap:18px;max-width:560px"><p class="b" style="color:var(--ac)">Welcome</p><h1>Your IGCSE study app</h1><p class="mu" style="line-height:1.6">Past papers, flashcards that adapt to you, notes for every topic and a plan that counts down to May/June 2027.</p><label class="f">What should we call you? (optional)<input class="in" id="ob-name" value="${esc(S.name)}" autocomplete="given-name"></label><button class="btn pri" data-act="ob" data-to="1">Choose my subjects</button>
-      <details class="card" style="margin-top:4px"><summary class="sm b" style="cursor:pointer">Already set up on another device? Restore from Google Drive ▾</summary><div class="col" style="gap:10px;margin-top:12px">${hasSiteCid ? `<details class="xs mu"><summary style="cursor:pointer">Custom Google Client ID ▾</summary><div style="margin-top:6px">${restoreCidHtml}</div></details>` : restoreCidHtml}<button class="btn pri" data-act="gdconnect" data-mode="restore">${ic('cloud', 'width="16" height="16"')} Sign in &amp; restore from Google Drive</button></div></details></div>`,
+    () => obWelcome(),
     () => `<p class="b" style="color:var(--ac)">Step 1 of 3</p><h1 style="margin:4px 0 6px">Which subjects are you taking?</h1><p class="mu" style="margin-bottom:16px">Cambridge IGCSE · tap to add.</p>${pickerHtml()}<div class="row sp" style="margin-top:18px;position:sticky;bottom:calc(12px + var(--sb));background:var(--s1);border:1px solid var(--line);padding:10px 10px 10px 16px;border-radius:16px"><p class="b">${n} selected</p><button class="btn pri" data-act="ob" data-to="2" ${n ? '' : 'disabled'}>Continue</button></div>`,
-    () => `<p class="b" style="color:var(--ac)">Step 2 of 3</p><h1 style="margin:4px 0 6px">Core or Extended?</h1><p class="mu" style="margin-bottom:16px">This decides which papers and flashcards you see. You can change it later.</p>${tierHtml()}<label class="f" style="margin-top:18px">How many minutes can you study on a normal day?<select class="in" id="ob-min">${[20, 30, 45, 60, 90, 120, 180].map(m => `<option ${m === S.settings.dailyMin ? 'selected' : ''}>${m}</option>`).join('')}</select></label><div class="row" style="margin-top:18px"><button class="btn" data-act="ob" data-to="1">Back</button><button class="btn pri grow" data-act="ob" data-to="3">Next: Auto Paper Downloader</button></div>`,
-    () => `<div class="col" style="gap:16px;max-width:720px"><p class="b" style="color:var(--ac)">Step 3 of 3 (optional)</p><h1>Auto Paper Downloader</h1>
-      ${downloaderPageHtml(true)}
-      <div class="row"><button class="btn" data-act="ob" data-to="2">Back</button><button class="btn pri grow" data-act="obdone">Start studying</button></div></div>`
+    () => `<p class="b" style="color:var(--ac)">Step 2 of 3</p><h1 style="margin:4px 0 6px">Core or Extended?</h1><p class="mu" style="margin-bottom:16px">This decides which papers and flashcards you see. You can change it later.</p>${tierHtml()}<label class="f" style="margin-top:18px">How many minutes can you study on a normal day?<select class="in" id="ob-min">${[20, 30, 45, 60, 90, 120, 180].map(m => `<option ${m === S.settings.dailyMin ? 'selected' : ''}>${m}</option>`).join('')}</select></label><div class="row" style="margin-top:18px"><button class="btn" data-act="ob" data-to="1">Back</button><button class="btn pri grow" data-act="ob" data-to="3">Next: your past papers</button></div>`,
+    () => obPapersStep()
   ];
   return `<div style="max-width:980px;margin:0 auto">${steps[st]()}</div>`;
 }
@@ -612,7 +616,7 @@ function vPapers(a) {
   const avg = pct.length ? Math.round(pct.reduce((x, y) => x + y, 0) / pct.length * 100) : null;
   const segs = `<div class="seg big2" role="tablist" style="margin-top:12px"><button role="tab" class="${U.ptab !== 'practice' ? 'on' : ''}" data-act="ptab" data-t="papers">Past papers</button><button role="tab" class="${U.ptab === 'practice' ? 'on' : ''}" data-act="ptab" data-t="practice">Practice questions</button></div>`;
   if (U.ptab === 'practice') return `${gdReconnectBanner()}${head('Papers &amp; practice', `Cambridge IGCSE · ${tierOf(c)}`)}${subjChips(c, 'pc')}${segs}${vPractice(c)}`;
-  const hdrBtns = `<div class="row wrap" style="gap:8px"><a class="btn pri" href="#downloader">${ic('dl', 'width="18" height="18"')} Auto-download</a><button class="btn" data-act="import">${ic('up', 'width="18" height="18"')} Import PDFs</button></div>`;
+  const hdrBtns = `<div class="row wrap" style="gap:8px">${signedIn() && canPick() ? `<button class="btn pri" data-act="accpick">${ic('cloud', 'width="18" height="18"')} Add from Google Drive</button>` : ''}<button class="btn" data-act="import">${ic('up', 'width="18" height="18"')} Import PDFs</button></div>`;
   const noPdfsCallout = !Object.keys(S.pdfs).length
     ? `<div class="card row sp wrap" style="margin-top:14px;gap:12px"><div class="grow"><p class="b sm">Want past papers loaded automatically?</p><p class="xs mu" style="margin-top:3px">Scrape your school paper links and save PDFs directly to your Google Drive.</p></div><a class="btn pri sm" href="#downloader">${ic('dl', 'width="16" height="16"')} Open Auto Downloader</a></div>`
     : '';
@@ -831,13 +835,13 @@ setInterval(pomoTick, 1000);
 /* ---------------- SETTINGS ---------------- */
 function vSettings() {
   const st = S.settings;
-  return `${gdReconnectBanner()}${head('Settings', 'Saved on this device')}
+  return `${gdReconnectBanner()}${head('Settings', signedIn() ? 'Synced with your Google Drive' : 'Saved on this device')}
   <div class="g g2">
   <div class="card col"><h2>Profile &amp; subjects</h2>
     <label class="f">Name<input class="in" data-inp="name" value="${esc(S.name)}"></label>
     <div class="list">${my().map(c => `<div class="li"><p class="grow sm"><b>${esc(SUBJ[c].name)}</b> <span class="mu">${c}</span></p>${SUBJ[c].tiers.length > 1 ? `<select class="in" style="width:auto" data-chg="tierset" data-c="${c}">${SUBJ[c].tiers.map(t => `<option ${t === tierOf(c) ? 'selected' : ''}>${t}</option>`).join('')}</select>` : '<span class="tag">untiered</span>'}</div>`).join('')}</div>
     <button class="btn" data-act="editsubj">Add or remove subjects</button></div>
-  ${gdCardHtml(false)}
+  ${gdCardHtml()}
   <div class="card col"><h2>Appearance</h2><label class="f">Theme<select class="in" data-chg="theme">${[['light', 'Light (Calm Focus)'], ['dark', 'Dark'], ['auto', 'Match my device']].map(([v, l]) => `<option value="${v}" ${st.theme === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label></div>
   <div class="card col"><h2>Studying</h2>
     <label class="f">Study minutes per day<input class="in" type="number" min="10" max="600" data-chg="set" data-k="dailyMin" value="${st.dailyMin}"></label>
@@ -894,7 +898,6 @@ const ACT = {
     const ds = $('#dl-sources'); if (ds && ds.value.trim()) { S.settings.tpl = ds.value.trim(); S.settings.source = 'tpl'; }
     const px = $('#dl-proxy'); if (px) S.settings.proxyUrl = px.value.trim();
     applyPick(); S.onboarded = true; U.pick = null; save();
-    if (typeof gd !== 'undefined' && gd.isConnected()) gd.syncState('push').catch(() => {});
     location.hash = '#home'; rerender();
   },
   editsubj: () => { U.pick = {}; my().forEach(c => U.pick[c] = tierOf(c)); modal(`<div class="row sp" style="margin-bottom:12px"><h2>Your subjects</h2><button class="ib" data-act="close" aria-label="Close">${ic('x')}</button></div><div id="pickwrap">${pickerHtml()}</div><button class="btn pri blk" data-act="savesubj" style="margin-top:14px">Save</button>`); },
@@ -966,11 +969,12 @@ const ACT = {
   export: () => download(`igcse-backup-${dkey()}.json`, Object.assign({ kind: 'igcse-backup' }, S)),
   exportcards: () => { const cs = S.custom.filter(x => x.src !== 'cmd'); if (!cs.length) { toast('You haven\'t made any cards yet'); return; } download(`igcse-my-cards-${dkey()}.json`, { kind: 'igcse-deck', cards: cs.map(({ code, t, q, a }) => ({ code, t, q, a })) }); },
   importjson: el => { U.jsonKind = el.dataset.kind; $('#jsonIn').click(); },
-  reset: () => { if (confirm('Erase ALL your progress, cards and settings on this device?') && confirm('Are you sure? This cannot be undone.')) { localStorage.removeItem(KEY); try { indexedDB.deleteDatabase('igcse-pdfs'); } catch (e) {} location.hash = ''; location.reload(); } }
+  reset: () => { if (confirm('Erase ALL your progress, cards and settings on this device? (The copy in your Google Drive is kept.)') && confirm('Are you sure? This cannot be undone.')) { localStorage.removeItem(KEY); try { if (signedIn()) gd.signOut(); } catch (e) {} try { indexedDB.deleteDatabase('igcse-pdfs'); } catch (e) {} location.hash = ''; location.reload(); } }
 };
 /*__WORKSPACE__*/
 /*__PRACTICE__*/
 /*__DOWNLOADER__*/
+/*__ACCOUNT__*/
 document.addEventListener('click', e => { const el = e.target.closest('[data-act]'); if (el && ACT[el.dataset.act]) ACT[el.dataset.act](el, e); });
 let inpT = null;
 document.addEventListener('input', e => {

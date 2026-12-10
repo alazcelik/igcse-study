@@ -1,5 +1,7 @@
 {
   "googleClientId": "",
+  "googleApiKey": "",
+  "googleProjectNumber": "",
   "scraperProxyUrl": "",
   "defaultSources": []
 }
