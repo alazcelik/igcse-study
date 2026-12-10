@@ -27,15 +27,37 @@ It runs in the browser and saves everything on your device. The design is the li
 
 It opens full-screen with its own icon and works offline. On Android you can also just open `IGCSE-Study.html` in Chrome.
 
-**Moving progress between devices:** go to Settings → Export backup file, then Restore it on the other device. Past paper PDFs aren't included in the backup, so add them again on each device.
+**Moving progress between devices:** link your Google Drive during setup or in **Settings** (`IGCSE-Study/`), or use Settings → Export backup file / Restore.
+
+## Auto Paper Downloader, Web Scraper & Google Drive Sync
+
+During startup setup (**Step 3: Auto Paper Downloader**) or anytime from **Papers → Auto-download** (`#downloader`):
+
+1. **Choose your syllabuses and tiers** in setup (e.g. `0580` Extended, `0610` Extended).
+2. **Paste your paper sources** (such as your school's paper portal page `https://papers.example-school.org/igcse/` or URL templates like `https://papers.example-school.org/{code}/{file}.pdf`) and click **Scan & Find Papers**.
+   - The built-in scraper crawls matching links for your chosen syllabuses, tiers, years, and sessions, verifying real `%PDF` files (`> 10 KB`).
+3. **Link Google Drive to save automatically:** once papers are found, the app prompts you to link your Google Drive so every PDF is saved straight into your private **`IGCSE-Study/pdfs/`** folder (alongside `igcse-study-sync.json` for your progress). Other devices stream those PDFs directly from your Drive without storing copyrighted files in GitHub or taking up phone storage.
+
+> **Copyright Notice:** Cambridge IGCSE past papers and mark schemes are **© Cambridge University Press & Assessment**. This repository contains **zero** copyrighted PDFs and no hard-coded third-party paper sites—all scraped PDFs stay privately in each student's own Google Drive (or local device).
+
+### One-time site-owner setup (optional, recommended for hosted sites)
+
+Before running `python3 build.py` and publishing `docs/`, you can pre-configure [site-config.json](site-config.json) so visitors get 1-click Google Drive linking and cross-origin web scraping without entering any advanced IDs:
+
+1. **`googleClientId` (Google Cloud Console, free):**
+   - Create a project → enable **Google Drive API**.
+   - Create an **OAuth client ID → Web application** (`drive.file` scope).
+   - Add your hosted origin (e.g. `https://yourusername.github.io`) to **Authorized JavaScript origins** and put the Client ID into `site-config.json`.
+2. **`scraperProxyUrl` (Cloudflare Workers free tier, optional):**
+   - Browsers block direct `fetch()` to external domains that don't send CORS headers. Deploy [worker/cors-relay.js](worker/cors-relay.js) as a Cloudflare Worker and put its URL (e.g. `https://your-relay.workers.dev/?url={url}`) into `site-config.json`. The worker is stateless and blocks private/internal IP ranges.
+3. Rebuild with `python3 build.py`.
 
 ## Interactive past papers
 
 1. Go to **Papers**, pick a subject and tap a paper number. For example, **42** means Paper 4, variant 2.
-2. Add the **question paper** and **mark scheme** PDFs. You only do this once per paper; after that they're stored in the app and work offline.
-   - Past papers belong to Cambridge, so the app can't download them for you.
-   - "Find" searches the web for the exact file name, e.g. `0580_s24_qp_42.pdf`.
-   - **Import PDFs** adds a whole folder at once. Files with Cambridge-style names are filed under the right paper automatically.
+2. Auto-download papers via **Auto-download** (`#downloader`) or add the **question paper** and **mark scheme** PDFs once; if Google Drive is linked they stream across all your devices automatically.
+   - "Find" searches the web (or uses your link template) for the exact file name, e.g. `0580_s24_qp_42.pdf`.
+   - **Import PDFs** accepts individual `.pdf` files or `.zip` archives. Files with Cambridge-style names are filed under the right paper automatically.
 3. **Do the paper.** Choose timed (real exam length) or untimed.
    - **Write on the paper** with the Pen (finger or Apple Pencil). There's an Eraser and Undo.
    - **Type answers** in the answer sheet. The app reads the question paper and lists every question part, e.g. 1(a), 1(b)(i), with its marks.
@@ -71,4 +93,4 @@ These were checked against Cambridge's syllabus documents in December 2026. Full
 ## Good to know
 
 - Notes, flashcards and practice questions are original summaries and questions written for this app. They are not copied from Cambridge or any revision website. Check anything important with your teacher.
-- Past papers are © Cambridge University Press & Assessment. The app only opens copies you've saved yourself.
+- Past papers are © Cambridge University Press & Assessment. The app never includes them in its repository — PDFs stay privately in your Google Drive or local device.

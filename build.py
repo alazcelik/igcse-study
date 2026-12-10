@@ -82,16 +82,24 @@ for path in sorted(glob.glob(os.path.join(ROOT, "data", "q", "*.json"))):
         good.append(q)
     qbank[code] = good
 extra = json.load(open(os.path.join(ROOT, "data", "_extra.json"), encoding="utf-8"))
+site_cfg_path = os.path.join(ROOT, "site-config.json")
+site_cfg = {"googleClientId": "", "scraperProxyUrl": "", "defaultSources": []}
+if os.path.exists(site_cfg_path):
+    try:
+        site_cfg.update(json.load(open(site_cfg_path, encoding="utf-8")))
+    except Exception as e:
+        problems.append(f"{site_cfg_path}: {e}")
 data = {
     "subjects": subjects,
     "order": ORDER,
     "commandWords": extra["commandWords"],
     "q": qbank,
+    "siteConfig": site_cfg,
     "built": datetime.date.today().isoformat(),
 }
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 tpl = open(os.path.join(ROOT, "src", "app.html"), encoding="utf-8").read()
-for mark, fn in (("/*__WORKSPACE__*/", "workspace.js"), ("/*__PRACTICE__*/", "practice.js")):
+for mark, fn in (("/*__WORKSPACE__*/", "workspace.js"), ("/*__PRACTICE__*/", "practice.js"), ("/*__DOWNLOADER__*/", "downloader.js")):
     tpl = tpl.replace(mark, open(os.path.join(ROOT, "src", fn), encoding="utf-8").read())
 pdf_lib = open(os.path.join(ROOT, "src", "pdf.min.mjs"), encoding="utf-8").read()
 pdf_wk = open(os.path.join(ROOT, "src", "pdf.worker.min.mjs"), encoding="utf-8").read()

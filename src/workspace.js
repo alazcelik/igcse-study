@@ -12,7 +12,7 @@ async function pdfjs() {
   return PDFJS;
 }
 async function loadPdf(file) {
-  const b = await idb.get(file);
+  const b = typeof getPdfBlob === 'function' ? await getPdfBlob(file) : await idb.get(file);
   if (!b) return null;
   const lib = await pdfjs();
   return lib.getDocument({ data: new Uint8Array(await b.arrayBuffer()), isEvalSupported: false }).promise;
