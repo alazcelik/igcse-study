@@ -5,6 +5,7 @@ Outputs:
   IGCSE-Study.html          one self-contained file (open on any device)
   docs/                      the same app plus manifest + offline service worker, for hosting
 """
+import shutil
 import json, glob, os, base64, datetime, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -116,6 +117,14 @@ if os.path.exists(icon180):
 open(os.path.join(ROOT, "IGCSE-Study.html"), "w", encoding="utf-8").write(html.replace("<!--__HEAD__-->", head_single))
 
 site = os.path.join(ROOT, "docs")
+
+# privacy policy, terms of service and the 120x120 logo for the Google sign-in screen
+_css = open(os.path.join(ROOT, "src", "legal", "_style.css"), encoding="utf-8").read()
+for _n in ("privacy.html", "terms.html"):
+    _h = open(os.path.join(ROOT, "src", "legal", _n), encoding="utf-8").read().replace("/*CSS*/", _css)
+    os.makedirs(site, exist_ok=True)
+    open(os.path.join(site, _n), "w", encoding="utf-8").write(_h)
+shutil.copy(os.path.join(ROOT, "src", "logo-120.png"), os.path.join(site, "logo-120.png"))
 os.makedirs(site, exist_ok=True)
 head_site = ('<link rel="manifest" href="manifest.webmanifest">\n'
              '<link rel="apple-touch-icon" href="icon-180.png">\n<link rel="icon" href="icon-192.png">')

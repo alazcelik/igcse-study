@@ -401,7 +401,7 @@ function obPapersStep() {
 function obWelcome() {
   return `<div class="col" style="gap:18px;max-width:560px"><p class="b" style="color:var(--ac)">Welcome</p><h1>Your IGCSE study app</h1>
     <p class="mu" style="line-height:1.6">Past papers, flashcards that adapt to you, notes for every topic and a plan that counts down to May/June 2027.</p>
-    ${canSignIn() ? `<div class="card col" style="gap:10px">${googleBtn('Sign in with Google', 'data-ob="1"')}<p class="xs mu" style="line-height:1.5">Keeps your progress and papers in sync on all your devices. Used it before? Signing in brings everything back.</p></div>` : ''}
+    ${canSignIn() ? `<div class="card col" style="gap:10px">${googleBtn('Sign in with Google', 'data-ob="1"')}<p class="xs mu" style="line-height:1.5">Keeps your progress and papers in sync on all your devices. Used it before? Signing in brings everything back. <a href="privacy.html" target="_blank" rel="noopener">Privacy</a> · <a href="terms.html" target="_blank" rel="noopener">Terms</a></p></div>` : ''}
     <label class="f">What should we call you? (optional)<input class="in" id="ob-name" value="${esc(S.name)}" autocomplete="given-name"></label>
     <button class="btn ${canSignIn() ? '' : 'pri'}" data-act="ob" data-to="1">${canSignIn() ? 'Continue without signing in' : 'Choose my subjects'}</button></div>`;
 }
