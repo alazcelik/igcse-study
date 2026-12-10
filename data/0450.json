@@ -1,0 +1,642 @@
+{
+ "code": "0450",
+ "name": "Business (Cambridge IGCSE 0264 from 2027; replaces Business Studies 0450)",
+ "tiers": [
+  "All"
+ ],
+ "syllabusYears": "2027–2029 (syllabus code 0264, version 2)",
+ "currentStructureFrom": 2027,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-business-0264/",
+  "https://www.cambridgeinternational.org/Images/718123-2027-2029-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/730913-2027-2029-syllabus-update.pdf",
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-business-studies-0450/",
+  "https://www.cambridgeinternational.org/Images/697146-2026-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/596930-2023-2025-syllabus.pdf",
+  "https://help.cambridgeinternational.org/hc/en-gb/articles/115005440329-When-are-calculators-used-and-what-calculators-are-acceptable"
+ ],
+ "unverified": [
+  "Calculator use: the 0264 syllabus does not mention calculators. Set to true based on Cambridge's general rule that calculators are allowed unless the syllabus prohibits them — confirm on the front of a specimen/real paper.",
+  "The full list of content removed from 0450 was not published by Cambridge; the removals listed under 'changes' come from comparing the 2026 (0450) and 2027–2029 (0264) syllabus documents and may be incomplete.",
+  "The year the 1h30/80-mark two-paper format first began under 0450 was not checked further back than the 2023–2025 syllabus (it is the same format in 2023–2026)."
+ ],
+ "changes": [
+  "From March 2027 the syllabus code is 0264 and the title is 'Business' (no longer 'Business Studies 0450'). A May/June 2027 candidate is entered for 0264, not 0450.",
+  "Paper structure is unchanged from 0450 (2023–2026): Paper 1 Short Answer and Data Response and Paper 2 Case Study, each 1h30, 80 marks, 50%. So 0450 past papers are still very good practice.",
+  "Paper 1: each of the four questions now has four parts instead of five, so the marks per part are distributed differently from 0450 papers.",
+  "Paper 2: every part (a) question is now applied to the case study — generic definitions-only answers will score less.",
+  "Assessment weightings: Application (AO2) is now worth more; Knowledge, Analysis and Evaluation slightly less (overall approx. AO1 35%, AO2 30%, AO3 22%, AO4 13%). Always use the case context.",
+  "New topics: 4.2 Technology and production (automation, CAM, 3D printing, contactless payments) and 4.3 Sustainable production. Digital communication methods (virtual meetings, social media) added in People in business.",
+  "A list of formulas and ratios is now printed in the syllabus (market share, labour productivity, costs, break-even via contribution, margin of safety, profit, margins, ROCE, current and acid test ratios).",
+  "Items in old 0450 papers that are no longer listed in 0264 (based on comparing the two syllabuses): price elasticity of demand, promotional pricing (dynamic pricing is new), public corporations / mixed economy, micro-finance, GDP and government economic objectives as named content. Skip old questions on these.",
+  "Crowdfunding, venture capital, joint ventures and social enterprises remain; 'income statement' is now called 'statement of profit or loss'."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Short Answer and Data Response",
+   "tier": "All",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Case Study",
+   "tier": "All",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  }
+ ],
+ "legacyComponents": [
+  {
+   "paper": 1,
+   "name": "Short Answer and Data Response (0450, 2023–2026)",
+   "tier": "All",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Case Study (0450, 2023–2026)",
+   "tier": "All",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  }
+ ],
+ "topics": [
+  {
+   "id": "1",
+   "title": "Understanding business activity",
+   "ext": false,
+   "notes": [
+    "Four factors of production: land (natural resources), labour (people's effort), capital (man-made tools, machines, buildings) and enterprise (the risk-taker who combines the others).",
+    "Added value = selling price minus cost of bought-in materials. Raise it by branding, better design, convenience, packaging or customer service, or by cutting input costs without lowering the price.",
+    "Opportunity cost is the next best alternative given up when a choice is made, e.g. money spent on a new van cannot also be spent on advertising.",
+    "Sectors: primary (extracting raw materials), secondary (manufacturing and construction), tertiary (services). Private sector = owned by individuals/shareholders; public sector = owned or run by government.",
+    "A business plan sets out objectives, market research, marketing, finance, people and operations. It helps win loans/grants and gives direction, but forecasts may be wrong.",
+    "Measure size by employees, value or volume of sales/output, or capital employed. Profit is NOT a measure of size. Each method can mislead, e.g. a capital-intensive firm has few workers.",
+    "Internal (organic) growth: new products or new markets; slow but low risk. External growth: merger or takeover. Horizontal = same stage of production; vertical backward = towards suppliers, vertical forward = towards customers.",
+    "Sole trader and partnership: unlimited liability, easy to set up. Private limited company (Ltd): limited liability, shares not sold to the public. Public limited company (plc): shares sold publicly, can raise large capital but must publish accounts.",
+    "Franchise: franchisee pays fee/royalty to use franchisor's brand and system. Joint venture: two firms share a project, costs and risks. Social enterprise: trades to meet social/environmental aims as well as make profit.",
+    "Objectives (survival, growth, profit, market share) give targets and help measure success. They change over time, e.g. survival first for a start-up.",
+    "Stakeholders: internal (owners, managers, employees) and external (customers, suppliers, lenders, government, local community). Their aims often conflict, e.g. higher wages vs higher profit.",
+    "Exam tip: in 'recommend and justify' questions, compare at least two options using the case context and reach a clear decision."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "People in business",
+   "ext": false,
+   "notes": [
+    "Recruitment process: identify vacancy, write job description (duties of the role) and person specification (qualities of the ideal candidate), advertise, shortlist, select.",
+    "Internal recruitment is quicker, cheaper and the person knows the firm, but brings no new ideas and leaves another vacancy. External gives wider choice and new ideas but costs more and takes longer.",
+    "Selection methods: CV/résumé, application form, references, tests or assessment centres, interviews (including online).",
+    "Training: induction (introduces new staff to the firm), on-the-job (learning while working; cheap but may pass on bad habits), off-the-job (courses away from the workplace; expert but costly and lost output).",
+    "Employment contracts state duties, hours, holidays and sick pay. Laws cover unfair dismissal, discrimination, health and safety and minimum wage; they protect workers but raise employer costs.",
+    "Tall structure = many levels, narrow spans of control, long chain of command. Flat structure = few levels, wide spans, faster communication. Delegation passes authority down; it motivates but risks mistakes.",
+    "Leadership styles: autocratic (leader decides alone; quick, good in crisis), democratic (staff involved; better ideas and motivation, slower), laissez-faire (staff left to decide; suits creative, skilled teams).",
+    "Downsizing reduces the workforce. Redundancy = job no longer needed (not the worker's fault); dismissal = removed for poor conduct or performance.",
+    "Trade unions bargain collectively for members on pay and conditions and support members in disputes.",
+    "Communication methods include face-to-face or virtual meetings, email, text, social media, phone, letters and noticeboards. Barriers: jargon, wrong medium, noise, long chains of command, language, poor attitude.",
+    "Motivation theories: Taylor (people are motivated by money; piece-rate), Maslow (hierarchy: physiological, safety, social, esteem, self-actualisation), Herzberg (hygiene factors prevent dissatisfaction; motivators such as achievement and responsibility create satisfaction).",
+    "Financial rewards: time-based wage, piece rate, salary, bonus, commission, profit sharing, fringe benefits. Non-financial: job enrichment, job rotation, training, promotion, praise, employee of the month."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Marketing",
+   "ext": false,
+   "notes": [
+    "Role of marketing: identify, satisfy and anticipate customer needs, keep customer loyalty and build relationships.",
+    "Market share (%) = firm's sales ÷ total market sales × 100.",
+    "Mass market: large, standard products, high sales but strong competition. Niche market: small specialised segment, less competition and higher prices but limited sales and vulnerable to change.",
+    "Segmentation by age, income, location, gender or lifestyle allows targeted products and promotion but can miss other customers and raise costs.",
+    "Primary research (questionnaires, interviews, focus groups, observation) is specific and up to date but costly and slow. Secondary research (competitor websites, government data, market reports, trade magazines) is cheaper but may be out of date or not specific.",
+    "Sampling: asking a representative group instead of everyone; cheaper and quicker but results may be biased if the sample is small or unrepresentative.",
+    "Product life cycle: introduction, growth, maturity, decline. Extension strategies: new markets, new uses, redesign product/packaging, more advertising or sales promotion.",
+    "Pricing methods: cost-plus (cost + mark-up), competitive (match rivals), penetration (low to enter market), skimming (high for new, unique product), dynamic (price changes in real time with demand, e.g. ride-hailing surge pricing).",
+    "Place: direct to customer, via retailer, via wholesaler, or via agent. Longer channels reach more customers but each intermediary takes a share of profit.",
+    "Promotion: sales promotion (vouchers, reward schemes, competitions, discounts) for short-term boosts; advertising (social media, targeted email, leaflets, billboards) to inform and persuade.",
+    "Ecommerce (online shopping, banking, ticketing): businesses gain a 24/7 global market with lower premises cost; customers get choice and convenience but cannot inspect goods and face security risks.",
+    "Entering markets abroad increases sales and spreads risk but faces cultural differences, lack of local knowledge and legal rules. Consumer protection laws stop misleading promotion and selling faulty goods."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Operations management",
+   "ext": false,
+   "notes": [
+    "Labour productivity = output per period ÷ number of employees. Higher productivity lowers cost per unit.",
+    "Raise efficiency through automation, technology and better worker skills. Lean production cuts waste: just-in-time (JIT) inventory arrives exactly when needed; Kaizen means continuous small improvements suggested by workers.",
+    "Job production: one-off, customised, high cost per unit. Batch: groups of identical items, some flexibility. Flow: continuous mass production, lowest unit cost but high set-up cost and inflexible.",
+    "Technology: automation, mechanisation, computer-aided manufacture (CAM), 3D printing, contactless payment. Benefits: speed, accuracy, lower long-run cost. Drawbacks: high cost, job losses, need to retrain.",
+    "Sustainable production: renewable energy, fewer resources and less waste, reuse, recycling, eco-friendly products and packaging. Can raise costs short term but improves image and may save money later.",
+    "Fixed costs do not change with output (rent). Variable costs change with output (materials). Total cost = fixed + total variable cost. Average cost = total cost ÷ output.",
+    "Economies of scale lower average cost as a firm grows: purchasing (bulk buying), marketing, financial (cheaper loans), managerial (specialists), technical (efficient machinery). Diseconomies: poor communication, low commitment, weak coordination, lack of control.",
+    "Contribution per unit = price − variable cost per unit. Break-even output = fixed costs ÷ contribution per unit. Margin of safety = actual sales − break-even sales (units).",
+    "Break-even chart: fixed cost line is horizontal; total cost starts at fixed cost level; revenue starts at zero; where revenue crosses total cost is break-even. Limitations: assumes all output is sold, straight lines and constant prices/costs.",
+    "Quality control checks finished products (inspection; catches faults but waste is costly). Quality assurance checks at every stage of production (prevents faults, builds trust, but needs training).",
+    "Location factors: manufacturing (raw materials, labour, market, transport, government grants, power); services (customers, footfall, competitors, rent, technology). Abroad: costs, trade barriers, laws, political stability, exchange rates."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Financial information and decisions",
+   "ext": false,
+   "notes": [
+    "Firms need finance for start-up capital, expansion, replacing non-current assets, new technology and working capital. Short-term needs (cash shortages) vs long-term needs (buildings, machinery).",
+    "Internal sources: owners' investment, retained profit, sale of unwanted assets, working capital. External: share issue, venture capital, overdraft, leasing, hire purchase, bank loan, trade credit, government grant, crowdfunding.",
+    "Choosing finance: size and legal form of business, amount, length of time, existing debt, cost (interest), purpose. Match long-term uses with long-term finance.",
+    "Cash flow forecast: cash inflows − cash outflows = net cash flow; opening balance + net cash flow = closing balance; closing balance becomes next month's opening balance.",
+    "Fix short-term cash problems: overdraft, delay paying suppliers, ask customers to pay sooner, postpone buying non-current assets. Profit is not the same as cash.",
+    "Statement of profit or loss: revenue − cost of sales = gross profit; gross profit − expenses = profit.",
+    "Statement of financial position: non-current assets (property, machinery), current assets (inventory, trade receivables, cash), non-current liabilities (long-term loans), current liabilities (trade payables, overdraft). Working capital = current assets − current liabilities.",
+    "Profitability: gross profit margin = GP ÷ revenue × 100; profit margin = profit ÷ revenue × 100; ROCE = profit ÷ capital employed × 100.",
+    "Liquidity: current ratio = current assets ÷ current liabilities; acid test = (current assets − inventory) ÷ current liabilities. Can be given as x:1 or a number.",
+    "Users: owners, managers, employees (internal); suppliers, lenders, government (external). Limitations: past data, no non-financial info, need to compare with other years/firms.",
+    "You will not be asked to construct a full cash flow forecast, statement of profit or loss, or statement of financial position — but you must complete, amend and interpret them."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "External influences on business activity",
+   "ext": false,
+   "notes": [
+    "Business cycle: growth, boom, recession, slump. In recession, demand and profits fall and unemployment rises; luxury-goods firms suffer most.",
+    "Inflation raises costs and may reduce real demand; unemployment cuts spending but makes recruiting easier; economic growth raises incomes and sales.",
+    "Higher income tax cuts disposable income and demand; higher profit tax cuts funds for reinvestment; higher government spending can boost demand for suppliers.",
+    "Higher interest rates raise loan costs and reduce consumer borrowing for expensive items; firms may delay expansion. Lower rates do the opposite.",
+    "Globalisation drivers: better transport, communication technology, free trade agreements, newly industrialised countries. It brings bigger markets and cheaper inputs but more foreign competition.",
+    "Import tariffs (taxes on imports) and quotas (limits on quantity) protect domestic firms but raise costs for firms using imported inputs.",
+    "MNCs operate in more than one country. Host benefits: jobs, investment, exports, choice. Drawbacks: competition for local firms, environmental damage, using up resources, profits sent back home (repatriation).",
+    "Exchange rate appreciation makes exports dearer abroad and imports cheaper; depreciation makes exports cheaper and imports dearer. No exchange rate calculations are examined.",
+    "External costs are costs to third parties (pollution, congestion); external benefits are gains to third parties (jobs, better infrastructure).",
+    "Environmental responses: reduce pollution, recycle, sustainable sourcing; benefits include reputation and sales; laws may restrict what, how and where firms produce and raise costs.",
+    "Ethical issues: child labour, fair wages, fair prices to suppliers, environmentally responsible suppliers. Being ethical builds reputation but can raise costs. Pressure groups use boycotts, protests and social media to change business behaviour."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "What are the four factors of production?",
+   "a": "Land (natural resources), labour (human effort), capital (man-made goods used to produce, e.g. machinery) and enterprise (the person who takes the risk and organises the other factors).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Define added value and give two ways to increase it.",
+   "a": "Added value = selling price − cost of bought-in materials. Increase it by raising the price through branding, design, packaging or better service, or by reducing material costs without cutting the price.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "A café sells a sandwich for $5. Ingredients cost $1.80. What is the added value?",
+   "a": "$5 − $1.80 = $3.20 added value per sandwich (this must still cover wages, rent and other costs before any profit is made).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What is opportunity cost? Give a business example.",
+   "a": "The benefit of the next best alternative given up. E.g. a firm that uses $20,000 to buy a new machine gives up the chance to spend it on a marketing campaign.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Why is profit NOT a good measure of business size?",
+   "a": "Profit depends on prices, costs and efficiency, not scale. A small firm can make a large profit and a very large firm can make a loss. Use employees, sales value/volume or capital employed instead.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Distinguish horizontal, vertical backward and vertical forward integration.",
+   "a": "Horizontal: joining a firm at the same stage (two bakeries). Vertical backward: joining a supplier (bakery buys a flour mill). Vertical forward: joining a firm nearer the customer (flour mill buys a bakery chain).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Give three reasons why some businesses stay small.",
+   "a": "Owners prefer control and less stress; the market is small or niche; limited access to finance; personal service is valued by customers.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "State two advantages and two disadvantages of a sole trader.",
+   "a": "Advantages: easy and cheap to set up; owner keeps all profit and full control. Disadvantages: unlimited liability; limited capital and long hours with no one to share decisions.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What is the key difference between a private limited company and a public limited company?",
+   "a": "Both have limited liability, but a plc can sell shares to the general public (e.g. on a stock exchange), so it can raise much more capital; a Ltd company's shares cannot be offered to the public.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Give one advantage and one disadvantage of franchising for the franchisee.",
+   "a": "Advantage: proven brand and business model, so lower risk and support with training. Disadvantage: must pay fees/royalties and follow strict rules, limiting independence.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Evaluation prompt: shareholders want higher dividends; employees want higher pay. How might a manager resolve the conflict?",
+   "a": "Explain both aims, then judge: e.g. a modest pay rise linked to productivity can raise output and profit, serving both groups. Conclude which group's aim matters most for the firm's current objective (survival vs growth).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Why do governments support business start-ups, and how?",
+   "a": "New firms create jobs, competition, innovation and future tax revenue. Support includes grants, advice, low-cost loans and training schemes.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Job description vs person specification?",
+   "a": "Job description: the title, duties and responsibilities of the job. Person specification: the skills, qualifications, experience and qualities needed in the person who fills it.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Give one advantage and one disadvantage of internal recruitment.",
+   "a": "Advantage: faster and cheaper; the candidate already knows the business and is a known quantity. Disadvantage: no fresh ideas, and the person's old job then needs filling.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Compare on-the-job and off-the-job training.",
+   "a": "On-the-job: learn at work from experienced staff; cheap and relevant but trainer may pass on bad habits and output may slow. Off-the-job: courses elsewhere; expert, wider skills but costly, time away and trained staff may leave.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What is the span of control and how does it relate to a flat structure?",
+   "a": "The number of subordinates directly controlled by one manager. Flat structures have few levels and wide spans of control, so communication is quicker but managers supervise more people.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Describe autocratic, democratic and laissez-faire leadership.",
+   "a": "Autocratic: leader decides alone, quick decisions, little input from staff. Democratic: staff consulted, better motivation but slower. Laissez-faire: workers make most decisions; suits skilled creative teams, risky if staff lack direction.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Redundancy vs dismissal?",
+   "a": "Redundancy: the job is no longer needed (e.g. automation, falling demand) – not the worker's fault. Dismissal: the worker is removed because of misconduct or poor performance.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "List Maslow's hierarchy from bottom to top.",
+   "a": "Physiological needs → safety/security → social (belonging) → esteem → self-actualisation. A business can meet these through pay, job security, teamwork, recognition and challenging work.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What is Herzberg's distinction between hygiene factors and motivators?",
+   "a": "Hygiene factors (pay, conditions, supervision, security) only prevent dissatisfaction. Motivators (achievement, recognition, responsibility, interesting work, promotion) actually motivate.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What did Taylor believe motivated workers, and what payment method follows?",
+   "a": "Taylor saw workers as mainly motivated by money; he favoured breaking work into simple tasks and paying by output — piece rate.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Job rotation vs job enrichment?",
+   "a": "Job rotation: moving workers between tasks of similar difficulty to reduce boredom. Job enrichment: giving more challenging tasks and responsibility, which motivates according to Herzberg.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "State three benefits of a well-motivated workforce.",
+   "a": "Higher labour productivity, lower absenteeism, lower labour turnover (and greater willingness to accept change).",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Give three barriers to effective communication and a solution for each.",
+   "a": "Jargon → use plain language; long chain of command → flatter structure; noisy setting/wrong medium → choose a suitable method and check feedback.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Benefits to an employee of joining a trade union?",
+   "a": "Stronger bargaining power for pay and conditions, support and representation in disputes or dismissal cases, and advice on rights and health and safety.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "A firm sells $2m in a market worth $16m. Calculate its market share.",
+   "a": "2 ÷ 16 × 100 = 12.5% market share.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Mass market vs niche market — one advantage of each?",
+   "a": "Mass market: large sales volume allows economies of scale. Niche market: less competition so higher prices and customer loyalty.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Name four ways to segment a market.",
+   "a": "Age, income, location, gender and lifestyle (any four).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Primary vs secondary research — one advantage of each.",
+   "a": "Primary: up to date and specific to the firm's question. Secondary: cheaper and quicker because the data already exists.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why might market research data be inaccurate?",
+   "a": "Sample too small or unrepresentative, biased or leading questions, respondents not answering honestly, or secondary data out of date.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Name the four stages of the product life cycle and what happens to sales in each.",
+   "a": "Introduction: low sales. Growth: sales rise quickly. Maturity: sales peak and level off. Decline: sales fall.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Give three extension strategies.",
+   "a": "Find new markets, find new uses for the product, change the product or packaging, increase advertising/sales promotion.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Penetration vs skimming pricing — when to use each?",
+   "a": "Penetration: low price to enter a competitive market and gain share quickly. Skimming: high initial price for a new, unique or high-tech product to recover development costs.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What is dynamic pricing?",
+   "a": "Prices change frequently, often automatically, in response to demand and supply in real time, e.g. airline seats or ride-hailing fares rising at peak times.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Cost-plus pricing: unit cost is $8 and mark-up is 25%. Price?",
+   "a": "$8 × 1.25 = $10 per unit.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why might a producer sell through a retailer rather than directly?",
+   "a": "Retailers have shops, reach more customers and handle display and after-sales service. Drawback: the retailer takes a share of the profit and the producer has less control.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Sales promotion vs advertising?",
+   "a": "Sales promotion gives short-term incentives (vouchers, competitions, discounts, loyalty rewards). Advertising is paid communication (social media, billboards, leaflets) to inform and persuade over time.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Two advantages and two disadvantages of ecommerce for a business.",
+   "a": "Advantages: sells 24/7 to a global market; lower premises costs. Disadvantages: high delivery/returns costs and strong price competition; cyber-security risks.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "30 workers produce 1,800 units a week. Labour productivity?",
+   "a": "1,800 ÷ 30 = 60 units per worker per week.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What is lean production? Name two methods.",
+   "a": "Producing with the minimum waste of time, materials and space. Methods: just-in-time inventory control and Kaizen (continuous improvement).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "State one advantage and one disadvantage of JIT.",
+   "a": "Advantage: less money tied up in inventory and lower storage costs. Disadvantage: a late delivery can stop production.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Job vs batch vs flow production — give an example of each.",
+   "a": "Job: a wedding dress made to order. Batch: a bakery making trays of one type of bread then another. Flow: bottled soft drinks on a continuous line.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Fixed costs $12,000; price $10; variable cost $6 per unit. Break-even output?",
+   "a": "Contribution = $10 − $6 = $4. Break-even = 12,000 ÷ 4 = 3,000 units.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Same firm sells 4,200 units. Margin of safety?",
+   "a": "4,200 − 3,000 = 1,200 units. Sales could fall by 1,200 units before the firm makes a loss.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Describe a break-even chart in words.",
+   "a": "Output on the x-axis, costs/revenue on the y-axis. A flat fixed-cost line; total cost line starting at the fixed-cost level and rising; revenue line starting at zero. They cross at the break-even point; area to the right between the lines is profit.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Effect on break-even of a rise in price?",
+   "a": "Contribution per unit rises, so break-even output falls and margin of safety increases (assuming sales stay the same).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "State three limitations of break-even analysis.",
+   "a": "Assumes all output is sold; assumes price and variable cost per unit are constant; fixed costs may change at higher output; ignores competition and demand.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Name three economies of scale and one diseconomy.",
+   "a": "Purchasing (bulk discounts), financial (cheaper loans), technical (efficient machinery); also marketing and managerial. Diseconomy: poor communication in a large firm.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Quality control vs quality assurance?",
+   "a": "Quality control: inspecting finished products to find faults. Quality assurance: checking quality at every stage so faults are prevented, with workers responsible for quality.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Total cost $50,000 for 2,000 units. Average cost?",
+   "a": "50,000 ÷ 2,000 = $25 per unit.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Evaluation prompt: should a furniture maker switch to more sustainable production?",
+   "a": "Benefits: better reputation, appeals to eco-aware buyers, lower energy/waste costs long term. Drawbacks: higher short-run costs, possibly higher prices. Judge using its customers, competition and finance available.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Two factors for locating a manufacturing firm vs a service business.",
+   "a": "Manufacturing: near raw materials and good transport links/cheap land. Service: near customers (footfall) and away from many competitors, or where rent is affordable.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "List four internal sources of finance.",
+   "a": "Owners' investment, retained profit, sale of unwanted assets, working capital (e.g. reducing inventory).",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Overdraft vs bank loan?",
+   "a": "Overdraft: short-term, flexible borrowing on a current account; interest only on amount used but high rates and can be withdrawn. Loan: fixed amount for a set period, repaid in instalments; suited to buying non-current assets.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is crowdfunding?",
+   "a": "Raising finance from many people, each giving small amounts, usually via an online platform, often in return for rewards or a share of the business.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Opening balance $3,000; inflows $8,000; outflows $9,500. Closing balance?",
+   "a": "Net cash flow = 8,000 − 9,500 = −$1,500. Closing balance = 3,000 − 1,500 = $1,500.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Give four ways to solve a short-term cash flow problem.",
+   "a": "Arrange an overdraft; delay payments to suppliers; ask customers to pay more quickly; postpone purchase of non-current assets.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Revenue $200,000; cost of sales $120,000; expenses $50,000. Find gross profit and profit.",
+   "a": "Gross profit = 200,000 − 120,000 = $80,000. Profit = 80,000 − 50,000 = $30,000.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Using the figures above, gross profit margin and profit margin?",
+   "a": "GPM = 80,000 ÷ 200,000 × 100 = 40%. Profit margin = 30,000 ÷ 200,000 × 100 = 15%.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Profit $30,000; capital employed $250,000. ROCE?",
+   "a": "30,000 ÷ 250,000 × 100 = 12%.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Current assets $60,000 (inventory $25,000); current liabilities $40,000. Current and acid test ratios?",
+   "a": "Current ratio = 60 ÷ 40 = 1.5 : 1. Acid test = (60 − 25) ÷ 40 = 0.875 : 1 (about 0.88).",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Why is the acid test a stricter test of liquidity than the current ratio?",
+   "a": "It excludes inventory, which may be slow or hard to turn into cash, so it shows whether short-term debts could be paid from the most liquid assets.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Why can a profitable business still fail?",
+   "a": "It may run out of cash: customers pay late, too much money is tied up in inventory, or large asset purchases drain cash, so it cannot pay its bills even though revenue exceeds costs.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "How might a bank use a firm's accounts?",
+   "a": "To judge whether the firm can repay a loan: check liquidity (current/acid test), profitability and existing debts before deciding to lend and at what interest rate.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Name the four stages of the business cycle.",
+   "a": "Growth, boom, recession, slump.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "How might a rise in interest rates affect a car retailer?",
+   "a": "Customers who borrow to buy cars face higher repayments, so demand falls; the retailer's own loan costs rise; it may cut prices, offer finance deals or delay expansion.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Effect of an increase in income tax on businesses?",
+   "a": "Consumers have less disposable income, so demand falls, especially for luxury or non-essential goods; firms may lower prices or shift to cheaper ranges.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What is an import tariff and how does it affect a domestic firm?",
+   "a": "A tax on imported goods. It makes foreign rivals' products dearer (helping domestic sellers) but raises costs for firms that import materials.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Give two advantages and two disadvantages of an MNC for the host country.",
+   "a": "Advantages: jobs and investment; more exports and choice. Disadvantages: local firms may close due to competition; profits sent back to the home country; possible environmental damage.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "The country's currency appreciates. Effect on an exporter?",
+   "a": "Its products become more expensive in foreign currency, so it may lose competitiveness and sales, unless it cuts prices and accepts lower profit margins.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "External cost vs external benefit — example of each from a new factory.",
+   "a": "External cost: air pollution or traffic congestion for local residents. External benefit: new jobs and improved roads used by the community.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Give three ethical issues businesses face.",
+   "a": "Using child labour, paying fair wages, paying fair prices to suppliers, using suppliers that damage the environment.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "How can pressure groups influence business decisions?",
+   "a": "Through boycotts, protests, petitions, social-media campaigns and lobbying government; the threat to reputation and sales can force a firm to change its behaviour.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Evaluation prompt: is globalisation an opportunity or a threat for a small local clothing retailer?",
+   "a": "Opportunity: cheaper imported stock and online sales abroad. Threat: big international brands and online rivals with lower prices. Judge on its niche, location and online presence.",
+   "ext": false
+  }
+ ]
+}

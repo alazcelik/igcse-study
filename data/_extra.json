@@ -1,0 +1,30 @@
+{
+  "commandWords": [
+    ["Analyse", "Break something into parts and show how the parts connect or affect each other."],
+    ["Assess", "Weigh up how important or successful something is, then make a judgement."],
+    ["Calculate", "Work out a number. Show your working and give units."],
+    ["Comment", "Give a reasoned opinion or observation based on the information given."],
+    ["Compare", "Say what is similar AND what is different, point by point."],
+    ["Consider", "Think about and review the information, then reach a view."],
+    ["Contrast", "Focus on the differences only."],
+    ["Define", "Give the precise meaning of a term — learn definitions word for word."],
+    ["Demonstrate", "Show how something works or is true, using evidence or examples."],
+    ["Describe", "Say what something is like or what happens — the features or the pattern. No reasons needed."],
+    ["Determine", "Find a value or answer from the data or information given."],
+    ["Develop", "Take an idea further — add detail, a consequence or an example."],
+    ["Discuss", "Write about an issue from more than one side, using evidence, then conclude."],
+    ["Evaluate", "Judge the quality, importance or success of something: give points for and against, then a supported conclusion."],
+    ["Examine", "Investigate closely and in detail."],
+    ["Explain", "Give the reasons WHY or HOW — use linking words like 'because', 'so', 'therefore'."],
+    ["Give", "Produce an answer from recall or from the information — short and direct."],
+    ["Identify", "Pick out or name the thing asked for from the information."],
+    ["Justify", "Support your answer or decision with evidence and reasons."],
+    ["Outline", "Give the main points briefly, without detail."],
+    ["Predict", "Suggest what will happen, based on the information or a pattern."],
+    ["Show (that)", "Prove a given result step by step — every step must be visible."],
+    ["Sketch", "Draw a rough diagram or graph showing the key shape and labelled features (not to scale)."],
+    ["State", "Give a short answer with no explanation."],
+    ["Suggest", "Apply your knowledge to an unfamiliar situation; more than one answer may be acceptable."],
+    ["Summarise", "Give the main points in a shorter form, in your own words."]
+  ]
+}

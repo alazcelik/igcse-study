@@ -1,0 +1,1437 @@
+{
+ "code": "0457",
+ "questions": [
+  {
+   "id": "0457-1",
+   "t": "1",
+   "type": "mcq",
+   "q": "Which statement is a prediction?",
+   "options": [
+    "Car sales fell by 8% last year.",
+    "Electric cars are the most exciting invention of the century.",
+    "By 2035, most new cars sold in the city will be electric.",
+    "Some people prefer to cycle to work."
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "It is a claim about a future event that cannot yet be checked."
+  },
+  {
+   "id": "0457-2",
+   "t": "1",
+   "type": "mcq",
+   "q": "'Every young person spends all evening on social media.' This is best described as:",
+   "options": [
+    "a fact",
+    "a generalisation",
+    "a value",
+    "a prediction"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "It applies a pattern to all young people without evidence."
+  },
+  {
+   "id": "0457-3",
+   "t": "1",
+   "type": "mcq",
+   "q": "A sugar manufacturer funds a report saying sugar taxes do not work. What should a reader most suspect?",
+   "options": [
+    "Generalisation",
+    "Vested interest",
+    "Prediction",
+    "Corroboration"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The funder gains if the tax is rejected."
+  },
+  {
+   "id": "0457-4",
+   "t": "1",
+   "type": "mcq",
+   "q": "Which of these is a value?",
+   "options": [
+    "Recycling rates rose to 45%.",
+    "People should be treated equally regardless of background.",
+    "The bridge is 2 km long.",
+    "Rainfall will increase next decade."
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "It expresses a belief about what is right."
+  },
+  {
+   "id": "0457-5",
+   "t": "2",
+   "type": "mcq",
+   "q": "Which method gives primary data?",
+   "options": [
+    "Reading a government report",
+    "Interviewing local shop owners yourself",
+    "Using a news website's statistics",
+    "Quoting a textbook"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "You collect the data first-hand."
+  },
+  {
+   "id": "0457-6",
+   "t": "2",
+   "type": "mcq",
+   "q": "A student surveys 10 friends to find out what the whole school thinks about uniforms. The main weakness is:",
+   "options": [
+    "The questions are closed",
+    "The sample is small and unrepresentative",
+    "Primary research cannot be used",
+    "Surveys are always biased"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Ten friends are unlikely to represent the views of the whole school."
+  },
+  {
+   "id": "0457-7",
+   "t": "4",
+   "type": "mcq",
+   "q": "Which feature most increases the credibility of a source on air pollution?",
+   "options": [
+    "It uses many exclamation marks",
+    "It is written by an environmental scientist and cites measured data",
+    "It is a personal blog",
+    "It is ten years old"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Relevant expertise plus checkable evidence."
+  },
+  {
+   "id": "0457-8",
+   "t": "5",
+   "type": "mcq",
+   "q": "'If we allow phones at lunch, soon students will use them in every lesson and nobody will learn.' This reasoning is:",
+   "options": [
+    "slippery slope",
+    "corroboration",
+    "a fair test",
+    "a value"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "It assumes one step will inevitably lead to extreme outcomes."
+  },
+  {
+   "id": "0457-9",
+   "t": "5",
+   "type": "mcq",
+   "q": "'Crime rose in the year the new shopping centre opened, so the shopping centre caused the crime.' The flaw is:",
+   "options": [
+    "appeal to emotion",
+    "false cause",
+    "false choice",
+    "generalisation"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Happening at the same time does not prove one caused the other."
+  },
+  {
+   "id": "0457-10",
+   "t": "7",
+   "type": "mcq",
+   "q": "How long is the Written Exam for 2027?",
+   "options": [
+    "1 hour 15 minutes",
+    "1 hour 25 minutes",
+    "1 hour 30 minutes",
+    "2 hours"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Component 1 lasts 1h 25m including reading time."
+  },
+  {
+   "id": "0457-11",
+   "t": "9",
+   "type": "mcq",
+   "q": "What is the word range of the Explanation of Research and Planning?",
+   "options": [
+    "150–250",
+    "300–400",
+    "750–1000",
+    "1500–2000"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "300–400 words; 750–1000 is the Reflective Paper and 1500–2000 the Individual Report."
+  },
+  {
+   "id": "0457-12",
+   "t": "9",
+   "type": "mcq",
+   "q": "Which would NOT count as Evidence of Action?",
+   "options": [
+    "Photos of the litter-pick event",
+    "The leaflet handed out to residents",
+    "Notes from the team's first research meeting",
+    "A short video of the workshop"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Evidence of Action must come from the action itself, not research or early meetings."
+  },
+  {
+   "id": "0457-13",
+   "t": "11",
+   "type": "mcq",
+   "q": "Which is on the 0457 topic list?",
+   "options": [
+    "Space exploration",
+    "Digital world",
+    "Ancient history",
+    "Fashion design"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Digital world is one of the 22 topics."
+  },
+  {
+   "id": "0457-14",
+   "t": "1",
+   "type": "text",
+   "q": "Source: 'Our town's new bus lanes are a disaster. Journey times for drivers have doubled, and everyone hates them,' said a local taxi driver. Identify one opinion and one claim in the source and explain why the driver might have a vested interest. (4 marks)",
+   "marks": 4,
+   "points": [
+    "Opinion: the bus lanes are a disaster",
+    "Claim: journey times for drivers have doubled (could be checked)",
+    "Generalisation/claim: everyone hates them",
+    "Vested interest: taxi driver's income depends on fast car journeys, so he benefits if lanes are removed"
+   ],
+   "keywords": [
+    [
+     "disaster"
+    ],
+    [
+     "doubled",
+     "journey time"
+    ],
+    [
+     "everyone",
+     "hates"
+    ],
+    [
+     "income",
+     "earn",
+     "money",
+     "business",
+     "fares",
+     "benefit",
+     "gain"
+    ]
+   ],
+   "model": "One opinion is that the bus lanes are 'a disaster', which is a personal judgement. A claim is that journey times have doubled; this could be checked with traffic data. The driver also generalises that 'everyone hates them'. He has a vested interest because his earnings depend on how quickly he can drive passengers, so he would gain if the bus lanes were removed."
+  },
+  {
+   "id": "0457-15",
+   "t": "1",
+   "type": "text",
+   "q": "Explain the difference between a personal, a national and a global perspective, using the issue of plastic waste as an example. (3 marks)",
+   "marks": 3,
+   "points": [
+    "Personal: an individual's own view, e.g. I try to avoid single-use plastic",
+    "National: view of a country/its government, e.g. a nation bans plastic bags or relies on plastic industry jobs",
+    "Global: view across countries, e.g. ocean plastic affects all nations and needs international agreement"
+   ],
+   "keywords": [
+    [
+     "personal",
+     "individual",
+     "my own",
+     "i "
+    ],
+    [
+     "national",
+     "country",
+     "government"
+    ],
+    [
+     "global",
+     "world",
+     "international",
+     "countries"
+    ]
+   ],
+   "model": "A personal perspective is my own view: I might think I should carry a reusable bag. A national perspective is that of a country, for example a government that bans plastic bags, or one that defends plastic manufacturing jobs. A global perspective looks across nations: plastic in oceans crosses borders, so international bodies argue for a worldwide treaty."
+  },
+  {
+   "id": "0457-16",
+   "t": "3",
+   "type": "text",
+   "q": "Source: In the city of Varn, the number of people living in informal settlements rose from 200 000 in 2010 to 350 000 in 2024, as families moved from rural areas after repeated droughts. Explain two causes and two consequences of this change. (4 marks)",
+   "marks": 4,
+   "points": [
+    "Cause: droughts damaging farming and rural incomes",
+    "Cause: attraction of jobs/services in the city (pull factor)",
+    "Consequence: overcrowding/pressure on housing, water, sanitation",
+    "Consequence: health risks or strain on services/unemployment in city"
+   ],
+   "keywords": [
+    [
+     "drought",
+     "farm",
+     "crop",
+     "rural income"
+    ],
+    [
+     "job",
+     "work",
+     "services",
+     "pull",
+     "opportunit"
+    ],
+    [
+     "overcrowd",
+     "housing",
+     "water",
+     "sanitation",
+     "pressure"
+    ],
+    [
+     "health",
+     "disease",
+     "strain",
+     "unemploy",
+     "crime",
+     "services"
+    ]
+   ],
+   "model": "Repeated droughts damaged crops and incomes in rural areas, pushing families to leave. The city attracts them with hope of work, schools and health care. As a result, informal settlements grew by 150 000 people, creating overcrowding and pressure on clean water and sanitation. This raises the risk of disease and stretches city services and jobs."
+  },
+  {
+   "id": "0457-17",
+   "t": "3",
+   "type": "text",
+   "q": "Data: A survey of 500 adults in Country X found that 62% shop online weekly in 2024, up from 18% in 2014. Explain two possible consequences of this trend for local high-street shops. (4 marks)",
+   "marks": 4,
+   "points": [
+    "Fewer customers/lower sales for high-street shops",
+    "Some shops close, causing job losses",
+    "Empty shops reduce footfall and the life of town centres",
+    "Shops may adapt by selling online/offering experiences"
+   ],
+   "keywords": [
+    [
+     "fewer customer",
+     "sales",
+     "revenue",
+     "footfall"
+    ],
+    [
+     "close",
+     "job",
+     "unemploy"
+    ],
+    [
+     "empty",
+     "town centre",
+     "high street decline",
+     "vacant"
+    ],
+    [
+     "adapt",
+     "online",
+     "experience",
+     "delivery"
+    ]
+   ],
+   "model": "With online shopping rising from 18% to 62%, high-street shops lose customers and sales. Some will close, causing local job losses. Empty units can make town centres less attractive, reducing visitors further. On the other hand, some shops may adapt by selling online or offering services that cannot be bought online."
+  },
+  {
+   "id": "0457-18",
+   "t": "4",
+   "type": "text",
+   "q": "Source: A blog called 'HealthyLife' states: 'A study of 20 office workers who used standing desks for two weeks found they felt 40% more energetic.' The blog sells standing desks. Evaluate the reliability of this evidence. (6 marks)",
+   "marks": 6,
+   "points": [
+    "Small sample of 20 may not represent wider population",
+    "Short time of two weeks; long-term effects unknown",
+    "Only office workers studied, so results may not apply to others",
+    "'Felt' is self-reported/subjective, not measured",
+    "Blog sells desks: vested interest; may report selectively",
+    "No comparison/control group and author/study not named; judgement that evidence is weak"
+   ],
+   "keywords": [
+    [
+     "small",
+     "20",
+     "sample"
+    ],
+    [
+     "two weeks",
+     "short",
+     "long-term"
+    ],
+    [
+     "office",
+     "generalis",
+     "apply"
+    ],
+    [
+     "felt",
+     "self-report",
+     "subjective",
+     "measure"
+    ],
+    [
+     "sell",
+     "vested",
+     "profit",
+     "interest"
+    ],
+    [
+     "control",
+     "comparison",
+     "named",
+     "unreliable",
+     "weak",
+     "judgement"
+    ]
+   ],
+   "model": "The evidence has some value as it gives a figure, but it is weak. Twenty people is a small sample, and only office workers were studied, so results may not apply to others. Two weeks is too short to show lasting effects. 'Felt more energetic' is self-reported and subjective, and there was no comparison group. Most importantly, the blog sells standing desks, so it has a vested interest and may highlight only favourable results. Overall the evidence is not reliable without independent studies."
+  },
+  {
+   "id": "0457-19",
+   "t": "4",
+   "type": "text",
+   "q": "Two sources discuss a new dam. Source A is a press release from the construction company. Source B is a report by a university hydrology department funded by a research council. Which source is more credible? Explain your answer. (4 marks)",
+   "marks": 4,
+   "points": [
+    "Source A has a vested interest (profit/contract), may be one-sided",
+    "Press release purpose is to persuade/promote",
+    "Source B has relevant expertise (hydrology)",
+    "Source B funded independently, so less obvious vested interest; judgement that B is more credible (though check methods/date)"
+   ],
+   "keywords": [
+    [
+     "vested",
+     "profit",
+     "contract",
+     "company"
+    ],
+    [
+     "persuade",
+     "promote",
+     "advert",
+     "press release"
+    ],
+    [
+     "expert",
+     "hydrolog",
+     "university",
+     "academic"
+    ],
+    [
+     "independent",
+     "funded",
+     "more credible",
+     "b is"
+    ]
+   ],
+   "model": "Source B is more credible. It comes from university hydrologists, who have relevant expertise, and it is funded by a research council rather than a party that profits from the dam. Source A is a press release whose purpose is to promote the company, which has a clear vested interest in presenting the dam positively. B should still be checked for its methods and date, but it is the more trustworthy."
+  },
+  {
+   "id": "0457-20",
+   "t": "4",
+   "type": "text",
+   "q": "Explain two strengths and one weakness of using personal testimony from a refugee as evidence about migration. (3 marks)",
+   "marks": 3,
+   "points": [
+    "Strength: first-hand experience/detail",
+    "Strength: shows feelings/human impact and a perspective often missing",
+    "Weakness: one person, may not be typical/cannot be generalised or verified"
+   ],
+   "keywords": [
+    [
+     "first-hand",
+     "direct",
+     "experience",
+     "eyewitness"
+    ],
+    [
+     "feeling",
+     "emotion",
+     "human",
+     "voice",
+     "perspective"
+    ],
+    [
+     "one person",
+     "typical",
+     "generalis",
+     "verify",
+     "bias",
+     "memory"
+    ]
+   ],
+   "model": "Personal testimony gives first-hand detail about what migration is really like and shows the human and emotional impact that statistics miss, giving voice to a perspective often ignored. However, it is one person's experience, which may not be typical of other refugees and is hard to verify."
+  },
+  {
+   "id": "0457-21",
+   "t": "2",
+   "type": "text",
+   "q": "Claim: 'Students who eat breakfast perform better in morning tests.' Describe how you could carry out research to test this claim. (8 marks)",
+   "marks": 8,
+   "points": [
+    "Clear method e.g. survey/questionnaire plus test results",
+    "Sample: large enough number of students",
+    "Sample chosen randomly/across ages and schools to be representative",
+    "Two groups compared: breakfast eaters vs non-eaters",
+    "Same test/same time conditions (fair test, control other factors like sleep)",
+    "Measure performance with scores, record breakfast honestly/anonymously",
+    "Ethics: consent, anonymity, permission from school/parents",
+    "State what result would support or challenge the claim; repeat/check with secondary research"
+   ],
+   "keywords": [
+    [
+     "survey",
+     "questionnaire",
+     "method",
+     "record"
+    ],
+    [
+     "large",
+     "sample",
+     "number",
+     "100",
+     "200"
+    ],
+    [
+     "random",
+     "representative",
+     "different schools",
+     "ages"
+    ],
+    [
+     "compare",
+     "two groups",
+     "non-eaters",
+     "skip"
+    ],
+    [
+     "same test",
+     "fair",
+     "control",
+     "sleep",
+     "conditions"
+    ],
+    [
+     "score",
+     "marks",
+     "result",
+     "measure"
+    ],
+    [
+     "consent",
+     "anonym",
+     "ethic",
+     "permission"
+    ],
+    [
+     "support",
+     "challenge",
+     "conclusion",
+     "repeat",
+     "secondary"
+    ]
+   ],
+   "model": "I would ask a random sample of about 200 students from several schools and year groups to record each morning whether they ate breakfast, using an anonymous questionnaire. All would take the same short test at the same time on the same days. I would compare average scores of breakfast eaters and non-eaters, and also ask about sleep so I could control for it. I would get consent from students and parents and keep data anonymous. If breakfast eaters scored consistently higher, the claim would be supported; similar scores would challenge it. I would repeat the study over several weeks and compare with published research."
+  },
+  {
+   "id": "0457-22",
+   "t": "2",
+   "type": "text",
+   "q": "A student wants to know whether residents support a new recycling scheme. Suggest two improvements to this plan: 'Ask 15 people outside the recycling centre on Saturday if they like recycling.' (4 marks)",
+   "marks": 4,
+   "points": [
+    "Larger sample",
+    "Sample in varied places/times to avoid bias (people at recycling centre already recycle)",
+    "Ask about the specific scheme with clear/closed questions",
+    "Include range of residents (ages, areas) / record answers systematically"
+   ],
+   "keywords": [
+    [
+     "larger",
+     "more people",
+     "100"
+    ],
+    [
+     "different places",
+     "various",
+     "bias",
+     "already recycle",
+     "times"
+    ],
+    [
+     "specific",
+     "scheme",
+     "clear question",
+     "closed",
+     "scale"
+    ],
+    [
+     "age",
+     "range",
+     "areas",
+     "record",
+     "systematic"
+    ]
+   ],
+   "model": "First, increase the sample from 15 to around 100 people, so results are more reliable. Second, survey in different places and at different times, because people at a recycling centre already recycle and are likely to be biased in favour. The question should also ask specifically about the new scheme, with a clear rating scale, and include residents of different ages and areas."
+  },
+  {
+   "id": "0457-23",
+   "t": "2",
+   "type": "text",
+   "q": "Explain the difference between primary and secondary research and give one advantage of each. (4 marks)",
+   "marks": 4,
+   "points": [
+    "Primary: collected first-hand by the researcher",
+    "Advantage primary: targeted/relevant to own question, up to date",
+    "Secondary: already collected/published by others",
+    "Advantage secondary: quick/cheap/large data sets or expert studies"
+   ],
+   "keywords": [
+    [
+     "first-hand",
+     "yourself",
+     "collect"
+    ],
+    [
+     "relevant",
+     "specific",
+     "target",
+     "up to date",
+     "control"
+    ],
+    [
+     "published",
+     "others",
+     "already"
+    ],
+    [
+     "quick",
+     "cheap",
+     "large",
+     "expert",
+     "time"
+    ]
+   ],
+   "model": "Primary research is data you collect yourself, such as a survey; its advantage is that it fits your exact question and is current. Secondary research uses data others have already collected and published; its advantage is that it is quick to access and may include large studies by experts."
+  },
+  {
+   "id": "0457-24",
+   "t": "5",
+   "type": "text",
+   "q": "Source: 'Tourism is the best path to development. It brings money to poor regions. My cousin opened a guesthouse and now earns three times more. Anyone who opposes tourism wants communities to stay poor.' Evaluate the strength of this argument. (8 marks)",
+   "marks": 8,
+   "points": [
+    "Clear conclusion/claim that tourism is best path to development",
+    "Reason given: tourism brings money (plausible)",
+    "Evidence is a single anecdote (cousin) - unrepresentative",
+    "Generalisation from one case to all regions",
+    "'Best' path asserted with no comparison to other options",
+    "Attacks opponents/false choice rather than addressing their reasons",
+    "Ignores counter-arguments: leakage of profits, environmental damage, seasonal jobs, cultural impact",
+    "Judgement: weak overall because evidence is limited and reasoning flawed"
+   ],
+   "keywords": [
+    [
+     "conclusion",
+     "claim",
+     "best path"
+    ],
+    [
+     "money",
+     "income",
+     "plausible",
+     "reason"
+    ],
+    [
+     "anecdote",
+     "cousin",
+     "one person",
+     "personal"
+    ],
+    [
+     "generalis",
+     "all regions",
+     "one case"
+    ],
+    [
+     "compare",
+     "other option",
+     "best",
+     "alternative"
+    ],
+    [
+     "attack",
+     "opponents",
+     "false choice",
+     "stay poor",
+     "ad hominem"
+    ],
+    [
+     "counter",
+     "environment",
+     "seasonal",
+     "leak",
+     "culture",
+     "ignore"
+    ],
+    [
+     "weak",
+     "overall",
+     "judgement",
+     "unconvincing"
+    ]
+   ],
+   "model": "The argument has a clear conclusion that tourism is the best path to development, and its reason, that tourism brings money, is plausible. However, its only evidence is one anecdote about a cousin, which may not be typical, so it generalises from a single case to all poor regions. It calls tourism 'best' without comparing alternatives such as farming or manufacturing. It also attacks opponents, suggesting they want poverty, which avoids their real reasons and creates a false choice. It ignores counter-arguments such as profits leaving the region, seasonal jobs and environmental damage. Overall it is weak: emotive and poorly supported."
+  },
+  {
+   "id": "0457-25",
+   "t": "5",
+   "type": "text",
+   "q": "Identify and explain the unstated assumption in: 'Our school should ban sugary drinks, because that will make students healthier.' (2 marks)",
+   "marks": 2,
+   "points": [
+    "Assumption: students will not simply drink sugary drinks elsewhere/replace with other unhealthy food",
+    "Explanation: if they get sugar elsewhere, the ban may not improve health, weakening the argument"
+   ],
+   "keywords": [
+    [
+     "elsewhere",
+     "outside",
+     "replace",
+     "substitute",
+     "home"
+    ],
+    [
+     "weaken",
+     "not improve",
+     "may not",
+     "depends"
+    ]
+   ],
+   "model": "The argument assumes students will not just buy sugary drinks outside school or replace them with other sugary snacks. If they do, the ban will not improve their health, so the conclusion depends on this doubtful assumption."
+  },
+  {
+   "id": "0457-26",
+   "t": "5",
+   "type": "text",
+   "q": "Two arguments about remote working. A: 'A survey by an independent research institute of 8000 employees in 12 countries found 70% were more productive at home.' B: 'Working from home is lazy. Everyone knows people just watch TV.' Which argument is better supported? Explain. (6 marks)",
+   "marks": 6,
+   "points": [
+    "A uses evidence: large sample (8000)",
+    "A covers 12 countries - wider/more representative",
+    "A source is independent - less vested interest",
+    "B gives no evidence; relies on 'everyone knows'",
+    "B uses emotive/loaded language ('lazy') and generalisation",
+    "Judgement: A better, though productivity self-reported/limits acknowledged"
+   ],
+   "keywords": [
+    [
+     "survey",
+     "evidence",
+     "8000",
+     "large"
+    ],
+    [
+     "12 countries",
+     "countries",
+     "representative",
+     "wide"
+    ],
+    [
+     "independent",
+     "institute",
+     "vested"
+    ],
+    [
+     "no evidence",
+     "everyone knows",
+     "unsupported"
+    ],
+    [
+     "lazy",
+     "emotive",
+     "generalis",
+     "loaded"
+    ],
+    [
+     "a is better",
+     "a is stronger",
+     "judgement",
+     "self-report",
+     "however"
+    ]
+   ],
+   "model": "Argument A is better supported. It uses a survey of 8000 employees across 12 countries, a large and wide sample, carried out by an independent institute with no obvious vested interest. Argument B offers no evidence and relies on 'everyone knows', a sweeping generalisation, using the loaded word 'lazy'. A has a limit: productivity may be self-reported. Still, A is clearly the stronger argument."
+  },
+  {
+   "id": "0457-27",
+   "t": "5",
+   "type": "text",
+   "q": "Explain how emotive language can weaken an argument. Use an example. (3 marks)",
+   "marks": 3,
+   "points": [
+    "Emotive language aims to stir feelings rather than give evidence",
+    "It may hide a lack of evidence/exaggerate",
+    "Example such as 'a tidal wave of tourists destroying our town'"
+   ],
+   "keywords": [
+    [
+     "feel",
+     "emotion",
+     "fear",
+     "anger",
+     "pity"
+    ],
+    [
+     "hide",
+     "lack of evidence",
+     "exaggerat",
+     "distract"
+    ],
+    [
+     "example",
+     "e.g",
+     "such as",
+     "for instance"
+    ]
+   ],
+   "model": "Emotive language tries to persuade through feelings like fear or anger instead of evidence. It can exaggerate and hide that the writer lacks support for their claim. For example, 'a tidal wave of tourists is destroying our town' sounds alarming but gives no figures on visitor numbers or actual harm."
+  },
+  {
+   "id": "0457-28",
+   "t": "6",
+   "type": "text",
+   "q": "A city has severe traffic congestion. Possible actions: (1) build a new road, (2) charge drivers to enter the centre, (3) improve and subsidise buses. Which is the most effective course of action? Justify your answer, considering different perspectives. (12 marks)",
+   "marks": 12,
+   "points": [
+    "Assesses new road: short-term relief but may attract more traffic/costly/environment",
+    "Assesses charge: reduces car use, raises money, but unpopular with drivers/businesses/unfair on poor",
+    "Assesses buses: sustainable, helps poorer residents, but costly and needs time/reliability",
+    "Considers drivers' perspective",
+    "Considers businesses' or residents' perspective",
+    "Considers environmental/sustainability perspective",
+    "Considers cost/feasibility",
+    "Considers consequences/side effects",
+    "Makes clear judgement of best action",
+    "Justifies judgement with reasons/comparison",
+    "Suggests combining or how to measure success",
+    "Uses evidence/examples"
+   ],
+   "keywords": [
+    [
+     "road"
+    ],
+    [
+     "charg",
+     "congestion charge",
+     "fee"
+    ],
+    [
+     "bus",
+     "public transport"
+    ],
+    [
+     "driver",
+     "motorist"
+    ],
+    [
+     "business",
+     "resident",
+     "shop"
+    ],
+    [
+     "environment",
+     "sustain",
+     "pollution",
+     "emission"
+    ],
+    [
+     "cost",
+     "afford",
+     "feasib",
+     "fund"
+    ],
+    [
+     "consequence",
+     "side effect",
+     "impact"
+    ],
+    [
+     "most effective",
+     "best",
+     "i judge",
+     "therefore"
+    ],
+    [
+     "because",
+     "outweigh",
+     "compared"
+    ],
+    [
+     "combin",
+     "measure",
+     "success",
+     "monitor"
+    ],
+    [
+     "evidence",
+     "example",
+     "data",
+     "source"
+    ]
+   ],
+   "model": "A new road may ease congestion briefly but often attracts extra cars, is costly and destroys green space, so it is not sustainable. A charge for entering the centre quickly cuts car numbers and raises money, but drivers and some businesses oppose it, and it hits poorer residents hardest. Improving buses is the most sustainable option: it cuts emissions and helps those without cars, but it is expensive and takes time to become reliable. Weighing these, I judge that a combination led by better buses, funded by a modest entry charge, is most effective, because the charge reduces traffic now and pays for alternatives that give drivers a real choice. Success could be measured by journey times, air quality and bus passenger numbers before and after."
+  },
+  {
+   "id": "0457-29",
+   "t": "6",
+   "type": "text",
+   "q": "Explain what is meant by a sustainable course of action and give an example relating to water use. (3 marks)",
+   "marks": 3,
+   "points": [
+    "Meets present needs",
+    "Without harming future generations' ability to meet their needs / long-term",
+    "Example such as rainwater harvesting, fixing leaks, drip irrigation"
+   ],
+   "keywords": [
+    [
+     "present",
+     "now",
+     "today"
+    ],
+    [
+     "future",
+     "generation",
+     "long-term"
+    ],
+    [
+     "rainwater",
+     "leak",
+     "drip",
+     "irrigation",
+     "recycl",
+     "harvest"
+    ]
+   ],
+   "model": "A sustainable action meets people's needs now without reducing the ability of future generations to meet theirs. For water, drip irrigation on farms delivers water directly to roots, cutting waste so rivers and groundwater are not drained for the future."
+  },
+  {
+   "id": "0457-30",
+   "t": "6",
+   "type": "text",
+   "q": "A government plans to give free laptops to all secondary students to improve education. Explain two possible problems with this action. (4 marks)",
+   "marks": 4,
+   "points": [
+    "Cost/funding taken from other priorities e.g. teachers",
+    "Lack of internet/electricity in poorer areas limits use",
+    "Teachers may lack training to use them",
+    "Devices may be misused/break/not maintained; doesn't tackle root cause"
+   ],
+   "keywords": [
+    [
+     "cost",
+     "expens",
+     "fund",
+     "budget"
+    ],
+    [
+     "internet",
+     "electric",
+     "connect",
+     "rural"
+    ],
+    [
+     "teacher",
+     "training",
+     "skill"
+    ],
+    [
+     "misuse",
+     "break",
+     "maintain",
+     "distract",
+     "root cause"
+    ]
+   ],
+   "model": "The laptops would be very costly, possibly taking money from hiring teachers. In poorer rural areas, students may have no reliable internet or electricity, so the devices would be of little use. Teachers may also lack training to use them well, and broken devices would need repairing."
+  },
+  {
+   "id": "0457-31",
+   "t": "7",
+   "type": "text",
+   "q": "Explain how you would plan your time in the 1 hour 25 minute Written Exam. (3 marks)",
+   "marks": 3,
+   "points": [
+    "Read the sources/insert first (a few minutes)",
+    "Allocate time in proportion to marks (about 1 minute per mark)",
+    "More time for Q4 (20 marks) and leave time to check"
+   ],
+   "keywords": [
+    [
+     "read",
+     "source",
+     "insert"
+    ],
+    [
+     "mark",
+     "minute per",
+     "proportion"
+    ],
+    [
+     "q4",
+     "question 4",
+     "20",
+     "check"
+    ]
+   ],
+   "model": "I would spend around 8–10 minutes reading the insert carefully, then roughly one minute per mark: about 18 minutes on Q1, 16 each on Q2 and Q3, and about 20 on Q4, the highest-mark question, leaving a few minutes to check."
+  },
+  {
+   "id": "0457-32",
+   "t": "7",
+   "type": "text",
+   "q": "What features make a strong answer to an extended question that asks you to assess different actions using all the sources? (5 marks)",
+   "marks": 5,
+   "points": [
+    "Uses evidence from several/all sources",
+    "Considers more than one action",
+    "Weighs strengths and weaknesses of each",
+    "Considers different perspectives/stakeholders and consequences",
+    "Reaches a clear, justified judgement"
+   ],
+   "keywords": [
+    [
+     "source",
+     "evidence"
+    ],
+    [
+     "action",
+     "option",
+     "more than one"
+    ],
+    [
+     "strength",
+     "weakness",
+     "advantage",
+     "disadvantage"
+    ],
+    [
+     "perspective",
+     "stakeholder",
+     "consequence"
+    ],
+    [
+     "judgement",
+     "conclusion",
+     "justif"
+    ]
+   ],
+   "model": "A strong answer draws evidence from all the sources rather than one, examines more than one action, and weighs the strengths and weaknesses of each. It considers who would be affected and the consequences, and ends with a clear judgement about the best action, explained with reasons."
+  },
+  {
+   "id": "0457-33",
+   "t": "8",
+   "type": "text",
+   "q": "Write a suitable global research question for the Individual Report on the topic 'Employment' and explain why it is suitable. (3 marks)",
+   "marks": 3,
+   "points": [
+    "A clear question on a global issue, e.g. 'Should automation replace workers in manufacturing?'",
+    "Issue divides opinion/has different perspectives",
+    "Allows local/national and global perspectives and courses of action"
+   ],
+   "keywords": [
+    [
+     "should",
+     "to what extent",
+     "how far",
+     "?"
+    ],
+    [
+     "divide",
+     "disagree",
+     "controvers",
+     "different view"
+    ],
+    [
+     "global",
+     "national",
+     "local",
+     "perspective",
+     "course of action"
+    ]
+   ],
+   "model": "'Should governments slow the spread of automation to protect factory jobs?' This divides opinion: businesses value efficiency, while workers and unions fear unemployment. It has global relevance, and lets me compare a national perspective, such as my country's car industry, with global views, and propose a course of action."
+  },
+  {
+   "id": "0457-34",
+   "t": "8",
+   "type": "text",
+   "q": "List four things the Individual Report must include besides an introduction. (4 marks)",
+   "marks": 4,
+   "points": [
+    "Different perspectives (local/national and global) and reasons for them",
+    "Analysis of causes and consequences",
+    "Courses of action with one proposed and explained",
+    "Evaluation of sources / citations and references",
+    "Personal reflection and conclusion answering the question"
+   ],
+   "keywords": [
+    [
+     "perspective"
+    ],
+    [
+     "cause",
+     "consequence"
+    ],
+    [
+     "course of action",
+     "propos",
+     "solution"
+    ],
+    [
+     "evaluat",
+     "source",
+     "referenc",
+     "cit"
+    ],
+    [
+     "reflect",
+     "conclusion",
+     "own view",
+     "answer"
+    ]
+   ],
+   "model": "The report needs local/national and global perspectives with reasons; analysis of causes and consequences; several courses of action with one proposed in detail; evaluation of sources with citations and a reference list; and a reflective conclusion that answers the research question."
+  },
+  {
+   "id": "0457-35",
+   "t": "8",
+   "type": "text",
+   "q": "Why should you evaluate sources inside your Individual Report rather than just using them? (2 marks)",
+   "marks": 2,
+   "points": [
+    "Shows which evidence is reliable/credible so conclusions are trustworthy",
+    "It is a skill that is assessed/shows critical thinking"
+   ],
+   "keywords": [
+    [
+     "reliab",
+     "credib",
+     "trust"
+    ],
+    [
+     "assess",
+     "credit",
+     "marks",
+     "critical",
+     "skill"
+    ]
+   ],
+   "model": "Evaluating sources shows the reader which evidence is reliable and credible, so your conclusions rest on trustworthy material. It is also an assessed skill, showing critical thinking rather than simple description."
+  },
+  {
+   "id": "0457-36",
+   "t": "9",
+   "type": "text",
+   "q": "A team wants to reduce food waste in their school canteen. Suggest a suitable action and explain how they could measure its success. (4 marks)",
+   "marks": 4,
+   "points": [
+    "Realistic action e.g. awareness campaign, smaller portions, compost scheme",
+    "Action linked to research findings/causes",
+    "Measure: weigh waste before and after",
+    "Other measure: survey students/count participants; compare over time"
+   ],
+   "keywords": [
+    [
+     "campaign",
+     "poster",
+     "portion",
+     "compost",
+     "assembly"
+    ],
+    [
+     "research",
+     "because",
+     "cause",
+     "finding"
+    ],
+    [
+     "weigh",
+     "before and after",
+     "kg",
+     "measure"
+    ],
+    [
+     "survey",
+     "count",
+     "compare",
+     "week"
+    ]
+   ],
+   "model": "After finding that students throw away vegetables because portions are too large, the team could run an assembly and poster campaign and offer a 'small portion' option. They would weigh food waste each day for a week before and a week after, and survey students about whether they changed habits, comparing the results."
+  },
+  {
+   "id": "0457-37",
+   "t": "9",
+   "type": "text",
+   "q": "Explain three features of effective collaboration in a Team Project. (3 marks)",
+   "marks": 3,
+   "points": [
+    "Clear communication/regular meetings",
+    "Fair division of tasks with deadlines",
+    "Resolving disagreement/supporting each other/flexibility"
+   ],
+   "keywords": [
+    [
+     "communicat",
+     "meeting",
+     "chat"
+    ],
+    [
+     "task",
+     "role",
+     "deadline",
+     "divid"
+    ],
+    [
+     "disagree",
+     "conflict",
+     "support",
+     "flexib",
+     "compromise"
+    ]
+   ],
+   "model": "Effective teams communicate clearly through regular meetings, divide tasks fairly with agreed deadlines so everyone contributes, and handle disagreements by listening and compromising while supporting members who fall behind."
+  },
+  {
+   "id": "0457-38",
+   "t": "10",
+   "type": "text",
+   "q": "Rewrite this weak reflection to make it stronger, and explain what you improved: 'The project went well. We worked as a team. I learned a lot.' (4 marks)",
+   "marks": 4,
+   "points": [
+    "Specific example of what happened",
+    "Explains why/effect of an event",
+    "States specific learning about issue/self/teamwork",
+    "States what would be done differently/next steps"
+   ],
+   "keywords": [
+    [
+     "example",
+     "when",
+     "for instance",
+     "specific"
+    ],
+    [
+     "because",
+     "why",
+     "as a result",
+     "effect"
+    ],
+    [
+     "learned",
+     "realised",
+     "understood"
+    ],
+    [
+     "differently",
+     "next time",
+     "would",
+     "improve"
+    ]
+   ],
+   "model": "Improved: 'When our first leaflet drew only five replies, we realised we had not asked residents what they cared about. Because I suggested a short survey, our second leaflet focused on dangerous crossings and gained 40 replies. I learned that listening to the people affected matters more than our own assumptions. Next time I would survey at the start.' This adds a specific example, explains causes and effects, names the learning and says what I would change."
+  },
+  {
+   "id": "0457-39",
+   "t": "10",
+   "type": "text",
+   "q": "Why is it important to cite and reference sources in your coursework? (3 marks)",
+   "marks": 3,
+   "points": [
+    "Gives credit to others/avoids plagiarism",
+    "Lets reader check/verify the evidence",
+    "Shows research quality/supports credibility of your argument"
+   ],
+   "keywords": [
+    [
+     "credit",
+     "plagiar",
+     "honest"
+    ],
+    [
+     "check",
+     "verify",
+     "find"
+    ],
+    [
+     "credib",
+     "support",
+     "research",
+     "quality"
+    ]
+   ],
+   "model": "Citing sources gives credit to the original authors and avoids plagiarism. It lets the reader find and check the evidence, and shows that your argument is built on real research, making it more credible."
+  },
+  {
+   "id": "0457-40",
+   "t": "11",
+   "type": "text",
+   "q": "Choose one topic from the 0457 topic list and explain one global issue within it, including two different perspectives. (4 marks)",
+   "marks": 4,
+   "points": [
+    "Names a valid topic from the list",
+    "States a clear global issue within it",
+    "Perspective 1 with reason",
+    "Perspective 2 with reason"
+   ],
+   "keywords": [
+    [
+     "digital",
+     "health",
+     "poverty",
+     "climate",
+     "migration",
+     "sport",
+     "water",
+     "education",
+     "employment",
+     "globalisation",
+     "conflict",
+     "media",
+     "law",
+     "arts",
+     "transport",
+     "values",
+     "technology",
+     "identity",
+     "culture",
+     "development",
+     "environment",
+     "political"
+    ],
+    [
+     "issue",
+     "whether",
+     "should"
+    ],
+    [
+     "perspective",
+     "view",
+     "argue",
+     "believe"
+    ],
+    [
+     "however",
+     "whereas",
+     "others",
+     "on the other hand"
+    ]
+   ],
+   "model": "Topic: Digital world. Issue: should social media companies be forced to verify users' ages? Parents' groups argue yes, because young children face harmful content and online bullying. Technology companies and privacy campaigners argue that age checks require collecting personal data, putting everyone's privacy at risk."
+  },
+  {
+   "id": "0457-41",
+   "t": "3",
+   "type": "text",
+   "q": "Explain why different groups may hold different perspectives on building a large solar farm on farmland. (4 marks)",
+   "marks": 4,
+   "points": [
+    "Environmental groups support: cuts emissions/clean energy",
+    "Farmers/landowners may lose land or gain rental income",
+    "Local residents may object to views/loss of countryside",
+    "Government: energy security vs food security values"
+   ],
+   "keywords": [
+    [
+     "environment",
+     "emission",
+     "clean",
+     "climate"
+    ],
+    [
+     "farmer",
+     "landowner",
+     "land",
+     "rent",
+     "income"
+    ],
+    [
+     "resident",
+     "view",
+     "landscape",
+     "countryside"
+    ],
+    [
+     "government",
+     "energy security",
+     "food",
+     "value"
+    ]
+   ],
+   "model": "Environmental groups favour it because it reduces carbon emissions. Farmers are divided: some lose land to farm, while landowners may welcome rent. Local residents may object to the change to their landscape. Governments must balance energy security against food production, reflecting different values and interests."
+  },
+  {
+   "id": "0457-42",
+   "t": "4",
+   "type": "text",
+   "q": "Source: a chart from a national statistics office shows youth unemployment fell from 15% in 2020 to 11% in 2024. A politician says, 'My policies have solved youth unemployment.' Evaluate the politician's use of this evidence. (5 marks)",
+   "marks": 5,
+   "points": [
+    "Data from a national statistics office is likely credible",
+    "Data does show a fall of 4 percentage points",
+    "'Solved' exaggerates: 11% is still unemployed",
+    "Fall may have other causes (e.g. recovery after 2020) - false cause",
+    "Politician has vested interest in claiming credit; judgement"
+   ],
+   "keywords": [
+    [
+     "statistics office",
+     "official",
+     "credible"
+    ],
+    [
+     "fell",
+     "fall",
+     "4",
+     "decrease"
+    ],
+    [
+     "solved",
+     "exaggerat",
+     "still",
+     "11"
+    ],
+    [
+     "other cause",
+     "recovery",
+     "pandemic",
+     "false cause"
+    ],
+    [
+     "vested",
+     "credit",
+     "election",
+     "judgement",
+     "overall"
+    ]
+   ],
+   "model": "The data comes from a national statistics office, so it is likely accurate, and it does show a fall from 15% to 11%. But the politician exaggerates: 11% of young people are still unemployed, so the problem is not 'solved'. The fall could also be due to other causes, such as economic recovery after 2020, so claiming credit is a false cause. As a politician, he has a vested interest in taking credit. Overall the data is sound but his use of it is misleading."
+  }
+ ]
+}

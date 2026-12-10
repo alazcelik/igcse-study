@@ -1,0 +1,648 @@
+{
+ "code": "0510",
+ "name": "English as a Second Language (Speaking Endorsement)",
+ "tiers": [
+  "All"
+ ],
+ "syllabusYears": "2027-2029",
+ "currentStructureFrom": 2024,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/Images/721337-2027-2029-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/637160-2024-2026-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/556906-2022-2023-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/663781-syllabus-changes-international-.pdf",
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-english-second-language-oral-endorsement-0510/"
+ ],
+ "unverified": [
+  "Legacy structure for 2018: not checked. The tiered legacy components listed were verified from the 2022-2023 syllabus only and assumed to apply to 2019-2023.",
+  "Component 2 and Component 3 'minutes' are approximate (about 50 minutes including 6 minutes' answer transfer; Speaking about 10-15 minutes, stored as 15).",
+  "Grade thresholds for 2027 are not published until after the exams."
+ ],
+ "changes": [
+  "The 2027-2029 syllabus is a republished version of the 2024-2026 syllabus with no significant changes to teaching or assessment. The current structure has been used since 2024, so 2024, 2025 and 2026 past papers match the 2027 exam.",
+  "Naming: the 2027 syllabus calls the parts Component 1 (Reading and Writing), Component 2 (Listening) and Component 3 (Speaking); the 2024-2026 syllabus called them Paper 1, Paper 2 and Paper 3. Same content.",
+  "From 2024, tiers were removed. Before 2024 there were Core papers (grades C-G) and Extended papers (grades A*-E); now everyone sits the same papers and can get A*-G.",
+  "Pre-2024 Reading and Writing: Core Paper 1 (1h 30m, 60 marks) or Extended Paper 2 (2h, 80 marks). Since 2024 there is one 2-hour, 60-mark paper. The old summary-writing exercise was removed and replaced with a multiple-choice reading exercise.",
+  "Pre-2024 Listening: Core Paper 3 (about 40 min, 30 marks) or Extended Paper 4 (about 50 min, 40 marks) with gap-fill, note-making and short answers. Since 2024 Listening is about 50 minutes, 40 marks and 100% multiple choice, with answers transferred to an answer sheet at the end.",
+  "Speaking rose from 30 to 40 marks in 2024 and is now three assessed parts: interview, short talk (with 1 minute of preparation, no notes) and discussion. Before 2024 it was a warm-up followed by a single 6-9 minute topic discussion.",
+  "Using pre-2024 past papers: reading texts and writing tasks are still useful practice, but exercise formats, mark totals and the listening question style are different. Do not practise the old summary task for this exam.",
+  "Speaking is still separately endorsed (grades 1-5) and does not affect the A*-G grade. Cambridge links a grade C overall with grade 2 in Speaking to CEFR level B2.",
+  "0510 is the Speaking Endorsement syllabus. 0511 (Count-in Speaking) is a separate syllabus where speaking counts towards the grade; 0993 is the 9-1 graded version of 0510 available in some regions."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Reading and Writing",
+   "tier": "All",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 60,
+   "weight": "70%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Listening",
+   "tier": "All",
+   "duration": "approx. 50 min (incl. 6 min answer transfer)",
+   "minutes": 50,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": null,
+   "type": "mcq"
+  },
+  {
+   "paper": 3,
+   "name": "Speaking (separately endorsed 1-5)",
+   "tier": "All",
+   "duration": "approx. 10-15 min",
+   "minutes": 15,
+   "marks": 40,
+   "weight": "Separately endorsed",
+   "calculator": null,
+   "type": "oral"
+  }
+ ],
+ "legacyComponents": [
+  {
+   "paper": 1,
+   "name": "Reading and Writing (Core) [2019-2023]",
+   "tier": "Core",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 60,
+   "weight": "70%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Reading and Writing (Extended) [2019-2023]",
+   "tier": "Extended",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 80,
+   "weight": "70%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 3,
+   "name": "Listening (Core) [2019-2023]",
+   "tier": "Core",
+   "duration": "approx. 40 min",
+   "minutes": 40,
+   "marks": 30,
+   "weight": "30%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 4,
+   "name": "Listening (Extended) [2019-2023]",
+   "tier": "Extended",
+   "duration": "approx. 50 min",
+   "minutes": 50,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 5,
+   "name": "Speaking [2019-2023, separately endorsed]",
+   "tier": "All",
+   "duration": "approx. 10-15 min",
+   "minutes": 15,
+   "marks": 30,
+   "weight": "Separately endorsed",
+   "calculator": null,
+   "type": "oral"
+  }
+ ],
+ "topics": [
+  {
+   "id": "1",
+   "title": "Exam overview and strategy",
+   "ext": false,
+   "notes": [
+    "Three components for everyone: Component 1 Reading and Writing (2h, 60 marks, 70%), Component 2 Listening (about 50 min, 40 marks, 30%), Component 3 Speaking (10-15 min, 40 marks, separate grade).",
+    "No tiers: all candidates can be awarded A* to G.",
+    "Component 1 has six exercises: four reading (Exercises 1-4, 30 marks) and two writing (Exercises 5-6, 15 marks each).",
+    "A sensible time plan for Component 1: about 60 minutes for reading and 25-30 minutes for each writing task, including checking.",
+    "Answer every question: there is no penalty for a wrong answer, so never leave a multiple-choice or matching item blank.",
+    "No dictionaries in any component.",
+    "Speaking is graded 1 (high) to 5 (low) on the certificate and does not change the A*-G grade.",
+    "Practise with 2024-2026 past papers and the specimen papers; they match the 2027 format.",
+    "Read instructions for each exercise carefully: word limits, the number of answers needed and the answer format vary."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Reading: short answers and note completion (Exercises 1 and 3)",
+   "ext": false,
+   "notes": [
+    "Exercise 1 (8 marks): a text of about 400-450 words such as an article or blog. Five questions need one answer each and the last needs three answers.",
+    "Answers in Exercise 1 should be short: a single word or brief phrase copied accurately or slightly adapted from the text.",
+    "Questions follow the order of the text, so use each answer's position to help find the next.",
+    "Watch for distractors: the text may mention several numbers, places or names; pick the one that exactly fits the question.",
+    "Exercise 3 (7 marks): read a text of about 400-500 words and complete a set of brief notes under headings. Each note is worth 1 mark.",
+    "Note answers should be brief and must fit the heading. Do not repeat information already printed in the notes.",
+    "Spelling of key words copied from the text must be accurate enough to be clearly recognisable.",
+    "Look for paraphrase: the question usually uses different words from the text, so match meaning, not identical words."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Reading: multiple matching and multiple choice (Exercises 2 and 4)",
+   "ext": false,
+   "notes": [
+    "Exercise 2 (9 marks): one text split into up to five sections, or up to five short related texts (about 600-650 words in total). Match nine statements to the correct section.",
+    "Matching strategy: read the nine statements first and underline key ideas, then read each section and note which statements it could fit.",
+    "Each section can be the answer to more than one statement, and some sections may not be used much at all.",
+    "Matching questions often test attitude and opinion ('who regrets...', 'who was surprised...'), so look for feelings, not only facts.",
+    "Exercise 4 (6 marks): a text of about 550-600 words with six three-option multiple-choice questions (A, B or C) on main ideas, details, attitudes and opinions.",
+    "In multiple choice, find the relevant part of the text, then decide why each wrong option is wrong. Often an option repeats words from the text but changes the meaning.",
+    "Be careful with words such as only, always, never, most and all in options; they often make an option too strong.",
+    "If unsure, eliminate one option and choose the better of the remaining two rather than leaving a blank."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Writing Exercise 5: informal email",
+   "ext": false,
+   "notes": [
+    "Exercise 5: write 120-160 words of continuous prose, usually an informal email to a friend or relative, responding to a short stimulus and three prompts. 15 marks: 6 content + 9 language.",
+    "Cover all prompts and develop each one with a detail, reason or example; missing a prompt limits the content mark.",
+    "Informal register: friendly opening (Hi Sam,), contractions (I'm, you'll), phrasal verbs, questions to the reader, a warm sign-off.",
+    "Do not become too casual: avoid text-speak and emojis, and keep grammar accurate.",
+    "Organise into short paragraphs: opening, one paragraph per prompt, closing.",
+    "Stay within roughly 120-160 words; writing much more increases errors and wastes time.",
+    "Show range: use a mix of tenses, a conditional (If you come, we could...), and some less common vocabulary.",
+    "Make the purpose clear early, for example thanking, inviting, apologising or giving news.",
+    "Plan for 3 minutes: list the three prompts and one development idea for each."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Writing Exercise 6: formal and semi-formal writing",
+   "ext": false,
+   "notes": [
+    "Exercise 6: write 120-160 words in a more formal style. The task gives the format (article, report, essay or review), purpose and audience. 15 marks: 6 content + 9 language.",
+    "Article: catchy title, engage the reader, give views and examples, end with a strong closing thought.",
+    "Report: clear title and purpose, neutral tone, organised by aspects (perhaps with subheadings), ending with recommendations.",
+    "Essay: introduce the issue, develop points for and/or against with reasons, conclude with your opinion.",
+    "Review: name what you are reviewing, describe it briefly, evaluate strengths and weaknesses, and give a recommendation.",
+    "Formal register: no contractions or slang; use linking phrases such as moreover, however, as a result, in my view.",
+    "The stimulus often includes comments from other people; use these ideas but rephrase them and add your own.",
+    "Develop each point with a reason or example rather than listing many ideas.",
+    "Address the audience named in the task, for example the school principal, a magazine's readers or a teacher."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "How writing is marked: content and language",
+   "ext": false,
+   "notes": [
+    "Content (up to 6 marks) rewards task fulfilment: all prompts covered, ideas relevant and developed, and the right register and format for the audience.",
+    "Language (up to 9 marks) rewards range of vocabulary and grammar, accuracy, and organisation with linking words and paragraphs.",
+    "Higher marks come from attempting more complex structures with good control, such as relative clauses, passives, conditionals and modals.",
+    "Errors that do not block meaning are less serious than errors that confuse the reader, but frequent basic errors keep the mark down.",
+    "Cohesion: use a variety of linking devices (although, despite, which, as a result) and reference words (this, these, such).",
+    "Vocabulary range: use precise words and topic vocabulary instead of repeating good, nice, bad and thing.",
+    "Avoid memorised paragraphs that do not fit the task; examiners reward relevance.",
+    "Leave 2-3 minutes to check verb tenses, subject-verb agreement, articles, plurals and spelling."
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Listening skills (Component 2)",
+   "ext": false,
+   "notes": [
+    "Component 2 has five exercises and 40 multiple-choice questions. You hear each recording twice, then have 6 minutes at the end to transfer answers to the answer sheet.",
+    "Exercise 1 (8 marks): eight short extracts, one question each, with four picture options (A-D).",
+    "Exercise 2 (10 marks): five short extracts, two questions each, with three written options (A-C) testing details, opinions and implied meaning.",
+    "Exercise 3 (8 marks): a monologue such as a talk; complete eight sentences by choosing from three options.",
+    "Exercise 4 (6 marks): six short monologues matched to a choice of eight statements, so two statements are not used.",
+    "Exercise 5 (8 marks): an interview with eight three-option questions about the main speaker's details, opinions and ideas.",
+    "Use the reading time to underline key words in questions and predict what you might hear.",
+    "Distractors: speakers often mention all options; listen for the one that is confirmed, not one that is rejected or corrected ('I thought... but actually...').",
+    "Use the first listening to choose, the second to check. Do not get stuck on one item; move on with the recording.",
+    "Transfer answers carefully: check each question number lines up with the answer sheet."
+   ]
+  },
+  {
+   "id": "8",
+   "title": "Speaking test (Component 3)",
+   "ext": false,
+   "notes": [
+    "Structure: introduction and a 1-2 minute warm-up (not assessed), then Part 1 interview (2-3 min), Part 2 short talk (3-4 min including 1 minute of preparation), and Part 3 discussion (3-4 min). Total 10-15 minutes, recorded.",
+    "Part 1: the examiner names a topic and asks short questions about it; give full answers with reasons and examples.",
+    "Part 2: you get a Speaking Assessment card, have up to one minute to prepare (no written notes allowed), then speak on your own about the topic.",
+    "Part 3: the examiner asks discussion questions related to the Part 2 topic, often more abstract or about society in general.",
+    "Marked out of 40: grammar (10), vocabulary (10), development (10) and pronunciation (10).",
+    "Development means extending answers: give a view, a reason, an example and perhaps a contrasting idea.",
+    "Use discourse markers to organise speech: to begin with, another point is, on the other hand, overall.",
+    "If you do not understand, ask politely for repetition; this is natural and not penalised.",
+    "Pronunciation is judged on clarity, word and sentence stress, and intonation, not on having a native accent."
+   ]
+  },
+  {
+   "id": "9",
+   "title": "Grammar for accuracy and range",
+   "ext": false,
+   "notes": [
+    "Tenses: use the present perfect for experiences and recent events (I have visited...), past simple for finished times (Last year I visited...).",
+    "Conditionals: first (If it rains, we will stay in), second (If I had more time, I would learn...), third (If I had known, I would have...).",
+    "Relative clauses add detail: who for people, which for things, where for places, whose for possession.",
+    "Passive voice suits formal writing: The event was organised by students.",
+    "Modal verbs express advice, obligation and possibility: should, must, have to, might, could.",
+    "Subject-verb agreement: The number of students is growing; Many students are...",
+    "Articles: use 'a/an' for a first mention or one of many, 'the' for something specific or already known.",
+    "Gerunds and infinitives: enjoy doing, avoid doing; decide to do, hope to do.",
+    "Comparatives and superlatives: more interesting than; the most useful; better, best."
+   ]
+  },
+  {
+   "id": "10",
+   "title": "Vocabulary building and register",
+   "ext": false,
+   "notes": [
+    "Learn words in collocations (strong coffee, make a decision, heavy traffic), not in isolation.",
+    "Phrasal verbs are common in informal English: find out, look forward to, put off, set up.",
+    "Formal alternatives: find out = discover, put off = postpone, get = obtain or receive, a lot of = a great deal of or many.",
+    "Topic sets help: environment, technology, education, health, travel, work and leisure are common themes.",
+    "Words showing attitude matter in reading and listening: reluctant, relieved, sceptical, enthusiastic, disappointed.",
+    "Paraphrase skills: questions rarely use the same words as the text, so learn synonyms and opposite forms.",
+    "Idioms can add colour to informal writing and speaking, but only use ones you are sure of.",
+    "Keep a vocabulary notebook with word, meaning, example sentence and collocations."
+   ]
+  },
+  {
+   "id": "11",
+   "title": "Text types and formats",
+   "ext": false,
+   "notes": [
+    "Email (informal): greeting, friendly opening line, paragraphs for each prompt, closing phrase and name.",
+    "Article: title, engaging opening, opinions with examples, direct address to readers, memorable ending.",
+    "Report: title, introduction stating purpose, sections on findings, conclusion and recommendations; neutral and factual.",
+    "Review: introduce the subject, description, evaluation of good and bad points, recommendation to the reader.",
+    "Essay: introduction to the issue, balanced or argued points in paragraphs, conclusion with a clear opinion.",
+    "Reading texts may be articles, blogs, websites or reports; listening texts may be conversations, announcements, talks, interviews or radio extracts.",
+    "Recognising the text type helps you predict its structure and where key information will appear."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "What are the three components of 0510 from 2024 onwards?",
+   "a": "Component 1 Reading and Writing (2h, 60 marks, 70%), Component 2 Listening (about 50 min, 40 marks, 30%) and Component 3 Speaking (10-15 min, 40 marks, separately endorsed).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Are there still Core and Extended tiers in 0510?",
+   "a": "No. Tiers were removed from 2024. Everyone takes the same papers and can be awarded A* to G.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Does the speaking grade count towards the 0510 overall grade?",
+   "a": "No. In 0510 speaking is reported separately as grade 1-5. In 0511 (Count-in Speaking) it does count.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Which past papers best match the 2027 0510 exam?",
+   "a": "Papers from 2024, 2025 and 2026 plus the specimen papers. The 2027-2029 syllabus has no significant changes.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "How many exercises are in Component 1 and what are they?",
+   "a": "Six: Exercises 1-4 are reading (30 marks) and Exercises 5-6 are writing (15 marks each).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What CEFR level is linked to a C overall with grade 2 in Speaking?",
+   "a": "Cambridge states this can be considered equivalent to CEFR level B2.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "How many marks is Reading Exercise 1 worth and what is its format?",
+   "a": "8 marks. A text of about 400-450 words; five questions need one answer each and the final question needs three answers. Answers are short words or phrases.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What is Reading Exercise 3?",
+   "a": "Note completion: read a text of about 400-500 words and complete brief notes under headings. 7 marks, one per note.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why does question order help in Exercise 1?",
+   "a": "The questions usually follow the order of information in the text, so each answer helps you locate the next.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What is a distractor in a reading question?",
+   "a": "A detail in the text that looks like an answer but does not exactly fit the question, such as a wrong date or a rejected option.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What is paraphrase and why does it matter in reading?",
+   "a": "Expressing the same meaning in different words. Questions often paraphrase the text, so you must match ideas rather than identical words.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Describe Reading Exercise 2.",
+   "a": "Multiple matching: a text of about 600-650 words split into up to five sections, or up to five short texts. Match nine statements to sections. 9 marks.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Can one section be the answer to more than one matching statement?",
+   "a": "Yes. A section can match several statements, so do not cross sections out after using them once.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Describe Reading Exercise 4.",
+   "a": "A text of about 550-600 words with six multiple-choice questions, each with options A, B or C, on main ideas, details, attitudes and opinions. 6 marks.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What is a good technique for three-option multiple choice?",
+   "a": "Find the relevant part of the text, then prove why the two wrong options are wrong. Beware options that reuse text words but change the meaning.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why should you be careful with words like 'always' or 'only' in options?",
+   "a": "They make a statement absolute. If the text is less certain, such an option is usually wrong.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What is the word range for both writing exercises?",
+   "a": "120-160 words of continuous prose each.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "How are the 15 marks for each writing exercise split?",
+   "a": "Up to 6 for content (task fulfilment and development of ideas) and up to 9 for language (range, accuracy and organisation).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What type of writing is Exercise 5?",
+   "a": "An informal email, for example to a friend or relative, responding to a short stimulus and prompts.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Give three features of informal register.",
+   "a": "Contractions (I'm, it's), phrasal verbs (catch up, hang out) and a friendly tone with direct questions to the reader. Avoid text-speak.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Why must you cover all prompts in Exercise 5?",
+   "a": "Content marks depend on fulfilling the task. A missing prompt limits the content mark even if the language is good.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Write an original informal opening for an email to a friend.",
+   "a": "Hi Leo, Thanks so much for your message, it was great to hear about your new school! I've got some exciting news of my own to share.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Which formats can Exercise 6 ask for?",
+   "a": "A formal or semi-formal article, report, essay or review, for an audience such as a teacher, an event organiser or magazine readers.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What are the main features of a report?",
+   "a": "A clear title, an opening stating its purpose, organised sections on the facts, a neutral tone, and recommendations at the end.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What makes a good review?",
+   "a": "It identifies what is reviewed, briefly describes it, evaluates strengths and weaknesses with reasons, and ends with a clear recommendation.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "How should you use the comments in an Exercise 6 stimulus?",
+   "a": "Use the ideas as a starting point but rephrase them in your own words and add your own points with reasons or examples.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Give four formal linking phrases.",
+   "a": "Furthermore, however, as a result, in conclusion. Others: on the other hand, in addition, consequently.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Give a formal alternative for 'put off' and for 'find out'.",
+   "a": "Postpone and discover (or ascertain).",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What does the language mark reward in 0510 writing?",
+   "a": "Range of vocabulary and grammar, accuracy, and organisation, meaning clear paragraphs and effective linking.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Why attempt complex structures if they risk errors?",
+   "a": "Range is rewarded. Well-controlled relative clauses, passives or conditionals lift the language mark; avoid only structures you cannot control.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What is cohesion?",
+   "a": "How a text holds together, through linking words (however, because) and reference words (this, these, such) that connect ideas across sentences.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Why avoid pre-learned paragraphs?",
+   "a": "They rarely fit the exact task, purpose and audience, so they lose relevance and content marks.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "How many questions and marks are in the Listening component?",
+   "a": "40 multiple-choice questions for 40 marks, across five exercises, in about 50 minutes.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "How many times do you hear each listening recording?",
+   "a": "Twice.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What happens at the end of the Listening test?",
+   "a": "You get six minutes to transfer your answers onto a separate answer sheet.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Describe Listening Exercise 1.",
+   "a": "Eight short extracts with one question each and four picture options (A-D). 8 marks.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Describe Listening Exercise 4.",
+   "a": "Six short monologues matched to a list of eight statements, so two statements are extra. 6 marks.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Describe Listening Exercise 5.",
+   "a": "An interview between two speakers with eight three-option multiple-choice questions on the main speaker's details, opinions and ideas. 8 marks.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "How do speakers trick you in listening questions?",
+   "a": "They often mention several options or change their mind ('at first I wanted... but in the end...'). Choose the option that is finally confirmed.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What should you do in the time before each recording?",
+   "a": "Read the questions, underline key words, and predict the kind of information or attitude you will hear.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What are the assessed parts of the Speaking test?",
+   "a": "Part 1 interview (2-3 min), Part 2 short talk (3-4 min including 1 minute of preparation), Part 3 discussion (3-4 min). The warm-up is not assessed.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Can you make notes during the one-minute preparation for the short talk?",
+   "a": "No. You may read the card and think, but written notes are not allowed.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What four criteria are used to mark Speaking?",
+   "a": "Grammar, vocabulary, development and pronunciation, each out of 10, for a total of 40.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What does 'development' mean in speaking?",
+   "a": "Extending answers beyond a short reply: give an opinion, a reason, an example and perhaps an alternative view.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What should you do if you don't understand an examiner's question?",
+   "a": "Politely ask them to repeat or rephrase it, for example: 'Sorry, could you say that again, please?'",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "How is the Part 3 discussion different from Part 1?",
+   "a": "Part 3 is linked to the Part 2 topic but asks broader, often more abstract questions about society, the future or other people.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "When do you use the present perfect?",
+   "a": "For life experiences or past actions linked to now without a finished time: 'I have visited Paris twice.'",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Form a second conditional sentence about hypothetical situations.",
+   "a": "If + past simple, would + base verb: 'If I had more free time, I would learn to play the guitar.'",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Which relative pronouns do you use for people, things, places and possession?",
+   "a": "Who for people, which for things, where for places and whose for possession. 'That' can replace who or which in defining clauses.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Why is the passive useful in formal writing?",
+   "a": "It focuses on the action or result rather than the person and sounds objective: 'A new library was opened last month.'",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Correct this sentence: 'Everyone in my class have a phone.'",
+   "a": "Everyone in my class has a phone. 'Everyone' takes a singular verb.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Gerund or infinitive: 'I'm looking forward to ___ (meet) you.'",
+   "a": "Meeting. 'Look forward to' is followed by the -ing form because 'to' here is a preposition.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "What is a collocation? Give two examples.",
+   "a": "Words that naturally go together, for example 'make a mistake' (not 'do a mistake') and 'heavy rain' (not 'strong rain').",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Give three adjectives that describe attitude and their meanings.",
+   "a": "Reluctant (unwilling), sceptical (doubtful), relieved (glad that a worry is over).",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "How should you record new vocabulary?",
+   "a": "Note the word, its meaning, its part of speech, an example sentence and common collocations, and review the list regularly.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "What is the difference between an article and a report?",
+   "a": "An article aims to interest readers and often shares opinions in a lively style. A report presents facts neutrally for a specific reader and ends with recommendations.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "What is the usual structure of an opinion essay?",
+   "a": "An introduction to the issue, body paragraphs with reasons and examples, and a conclusion that clearly states your view.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "What text types might appear in the reading exercises?",
+   "a": "Articles, blogs, websites and reports, often including facts, opinions, ideas and attitudes.",
+   "ext": false
+  }
+ ]
+}

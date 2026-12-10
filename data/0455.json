@@ -1,0 +1,616 @@
+{
+ "code": "0455",
+ "name": "Economics",
+ "tiers": [
+  "All"
+ ],
+ "syllabusYears": "2027–2029 (version 1)",
+ "currentStructureFrom": 2027,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-economics-0455/",
+  "https://www.cambridgeinternational.org/Images/718148-2027-2029-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/697154-2026-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/596945-2023-2025-syllabus.pdf"
+ ],
+ "unverified": [
+  "How far back the legacy structure (Paper 1 45 min/30 marks; Paper 2 2h15/90 marks) goes was only checked in the 2023–2025 and 2026 syllabuses.",
+  "The exact number of marks per part in the new Paper 2 Section A question (20 marks across parts a–f) is set in specimen papers, which were not reviewed."
+ ],
+ "changes": [
+  "New syllabus for first exams in 2027. Paper 1 (multiple choice) is now 40 questions/40 marks in 1 hour (was 30 questions in 45 minutes). Still 30% of the grade.",
+  "Paper 2 (structured) is now 80 marks in 2 hours (was 90 marks in 2h15). Still 70%.",
+  "Paper 2 Section A: one compulsory data question worth 20 marks with parts (a)–(f) (old papers: 30 marks). Section B unchanged in form: answer 3 of 4 questions, each 20 marks with parts (a)–(d); part (d) is an evaluation question marked by levels.",
+  "When using 2023–2026 past papers: time Paper 1 at about 1.5 minutes per question; for Paper 2, Section A in old papers is longer than you will face.",
+  "Removed (skip old questions on these): trade unions as a separate topic (still mentioned under wage determination), causes/forms of firm growth, 'role of government' topic, principles of taxation, changing patterns of employment, deflation detail, interpreting population pyramids, fixed exchange rates and fixed vs floating comparison, claimant count, PPC in recession/growth explanations, mobility of land/capital/enterprise.",
+  "Added: concept of scarcity; perfectly inelastic, unitary and perfectly elastic terms; monopoly as a market failure; arguments for/against the mixed economy; age and culture as influences on households; national minimum wage diagrams; ATC diagrams for economies/diseconomies of scale; effect of investment on productivity; competitive markets; causes and consequences of recession; seasonal unemployment; infrastructure as a supply-side policy; changes in globalisation; reasons for buying/selling currencies; environmental sustainability throughout.",
+  "Assessment objectives now weight Knowledge (43%) and Analysis (47%) more, Evaluation (10%) less. Paper 1 tests AO1/AO2 only.",
+  "Calculators are allowed in both papers."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Multiple Choice",
+   "tier": "All",
+   "duration": "1h",
+   "minutes": 60,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 2,
+   "name": "Structured Questions",
+   "tier": "All",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 80,
+   "weight": "70%",
+   "calculator": true,
+   "type": "written"
+  }
+ ],
+ "legacyComponents": [
+  {
+   "paper": 1,
+   "name": "Multiple Choice (2023–2026)",
+   "tier": "All",
+   "duration": "45m",
+   "minutes": 45,
+   "marks": 30,
+   "weight": "30%",
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 2,
+   "name": "Structured Questions (2023–2026)",
+   "tier": "All",
+   "duration": "2h 15m",
+   "minutes": 135,
+   "marks": 90,
+   "weight": "70%",
+   "calculator": true,
+   "type": "written"
+  }
+ ],
+ "topics": [
+  {
+   "id": "1",
+   "title": "The basic economic problem",
+   "ext": false,
+   "notes": [
+    "The basic economic problem: wants are unlimited but resources are finite, so there is scarcity and choices must be made.",
+    "Every economy must decide what to produce, how to produce it, and for whom to produce.",
+    "Economic goods are scarce and have an opportunity cost; free goods (e.g. air, sea water) are not scarce and have zero opportunity cost.",
+    "Factors of production and their rewards: land → rent, labour → wages, capital → interest, enterprise → profit.",
+    "Quantity and quality of factors change: e.g. migration or retirement age changes labour quantity; education and training improve labour quality; investment adds capital.",
+    "Opportunity cost = the next best alternative forgone. It applies to consumers, workers, firms and governments.",
+    "PPC shows the maximum combinations of two goods an economy can make with all resources fully and efficiently used. Usually drawn concave (bowed out) because resources are not equally suited to both goods.",
+    "Point inside the PPC = unemployed/inefficient resources; on the curve = efficient; outside = currently unattainable.",
+    "Movement along the PPC shows the opportunity cost of producing more of one good. An outward shift = economic growth (more or better resources, better technology); inward shift = loss of resources (e.g. war, natural disaster)."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "The allocation of resources",
+   "ext": false,
+   "notes": [
+    "Demand = willingness and ability to buy at each price. Price change → movement along the curve (extension/contraction). Other factors (income, tastes, price of substitutes/complements, population, advertising) → shift.",
+    "Supply = willingness and ability to sell at each price. Shift factors: costs of production, technology, indirect taxes, subsidies, weather, number of firms.",
+    "Equilibrium is where demand = supply. Price above equilibrium → surplus (excess supply); below → shortage (excess demand). The price mechanism removes these.",
+    "PED = % change in quantity demanded ÷ % change in price (ignore the minus sign when classifying). >1 elastic; <1 inelastic; =1 unitary; 0 perfectly inelastic (vertical curve); infinite perfectly elastic (horizontal).",
+    "Determinants of PED: number/closeness of substitutes, share of income spent, necessity vs luxury, habit/addiction, time period.",
+    "Revenue rule: if demand is inelastic, a price rise increases total revenue/spending; if elastic, a price rise reduces it. Unitary: revenue unchanged.",
+    "PES = % change in quantity supplied ÷ % change in price. Supply is more elastic with spare capacity, stocks, mobile factors, short production time and longer time periods.",
+    "Market failure: resources misallocated. Causes: public goods (non-excludable, non-rival — not provided), merit goods (under-consumed), demerit goods (over-consumed), external costs/benefits, monopoly power.",
+    "Social cost = private cost + external cost; social benefit = private benefit + external benefit. Diagrams for market failure itself are NOT required.",
+    "Government intervention (with diagrams): maximum price (set below equilibrium → shortage), minimum price (above equilibrium → surplus), indirect tax (supply shifts left), subsidy (supply shifts right).",
+    "Other interventions (no diagrams): regulation, privatisation, nationalisation, direct provision, quotas (e.g. limits on fishing or mining).",
+    "Market system: private ownership, price mechanism allocates resources (efficient, choice, incentives; but inequality, market failure). Mixed economy: both private and public sectors."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Microeconomic decision-makers",
+   "ext": false,
+   "notes": [
+    "Functions of money: medium of exchange, unit of account, store of value, standard of deferred payment. Characteristics: acceptable, durable, portable, divisible, scarce/limited supply, hard to forge.",
+    "Central bank: issues currency, banker to government and commercial banks, lender of last resort, sets monetary policy. Commercial banks: accept deposits, lend, provide payment services.",
+    "Household spending, saving and borrowing depend on income, interest rate, confidence, age and culture. Higher interest rates encourage saving and discourage borrowing.",
+    "Occupation choice: wage factors (basic pay, overtime, bonus) and non-wage factors (training, promotion, job security, working hours, holidays, pensions, location).",
+    "Wages are set by demand for and supply of labour, trade union bargaining power and government policy (e.g. a national minimum wage set above equilibrium can cause unemployment).",
+    "Wage differences: skill, sector, discrimination, private vs public sector, bargaining strength.",
+    "Mobility of labour: occupational (changing job type — limited by lack of skills) and geographical (changing location — limited by housing costs, family ties).",
+    "Division of labour: workers specialise in tasks — higher output and skill, but boredom and dependency on others.",
+    "Mergers: horizontal (same stage, same industry), vertical (different stages, same industry), conglomerate (different industries).",
+    "Costs: TC = FC + VC; ATC = TC ÷ output; AFC = FC ÷ output; AVC = VC ÷ output. AFC always falls as output rises.",
+    "Revenue: TR = price × quantity; AR = TR ÷ quantity (= price). Firm objectives: survival, social welfare, profit maximisation, growth.",
+    "Economies of scale (internal: buying, technical, financial, managerial, risk-bearing; external: skilled workforce, supplier clusters) lower ATC; diseconomies raise it — ATC curve is U-shaped. Competitive vs monopoly markets: no diagrams needed."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Government and the macroeconomy",
+   "ext": false,
+   "notes": [
+    "Macro aims: economic growth, full employment/low unemployment, stable prices/low inflation, balance of payments stability, income redistribution, environmental sustainability.",
+    "Conflicts: full employment vs low inflation; growth vs environmental sustainability; full employment vs balance of payments (higher incomes suck in imports).",
+    "Budget deficit = government spending > tax revenue; surplus = revenue > spending. Fiscal policy = changing taxes and/or government spending.",
+    "Taxes: progressive (higher % on higher incomes), regressive (higher % burden on low incomes), proportional (same %). Direct = on income/wealth; indirect = on spending.",
+    "Monetary policy = changing interest rates, the money supply or the exchange rate, usually by the central bank.",
+    "Supply-side policies raise productive capacity: education and training, infrastructure spending, labour market reforms, lower direct taxes, deregulation, incentives to work/invest, privatisation. Effective long-term but slow and may be costly.",
+    "Economic growth = increase in real GDP. Caused by higher total demand or more/better resources. Recession = real GDP falls for two consecutive quarters.",
+    "Unemployment rate = unemployed ÷ labour force × 100. Measured by a labour force survey. Types: frictional, structural, cyclical, seasonal.",
+    "Inflation = sustained rise in the general price level; deflation = sustained fall. Measured by CPI (weighted average price of a basket of goods).",
+    "Causes of inflation: demand-pull (too much total demand) and cost-push (rising costs such as wages, oil, imported materials).",
+    "Inflation harms savers (if interest < inflation), lenders, people on fixed incomes and export competitiveness; borrowers may gain.",
+    "Evaluation: policies have time lags, side effects (e.g. higher interest rates cut inflation but may raise unemployment) and depend on the cause of the problem."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Economic development",
+   "ext": false,
+   "notes": [
+    "Living standards indicators: real GDP per head (output per person, adjusted for inflation) and HDI.",
+    "HDI combines health (life expectancy), education (years of schooling) and income (GNI per head). Value 0–1; higher = more developed.",
+    "GDP per head ignores income distribution, unpaid work, the informal economy, pollution and leisure; HDI is broader but still uses averages and few indicators.",
+    "Absolute poverty: lacking the income to meet basic needs (food, shelter, clean water). Relative poverty: income well below the average in that society.",
+    "Causes of poverty: unemployment, low wages, illness, age, environmental factors (e.g. drought, flooding).",
+    "Policies: promote growth, improve education and healthcare, more generous state benefits, progressive taxation, national minimum wage.",
+    "Population growth depends on birth rate, death rate and net migration (immigration − emigration). Birth and death rates are usually per 1,000 people per year.",
+    "Optimum population: the size that gives the highest output per head with existing resources.",
+    "Ageing population: higher pension and health costs, smaller workforce, higher dependency. Youthful population: more spending on education, future workforce.",
+    "Countries differ in development due to income, productivity, population growth, size of sectors, saving and investment, education, healthcare and natural resources."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "International trade and globalisation",
+   "ext": false,
+   "notes": [
+    "Specialisation by country: producing goods where a country uses resources best/at lowest cost, then trading. Benefits: higher output, lower prices, wider choice. Risks: over-dependence, vulnerable to demand or price shocks.",
+    "Free trade = trade without restrictions such as tariffs or quotas.",
+    "Globalisation = increasing integration of the world's economies through trade, investment, migration and communication. Causes of change: trade restrictions, transport and communication costs, MNC movement.",
+    "MNCs: host country gains jobs, investment, skills and tax; but may suffer competition for local firms, profit outflows, environmental harm. Home country gains profits but may lose jobs.",
+    "Protection methods: tariffs, import quotas, subsidies to domestic producers, embargoes (complete ban).",
+    "Reasons for protection: infant (sunrise) industries, declining (sunset) industries, strategic industries, prevent dumping, cut a current account deficit, raise revenue, restrict demerit goods, environmental sustainability.",
+    "Exchange rates are determined by demand for and supply of a currency in a floating system. Appreciation = currency's value rises; depreciation = falls.",
+    "Demand for a currency comes from foreigners buying exports, investing, tourism, speculation and remittances; supply comes from residents buying imports and investing abroad.",
+    "Appreciation makes exports dearer and imports cheaper (remember SPICED: Strong Pound/currency, Imports Cheap, Exports Dear).",
+    "Current account = trade in goods + trade in services + primary income (profits, interest, dividends) + secondary income (transfers, remittances, aid). Deficit = more money flowing out than in.",
+    "Fixed exchange rates are no longer examined; only floating rates."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "What is the basic economic problem?",
+   "a": "Unlimited wants but finite (scarce) resources, so choices must be made about what, how and for whom to produce.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Economic good vs free good?",
+   "a": "An economic good uses scarce resources and has an opportunity cost (e.g. bread). A free good is not scarce, has no opportunity cost and needs no resources to produce (e.g. air).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Match each factor of production to its reward.",
+   "a": "Land → rent; labour → wages; capital → interest; enterprise → profit.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Give two causes of an increase in the quality of labour.",
+   "a": "Better education and training; improved healthcare raising productivity (also work experience).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "A government spends on a new hospital instead of a new road. What is the opportunity cost?",
+   "a": "The road (and its benefits) that could have been built with the same resources — the next best alternative given up.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What does a point inside a PPC show?",
+   "a": "Resources are unemployed or used inefficiently; the economy could produce more of both goods.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Describe a PPC diagram showing economic growth.",
+   "a": "Good A on one axis, good B on the other. A concave curve shows maximum output combinations. Economic growth is shown by the whole curve shifting outwards to the right.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Why is a PPC usually drawn concave (bowed outward)?",
+   "a": "Resources are not equally good at producing both goods, so each extra unit of one good costs increasing amounts of the other (rising opportunity cost).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Give two causes of an inward shift of a PPC.",
+   "a": "Natural disasters or war destroying capital; falling population/emigration of workers; depletion of natural resources.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What causes a movement along vs a shift of a demand curve?",
+   "a": "A change in the good's own price causes a movement (extension/contraction). A change in any other factor — income, tastes, prices of related goods, population, advertising — shifts the curve.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Describe the effect of a rise in income on the market for a normal good using a diagram.",
+   "a": "Demand curve shifts right. At the original price there is a shortage, so price rises. New equilibrium: higher price and higher quantity.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Price rises from $10 to $12; quantity demanded falls from 100 to 90. Calculate PED.",
+   "a": "%ΔQd = −10%; %ΔP = +20%. PED = −10 ÷ 20 = −0.5 → inelastic (0.5 in magnitude).",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Using that PED, what happens to total revenue?",
+   "a": "Inelastic, so revenue rises: before $10 × 100 = $1,000; after $12 × 90 = $1,080.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "List four determinants of PED.",
+   "a": "Number and closeness of substitutes; proportion of income spent; whether it is a necessity or luxury/habit-forming; time period considered.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Describe the demand curves for perfectly inelastic and perfectly elastic demand.",
+   "a": "Perfectly inelastic: vertical line (PED = 0) — quantity does not change with price. Perfectly elastic: horizontal line (PED = infinity) — any price rise loses all demand.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Give three reasons why supply might be price elastic.",
+   "a": "Spare capacity; large stocks/inventory; factors of production easy to move; short production time; a longer time period.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What is a shortage and how is it removed in a free market?",
+   "a": "When quantity demanded exceeds quantity supplied at the current price. Buyers compete, price rises, supply extends and demand contracts until equilibrium.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Define a public good and give an example.",
+   "a": "A good that is non-excludable (can't stop non-payers using it) and non-rival (one person's use doesn't reduce another's). E.g. street lighting, national defence. Markets fail to provide it because of free riders.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Merit good vs demerit good?",
+   "a": "Merit good: under-consumed in a free market because people underestimate benefits (e.g. education, vaccinations). Demerit good: over-consumed because people underestimate harm (e.g. cigarettes).",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Social cost formula?",
+   "a": "Social cost = private cost + external cost.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Describe a maximum price diagram and its effect.",
+   "a": "A horizontal line drawn BELOW the equilibrium price. Quantity demanded exceeds quantity supplied → shortage; may lead to queues and black markets, but makes the good cheaper for buyers.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "How does an indirect tax affect a market (diagram)?",
+   "a": "Supply curve shifts left (upwards) by the amount of the tax. Price rises, quantity falls. Consumers pay part of the tax; producers bear the rest.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Evaluation prompt: should a government subsidise public transport?",
+   "a": "For: lowers fares, increases use, cuts congestion and pollution (external benefits). Against: opportunity cost of tax money, may cause inefficiency, demand may be price inelastic. Judge on size and targeting.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "State the four functions of money.",
+   "a": "Medium of exchange, unit of account, store of value, standard of deferred payment.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Give three roles of a central bank.",
+   "a": "Issues the currency; banker to the government; banker and lender of last resort to commercial banks; carries out monetary policy (interest rates).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "How does a rise in interest rates affect households?",
+   "a": "Saving becomes more rewarding and borrowing more expensive, so households save more and spend/borrow less (especially on credit-financed goods like cars and houses).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Give three non-wage factors that influence choice of occupation.",
+   "a": "Promotion prospects, job security, training opportunities, working hours/holidays, pension, working conditions, location (any three).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Describe the effect of a national minimum wage set above equilibrium on a labour market diagram.",
+   "a": "Wage line drawn above equilibrium. Supply of labour exceeds demand, so there is unemployment (excess supply of labour), though those in work earn more.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why do surgeons earn more than cleaners?",
+   "a": "Demand for surgeons is high relative to supply; supply is limited because of long training and high skill requirements; cleaners' labour supply is large and skills are easier to acquire.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Occupational vs geographical immobility of labour?",
+   "a": "Occupational: workers can't easily switch to different jobs (lack of skills/qualifications). Geographical: workers can't easily move to jobs in other areas (housing costs, family ties).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Two advantages and two disadvantages of division of labour.",
+   "a": "Advantages: higher output/productivity; workers become skilled at their task. Disadvantages: boredom and low motivation; a hold-up at one stage stops the whole process.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Define horizontal, vertical and conglomerate mergers.",
+   "a": "Horizontal: firms at the same stage in the same industry. Vertical: firms at different stages of the same production chain. Conglomerate: firms in unrelated industries.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "FC = $400, VC = $600 at output 100. Find TC, ATC, AFC, AVC.",
+   "a": "TC = $1,000; ATC = $10; AFC = $4; AVC = $6.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Describe the ATC curve showing economies and diseconomies of scale.",
+   "a": "A U-shaped curve: as output rises ATC falls (economies of scale), reaches a minimum, then rises (diseconomies of scale).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Give two internal and one external economy of scale.",
+   "a": "Internal: bulk buying (purchasing), cheaper finance (financial), specialist managers, technical. External: a skilled local workforce or nearby specialist suppliers serving the whole industry.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Labour-intensive vs capital-intensive production?",
+   "a": "Labour-intensive uses relatively more workers (e.g. hand-picked tea); capital-intensive uses relatively more machinery (e.g. car assembly with robots).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Production vs productivity?",
+   "a": "Production = total output. Productivity = output per unit of input (e.g. per worker per hour). More investment in capital and training usually raises productivity.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Advantages and disadvantages of a monopoly for consumers?",
+   "a": "May fund research and gain economies of scale (lower costs). But may charge higher prices, offer less choice and lower quality, and earn high long-run profits.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "List the six macroeconomic aims of government.",
+   "a": "Economic growth, full employment/low unemployment, stable prices/low inflation, balance of payments stability, redistribution of income, environmental sustainability.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Government spending $500bn; tax revenue $460bn. Budget position?",
+   "a": "Budget deficit of $40bn (spending exceeds revenue).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Progressive vs regressive tax?",
+   "a": "Progressive: the proportion of income taken rises as income rises (e.g. income tax bands). Regressive: takes a larger proportion of low incomes (e.g. a flat-rate sales tax on essentials).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Direct vs indirect tax — one example each.",
+   "a": "Direct: paid straight from income/wealth (income tax, corporation tax). Indirect: on spending (VAT/sales tax, excise duty).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "How can expansionary fiscal policy reduce unemployment?",
+   "a": "Cut taxes and/or raise government spending → total demand rises → firms produce more and hire more workers. Risk: inflation and a larger budget deficit.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "How does a cut in interest rates affect the economy?",
+   "a": "Cheaper borrowing and less reward for saving → more consumer and business spending → higher output and employment; but may raise inflation and depreciate the currency.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Name four supply-side policies.",
+   "a": "Education and training, infrastructure spending, labour market reforms, lower direct taxes, deregulation, privatisation, incentives to work and invest (any four).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Define recession and give two consequences.",
+   "a": "A fall in real GDP (commonly two consecutive quarters). Consequences: rising unemployment and falling incomes; lower tax revenue and higher benefit spending for government; firms' profits fall.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Labour force 20 million; unemployed 1.5 million. Unemployment rate?",
+   "a": "1.5 ÷ 20 × 100 = 7.5%.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Distinguish frictional, structural, cyclical and seasonal unemployment.",
+   "a": "Frictional: between jobs. Structural: industry decline/skills mismatch. Cyclical: lack of demand in a recession. Seasonal: work only available at certain times of year.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "How is inflation measured using CPI?",
+   "a": "Choose a basket of goods households buy; weight items by share of spending; record price changes in a base year and current year; calculate a weighted price index. % change in the index = inflation rate.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Demand-pull vs cost-push inflation?",
+   "a": "Demand-pull: total demand grows faster than output (e.g. tax cuts, consumer boom). Cost-push: rising production costs (wages, oil, import prices) are passed on as higher prices.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Who gains and who loses from unexpected inflation?",
+   "a": "Losers: savers (if interest is below inflation), lenders, people on fixed incomes, exporters (less competitive). Gainers: borrowers, as the real value of their debt falls.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Evaluation prompt: can higher interest rates control inflation without harming growth?",
+   "a": "They reduce borrowing and demand, lowering demand-pull inflation, but also cut investment and may raise unemployment. Less effective against cost-push inflation; works with a time lag.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Name the three components of HDI.",
+   "a": "Health (life expectancy at birth), education (years of schooling) and income (GNI per head).",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Give three limitations of real GDP per head as a measure of living standards.",
+   "a": "Ignores income distribution; ignores unpaid/informal work; ignores pollution, leisure time and quality of goods; currency comparisons can mislead.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Absolute vs relative poverty?",
+   "a": "Absolute: not enough income for basic needs such as food, water and shelter. Relative: income significantly below the average in that country, so people cannot share normal living standards.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Give three policies to reduce poverty.",
+   "a": "Improve education and healthcare; more generous state benefits; progressive taxation; national minimum wage; promote economic growth.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is net migration?",
+   "a": "Immigration minus emigration.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Give three effects of an ageing population.",
+   "a": "Higher spending on pensions and healthcare; smaller share of working-age people, so higher dependency; possible labour shortages; demand shifts toward goods and services for older people.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Why might birth rates be higher in low-income countries?",
+   "a": "Children help with work and old-age support; high infant mortality; limited access to contraception and female education; cultural or religious factors.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is meant by an optimum population?",
+   "a": "The population size at which output per head is maximised given the country's resources and technology.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Two advantages and two disadvantages of specialisation by country.",
+   "a": "Advantages: higher world output and efficiency; lower prices and more choice. Disadvantages: over-dependence on a few products; vulnerability to falls in world demand or prices.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Name four methods of trade protection.",
+   "a": "Tariffs, import quotas, subsidies to domestic producers, embargoes.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What is dumping?",
+   "a": "Selling exports abroad at a price below their cost of production (or below the home price), which can harm producers in the importing country.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Explain the infant industry argument.",
+   "a": "New (sunrise) industries have high costs and cannot yet compete with established foreign firms. Temporary protection lets them grow and gain economies of scale.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Give two disadvantages of protection.",
+   "a": "Higher prices and less choice for consumers; retaliation from trading partners; protected firms may become inefficient.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Give three causes of an appreciation of a currency.",
+   "a": "Higher demand for the country's exports; higher interest rates attracting foreign savings; speculation that the currency will rise; more inward investment.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What happens to export and import prices when a currency depreciates?",
+   "a": "Exports become cheaper for foreigners (demand rises); imports become dearer at home (demand falls), which may improve the current account.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Name the four components of the current account.",
+   "a": "Trade in goods, trade in services, primary income, secondary income.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Goods balance −$20bn; services +$8bn; primary income −$3bn; secondary income +$5bn. Current account?",
+   "a": "−20 + 8 − 3 + 5 = −$10bn → current account deficit of $10bn.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Give three effects of globalisation.",
+   "a": "More international trade and competition; more migration; environmental effects (more transport emissions); changes in income distribution and economic development.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Evaluation prompt: does an MNC benefit a host country?",
+   "a": "Benefits: jobs, investment, tax, skills, exports. Costs: profits sent home, local firms squeezed, possible pollution or poor conditions. Judge on regulation, length of stay and linkages to local firms.",
+   "ext": false
+  }
+ ]
+}

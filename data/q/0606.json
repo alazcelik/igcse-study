@@ -1,0 +1,1428 @@
+{
+ "code": "0606",
+ "questions": [
+  {
+   "id": "0606-1",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "f(x) = 2x + 3 and g(x) = x² − 1 for all real x. Find gf(1).",
+   "answer": 24,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "f(1) = 5, then g(5) = 25 − 1 = 24. (gf means apply f first.)"
+  },
+  {
+   "id": "0606-2",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "f(x) = (3x − 1)/(x + 2) for x ≠ −2. Find the value of f⁻¹(2).",
+   "answer": 5,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "f⁻¹(2) is the x for which f(x) = 2: 3x − 1 = 2(x + 2) → 3x − 1 = 2x + 4 → x = 5."
+  },
+  {
+   "id": "0606-3",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "f(x) = e^(2x) + 3 for x ∈ ℝ. Find f⁻¹(7), giving your answer correct to 3 significant figures.",
+   "answer": 0.693,
+   "tol": 0.0005,
+   "unit": "",
+   "marks": 3,
+   "explain": "y = e^(2x) + 3 → x = ½ ln(y − 3), so f⁻¹(x) = ½ ln(x − 3). f⁻¹(7) = ½ ln 4 = ln 2 = 0.69315… = 0.693."
+  },
+  {
+   "id": "0606-4",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "f(x) = (x − 2)² + 5 for x ∈ ℝ. What is the range of f?",
+   "options": [
+    "x ≥ 2",
+    "f(x) ≥ 5",
+    "f(x) > 2",
+    "f(x) ≤ 5"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The minimum of (x − 2)² is 0, at x = 2, so the least value of f is 5. A range is written in terms of f(x), not x: f(x) ≥ 5."
+  },
+  {
+   "id": "0606-5",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "f(x) = x² − 4x for x ∈ ℝ. Explain why f does not have an inverse. [2]",
+   "marks": 2,
+   "points": [
+    "f is many-one (not one-one) on this domain",
+    "Example: f(0) = f(4) = 0, two inputs give the same output"
+   ],
+   "keywords": [
+    [
+     "many-one",
+     "many to one",
+     "not one-one",
+     "not one to one"
+    ],
+    [
+     "f(0)",
+     "f(4)",
+     "same output",
+     "two inputs",
+     "two values of x"
+    ]
+   ],
+   "model": "f is a many-one function on the real numbers: for example f(0) = 0 and f(4) = 0, so one output comes from two inputs. Only one-one functions have inverses."
+  },
+  {
+   "id": "0606-6",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "f(x) = 3x − 4 for x ∈ ℝ. Solve f²(x) = 11.",
+   "answer": 3,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "f²(x) = f(f(x)) = 3(3x − 4) − 4 = 9x − 16. 9x − 16 = 11 → x = 3."
+  },
+  {
+   "id": "0606-7",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "2x² − 12x + 23 can be written as 2(x − a)² + b. Hence write down the minimum value of 2x² − 12x + 23.",
+   "answer": 5,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "2x² − 12x + 23 = 2(x² − 6x) + 23 = 2[(x − 3)² − 9] + 23 = 2(x − 3)² + 5. Minimum value 5, when x = 3."
+  },
+  {
+   "id": "0606-8",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "The equation x² + kx + 9 = 0 has two equal real roots. Find the positive value of k.",
+   "answer": 6,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Equal roots: b² − 4ac = 0 → k² − 36 = 0 → k = ±6. Positive value: 6."
+  },
+  {
+   "id": "0606-9",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "The line y = 2x + c is a tangent to the curve y = x² − 4x + 10. Find c.",
+   "answer": 1,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 4,
+   "explain": "x² − 4x + 10 = 2x + c → x² − 6x + (10 − c) = 0. Tangent: discriminant 36 − 4(10 − c) = 0 → 36 − 40 + 4c = 0 → c = 1."
+  },
+  {
+   "id": "0606-10",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is the solution set of x² − 3x − 18 > 0?",
+   "options": [
+    "−3 < x < 6",
+    "x < −6 or x > 3",
+    "x < −3 or x > 6",
+    "−6 < x < 3"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "(x − 6)(x + 3) > 0. The parabola is positive outside its roots −3 and 6: x < −3 or x > 6."
+  },
+  {
+   "id": "0606-11",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "Find the maximum value of 7 + 4x − x².",
+   "answer": 11,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "7 + 4x − x² = 11 − (x − 2)². Maximum value is 11, when x = 2."
+  },
+  {
+   "id": "0606-12",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Show that the line y = 3x − 2 does not meet the curve y = 2x² + x + 1. [3]",
+   "marks": 3,
+   "points": [
+    "Equates: 2x² + x + 1 = 3x − 2",
+    "Forms 2x² − 2x + 3 = 0",
+    "Discriminant (−2)² − 4(2)(3) = 4 − 24 = −20 < 0 so no real roots / no intersection"
+   ],
+   "keywords": [
+    [
+     "2x² + x + 1 = 3x − 2",
+     "equate",
+     "substitut"
+    ],
+    [
+     "2x² − 2x + 3",
+     "2x²-2x+3"
+    ],
+    [
+     "−20",
+     "-20",
+     "< 0",
+     "negative",
+     "no real"
+    ]
+   ],
+   "model": "Substitute: 2x² + x + 1 = 3x − 2, so 2x² − 2x + 3 = 0. Discriminant b² − 4ac = 4 − 24 = −20 < 0, so there are no real roots and the line does not meet the curve."
+  },
+  {
+   "id": "0606-13",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "Find the remainder when 2x³ − 3x² + 4x − 5 is divided by (x − 2).",
+   "answer": 7,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Remainder theorem: p(2) = 16 − 12 + 8 − 5 = 7."
+  },
+  {
+   "id": "0606-14",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "Find the remainder when 2x³ − 3x² + 4x − 5 is divided by (2x + 1).",
+   "answer": -8,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Substitute x = −½: 2(−⅛) − 3(¼) + 4(−½) − 5 = −0.25 − 0.75 − 2 − 5 = −8."
+  },
+  {
+   "id": "0606-15",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "(x + 2) is a factor of p(x) = x³ + ax² − 10x − 24. Find the value of a.",
+   "answer": 3,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "p(−2) = −8 + 4a + 20 − 24 = 0 → 4a = 12 → a = 3."
+  },
+  {
+   "id": "0606-16",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "p(x) = x³ + 3x² − 10x − 24 and (x + 2) is a factor. Solve p(x) = 0 and write down the largest root.",
+   "answer": 3,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 4,
+   "explain": "Divide: p(x) = (x + 2)(x² + x − 12) = (x + 2)(x + 4)(x − 3). Roots −4, −2, 3. Largest = 3."
+  },
+  {
+   "id": "0606-17",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "p(x) = x³ + ax² + bx − 6. (x − 1) is a factor of p(x), and when p(x) is divided by (x − 2) the remainder is 20. Find the value of a.",
+   "answer": 4,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 4,
+   "explain": "p(1) = 0: 1 + a + b − 6 = 0 → a + b = 5. p(2) = 20: 8 + 4a + 2b − 6 = 20 → 2a + b = 9. Subtract: a = 4 (and b = 1)."
+  },
+  {
+   "id": "0606-18",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Show that (x − 2) is a factor of x³ − 7x + 6, and hence factorise x³ − 7x + 6 completely. [4]",
+   "marks": 4,
+   "points": [
+    "p(2) = 8 − 14 + 6 = 0 so (x − 2) is a factor",
+    "Divides to obtain quadratic factor x² + 2x − 3",
+    "Factorises quadratic as (x + 3)(x − 1)",
+    "Final answer (x − 2)(x + 3)(x − 1)"
+   ],
+   "keywords": [
+    [
+     "p(2)",
+     "= 0",
+     "8 − 14 + 6"
+    ],
+    [
+     "x² + 2x − 3",
+     "x²+2x−3",
+     "x^2+2x-3"
+    ],
+    [
+     "(x + 3)(x − 1)",
+     "(x+3)(x-1)"
+    ],
+    [
+     "(x − 2)(x + 3)(x − 1)",
+     "(x-2)(x+3)(x-1)"
+    ]
+   ],
+   "model": "p(2) = 8 − 14 + 6 = 0, so (x − 2) is a factor. Dividing, x³ − 7x + 6 = (x − 2)(x² + 2x − 3) = (x − 2)(x + 3)(x − 1)."
+  },
+  {
+   "id": "0606-19",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "Solve |2x − 5| = 9. Write down the negative solution.",
+   "answer": -2,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "2x − 5 = 9 → x = 7, or 2x − 5 = −9 → x = −2. Negative solution: −2."
+  },
+  {
+   "id": "0606-20",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "Solve |3x − 1| = |x + 5|. Write down the negative solution.",
+   "answer": -1,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "3x − 1 = x + 5 → x = 3; or 3x − 1 = −(x + 5) → 4x = −4 → x = −1. Negative solution −1."
+  },
+  {
+   "id": "0606-21",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "Solve 3^(2x) − 10 × 3^x + 9 = 0 and write down the non-zero solution.",
+   "answer": 2,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "Let u = 3^x: u² − 10u + 9 = 0 → (u − 1)(u − 9) = 0 → 3^x = 1 or 9 → x = 0 or x = 2."
+  },
+  {
+   "id": "0606-22",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "Solve x^(2/3) − 5x^(1/3) + 4 = 0 and write down the larger solution.",
+   "answer": 64,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "Let u = x^(1/3): u² − 5u + 4 = 0 → u = 1 or 4 → x = 1³ = 1 or 4³ = 64."
+  },
+  {
+   "id": "0606-23",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which inequality is equivalent to |x − 4| < 3?",
+   "options": [
+    "x < 7",
+    "x < 1 or x > 7",
+    "1 < x < 7",
+    "−7 < x < 1"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "|x − 4| < 3 means x is within 3 of 4: 4 − 3 < x < 4 + 3, i.e. 1 < x < 7."
+  },
+  {
+   "id": "0606-24",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "How many integers x satisfy |2x + 1| ≤ 7?",
+   "answer": 8,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "−7 ≤ 2x + 1 ≤ 7 → −8 ≤ 2x ≤ 6 → −4 ≤ x ≤ 3. Integers −4, −3, …, 3: that is 8 integers."
+  },
+  {
+   "id": "0606-25",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "The curve y = (x + 1)(x − 2)(x − 4) is to be sketched. State the coordinates of the points where the curve meets the axes, and describe the shape of the curve as x becomes large and positive. [3]",
+   "marks": 3,
+   "points": [
+    "x-intercepts (−1, 0), (2, 0) and (4, 0)",
+    "y-intercept (0, 8)",
+    "Positive x³ coefficient so y → +∞ as x → +∞ (rises to the right)"
+   ],
+   "keywords": [
+    [
+     "(−1, 0)",
+     "-1",
+     "−1",
+     "2, 0",
+     "4, 0"
+    ],
+    [
+     "(0, 8)",
+     "8"
+    ],
+    [
+     "positive",
+     "rises",
+     "increases",
+     "+∞",
+     "infinity"
+    ]
+   ],
+   "model": "Meets the x-axis at (−1, 0), (2, 0), (4, 0). When x = 0, y = (1)(−2)(−4) = 8, so the y-intercept is (0, 8). The x³ coefficient is positive, so y increases without limit as x → ∞ (and the curve comes up from −∞ on the left)."
+  },
+  {
+   "id": "0606-26",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "The line y = x + 1 meets the circle x² + y² = 25 at points A and B. Find the length AB, correct to 3 significant figures.",
+   "answer": 9.9,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 5,
+   "explain": "x² + (x + 1)² = 25 → 2x² + 2x − 24 = 0 → x² + x − 12 = 0 → x = 3 or −4. Points (3, 4) and (−4, −3). AB = √(7² + 7²) = 7√2 = 9.8995… = 9.9."
+  },
+  {
+   "id": "0606-27",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "Solve the simultaneous equations xy = 12 and x + 2y = 10. For the solution with the larger value of x, write down the value of y.",
+   "answer": 2,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 4,
+   "explain": "x = 10 − 2y → (10 − 2y)y = 12 → 2y² − 10y + 12 = 0 → y² − 5y + 6 = 0 → y = 2 or 3, giving x = 6 or 4. Larger x is 6, with y = 2."
+  },
+  {
+   "id": "0606-28",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "Solve 2x + y = 7 and x² − xy = 6. One solution has x and y both positive integers. Write down the value of y in that solution.",
+   "answer": 1,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 4,
+   "explain": "y = 7 − 2x → x² − x(7 − 2x) = 6 → 3x² − 7x − 6 = 0 → (3x + 2)(x − 3) = 0. x = 3 gives y = 1; x = −⅔ gives y = 25/3. Answer y = 1."
+  },
+  {
+   "id": "0606-29",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "When y = kx − 1 is substituted into y = x² + 3, the resulting quadratic has discriminant zero. What does this tell you about the line and the curve?",
+   "options": [
+    "The line is a tangent to the curve",
+    "They do not meet",
+    "They meet at two points",
+    "The line passes through the vertex of the curve"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A zero discriminant means one repeated root, so the line touches the curve at exactly one point: it is a tangent."
+  },
+  {
+   "id": "0606-30",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Solve 5^x = 40, giving your answer correct to 3 significant figures.",
+   "answer": 2.29,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 2,
+   "explain": "x = lg 40 ÷ lg 5 = 2.29203… = 2.29."
+  },
+  {
+   "id": "0606-31",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Solve log₂ x + log₂ (x − 2) = 3.",
+   "answer": 4,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 4,
+   "explain": "log₂ [x(x − 2)] = 3 → x² − 2x = 8 → (x − 4)(x + 2) = 0. x = −2 is rejected (log of a negative), so x = 4."
+  },
+  {
+   "id": "0606-32",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Solve 2 lg x − lg 5 = 1, giving your answer correct to 3 significant figures.",
+   "answer": 7.07,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 3,
+   "explain": "lg (x²/5) = 1 → x²/5 = 10 → x² = 50 → x = √50 = 7.0711… = 7.07 (x > 0)."
+  },
+  {
+   "id": "0606-33",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Solve e^(2x) − 5eˣ + 6 = 0. Give the larger solution correct to 3 significant figures.",
+   "answer": 1.1,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 4,
+   "explain": "Let u = eˣ: u² − 5u + 6 = 0 → u = 2 or 3 → x = ln 2 or ln 3. Larger: ln 3 = 1.09861… = 1.1."
+  },
+  {
+   "id": "0606-34",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "The number of bacteria, N, in a culture is modelled by N = 500e^(−0.2t), where t is in hours. Find the time when N = 100, correct to 3 significant figures.",
+   "answer": 8.05,
+   "tol": 0.005,
+   "unit": "hours",
+   "marks": 3,
+   "explain": "e^(−0.2t) = 0.2 → −0.2t = ln 0.2 → t = 5 ln 5 = 8.0472… = 8.05 hours."
+  },
+  {
+   "id": "0606-35",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the exact value of log₄ 8?",
+   "options": [
+    "2",
+    "3/2",
+    "2/3",
+    "1/2"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "4^(3/2) = (√4)³ = 8. Or: log₄ 8 = log₂ 8 ÷ log₂ 4 = 3/2."
+  },
+  {
+   "id": "0606-36",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Given that log₃ x = 2 logₓ 3 and x > 1, find x correct to 3 significant figures.",
+   "answer": 4.73,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 4,
+   "explain": "logₓ 3 = 1/log₃ x. Let u = log₃ x: u = 2/u → u² = 2 → u = √2 (u > 0 since x > 1). x = 3^√2 = 4.7288… = 4.73."
+  },
+  {
+   "id": "0606-37",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "For the curve y = 4e^(−x) − 3, state (a) the coordinates of the point where it crosses the y-axis, and (b) the equation of its horizontal asymptote. [2]",
+   "marks": 2,
+   "points": [
+    "(0, 1)",
+    "y = −3"
+   ],
+   "keywords": [
+    [
+     "(0, 1)",
+     "(0,1)",
+     "1"
+    ],
+    [
+     "y = −3",
+     "y=-3",
+     "y = -3",
+     "−3"
+    ]
+   ],
+   "model": "(a) When x = 0, y = 4 − 3 = 1, so (0, 1). (b) As x → ∞, e^(−x) → 0, so the asymptote is y = −3."
+  },
+  {
+   "id": "0606-38",
+   "t": "7",
+   "ext": false,
+   "type": "num",
+   "q": "Variables x and y are related by y = Axⁿ. A graph of lg y against lg x is a straight line passing through (0.2, 1.1) and (0.8, 2.6). Find n.",
+   "answer": 2.5,
+   "tol": 0.001,
+   "unit": "",
+   "marks": 2,
+   "explain": "lg y = n lg x + lg A, so n is the gradient: (2.6 − 1.1) ÷ (0.8 − 0.2) = 1.5 ÷ 0.6 = 2.5."
+  },
+  {
+   "id": "0606-39",
+   "t": "7",
+   "ext": false,
+   "type": "num",
+   "q": "Variables x and y are related by y = Axⁿ. A graph of lg y against lg x is a straight line passing through (0.2, 1.1) and (0.8, 2.6). Find A, correct to 3 significant figures.",
+   "answer": 3.98,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 3,
+   "explain": "Gradient n = 2.5. lg A = 1.1 − 2.5 × 0.2 = 0.6, so A = 10^0.6 = 3.9811… = 3.98."
+  },
+  {
+   "id": "0606-40",
+   "t": "7",
+   "ext": false,
+   "type": "num",
+   "q": "Variables x and y are related by y = A bˣ. A graph of ln y against x is a straight line with gradient 0.4 and intercept 1.2 on the ln y axis. Find b, correct to 3 significant figures.",
+   "answer": 1.49,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 2,
+   "explain": "ln y = x ln b + ln A, so ln b = 0.4 and b = e^0.4 = 1.4918… = 1.49. (Also A = e^1.2 ≈ 3.32.)"
+  },
+  {
+   "id": "0606-41",
+   "t": "7",
+   "ext": false,
+   "type": "num",
+   "q": "Find the area of the triangle with vertices A(1, 2), B(7, 4) and C(3, 8).",
+   "answer": 16,
+   "tol": 0.0,
+   "unit": "units²",
+   "marks": 3,
+   "explain": "Shoelace: ½|1(4 − 8) + 7(8 − 2) + 3(2 − 4)| = ½|−4 + 42 − 6| = ½ × 32 = 16."
+  },
+  {
+   "id": "0606-42",
+   "t": "7",
+   "ext": false,
+   "type": "num",
+   "q": "A is (−1, 3) and B is (5, 7). The perpendicular bisector of AB meets the x-axis at P. Find the x-coordinate of P, correct to 3 significant figures.",
+   "answer": 5.33,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 4,
+   "explain": "Midpoint (2, 5). Gradient AB = 4/6 = 2/3, so perpendicular gradient = −3/2. Line: y − 5 = −1.5(x − 2). y = 0 → x − 2 = 10/3 → x = 16/3 = 5.3333… = 5.33."
+  },
+  {
+   "id": "0606-43",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Variables x and y are believed to satisfy y = ax² + b. Which graph should be plotted to obtain a straight line, and what does its gradient represent?",
+   "options": [
+    "y against x; gradient = a",
+    "y against x²; gradient = a",
+    "lg y against lg x; gradient = 2",
+    "y against x²; gradient = b"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Let X = x²: y = aX + b is a straight line with gradient a and intercept b."
+  },
+  {
+   "id": "0606-44",
+   "t": "8",
+   "ext": false,
+   "type": "num",
+   "q": "Find the radius of the circle x² + y² − 6x + 4y − 12 = 0.",
+   "answer": 5,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "(x − 3)² − 9 + (y + 2)² − 4 − 12 = 0 → (x − 3)² + (y + 2)² = 25. Centre (3, −2), radius 5."
+  },
+  {
+   "id": "0606-45",
+   "t": "8",
+   "ext": false,
+   "type": "num",
+   "q": "The point P(7, 1) lies on the circle (x − 3)² + (y + 2)² = 25. The tangent to the circle at P meets the y-axis at Q. Find the y-coordinate of Q, correct to 3 significant figures.",
+   "answer": 10.3,
+   "tol": 0.05,
+   "unit": "",
+   "marks": 4,
+   "explain": "Gradient of radius from (3, −2) to (7, 1) = 3/4, so the tangent gradient = −4/3. y − 1 = −4/3(x − 7). At x = 0: y = 1 + 28/3 = 31/3 = 10.3333… = 10.3."
+  },
+  {
+   "id": "0606-46",
+   "t": "8",
+   "ext": false,
+   "type": "num",
+   "q": "The line y = x + k, where k > 0, is a tangent to the circle x² + y² = 8. Find k.",
+   "answer": 4,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 4,
+   "explain": "x² + (x + k)² = 8 → 2x² + 2kx + k² − 8 = 0. Tangent: (2k)² − 4(2)(k² − 8) = 0 → 4k² − 8k² + 64 = 0 → k² = 16 → k = 4."
+  },
+  {
+   "id": "0606-47",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Circle C₁ has centre (0, 0) and radius 3. Circle C₂ has centre (8, 6) and radius 7. How are the circles related?",
+   "options": [
+    "They intersect at two points",
+    "One lies inside the other",
+    "They are separate and do not touch",
+    "They touch externally"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Distance between centres = √(64 + 36) = 10 = 3 + 7, the sum of the radii, so they touch externally."
+  },
+  {
+   "id": "0606-48",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Show that the point (1, 5) lies outside the circle (x − 2)² + (y − 1)² = 16. [2]",
+   "marks": 2,
+   "points": [
+    "Distance² from centre (2, 1): (1 − 2)² + (5 − 1)² = 1 + 16 = 17",
+    "17 > 16 (distance √17 > radius 4) so the point is outside"
+   ],
+   "keywords": [
+    [
+     "17",
+     "1 + 16"
+    ],
+    [
+     "> 16",
+     "greater",
+     "√17",
+     "outside",
+     "> 4"
+    ]
+   ],
+   "model": "Centre (2, 1), radius 4. Distance² from centre to (1, 5) = 1 + 16 = 17 > 16 = r², so the distance √17 is greater than the radius and the point lies outside."
+  },
+  {
+   "id": "0606-49",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "Convert 135° to radians, correct to 3 significant figures.",
+   "answer": 2.36,
+   "tol": 0.005,
+   "unit": "rad",
+   "marks": 1,
+   "explain": "135 × π/180 = 3π/4 = 2.35619… = 2.36 rad."
+  },
+  {
+   "id": "0606-50",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "A sector has radius 8 cm and angle 1.2 radians. Find the perimeter of the sector.",
+   "answer": 25.6,
+   "tol": 0.01,
+   "unit": "cm",
+   "marks": 2,
+   "explain": "Arc = rθ = 8 × 1.2 = 9.6 cm. Perimeter = 8 + 8 + 9.6 = 25.6 cm."
+  },
+  {
+   "id": "0606-51",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "A sector has radius 6 cm and angle 0.9 radians. Find its area.",
+   "answer": 16.2,
+   "tol": 0.01,
+   "unit": "cm²",
+   "marks": 2,
+   "explain": "Area = ½r²θ = ½ × 36 × 0.9 = 16.2 cm²."
+  },
+  {
+   "id": "0606-52",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "A chord AB subtends an angle of π/3 radians at the centre O of a circle of radius 10 cm. Find the area of the minor segment cut off by AB, correct to 3 significant figures.",
+   "answer": 9.06,
+   "tol": 0.005,
+   "unit": "cm²",
+   "marks": 3,
+   "explain": "Segment = ½r²(θ − sin θ) = 50(π/3 − √3/2) = 50(1.04720 − 0.86603) = 9.0586… = 9.06 cm²."
+  },
+  {
+   "id": "0606-53",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "A sector of a circle of radius 5 cm has area 30 cm². Find the angle of the sector in radians.",
+   "answer": 2.4,
+   "tol": 0.001,
+   "unit": "rad",
+   "marks": 2,
+   "explain": "½ × 25 × θ = 30 → θ = 60/25 = 2.4 radians."
+  },
+  {
+   "id": "0606-54",
+   "t": "10",
+   "ext": false,
+   "type": "num",
+   "q": "Solve 3 tan²x − 1 = 0 for 0° ≤ x ≤ 180°. Write down the obtuse solution.",
+   "answer": 150,
+   "tol": 0.0,
+   "unit": "°",
+   "marks": 3,
+   "explain": "tan²x = 1/3 → tan x = ±1/√3. tan x = 1/√3 → x = 30°; tan x = −1/√3 → x = 180 − 30 = 150°."
+  },
+  {
+   "id": "0606-55",
+   "t": "10",
+   "ext": false,
+   "type": "num",
+   "q": "Solve 2cos²x + 3 sin x = 3 for 0° ≤ x ≤ 360°. How many solutions are there?",
+   "answer": 3,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 4,
+   "explain": "2(1 − sin²x) + 3 sin x − 3 = 0 → 2sin²x − 3 sin x + 1 = 0 → (2 sin x − 1)(sin x − 1) = 0. sin x = ½ → 30°, 150°; sin x = 1 → 90°. Three solutions."
+  },
+  {
+   "id": "0606-56",
+   "t": "10",
+   "ext": false,
+   "type": "num",
+   "q": "Solve sin 2x = 0.4 for 0° ≤ x ≤ 180°. Give the larger solution correct to 1 decimal place.",
+   "answer": 78.2,
+   "tol": 0.05,
+   "unit": "°",
+   "marks": 3,
+   "explain": "2x lies in 0° to 360°. sin⁻¹ 0.4 = 23.578°, so 2x = 23.578° or 156.422°. x = 11.79° or 78.21°. Larger = 78.2°."
+  },
+  {
+   "id": "0606-57",
+   "t": "10",
+   "ext": false,
+   "type": "num",
+   "q": "For the curve y = 4 sin 3x + 1 (x in degrees), state the period in degrees.",
+   "answer": 120,
+   "tol": 0.0,
+   "unit": "°",
+   "marks": 1,
+   "explain": "Period of sin bx is 360°/b = 360°/3 = 120°. (Amplitude 4, maximum 5, minimum −3.)"
+  },
+  {
+   "id": "0606-58",
+   "t": "10",
+   "ext": false,
+   "type": "num",
+   "q": "Given that sec x = 3 and 0° < x < 90°, find the exact value of tan x and give it correct to 3 significant figures.",
+   "answer": 2.83,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 2,
+   "explain": "sec²x = 1 + tan²x → tan²x = 9 − 1 = 8 → tan x = √8 = 2√2 = 2.8284… = 2.83 (positive in the first quadrant)."
+  },
+  {
+   "id": "0606-59",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Prove that (1 − cos²x)(1 + cot²x) = 1. [3]",
+   "marks": 3,
+   "points": [
+    "1 − cos²x = sin²x",
+    "1 + cot²x = cosec²x",
+    "sin²x × cosec²x = sin²x × 1/sin²x = 1"
+   ],
+   "keywords": [
+    [
+     "sin²x",
+     "sin^2"
+    ],
+    [
+     "cosec²x",
+     "cosec^2",
+     "cosec"
+    ],
+    [
+     "1/sin²x",
+     "= 1",
+     "cancel"
+    ]
+   ],
+   "model": "LHS = (1 − cos²x)(1 + cot²x) = sin²x × cosec²x = sin²x × (1/sin²x) = 1 = RHS."
+  },
+  {
+   "id": "0606-60",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Prove that tan x + cot x = sec x cosec x. [3]",
+   "marks": 3,
+   "points": [
+    "Writes in sin and cos: sin x/cos x + cos x/sin x",
+    "Combines: (sin²x + cos²x)/(sin x cos x)",
+    "Uses sin²x + cos²x = 1 to get 1/(sin x cos x) = sec x cosec x"
+   ],
+   "keywords": [
+    [
+     "sin x/cos x",
+     "cos x/sin x",
+     "sin/cos"
+    ],
+    [
+     "sin²x + cos²x",
+     "common denominator",
+     "sin x cos x"
+    ],
+    [
+     "= 1",
+     "sec x cosec x",
+     "1/(sin x cos x)"
+    ]
+   ],
+   "model": "LHS = sin x/cos x + cos x/sin x = (sin²x + cos²x)/(sin x cos x) = 1/(sin x cos x) = (1/cos x)(1/sin x) = sec x cosec x = RHS."
+  },
+  {
+   "id": "0606-61",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the period of y = 2 tan(x/2), where x is in degrees?",
+   "options": [
+    "90°",
+    "180°",
+    "360°",
+    "720°"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "tan bx has period 180°/b. Here b = ½, so the period is 180° ÷ ½ = 360°."
+  },
+  {
+   "id": "0606-62",
+   "t": "11",
+   "ext": false,
+   "type": "num",
+   "q": "How many different arrangements are there of all six letters of the word MONDAY?",
+   "answer": 720,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 1,
+   "explain": "Six different letters: 6! = 720."
+  },
+  {
+   "id": "0606-63",
+   "t": "11",
+   "ext": false,
+   "type": "num",
+   "q": "How many arrangements of the six letters of MONDAY have the two vowels O and A next to each other?",
+   "answer": 240,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Treat OA as one block: 5 items → 5! = 120 arrangements, × 2 for the order inside the block (OA or AO) = 240."
+  },
+  {
+   "id": "0606-64",
+   "t": "11",
+   "ext": false,
+   "type": "num",
+   "q": "How many arrangements of the six letters of MONDAY do NOT have the vowels O and A next to each other?",
+   "answer": 480,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Total − together = 720 − 240 = 480."
+  },
+  {
+   "id": "0606-65",
+   "t": "11",
+   "ext": false,
+   "type": "num",
+   "q": "A committee of 5 people is to be chosen from 7 men and 5 women. In how many ways can this be done if the committee must contain at least 3 women?",
+   "answer": 246,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "3W 2M: ⁵C₃ × ⁷C₂ = 10 × 21 = 210. 4W 1M: ⁵C₄ × ⁷C₁ = 35. 5W: 1. Total = 246."
+  },
+  {
+   "id": "0606-66",
+   "t": "11",
+   "ext": false,
+   "type": "num",
+   "q": "A 4-digit code is formed using the digits 1 to 9, with no digit repeated. How many codes are odd numbers?",
+   "answer": 1680,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "Last digit must be odd: 5 choices (1, 3, 5, 7, 9). Remaining three positions: 8 × 7 × 6 = 336. Total = 5 × 336 = 1680."
+  },
+  {
+   "id": "0606-67",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the value of ⁸C₃?",
+   "options": [
+    "56",
+    "336",
+    "24",
+    "40 320"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "⁸C₃ = 8!/(3! 5!) = (8 × 7 × 6)/(3 × 2 × 1) = 56. (336 is ⁸P₃.)"
+  },
+  {
+   "id": "0606-68",
+   "t": "12",
+   "ext": false,
+   "type": "num",
+   "q": "Find the coefficient of x³ in the expansion of (2 − x)⁶.",
+   "answer": -160,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Term = ⁶C₃ × 2³ × (−x)³ = 20 × 8 × (−1)x³ = -160x³."
+  },
+  {
+   "id": "0606-69",
+   "t": "12",
+   "ext": false,
+   "type": "num",
+   "q": "Find the term independent of x in the expansion of (x² + 2/x)⁶.",
+   "answer": 240,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "General term ⁶Cᵣ (x²)^(6−r) (2/x)^r has power of x 12 − 3r. Set 12 − 3r = 0 → r = 4. Term = ⁶C₄ × 2⁴ = 15 × 16 = 240."
+  },
+  {
+   "id": "0606-70",
+   "t": "12",
+   "ext": false,
+   "type": "num",
+   "q": "An arithmetic progression has first term 7 and common difference 4. Find the sum of the first 25 terms.",
+   "answer": 1375,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "S₂₅ = 25/2 [2 × 7 + 24 × 4] = 12.5 × 110 = 1375."
+  },
+  {
+   "id": "0606-71",
+   "t": "12",
+   "ext": false,
+   "type": "num",
+   "q": "The 5th term of an arithmetic progression is 18 and the 12th term is 46. Find the sum of the first 20 terms.",
+   "answer": 800,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 4,
+   "explain": "a + 4d = 18 and a + 11d = 46 → 7d = 28 → d = 4, a = 2. S₂₀ = 10[4 + 19 × 4] = 10 × 80 = 800."
+  },
+  {
+   "id": "0606-72",
+   "t": "12",
+   "ext": false,
+   "type": "num",
+   "q": "A geometric progression has first term 24 and common ratio −1/3. Find its sum to infinity.",
+   "answer": 18,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "|r| < 1 so S∞ = a/(1 − r) = 24/(1 + 1/3) = 24 ÷ 4/3 = 18."
+  },
+  {
+   "id": "0606-73",
+   "t": "12",
+   "ext": false,
+   "type": "num",
+   "q": "Kim's salary is $30 000 in her first year and increases by 4% each year. Find the total amount she earns in her first 10 years, correct to the nearest dollar.",
+   "answer": 360183,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 3,
+   "explain": "GP with a = 30 000, r = 1.04, n = 10. S₁₀ = 30 000(1.04¹⁰ − 1)/0.04 = 360183.21 ≈ $360183."
+  },
+  {
+   "id": "0606-74",
+   "t": "12",
+   "ext": false,
+   "type": "num",
+   "q": "A geometric progression has first term 5 and common ratio 1.5. Find the smallest number of terms for which the sum exceeds 1000.",
+   "answer": 12,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "Sₙ = 5(1.5ⁿ − 1)/0.5 = 10(1.5ⁿ − 1) > 1000 → 1.5ⁿ > 101 → n > lg 101/lg 1.5 = 11.382. So n = 12."
+  },
+  {
+   "id": "0606-75",
+   "t": "12",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why the geometric progression 3, 4.5, 6.75, … does not have a sum to infinity. [2]",
+   "marks": 2,
+   "points": [
+    "Common ratio r = 4.5 ÷ 3 = 1.5",
+    "A sum to infinity only exists if |r| < 1; here |r| > 1 so the terms grow and the sum diverges"
+   ],
+   "keywords": [
+    [
+     "1.5",
+     "ratio"
+    ],
+    [
+     "< 1",
+     "|r| < 1",
+     "greater than 1",
+     "> 1",
+     "diverge",
+     "grow"
+    ]
+   ],
+   "model": "r = 4.5 ÷ 3 = 1.5. A GP has a sum to infinity only when |r| < 1. Since 1.5 > 1 the terms keep getting larger, so the sum increases without limit."
+  },
+  {
+   "id": "0606-76",
+   "t": "13",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the unit vector in the direction of 3i − 4j?",
+   "options": [
+    "3i − 4j",
+    "(3i − 4j)/7",
+    "(3i − 4j)/25",
+    "(3i − 4j)/5"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "|3i − 4j| = √(9 + 16) = 5. Unit vector = (3i − 4j)/5 = 0.6i − 0.8j."
+  },
+  {
+   "id": "0606-77",
+   "t": "13",
+   "ext": false,
+   "type": "num",
+   "q": "p = 3i + 2j and q = −i + 4j. Find the value of λ for which p + λq is parallel to j.",
+   "answer": 3,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "p + λq = (3 − λ)i + (2 + 4λ)j. Parallel to j means the i-component is 0: 3 − λ = 0 → λ = 3."
+  },
+  {
+   "id": "0606-78",
+   "t": "13",
+   "ext": false,
+   "type": "num",
+   "q": "A particle starts at the point with position vector (2i + 3j) m and moves with constant velocity (4i − 3j) m/s. Find its distance from the origin after 5 seconds, correct to 3 significant figures.",
+   "answer": 25.1,
+   "tol": 0.05,
+   "unit": "m",
+   "marks": 3,
+   "explain": "Position = (2i + 3j) + 5(4i − 3j) = 22i − 12j. Distance = √(22² + 12²) = √628 = 25.0599… = 25.1 m."
+  },
+  {
+   "id": "0606-79",
+   "t": "13",
+   "ext": false,
+   "type": "num",
+   "q": "Boat A starts at the origin and moves with velocity (3i + 4j) km/h. At the same time boat B starts at the point (20i + 4j) km and moves with velocity (−2i + 3j) km/h. Find the time, in hours, at which the boats collide.",
+   "answer": 4,
+   "tol": 0.0,
+   "unit": "hours",
+   "marks": 4,
+   "explain": "Position A = t(3i + 4j); position B = (20 − 2t)i + (4 + 3t)j. i: 3t = 20 − 2t → t = 4. j: 4t = 4 + 3t → t = 4. Same t in both, so they collide at t = 4 h."
+  },
+  {
+   "id": "0606-80",
+   "t": "13",
+   "ext": false,
+   "type": "num",
+   "q": "Given that λ(2i + 3j) + μ(i − j) = 7i + 3j, find μ.",
+   "answer": 3,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "i: 2λ + μ = 7; j: 3λ − μ = 3. Adding: 5λ = 10 → λ = 2, so μ = 7 − 4 = 3."
+  },
+  {
+   "id": "0606-81",
+   "t": "13",
+   "ext": false,
+   "type": "num",
+   "q": "A velocity is given by (7i − 24j) m/s. Find the speed.",
+   "answer": 25,
+   "tol": 0.0,
+   "unit": "m/s",
+   "marks": 1,
+   "explain": "Speed = |v| = √(49 + 576) = √625 = 25 m/s."
+  },
+  {
+   "id": "0606-82",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "y = (3x² − 1)⁵. Find the value of dy/dx when x = 1.",
+   "answer": 480,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "Chain rule: dy/dx = 5(3x² − 1)⁴ × 6x. At x = 1: 5 × 2⁴ × 6 = 480."
+  },
+  {
+   "id": "0606-83",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "y = x²e^(2x). Find the value of dy/dx when x = 1, correct to 3 significant figures.",
+   "answer": 29.6,
+   "tol": 0.05,
+   "unit": "",
+   "marks": 3,
+   "explain": "Product rule: dy/dx = 2x e^(2x) + 2x² e^(2x). At x = 1: 2e² + 2e² = 4e² = 29.5562… = 29.6."
+  },
+  {
+   "id": "0606-84",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "y = (2x + 1)/(x − 3). Find the value of dy/dx when x = 4.",
+   "answer": -7,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "Quotient rule: dy/dx = [2(x − 3) − (2x + 1)(1)]/(x − 3)² = −7/(x − 3)². At x = 4: −7/1 = −7."
+  },
+  {
+   "id": "0606-85",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "Find the y-intercept of the normal to the curve y = x³ − 2x at the point where x = 2.",
+   "answer": 4.2,
+   "tol": 0.001,
+   "unit": "",
+   "marks": 4,
+   "explain": "At x = 2, y = 8 − 4 = 4. dy/dx = 3x² − 2 = 10, so normal gradient = −1/10. y − 4 = −0.1(x − 2) → at x = 0, y = 4 + 0.2 = 4.2."
+  },
+  {
+   "id": "0606-86",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "The curve y = 2x³ − 9x² + 12x + 1 has two stationary points. Find the y-coordinate of the maximum point.",
+   "answer": 6,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 5,
+   "explain": "dy/dx = 6x² − 18x + 12 = 6(x − 1)(x − 2) = 0 → x = 1 or 2. d²y/dx² = 12x − 18: at x = 1 it is −6 < 0, so maximum. y = 2 − 9 + 12 + 1 = 6."
+  },
+  {
+   "id": "0606-87",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "The radius of a circular ink spot increases at a constant rate of 0.5 cm/s. Find the rate of increase of its area when the radius is 6 cm, correct to 3 significant figures.",
+   "answer": 18.8,
+   "tol": 0.05,
+   "unit": "cm²/s",
+   "marks": 3,
+   "explain": "A = πr², dA/dr = 2πr. dA/dt = dA/dr × dr/dt = 2π × 6 × 0.5 = 6π = 18.8496… = 18.8 cm²/s."
+  },
+  {
+   "id": "0606-88",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "y = 4/x². Use differentiation to find the approximate change in y when x increases from 2 to 2.03.",
+   "answer": -0.03,
+   "tol": 0.0005,
+   "unit": "",
+   "marks": 3,
+   "explain": "dy/dx = −8/x³ = −8/8 = −1 at x = 2. δy ≈ (dy/dx) δx = −1 × 0.03 = −0.03."
+  },
+  {
+   "id": "0606-89",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "Evaluate ∫ from 1 to 3 of (3x² − 4x + 2) dx.",
+   "answer": 14,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "[x³ − 2x² + 2x] from 1 to 3 = (27 − 18 + 6) − (1 − 2 + 2) = 15 − 1 = 14."
+  },
+  {
+   "id": "0606-90",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "Evaluate ∫ from 0 to π/6 of cos 3x dx. Give your answer correct to 3 significant figures.",
+   "answer": 0.333,
+   "tol": 0.0005,
+   "unit": "",
+   "marks": 3,
+   "explain": "∫cos 3x dx = ⅓ sin 3x. [⅓ sin 3x] from 0 to π/6 = ⅓ sin(π/2) − 0 = ⅓ = 0.333."
+  },
+  {
+   "id": "0606-91",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "Evaluate ∫ from 0 to 1 of e^(2x) dx, correct to 3 significant figures.",
+   "answer": 3.19,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 3,
+   "explain": "[½e^(2x)] from 0 to 1 = ½(e² − 1) = 3.19453… = 3.19."
+  },
+  {
+   "id": "0606-92",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "Evaluate ∫ from 1 to 4 of 1/(2x + 1) dx, correct to 3 significant figures.",
+   "answer": 0.549,
+   "tol": 0.0005,
+   "unit": "",
+   "marks": 3,
+   "explain": "∫1/(2x + 1) dx = ½ ln(2x + 1). [½ ln(2x + 1)] from 1 to 4 = ½(ln 9 − ln 3) = ½ ln 3 = 0.54931… = 0.549."
+  },
+  {
+   "id": "0606-93",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "Find the area of the region enclosed by the curve y = 6x − x² and the x-axis.",
+   "answer": 36,
+   "tol": 0.0,
+   "unit": "units²",
+   "marks": 4,
+   "explain": "Curve meets the x-axis at x = 0 and x = 6. Area = ∫₀⁶ (6x − x²) dx = [3x² − x³/3]₀⁶ = 108 − 72 = 36."
+  },
+  {
+   "id": "0606-94",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "A particle moves in a straight line from a fixed point O. Its velocity t seconds later is v = 3t² − 12t + 9 m/s. Find the total distance travelled in the first 3 seconds.",
+   "answer": 8,
+   "tol": 0.0,
+   "unit": "m",
+   "marks": 5,
+   "explain": "s = t³ − 6t² + 9t (s = 0 at t = 0). v = 3(t − 1)(t − 3) = 0 at t = 1 and t = 3, so it changes direction at t = 1. s(1) = 4, s(3) = 0. Distance = 4 + 4 = 8 m."
+  },
+  {
+   "id": "0606-95",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "A particle moves with velocity v = 3t² − 12t + 9 m/s at time t seconds. Find its acceleration when t = 4.",
+   "answer": 12,
+   "tol": 0.0,
+   "unit": "m/s²",
+   "marks": 2,
+   "explain": "a = dv/dt = 6t − 12. At t = 4: 24 − 12 = 12 m/s²."
+  },
+  {
+   "id": "0606-96",
+   "t": "14",
+   "ext": false,
+   "type": "text",
+   "q": "Show that d/dx (x ln x) = 1 + ln x. [2]",
+   "marks": 2,
+   "points": [
+    "Uses the product rule with u = x, v = ln x",
+    "Obtains 1 × ln x + x × (1/x) = ln x + 1"
+   ],
+   "keywords": [
+    [
+     "product",
+     "u = x",
+     "uv"
+    ],
+    [
+     "1/x",
+     "ln x + 1",
+     "1 + ln x"
+    ]
+   ],
+   "model": "Product rule: d/dx(x ln x) = (1)(ln x) + x(1/x) = ln x + 1."
+  },
+  {
+   "id": "0606-97",
+   "t": "14",
+   "ext": false,
+   "type": "num",
+   "q": "Using d/dx (x ln x) = 1 + ln x, evaluate ∫ from 1 to e of ln x dx.",
+   "answer": 1,
+   "tol": 0.001,
+   "unit": "",
+   "marks": 4,
+   "explain": "From the result, ∫(1 + ln x) dx = x ln x, so ∫ln x dx = x ln x − x + c. [x ln x − x] from 1 to e = (e − e) − (0 − 1) = 1."
+  },
+  {
+   "id": "0606-98",
+   "t": "14",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is d/dx (tan 2x)?",
+   "options": [
+    "2 sec²2x",
+    "sec²2x",
+    "2 tan 2x sec 2x",
+    "½ sec²2x"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Chain rule: d/dx tan(u) = sec²u × du/dx, with u = 2x, giving 2 sec²2x."
+  },
+  {
+   "id": "0606-99",
+   "t": "14",
+   "ext": false,
+   "type": "text",
+   "q": "The curve y = x³ − 3x has a stationary point at x = −1. Determine whether it is a maximum or a minimum, justifying your answer. [3]",
+   "marks": 3,
+   "points": [
+    "d²y/dx² = 6x",
+    "At x = −1, d²y/dx² = −6",
+    "Negative so it is a maximum"
+   ],
+   "keywords": [
+    [
+     "6x",
+     "second derivative",
+     "d²y"
+    ],
+    [
+     "−6",
+     "-6"
+    ],
+    [
+     "maximum",
+     "max"
+    ]
+   ],
+   "model": "dy/dx = 3x² − 3, which is 0 at x = −1. d²y/dx² = 6x = −6 at x = −1. Since d²y/dx² < 0, the stationary point is a maximum (at (−1, 2))."
+  }
+ ]
+}

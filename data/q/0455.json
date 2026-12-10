@@ -1,0 +1,1794 @@
+{
+ "code": "0455",
+ "questions": [
+  {
+   "id": "0455-1",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which situation best illustrates the basic economic problem?",
+   "options": [
+    "A worker receives a pay rise after gaining a qualification",
+    "A shop raises its prices because a supplier charges more",
+    "A town council has a fixed budget and must choose between repairing roads and building a library",
+    "A country's population increases because of immigration"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The basic economic problem is finite resources versus unlimited wants, forcing a choice. A fixed budget with competing uses shows scarcity and choice."
+  },
+  {
+   "id": "0455-2",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "A farmer uses a field to grow maize instead of grazing goats. What is the opportunity cost of this decision?",
+   "options": [
+    "The goats (and their output) that could have been kept on the field",
+    "The money earned from selling the maize",
+    "The cost of the maize seed",
+    "The wages paid to farm workers"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Opportunity cost is the next best alternative forgone – here the use of the field for goats."
+  },
+  {
+   "id": "0455-3",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which of the following is a free good?",
+   "options": [
+    "Bottled spring water",
+    "A public park maintained by the council",
+    "Electricity from solar panels",
+    "Sunlight on a beach"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A free good is not scarce and has no opportunity cost. Sunlight is available without using up resources; the others all use scarce resources."
+  },
+  {
+   "id": "0455-4",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the reward to the factor of production capital?",
+   "options": [
+    "Rent",
+    "Interest",
+    "Profit",
+    "Wages"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Land earns rent, labour earns wages, capital earns interest and enterprise earns profit."
+  },
+  {
+   "id": "0455-5",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "An economy is producing at a point inside its production possibility curve (PPC). What does this show?",
+   "options": [
+    "The combination is currently unattainable",
+    "The economy has experienced economic growth",
+    "Some resources are unemployed or used inefficiently",
+    "There is no opportunity cost of producing more of either good"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Points inside the PPC mean resources are not fully or efficiently used. More of both goods could be produced."
+  },
+  {
+   "id": "0455-6",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which change would most likely shift a country's PPC outwards?",
+   "options": [
+    "Large-scale investment in new machinery and staff training",
+    "A major earthquake destroying factories",
+    "A rise in the price of exports",
+    "A fall in consumer demand"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "More and better capital and more skilled labour raise productive capacity, shifting the PPC outward. An earthquake would shift it inward."
+  },
+  {
+   "id": "0455-7",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why a decision by a government to spend more on healthcare involves an opportunity cost. [3]",
+   "marks": 3,
+   "points": [
+    "Government resources/budget are limited (scarcity)",
+    "Spending on healthcare means the money/resources cannot be used elsewhere",
+    "The next best alternative forgone, e.g. education or roads, is the opportunity cost",
+    "Example of a specific alternative given in context"
+   ],
+   "keywords": [
+    [
+     "limited",
+     "scarce",
+     "finite"
+    ],
+    [
+     "cannot",
+     "instead",
+     "elsewhere"
+    ],
+    [
+     "next best",
+     "forgone",
+     "foregone"
+    ],
+    [
+     "education",
+     "road",
+     "defence",
+     "infrastructure"
+    ]
+   ],
+   "model": "The government has a limited budget because resources are scarce. If it spends more on healthcare, those funds cannot also be spent on another use. The opportunity cost is the next best alternative forgone – for example, the new schools that could have been built with the same money."
+  },
+  {
+   "id": "0455-8",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two ways in which the quality of a country's labour force could be improved. [4]",
+   "marks": 4,
+   "points": [
+    "Education – more/better schooling raises skills",
+    "Explanation: workers become more productive / can do more skilled jobs",
+    "Training/apprenticeships (on- or off-the-job)",
+    "Explanation: higher skills raise output per worker",
+    "Better healthcare/nutrition",
+    "Explanation: healthier workers take fewer sick days and work more effectively"
+   ],
+   "keywords": [
+    [
+     "education",
+     "school"
+    ],
+    [
+     "productiv",
+     "skill"
+    ],
+    [
+     "training",
+     "apprentice"
+    ],
+    [
+     "output",
+     "productiv"
+    ],
+    [
+     "health",
+     "nutrition"
+    ],
+    [
+     "sick",
+     "absence",
+     "effective"
+    ]
+   ],
+   "model": "First, improving education: if more young people complete secondary and higher education, they gain knowledge and skills, so they can do more complex jobs and produce more per hour. Second, training such as apprenticeships: workers learn specific skills on the job, which raises labour productivity and the quality of output."
+  },
+  {
+   "id": "0455-9",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "An economy produces only two goods: food and clothing. Explain why its production possibility curve is usually drawn bowed outwards (concave to the origin). [4]",
+   "marks": 4,
+   "points": [
+    "Resources are not equally suited to producing both goods",
+    "As more food is produced, resources less suited to food are transferred",
+    "So more and more clothing must be given up for each extra unit of food",
+    "Opportunity cost increases as production of one good increases",
+    "Reference to a specific factor, e.g. textile workers poor at farming"
+   ],
+   "keywords": [
+    [
+     "not equally",
+     "suited",
+     "specialis"
+    ],
+    [
+     "less suited",
+     "transfer",
+     "move"
+    ],
+    [
+     "more and more",
+     "increasing amount",
+     "give up"
+    ],
+    [
+     "opportunity cost",
+     "increas"
+    ],
+    [
+     "worker",
+     "land",
+     "machine"
+    ]
+   ],
+   "model": "Resources are not equally suited to producing both goods. At first, the resources moved into food production are those best at farming, so little clothing is lost. As the economy produces still more food, it must move resources such as skilled textile workers and sewing machines that are poorly suited to farming. Each extra unit of food therefore costs more and more clothing: the opportunity cost rises, which makes the curve bowed outwards."
+  },
+  {
+   "id": "0455-10",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which change would cause a movement along (rather than a shift of) the demand curve for bus tickets?",
+   "options": [
+    "A rise in the price of petrol",
+    "A successful advertising campaign for buses",
+    "An increase in the population of the town",
+    "A fall in the price of bus tickets"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A change in the good's own price causes a movement along the demand curve (extension). The other factors shift the curve."
+  },
+  {
+   "id": "0455-11",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "The government places a maximum price below the equilibrium price of rented flats. What is the most likely result?",
+   "options": [
+    "A surplus of rented flats",
+    "A shortage of rented flats",
+    "No change in the market",
+    "An increase in the supply of rented flats"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "A maximum price below equilibrium raises quantity demanded and lowers quantity supplied, creating a shortage (excess demand)."
+  },
+  {
+   "id": "0455-12",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Demand for a product has a price elasticity of 0.4. The firm raises its price. What happens to total revenue?",
+   "options": [
+    "It stays the same",
+    "It falls",
+    "It rises",
+    "It falls to zero"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "PED of 0.4 is inelastic (<1). Quantity falls proportionately less than price rises, so total revenue increases."
+  },
+  {
+   "id": "0455-13",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "A good is non-excludable and non-rival. What type of good is it?",
+   "options": [
+    "Public good",
+    "Merit good",
+    "Demerit good",
+    "Private good"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Public goods (e.g. street lighting) are non-excludable and non-rival; markets tend not to provide them."
+  },
+  {
+   "id": "0455-14",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is an example of an external cost?",
+   "options": [
+    "A factory paying higher wages",
+    "A consumer paying more for fuel",
+    "A firm paying tax on its profits",
+    "Residents suffering from noise caused by a new airport"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "External costs fall on third parties not involved in the transaction, such as residents affected by airport noise."
+  },
+  {
+   "id": "0455-15",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "A government gives a subsidy to producers of electric bicycles. What happens in the market?",
+   "options": [
+    "Supply shifts left; price rises; quantity falls",
+    "Supply shifts right; price falls; quantity rises",
+    "Demand shifts right; price rises; quantity rises",
+    "Demand shifts left; price falls; quantity falls"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "A subsidy lowers producers' costs, shifting supply to the right; the equilibrium price falls and quantity rises."
+  },
+  {
+   "id": "0455-16",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which feature describes a perfectly inelastic demand curve?",
+   "options": [
+    "Horizontal, PED infinite",
+    "Downward sloping, PED equal to one",
+    "Vertical, PED zero",
+    "Upward sloping, PED greater than one"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Perfectly inelastic demand: quantity does not change when price changes, so PED = 0 and the curve is vertical."
+  },
+  {
+   "id": "0455-17",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "When the price of a cinema ticket rises from $5.00 to $6.00, the number of tickets sold per week falls from 400 to 340. Calculate the price elasticity of demand (ignore the minus sign).",
+   "answer": 0.75,
+   "tol": 0.02,
+   "unit": "",
+   "marks": 2,
+   "explain": "%ΔQd = (340−400)/400×100 = −15%. %ΔP = (6−5)/5×100 = 20%. PED = 15/20 = 0.75 (inelastic)."
+  },
+  {
+   "id": "0455-18",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "The price of mangoes rises from $2.00 to $2.40 per kg and the quantity supplied rises from 1200 kg to 1500 kg per week. Calculate the price elasticity of supply.",
+   "answer": 1.25,
+   "tol": 0.02,
+   "unit": "",
+   "marks": 2,
+   "explain": "%ΔQs = 300/1200×100 = 25%. %ΔP = 0.40/2.00×100 = 20%. PES = 25/20 = 1.2500000000000002."
+  },
+  {
+   "id": "0455-19",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "A café sells 500 smoothies a week at $8. It raises the price to $10 and sales fall to 420. Calculate the change in weekly total revenue in dollars (use a minus sign for a fall).",
+   "answer": 200,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Old TR = 8×500 = $4000. New TR = 10×420 = $4200. Change = 4200−4000 = $200."
+  },
+  {
+   "id": "0455-20",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two reasons why demand for petrol may be price inelastic. [4]",
+   "marks": 4,
+   "points": [
+    "Few close substitutes",
+    "Explanation: drivers cannot easily switch to another fuel/transport",
+    "It is a necessity / needed for work or travel",
+    "Explanation: people keep buying even when price rises",
+    "Habit/time: short run – people cannot quickly change their car",
+    "Explanation: switching to an electric car takes time/money"
+   ],
+   "keywords": [
+    [
+     "substitut"
+    ],
+    [
+     "switch",
+     "alternative"
+    ],
+    [
+     "necess",
+     "need"
+    ],
+    [
+     "still buy",
+     "keep buying",
+     "continue"
+    ],
+    [
+     "short run",
+     "habit",
+     "time"
+    ],
+    [
+     "electric",
+     "new car",
+     "takes time"
+    ]
+   ],
+   "model": "First, petrol has few close substitutes: most car owners cannot switch to another fuel without buying a new vehicle, so a price rise only slightly reduces quantity demanded. Second, petrol is a necessity for many people who drive to work or run delivery businesses; they must keep buying it even when the price rises, so the percentage change in quantity demanded is smaller than the percentage change in price."
+  },
+  {
+   "id": "0455-21",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Using a demand and supply diagram described in words, explain the effect of an indirect tax on cigarettes on their price and the quantity bought. [4]",
+   "marks": 4,
+   "points": [
+    "Indirect tax raises firms' costs of supply",
+    "Supply curve shifts to the left/upwards (by the amount of the tax)",
+    "Equilibrium price rises",
+    "Equilibrium quantity falls",
+    "Rise in price is likely smaller than the tax / demand inelastic so quantity falls only a little"
+   ],
+   "keywords": [
+    [
+     "cost"
+    ],
+    [
+     "supply",
+     "left",
+     "upward"
+    ],
+    [
+     "price",
+     "rise",
+     "increase",
+     "higher"
+    ],
+    [
+     "quantity",
+     "fall",
+     "decrease",
+     "lower"
+    ],
+    [
+     "inelastic",
+     "small",
+     "less than the tax"
+    ]
+   ],
+   "model": "An indirect tax raises the cost of supplying each packet of cigarettes, so the supply curve shifts upward/to the left from S1 to S2 by the amount of the tax. At the original price there is now excess demand, so the equilibrium price rises from P1 to P2 and the equilibrium quantity falls from Q1 to Q2. Because demand for cigarettes is price inelastic, the quantity falls only slightly and consumers pay most of the tax."
+  },
+  {
+   "id": "0455-22",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why a market economy may under-provide a merit good such as vaccinations. [4]",
+   "marks": 4,
+   "points": [
+    "Merit good: more beneficial than consumers realise / positive externalities",
+    "Consumers lack information / underestimate private benefits",
+    "Price charged by private firms may be unaffordable for the poor",
+    "External benefits to third parties (reduced spread of disease) are ignored by buyers",
+    "So consumption is below the socially optimum level"
+   ],
+   "keywords": [
+    [
+     "merit",
+     "beneficial"
+    ],
+    [
+     "information",
+     "underestimat",
+     "unaware"
+    ],
+    [
+     "afford",
+     "poor",
+     "price"
+    ],
+    [
+     "external",
+     "third part"
+    ],
+    [
+     "below",
+     "under",
+     "optimum",
+     "too little"
+    ]
+   ],
+   "model": "Vaccinations are a merit good: they are more beneficial than people realise. Consumers often lack information and underestimate the private benefit, and some low-income households cannot afford the price a private clinic would charge. When individuals decide, they ignore the external benefits to third parties, such as fewer people catching the disease. As a result, the market produces and consumes fewer vaccinations than is best for society."
+  },
+  {
+   "id": "0455-23",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Discuss whether a mixed economy is better than a market economy. [8]",
+   "marks": 8,
+   "points": [
+    "Mixed economy: government can provide public goods that markets would not",
+    "Government can correct market failure, e.g. tax demerit goods, subsidise merit goods",
+    "Government can reduce inequality through benefits/progressive taxes",
+    "Market economy: price mechanism gives efficiency and incentives/innovation",
+    "Market economy gives consumer choice/sovereignty",
+    "Mixed economy risk: government failure, inefficiency, bureaucracy, high taxes reduce incentives",
+    "Depends on how well the government intervenes/size of public sector",
+    "Reasoned conclusion"
+   ],
+   "keywords": [
+    [
+     "public good"
+    ],
+    [
+     "market failure",
+     "merit",
+     "demerit",
+     "tax",
+     "subsid"
+    ],
+    [
+     "inequality",
+     "redistribut",
+     "benefit"
+    ],
+    [
+     "efficien",
+     "incentive",
+     "innovat"
+    ],
+    [
+     "choice",
+     "sovereign"
+    ],
+    [
+     "government failure",
+     "bureaucra",
+     "inefficien"
+    ],
+    [
+     "depend"
+    ],
+    [
+     "conclu",
+     "overall"
+    ]
+   ],
+   "model": "A mixed economy may be better because the government can provide public goods such as street lighting and defence that a pure market would not supply, as firms cannot charge non-payers. It can also correct market failure, for example by taxing demerit goods and subsidising merit goods like education, and reduce inequality through progressive taxes and benefits. However, a market economy has strengths: the price mechanism signals what consumers want, profit gives firms incentives to be efficient and innovative, and consumers enjoy wide choice. Government involvement may create government failure – state enterprises may be inefficient, regulation can be bureaucratic and high taxes can weaken incentives to work. Overall, a mixed economy is likely better as long as the government intervenes mainly where markets clearly fail; the answer depends on how efficient and well informed the government is."
+  },
+  {
+   "id": "0455-24",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which function of money is shown when a family keeps savings in a bank account to spend next year?",
+   "options": [
+    "Store of value",
+    "Unit of account",
+    "Medium of exchange",
+    "Standard of deferred payment"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Holding money to spend later uses money as a store of value."
+  },
+  {
+   "id": "0455-25",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is a function of a central bank but NOT of a commercial bank?",
+   "options": [
+    "Accepting deposits from households",
+    "Lending to firms",
+    "Providing card payment services",
+    "Acting as lender of last resort to the banking system"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "The central bank is lender of last resort; commercial banks accept deposits, lend and provide payments."
+  },
+  {
+   "id": "0455-26",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "A car manufacturer buys a company that makes car tyres. What type of merger is this?",
+   "options": [
+    "Horizontal",
+    "Vertical",
+    "Conglomerate",
+    "Lateral"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The firms are at different stages of production in the same industry – a (backward) vertical merger."
+  },
+  {
+   "id": "0455-27",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "As a firm increases output, which cost always falls?",
+   "options": [
+    "Total cost",
+    "Average variable cost",
+    "Average fixed cost",
+    "Total variable cost"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Fixed costs are spread over more units, so AFC = FC ÷ output always falls as output rises."
+  },
+  {
+   "id": "0455-28",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is most likely to reduce the geographical mobility of labour?",
+   "options": [
+    "Large differences in house prices between regions",
+    "Free government retraining courses",
+    "Better online job advertising",
+    "Lower costs of transport"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "High housing costs in areas with jobs make it hard for workers to move location."
+  },
+  {
+   "id": "0455-29",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "A national minimum wage is set above the equilibrium wage in a labour market. What is the likely result?",
+   "options": [
+    "A shortage of workers",
+    "A fall in the wage rate",
+    "No effect on employment",
+    "Unemployment, as the supply of labour exceeds demand"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Above equilibrium, more people want to work (supply rises) while employers demand fewer workers, giving excess supply of labour."
+  },
+  {
+   "id": "0455-30",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "A firm making 600 chairs a month has fixed costs of $12000 and total variable costs of $18000. Calculate the average total cost per chair.",
+   "answer": 50,
+   "tol": 0.01,
+   "unit": "$",
+   "marks": 2,
+   "explain": "TC = 12000+18000 = 30000. ATC = 30000/600 = $50.00."
+  },
+  {
+   "id": "0455-31",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "A bakery sells 2,500 loaves at $1.60 each and its total cost is $3,100. Calculate its profit in dollars.",
+   "answer": 900,
+   "tol": 0.01,
+   "unit": "$",
+   "marks": 2,
+   "explain": "TR = 2500×1.60 = $4000. Profit = 4000 − 3100 = $900."
+  },
+  {
+   "id": "0455-32",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two non-wage factors that might influence a person's choice of occupation. [4]",
+   "marks": 4,
+   "points": [
+    "Job security",
+    "Explanation: e.g. permanent contract means steady income",
+    "Promotion prospects / career progression",
+    "Explanation: higher future earnings/status",
+    "Training/qualifications offered",
+    "Working hours/holidays/flexibility",
+    "Location/commuting",
+    "Pension/fringe benefits"
+   ],
+   "keywords": [
+    [
+     "security",
+     "secure"
+    ],
+    [
+     "permanent",
+     "steady",
+     "stable"
+    ],
+    [
+     "promotion",
+     "career"
+    ],
+    [
+     "future",
+     "status"
+    ],
+    [
+     "training"
+    ],
+    [
+     "hours",
+     "holiday",
+     "flexib"
+    ],
+    [
+     "location",
+     "commut",
+     "distance"
+    ],
+    [
+     "pension",
+     "fringe",
+     "perk"
+    ]
+   ],
+   "model": "One factor is job security: a person may choose a government job because a permanent contract gives a steady income and less risk of redundancy. Another is promotion prospects: someone may accept a lower starting wage in a bank if there is a clear path to manager, which will bring higher future earnings and status."
+  },
+  {
+   "id": "0455-33",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why surgeons usually earn more than shop assistants. [4]",
+   "marks": 4,
+   "points": [
+    "Surgeons need high skill/long training – supply of labour is low/inelastic",
+    "Demand for surgeons is high/their output is highly valued (high productivity/value)",
+    "Shop assistant work needs few skills – large supply of labour",
+    "Lower demand relative to supply / easily replaced",
+    "Wage set where demand and supply of labour meet"
+   ],
+   "keywords": [
+    [
+     "skill",
+     "training",
+     "qualif"
+    ],
+    [
+     "demand",
+     "valu"
+    ],
+    [
+     "few skill",
+     "unskilled",
+     "many"
+    ],
+    [
+     "replac",
+     "supply"
+    ],
+    [
+     "equilibrium",
+     "demand and supply"
+    ]
+   ],
+   "model": "Surgeons need many years of training and rare skills, so the supply of surgeons is small and inelastic. Demand for surgeons is high because they provide very valuable services. Shop assistant jobs need few qualifications, so many people can do them and supply is large; employers can easily replace staff. Wages are set where demand meets supply, so the scarce, highly demanded surgeons earn far more."
+  },
+  {
+   "id": "0455-34",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two economies of scale that a large supermarket chain might gain. [4]",
+   "marks": 4,
+   "points": [
+    "Purchasing/buying economies – bulk buying",
+    "Explanation: discounts from suppliers lower average cost",
+    "Financial economies",
+    "Explanation: borrow at lower interest rates as seen as less risky",
+    "Marketing economies – advertising cost spread over more stores/sales",
+    "Managerial economies – employ specialist managers",
+    "Technical economies – efficient technology e.g. automated warehouses",
+    "Risk-bearing – diversify range of products"
+   ],
+   "keywords": [
+    [
+     "bulk",
+     "purchas",
+     "buying"
+    ],
+    [
+     "discount",
+     "lower",
+     "average cost"
+    ],
+    [
+     "financ"
+    ],
+    [
+     "interest",
+     "loan",
+     "borrow"
+    ],
+    [
+     "marketing",
+     "advertis"
+    ],
+    [
+     "manager",
+     "specialis"
+    ],
+    [
+     "technical",
+     "technology",
+     "automat"
+    ],
+    [
+     "risk",
+     "diversif"
+    ]
+   ],
+   "model": "Purchasing economies: the chain buys huge quantities of food, so suppliers give bulk discounts, lowering the average cost of each item. Financial economies: because it is large and has many assets, banks see it as low risk and lend at lower interest rates, reducing the cost of financing new stores."
+  },
+  {
+   "id": "0455-35",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how an increase in interest rates is likely to affect household saving and borrowing. [4]",
+   "marks": 4,
+   "points": [
+    "Saving becomes more rewarding – higher return",
+    "So households save more",
+    "Borrowing becomes more expensive – higher repayments on loans/mortgages",
+    "So households borrow less / spend less on credit, e.g. cars, houses",
+    "Existing borrowers with variable rates have less disposable income"
+   ],
+   "keywords": [
+    [
+     "reward",
+     "return"
+    ],
+    [
+     "save more",
+     "saving rise",
+     "more saving",
+     "saving increase"
+    ],
+    [
+     "expensive",
+     "cost",
+     "repayment"
+    ],
+    [
+     "borrow less",
+     "less borrowing",
+     "reduce borrowing"
+    ],
+    [
+     "disposable",
+     "existing",
+     "mortgage"
+    ]
+   ],
+   "model": "A higher interest rate raises the return on money in savings accounts, so households have a greater incentive to save more. At the same time, borrowing becomes more costly because repayments on loans and mortgages rise. Households will therefore borrow less to buy expensive items such as cars and houses, and existing borrowers will have less disposable income."
+  },
+  {
+   "id": "0455-36",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which policy is an example of supply-side policy?",
+   "options": [
+    "Raising the central bank interest rate",
+    "Increasing spending on vocational training",
+    "Increasing unemployment benefits",
+    "Raising import tariffs"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Training improves labour quality and productivity, increasing productive capacity – a supply-side measure."
+  },
+  {
+   "id": "0455-37",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "A tax takes 10% of income from people earning $10,000 and 25% from people earning $80,000. What type of tax is this?",
+   "options": [
+    "Regressive",
+    "Proportional",
+    "Progressive",
+    "Indirect"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The percentage taken rises as income rises, so it is progressive."
+  },
+  {
+   "id": "0455-38",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Workers at a ski resort lose their jobs every summer. What type of unemployment is this?",
+   "options": [
+    "Seasonal",
+    "Cyclical",
+    "Structural",
+    "Frictional"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Unemployment linked to the time of year is seasonal."
+  },
+  {
+   "id": "0455-39",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is most likely to cause cost-push inflation?",
+   "options": [
+    "A cut in interest rates",
+    "A fall in income tax",
+    "An increase in consumer confidence",
+    "A large rise in world oil prices"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Higher oil prices raise firms' production costs, which are passed on as higher prices – cost-push inflation."
+  },
+  {
+   "id": "0455-40",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "When does a government have a budget deficit?",
+   "options": [
+    "When imports exceed exports",
+    "When government spending exceeds tax revenue",
+    "When tax revenue exceeds government spending",
+    "When national debt is falling"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "A budget deficit occurs when government spending is greater than tax revenue."
+  },
+  {
+   "id": "0455-41",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which group is most likely to gain from unexpected inflation?",
+   "options": [
+    "Pensioners on fixed incomes",
+    "Savers with fixed interest accounts",
+    "Borrowers with fixed-rate loans",
+    "Lenders"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Inflation reduces the real value of debts, so borrowers repay money that is worth less."
+  },
+  {
+   "id": "0455-42",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "A country has a labour force of 24.0 million and 1.8 million people are unemployed. Calculate the unemployment rate.",
+   "answer": 7.5,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Unemployment rate = 1.8/24.0×100 = 7.5%."
+  },
+  {
+   "id": "0455-43",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "A consumer price index rose from 125.0 to 131.25 over one year. Calculate the rate of inflation.",
+   "answer": 5,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Inflation = (131.25−125.0)/125.0×100 = 5.0%."
+  },
+  {
+   "id": "0455-44",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "Real GDP rose from $640 billion to $656 billion. Calculate the rate of economic growth.",
+   "answer": 2.5,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Growth = (656−640)/640×100 = 2.5%."
+  },
+  {
+   "id": "0455-45",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "In a simple CPI, food has a weight of 50%, housing 30% and transport 20%. Over a year food prices rise by 8%, housing by 5% and transport prices fall by 2%. Calculate the overall inflation rate.",
+   "answer": 5.1,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Weighted change = 0.5×8 + 0.3×5 + 0.2×(−2) = 4 + 1.5 − 0.4 = 5.1%."
+  },
+  {
+   "id": "0455-46",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how a cut in interest rates could increase economic growth. [4]",
+   "marks": 4,
+   "points": [
+    "Borrowing becomes cheaper",
+    "Households borrow and spend more on consumer goods / less incentive to save",
+    "Firms borrow more for investment in capital",
+    "Higher total (aggregate) demand leads to higher output / real GDP",
+    "Investment raises productive capacity in the long run"
+   ],
+   "keywords": [
+    [
+     "cheaper",
+     "lower cost"
+    ],
+    [
+     "consum",
+     "spend",
+     "save less"
+    ],
+    [
+     "invest"
+    ],
+    [
+     "demand",
+     "output",
+     "gdp"
+    ],
+    [
+     "capacity",
+     "long run",
+     "productiv"
+    ]
+   ],
+   "model": "A cut in interest rates makes borrowing cheaper and saving less attractive, so households spend more on items such as cars and furniture. Firms also find it cheaper to borrow to invest in new machinery and buildings. This rise in consumer spending and investment increases total demand, so firms raise output and real GDP grows. The extra investment can also increase productive capacity in the long run."
+  },
+  {
+   "id": "0455-47",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two causes of recession. [4]",
+   "marks": 4,
+   "points": [
+    "Fall in consumer spending / confidence",
+    "Explanation: lower demand so firms cut output",
+    "Fall in investment by firms",
+    "Explanation: less spending on capital goods reduces total demand",
+    "Higher interest rates",
+    "Fall in exports / world recession",
+    "Cuts in government spending / higher taxes",
+    "Supply shock e.g. sharp rise in oil prices / natural disaster"
+   ],
+   "keywords": [
+    [
+     "consumer",
+     "confidence"
+    ],
+    [
+     "output",
+     "production",
+     "demand"
+    ],
+    [
+     "investment"
+    ],
+    [
+     "capital",
+     "total demand"
+    ],
+    [
+     "interest"
+    ],
+    [
+     "export",
+     "world"
+    ],
+    [
+     "government spending",
+     "tax"
+    ],
+    [
+     "oil",
+     "shock",
+     "disaster"
+    ]
+   ],
+   "model": "One cause is a fall in consumer confidence: if households fear job losses they spend less, so demand falls and firms cut production, reducing real GDP. A second cause is a fall in exports: if a major trading partner goes into recession, it buys fewer of the country's goods, so export industries reduce output and lay off workers."
+  },
+  {
+   "id": "0455-48",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why the aims of full employment and low inflation may conflict. [4]",
+   "marks": 4,
+   "points": [
+    "To reduce unemployment, government increases total demand (expansionary policy)",
+    "Higher demand pulls up prices / demand-pull inflation",
+    "As unemployment falls, labour becomes scarce and wages rise",
+    "Higher wage costs lead to cost-push inflation",
+    "Conversely, policies to cut inflation reduce demand and raise unemployment"
+   ],
+   "keywords": [
+    [
+     "demand",
+     "expansion"
+    ],
+    [
+     "demand-pull",
+     "demand pull",
+     "prices rise"
+    ],
+    [
+     "wage"
+    ],
+    [
+     "cost-push",
+     "cost push",
+     "cost"
+    ],
+    [
+     "reduce demand",
+     "raise unemployment",
+     "unemployment rise"
+    ]
+   ],
+   "model": "To achieve full employment a government may cut taxes or raise its spending to boost total demand. As demand grows faster than output, firms raise prices, causing demand-pull inflation. Also, when unemployment is low, firms compete for scarce workers and wages rise, increasing costs and causing cost-push inflation. Equally, raising interest rates to cut inflation reduces demand and may raise unemployment, so the two aims conflict."
+  },
+  {
+   "id": "0455-49",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Discuss whether increasing spending on infrastructure is the best way for a government to reduce unemployment. [8]",
+   "marks": 8,
+   "points": [
+    "Infrastructure spending creates jobs directly in construction",
+    "Multiplier/extra incomes raise demand, creating more jobs elsewhere",
+    "Better transport/communications cut firms' costs, raise productivity and attract investment (supply-side)",
+    "May not help if unemployment is structural / workers lack skills",
+    "Time lags – projects take years to plan",
+    "Cost: budget deficit/borrowing, opportunity cost",
+    "Alternatives: training/education, lower interest rates, tax cuts",
+    "Depends on type of unemployment; justified conclusion"
+   ],
+   "keywords": [
+    [
+     "construction",
+     "directly",
+     "jobs"
+    ],
+    [
+     "multiplier",
+     "income",
+     "demand"
+    ],
+    [
+     "transport",
+     "productiv",
+     "cost"
+    ],
+    [
+     "structural",
+     "skill"
+    ],
+    [
+     "time lag",
+     "years",
+     "slow"
+    ],
+    [
+     "deficit",
+     "borrow",
+     "opportunity cost"
+    ],
+    [
+     "training",
+     "interest",
+     "tax"
+    ],
+    [
+     "depend",
+     "conclu"
+    ]
+   ],
+   "model": "Infrastructure spending, such as building railways, creates jobs directly in construction. The workers' incomes are spent on other goods, raising demand and creating further jobs. In the long run better roads, ports and broadband reduce firms' costs and attract investment, so it also acts as a supply-side policy. However, it may not be the best way. Projects take years to plan, so there is a long time lag; it is expensive and may increase the budget deficit; and if unemployment is structural, the jobless may lack the skills for construction or the new industries. Training or lower interest rates might work faster or target the problem better. Overall, infrastructure spending is most effective when unemployment is cyclical and the country has poor infrastructure, but it works best combined with training policies."
+  },
+  {
+   "id": "0455-50",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which three dimensions are combined in the Human Development Index?",
+   "options": [
+    "Life expectancy, education and income per head",
+    "Income, inflation and unemployment",
+    "Literacy, population growth and exports",
+    "Health, housing and pollution"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "HDI combines health (life expectancy), education (years of schooling) and income (GNI per head)."
+  },
+  {
+   "id": "0455-51",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "A family cannot afford enough food or clean water. What does this describe?",
+   "options": [
+    "Relative poverty",
+    "Low dependency",
+    "Structural unemployment",
+    "Absolute poverty"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Lacking income for basic needs such as food and water is absolute poverty."
+  },
+  {
+   "id": "0455-52",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is a limitation of using real GDP per head to compare living standards?",
+   "options": [
+    "It is adjusted for inflation",
+    "It ignores how income is distributed",
+    "It is divided by the population",
+    "It measures output"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "GDP per head is an average and says nothing about inequality, unpaid work, pollution or leisure."
+  },
+  {
+   "id": "0455-53",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is most likely to cause an ageing population?",
+   "options": [
+    "A rising birth rate and rising death rate",
+    "Large immigration of young workers",
+    "Falling birth rate and rising life expectancy",
+    "High infant mortality"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Fewer births and people living longer raise the proportion of older people."
+  },
+  {
+   "id": "0455-54",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "A country has a birth rate of 18 per 1,000, a death rate of 7 per 1,000, immigration of 2.0 per 1,000 and emigration of 3.5 per 1,000. Calculate the overall rate of population growth per 1,000 people.",
+   "answer": 9.5,
+   "tol": 0.01,
+   "unit": "per 1,000",
+   "marks": 2,
+   "explain": "Natural increase = 18 − 7 = 11. Net migration = 2.0 − 3.5 = −1.5. Growth = 11 − 1.5 = 9.5 per 1,000."
+  },
+  {
+   "id": "0455-55",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "Country Z has a real GDP of $84.0 billion and a population of 12.0 million. Calculate its real GDP per head in dollars.",
+   "answer": 7000,
+   "tol": 1,
+   "unit": "$",
+   "marks": 2,
+   "explain": "GDP per head = 84,000,000,000 ÷ 12,000,000 = $7,000."
+  },
+  {
+   "id": "0455-56",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two policies a government could use to reduce poverty. [4]",
+   "marks": 4,
+   "points": [
+    "Improve education/training",
+    "Explanation: raises skills so people get better-paid jobs",
+    "National minimum wage",
+    "Explanation: raises incomes of the lowest paid",
+    "More generous state benefits / transfer payments",
+    "Progressive taxation to redistribute income",
+    "Improve healthcare",
+    "Promote economic growth/jobs"
+   ],
+   "keywords": [
+    [
+     "education",
+     "training"
+    ],
+    [
+     "skill",
+     "better-paid",
+     "better paid",
+     "job"
+    ],
+    [
+     "minimum wage"
+    ],
+    [
+     "low paid",
+     "lowest",
+     "income"
+    ],
+    [
+     "benefit",
+     "transfer"
+    ],
+    [
+     "progressive",
+     "redistribut"
+    ],
+    [
+     "health"
+    ],
+    [
+     "growth",
+     "job creation"
+    ]
+   ],
+   "model": "A government could improve education and training, so that people from poor households gain skills, find better-paid jobs and escape poverty in the long run. It could also introduce or raise a national minimum wage, which increases the income of the lowest-paid workers so they can afford basic needs."
+  },
+  {
+   "id": "0455-57",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two problems an ageing population may cause for a government. [4]",
+   "marks": 4,
+   "points": [
+    "Higher spending on pensions",
+    "Explanation: more people receiving pensions for longer – budget pressure / opportunity cost",
+    "Higher healthcare/care costs",
+    "Explanation: older people need more medical treatment",
+    "Smaller working population / labour shortages",
+    "Lower tax revenue / higher dependency ratio – fewer workers supporting more dependants"
+   ],
+   "keywords": [
+    [
+     "pension"
+    ],
+    [
+     "budget",
+     "opportunity cost",
+     "longer"
+    ],
+    [
+     "health",
+     "care",
+     "medical"
+    ],
+    [
+     "treatment",
+     "hospital"
+    ],
+    [
+     "labour shortage",
+     "workforce",
+     "fewer workers"
+    ],
+    [
+     "tax revenue",
+     "dependency"
+    ]
+   ],
+   "model": "First, government spending on state pensions rises because more people are retired and they live longer, putting pressure on the budget and leaving less for other services such as education. Second, the working-age population shrinks relative to dependants, so there are fewer taxpayers; tax revenue may fall while healthcare costs rise, so the government may need to raise taxes or borrow."
+  },
+  {
+   "id": "0455-58",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why HDI may be a better measure of living standards than real GDP per head. [4]",
+   "marks": 4,
+   "points": [
+    "GDP per head only measures income/output",
+    "HDI also includes health – life expectancy",
+    "HDI also includes education – years of schooling",
+    "So HDI gives a broader picture of quality of life",
+    "Two countries with the same GDP per head can have very different health/education outcomes"
+   ],
+   "keywords": [
+    [
+     "income",
+     "output"
+    ],
+    [
+     "life expectancy",
+     "health"
+    ],
+    [
+     "education",
+     "school"
+    ],
+    [
+     "broader",
+     "wider",
+     "quality"
+    ],
+    [
+     "same gdp",
+     "different"
+    ]
+   ],
+   "model": "Real GDP per head only measures average income or output per person. HDI also includes life expectancy, which reflects health care, and years of schooling, which reflect education. It therefore gives a broader picture of people's quality of life. For example, two countries with the same GDP per head could differ greatly in how long people live and how well educated they are."
+  },
+  {
+   "id": "0455-59",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two reasons why some countries have a lower level of development than others. [4]",
+   "marks": 4,
+   "points": [
+    "Low productivity / low-skilled labour",
+    "Explanation: low output per worker means low incomes",
+    "Low saving and investment",
+    "Explanation: little capital so output cannot grow",
+    "Rapid population growth – GDP shared among more people",
+    "Poor education/healthcare",
+    "Dependence on primary sector / few natural resources",
+    "Political instability/corruption"
+   ],
+   "keywords": [
+    [
+     "productiv"
+    ],
+    [
+     "output",
+     "income"
+    ],
+    [
+     "saving",
+     "invest"
+    ],
+    [
+     "capital",
+     "grow"
+    ],
+    [
+     "population growth"
+    ],
+    [
+     "education",
+     "health"
+    ],
+    [
+     "primary",
+     "natural resource",
+     "agricultur"
+    ],
+    [
+     "corrupt",
+     "instab",
+     "conflict"
+    ]
+   ],
+   "model": "One reason is low productivity: if most workers have little education and use simple tools, output per worker is low, so incomes stay low. Another is low saving and investment: with low incomes, households save little, so there are few funds to invest in machinery and infrastructure, which limits growth and keeps development low."
+  },
+  {
+   "id": "0455-60",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "A country's currency appreciates. What is the most likely effect?",
+   "options": [
+    "Its exports become more expensive abroad",
+    "Its imports become more expensive",
+    "Its exports become cheaper abroad",
+    "Inflation rises because imports cost more"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "An appreciation raises the foreign price of exports and lowers the domestic price of imports."
+  },
+  {
+   "id": "0455-61",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which of the following would increase demand for a country's currency on the foreign exchange market?",
+   "options": [
+    "Its residents taking holidays abroad",
+    "Its residents investing in foreign shares",
+    "Its firms buying more imported components",
+    "More foreign tourists visiting the country"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Foreign tourists must buy the country's currency to spend there. The other options supply the currency."
+  },
+  {
+   "id": "0455-62",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "A complete ban on trade in a particular product with another country is called:",
+   "options": [
+    "A tariff",
+    "An embargo",
+    "A quota",
+    "A subsidy"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "An embargo is a complete ban; a quota is a limit; a tariff is a tax."
+  },
+  {
+   "id": "0455-63",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Remittances sent home by migrant workers are recorded in which part of the current account?",
+   "options": [
+    "Trade in goods",
+    "Trade in services",
+    "Secondary income",
+    "Primary income"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Remittances are transfers, recorded under secondary income."
+  },
+  {
+   "id": "0455-64",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which argument for protection is based on helping a new domestic industry to grow?",
+   "options": [
+    "Infant (sunrise) industry",
+    "Anti-dumping",
+    "Declining (sunset) industry",
+    "Raising government revenue"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Infant industry protection shelters new firms until they gain economies of scale and can compete."
+  },
+  {
+   "id": "0455-65",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "A country's current account shows: trade in goods balance −$14.5 billion, trade in services balance +$6.0 billion, primary income −$3.2 billion and secondary income +$4.1 billion. Calculate the current account balance in $ billion (use a minus sign for a deficit).",
+   "answer": -7.6,
+   "tol": 0.01,
+   "unit": "$ billion",
+   "marks": 2,
+   "explain": "Current account = −14.5 + 6.0 − 3.2 + 4.1 = -7.6 → a deficit of $7.6 billion."
+  },
+  {
+   "id": "0455-66",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "An imported bicycle costs $40 before a 15% import tariff is applied to its price. Calculate the price after the tariff (assuming the full tariff is passed on).",
+   "answer": 46,
+   "tol": 0.01,
+   "unit": "$",
+   "marks": 1,
+   "explain": "40 × 1.15 = $46.00."
+  },
+  {
+   "id": "0455-67",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two benefits a host country may gain when a multinational company (MNC) builds a factory there. [4]",
+   "marks": 4,
+   "points": [
+    "Creates jobs",
+    "Explanation: reduces unemployment / raises incomes",
+    "Brings investment/capital (FDI)",
+    "Transfer of skills/technology/training",
+    "Increases tax revenue for government",
+    "Increases exports / improves current account",
+    "Infrastructure built"
+   ],
+   "keywords": [
+    [
+     "job",
+     "employment"
+    ],
+    [
+     "unemployment",
+     "income"
+    ],
+    [
+     "investment",
+     "capital",
+     "fdi"
+    ],
+    [
+     "skill",
+     "technolog",
+     "training"
+    ],
+    [
+     "tax"
+    ],
+    [
+     "export",
+     "current account"
+    ],
+    [
+     "infrastructure",
+     "road"
+    ]
+   ],
+   "model": "First, the MNC creates jobs for local people, reducing unemployment and raising household incomes, which increases spending in the area. Second, it brings new technology and trains workers, so skills spread to local firms and productivity rises in the economy."
+  },
+  {
+   "id": "0455-68",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how a depreciation of a country's currency could reduce a current account deficit. [4]",
+   "marks": 4,
+   "points": [
+    "Exports become cheaper for foreigners",
+    "So demand/volume of exports rises → more export revenue",
+    "Imports become more expensive in domestic currency",
+    "So residents buy fewer imports / switch to domestic goods",
+    "Effect depends on PED for exports and imports (elastic demand needed)"
+   ],
+   "keywords": [
+    [
+     "export",
+     "cheaper"
+    ],
+    [
+     "export revenue",
+     "more export",
+     "rise"
+    ],
+    [
+     "import",
+     "expensive",
+     "dearer"
+    ],
+    [
+     "fewer import",
+     "switch",
+     "domestic"
+    ],
+    [
+     "elastic",
+     "depend"
+    ]
+   ],
+   "model": "A depreciation makes the country's exports cheaper in foreign currencies, so foreigners buy more and export revenue rises. It also makes imports more expensive, so residents switch to domestic goods and spend less on imports. With more money flowing in and less flowing out, the current account deficit narrows – provided demand for exports and imports is price elastic."
+  },
+  {
+   "id": "0455-69",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two reasons why globalisation has changed in recent years. [4]",
+   "marks": 4,
+   "points": [
+    "Changes in trade restrictions (new tariffs/trade disputes or new free-trade agreements)",
+    "Explanation of effect on flows of trade",
+    "Changes in transport costs (containerisation, fuel prices)",
+    "Changes in communication technology / internet",
+    "Movement of MNCs / reshoring of production",
+    "Pandemic/supply chain disruption"
+   ],
+   "keywords": [
+    [
+     "tariff",
+     "restriction",
+     "trade agreement",
+     "free trade"
+    ],
+    [
+     "trade flow",
+     "less trade",
+     "more trade"
+    ],
+    [
+     "transport",
+     "container",
+     "shipping"
+    ],
+    [
+     "internet",
+     "communicat",
+     "technolog"
+    ],
+    [
+     "mnc",
+     "reshor",
+     "relocat"
+    ],
+    [
+     "pandemic",
+     "supply chain"
+    ]
+   ],
+   "model": "One reason is changing trade restrictions: some countries have raised tariffs in trade disputes, which makes imports more expensive and slows the growth of world trade. Another is communication technology: cheap internet and video calls let firms manage suppliers and offer services such as software support across the world, increasing integration in services."
+  },
+  {
+   "id": "0455-70",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Discuss whether a government should use tariffs to protect its domestic industries. [8]",
+   "marks": 8,
+   "points": [
+    "Tariffs raise price of imports so domestic firms gain sales and jobs",
+    "Protects infant industries until they become competitive",
+    "Protect strategic industries / prevent dumping",
+    "Raise government revenue / reduce current account deficit",
+    "Consumers pay higher prices and have less choice",
+    "Domestic firms may become inefficient without competition",
+    "Risk of retaliation – exports fall",
+    "Firms using imported inputs face higher costs",
+    "Justified conclusion – depends on the industry/time-limited"
+   ],
+   "keywords": [
+    [
+     "job",
+     "sales",
+     "domestic"
+    ],
+    [
+     "infant",
+     "sunrise"
+    ],
+    [
+     "strategic",
+     "dumping"
+    ],
+    [
+     "revenue",
+     "current account"
+    ],
+    [
+     "higher price",
+     "choice"
+    ],
+    [
+     "inefficien",
+     "complacen",
+     "competition"
+    ],
+    [
+     "retaliat"
+    ],
+    [
+     "input",
+     "raw material",
+     "component"
+    ],
+    [
+     "depend",
+     "conclu",
+     "temporary"
+    ]
+   ],
+   "model": "Tariffs make imports dearer, so consumers switch to domestic producers, protecting sales and jobs. They can shelter infant industries until they gain economies of scale, protect strategic industries such as food or energy, counter dumping and raise revenue. However, consumers pay higher prices and have less choice. Without foreign competition domestic firms may become inefficient. Other countries may retaliate with their own tariffs, hurting exporters, and firms that rely on imported components face higher costs. On balance, tariffs may be justified for a short time to protect a genuine infant or strategic industry or to stop dumping, but long-term general protection usually harms consumers and efficiency."
+  }
+ ]
+}

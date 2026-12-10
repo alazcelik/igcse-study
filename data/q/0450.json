@@ -1,0 +1,2238 @@
+{
+ "code": "0450",
+ "questions": [
+  {
+   "id": "0450-1",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which of the following is NOT a suitable measure of the size of a business?",
+   "options": [
+    "Number of employees",
+    "Value of sales",
+    "Profit",
+    "Capital employed"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Profit is not a measure of size – a small firm can be very profitable and a large firm can make a loss."
+  },
+  {
+   "id": "0450-2",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "A bakery buys a flour mill that supplies it. What type of integration is this?",
+   "options": [
+    "Backward vertical",
+    "Horizontal",
+    "Forward vertical",
+    "Conglomerate"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Buying a supplier (an earlier stage of production) is backward vertical integration."
+  },
+  {
+   "id": "0450-3",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which business organisation gives its owners limited liability but cannot sell shares to the general public?",
+   "options": [
+    "Sole trader",
+    "Partnership",
+    "Public limited company",
+    "Private limited company"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A private limited company (Ltd) has limited liability but shares are not offered to the public."
+  },
+  {
+   "id": "0450-4",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "Kofi makes handmade leather bags. Each bag sells for $45 and uses bought-in materials costing $17.5. Calculate the added value per bag.",
+   "answer": 27.5,
+   "tol": 0.01,
+   "unit": "$",
+   "marks": 1,
+   "explain": "Added value = selling price − cost of bought-in materials = 45 − 17.50 = $27.50."
+  },
+  {
+   "id": "0450-5",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Riverbend Juices is a sole trader that makes fresh fruit juice. Identify and explain two ways Riverbend Juices could increase its added value. [4]",
+   "marks": 4,
+   "points": [
+    "Create a brand/strong brand image so customers pay a higher price",
+    "Improve packaging, e.g. attractive recyclable bottles",
+    "Offer convenience, e.g. home delivery / ready-to-drink",
+    "Better customer service",
+    "Reduce cost of bought-in materials, e.g. buy fruit directly from farmers, without cutting price",
+    "Application to juice business"
+   ],
+   "keywords": [
+    [
+     "brand"
+    ],
+    [
+     "packag",
+     "bottle"
+    ],
+    [
+     "convenien",
+     "deliver"
+    ],
+    [
+     "service"
+    ],
+    [
+     "cheaper",
+     "reduce cost",
+     "farmer",
+     "supplier"
+    ],
+    [
+     "juice",
+     "fruit"
+    ]
+   ],
+   "model": "Riverbend Juices could create a strong brand, such as promoting the juice as 100% local fruit with no added sugar, so customers are willing to pay a higher price than for supermarket juice. It could also buy fruit directly from local farmers at lower cost; if the selling price stays the same, the difference between price and material cost rises, increasing added value."
+  },
+  {
+   "id": "0450-6",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain one advantage and one disadvantage to Amara of changing her hair salon from a sole trader to a private limited company. [4]",
+   "marks": 4,
+   "points": [
+    "Advantage: limited liability – personal assets protected if the business fails",
+    "Advantage: can raise more capital by selling shares to friends/family/investors",
+    "Advantage: continuity / separate legal identity",
+    "Disadvantage: more legal formalities/costs to set up",
+    "Disadvantage: must share profits/control with shareholders",
+    "Disadvantage: accounts less private/must be filed"
+   ],
+   "keywords": [
+    [
+     "limited liability",
+     "personal asset"
+    ],
+    [
+     "capital",
+     "shares"
+    ],
+    [
+     "continuity",
+     "separate legal"
+    ],
+    [
+     "formalit",
+     "legal",
+     "cost",
+     "paperwork"
+    ],
+    [
+     "share profit",
+     "control",
+     "shareholder"
+    ],
+    [
+     "private",
+     "accounts",
+     "publish"
+    ]
+   ],
+   "model": "An advantage is limited liability: if the salon gets into debt, Amara would lose only her investment, not her house or savings. A disadvantage is that she must complete legal paperwork and file accounts, which costs money and means some financial information about her salon becomes available to others."
+  },
+  {
+   "id": "0450-7",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Greenfield Organic Farms is considering two ways to grow: opening a farm shop (internal growth) or taking over a rival farm (external growth). Recommend which method it should choose. Justify your answer. [6]",
+   "marks": 6,
+   "points": [
+    "Internal growth: lower risk, keeps control, uses existing knowledge",
+    "Internal growth: slow, limited increase in output",
+    "Takeover: rapid growth, gains land/customers/market share immediately",
+    "Takeover: expensive, needs finance, culture clashes/integration problems",
+    "Takeover reduces competition / economies of scale",
+    "Clear recommendation with justification comparing both"
+   ],
+   "keywords": [
+    [
+     "low risk",
+     "control"
+    ],
+    [
+     "slow"
+    ],
+    [
+     "rapid",
+     "quick",
+     "market share"
+    ],
+    [
+     "expensive",
+     "finance",
+     "culture",
+     "clash"
+    ],
+    [
+     "competition",
+     "economies of scale"
+    ],
+    [
+     "recommend",
+     "therefore",
+     "should"
+    ]
+   ],
+   "model": "A farm shop would let Greenfield sell directly to customers, keeping control and taking little risk, but growth would be slow and limited to local sales. Taking over the rival farm would immediately add land, output and customers and reduce competition, giving economies of scale, but it is expensive, may need a large loan, and there could be clashes between the two workforces. I recommend opening the farm shop because Greenfield is probably small and cannot easily finance a takeover; the shop also adds value by selling retail rather than wholesale. Once profits grow, the takeover could be reconsidered."
+  },
+  {
+   "id": "0450-8",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why a new food delivery start-up might have survival as its main objective, rather than profit. [3]",
+   "marks": 3,
+   "points": [
+    "New businesses face high start-up costs and are not yet well known",
+    "Many competitors / risk of failure in the first years",
+    "Must build a customer base and cover costs before aiming for profit",
+    "Objective may change to profit or growth once established"
+   ],
+   "keywords": [
+    [
+     "start-up",
+     "cost",
+     "not known"
+    ],
+    [
+     "competit",
+     "fail"
+    ],
+    [
+     "customer",
+     "cover cost",
+     "break even"
+    ],
+    [
+     "change",
+     "later",
+     "established"
+    ]
+   ],
+   "model": "A new food delivery business has high start-up costs for its app and vehicles and few loyal customers, while facing large established competitors. Many start-ups fail in their first years, so its priority is to survive by building a customer base and covering costs. Once it is established, it can change its objective to profit or growth."
+  },
+  {
+   "id": "0450-9",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Sunrise Bus Company plans to cut two unprofitable rural routes. Explain how this decision might affect two of its stakeholders. [4]",
+   "marks": 4,
+   "points": [
+    "Owners/shareholders: higher profit as losses cut",
+    "Employees: drivers may lose jobs or hours",
+    "Customers/local community: rural passengers lose transport, cannot reach work/school",
+    "Government/local council: may face pressure to subsidise / lose tax",
+    "Suppliers: e.g. fuel supplier loses sales"
+   ],
+   "keywords": [
+    [
+     "owner",
+     "shareholder",
+     "profit"
+    ],
+    [
+     "employee",
+     "driver",
+     "job"
+    ],
+    [
+     "customer",
+     "passenger",
+     "communit"
+    ],
+    [
+     "government",
+     "council"
+    ],
+    [
+     "supplier",
+     "fuel"
+    ]
+   ],
+   "model": "Shareholders would benefit because removing loss-making routes raises Sunrise's profit and possibly dividends. However, rural passengers would lose their only bus service, so elderly people and students may be unable to reach shops, hospitals or school, which could cause anger in the local community."
+  },
+  {
+   "id": "0450-10",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two reasons why a business plan is important to someone starting a new café. [4]",
+   "marks": 4,
+   "points": [
+    "Needed to obtain a bank loan/finance – shows lenders the business is viable",
+    "Gives direction/objectives so owner has clear targets",
+    "Makes owner research the market/competitors before starting – reduces risk",
+    "Helps plan finance – cash flow forecast/costs",
+    "Can be used to measure progress"
+   ],
+   "keywords": [
+    [
+     "loan",
+     "bank",
+     "finance",
+     "investor"
+    ],
+    [
+     "direction",
+     "objective",
+     "target"
+    ],
+    [
+     "research",
+     "risk",
+     "competitor"
+    ],
+    [
+     "cash flow",
+     "cost",
+     "forecast"
+    ],
+    [
+     "progress",
+     "measure",
+     "monitor"
+    ]
+   ],
+   "model": "First, a bank will usually only lend the money needed for the café's coffee machines and furniture if it sees a business plan that shows the café can make enough sales to repay the loan. Second, writing the plan forces the owner to research local competitors and customers, so risks are identified before money is spent."
+  },
+  {
+   "id": "0450-11",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain one advantage and one disadvantage to Max of opening a fitness studio as a franchise of a well-known brand rather than as an independent business. [4]",
+   "marks": 4,
+   "points": [
+    "Advantage: established brand – customers already trust it so easier to attract members",
+    "Advantage: support/training/marketing from the franchisor",
+    "Advantage: lower risk of failure",
+    "Disadvantage: must pay an initial fee and royalties",
+    "Disadvantage: little freedom/control – must follow franchisor's rules",
+    "Disadvantage: reputation can be harmed by other franchisees"
+   ],
+   "keywords": [
+    [
+     "brand",
+     "trust",
+     "known"
+    ],
+    [
+     "support",
+     "training",
+     "advertis",
+     "marketing"
+    ],
+    [
+     "risk"
+    ],
+    [
+     "fee",
+     "royalt"
+    ],
+    [
+     "control",
+     "freedom",
+     "rules"
+    ],
+    [
+     "reputation",
+     "other franchise"
+    ]
+   ],
+   "model": "An advantage is that the brand is already known, so customers trust it and Max can attract members quickly without heavy advertising. A disadvantage is that he must pay royalties on his sales to the franchisor and follow its rules on prices and classes, which reduces his profit and his freedom to make decisions."
+  },
+  {
+   "id": "0450-12",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which document lists the qualifications, skills and qualities needed for a job?",
+   "options": [
+    "Job description",
+    "Person specification",
+    "Contract of employment",
+    "Job advertisement"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The person specification describes the ideal candidate; the job description describes the job's duties."
+  },
+  {
+   "id": "0450-13",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "According to Herzberg, which of the following is a motivator rather than a hygiene factor?",
+   "options": [
+    "Salary",
+    "Working conditions",
+    "Recognition for achievement",
+    "Company policies"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Motivators include achievement, recognition, responsibility and promotion. Pay and conditions are hygiene factors."
+  },
+  {
+   "id": "0450-14",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "A manager has eight subordinates who report directly to her. What is this number called?",
+   "options": [
+    "Span of control",
+    "Chain of command",
+    "Level of hierarchy",
+    "Delegation"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The span of control is the number of people directly under one manager."
+  },
+  {
+   "id": "0450-15",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "A worker loses his job because the machine he operated is replaced by robots. This is an example of:",
+   "options": [
+    "Dismissal",
+    "Resignation",
+    "Retirement",
+    "Redundancy"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "His job no longer exists, through no fault of his own – redundancy."
+  },
+  {
+   "id": "0450-16",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "Workers at a shirt factory are paid a piece rate of $0.80 per shirt finished. Leila finishes 1,450 shirts in a month. Calculate her monthly pay.",
+   "answer": 1160,
+   "tol": 0.01,
+   "unit": "$",
+   "marks": 1,
+   "explain": "Pay = 0.80 × 1,450 = $1,160.00."
+  },
+  {
+   "id": "0450-17",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "A car sales assistant earns a basic salary of $900 a month plus 3% commission on sales. In June she sells cars worth $38,000. Calculate her total pay for June.",
+   "answer": 2040,
+   "tol": 0.01,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Commission = 3% × 38,000 = 1,140. Total = 900 + 1,140 = $2,040."
+  },
+  {
+   "id": "0450-18",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "TechNest, a software company, needs a new senior programmer. Explain one advantage and one disadvantage of recruiting externally rather than internally. [4]",
+   "marks": 4,
+   "points": [
+    "Advantage: wider choice of applicants / may find someone with better skills",
+    "Advantage: brings new ideas/experience from other firms",
+    "Disadvantage: more expensive (advertising, agency fees)",
+    "Disadvantage: takes longer / needs induction",
+    "Disadvantage: may demotivate existing staff hoping for promotion",
+    "Application to software/programmer context"
+   ],
+   "keywords": [
+    [
+     "wider",
+     "choice",
+     "skill"
+    ],
+    [
+     "new idea",
+     "experience",
+     "fresh"
+    ],
+    [
+     "expensive",
+     "cost",
+     "advertis"
+    ],
+    [
+     "longer",
+     "induction",
+     "time"
+    ],
+    [
+     "demotivat",
+     "promotion"
+    ],
+    [
+     "software",
+     "programm",
+     "tech"
+    ]
+   ],
+   "model": "Recruiting externally gives TechNest a much wider choice of applicants, so it may find a programmer with up-to-date skills in new programming languages that current staff lack. However, external recruitment costs more because TechNest may need to pay a recruitment agency and advertise online, and the new person will need induction before becoming productive."
+  },
+  {
+   "id": "0450-19",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two benefits to a hotel of giving all new staff induction training. [4]",
+   "marks": 4,
+   "points": [
+    "Staff learn about the hotel's rules/procedures, health and safety",
+    "Explanation: fewer mistakes/accidents, better service",
+    "New staff feel welcomed/settle in faster",
+    "Explanation: more motivated, lower labour turnover",
+    "Become productive more quickly",
+    "Understand the hotel's values/customer service standards"
+   ],
+   "keywords": [
+    [
+     "rule",
+     "procedure",
+     "safety"
+    ],
+    [
+     "mistake",
+     "accident",
+     "service"
+    ],
+    [
+     "welcome",
+     "settle",
+     "confident"
+    ],
+    [
+     "motivat",
+     "labour turnover",
+     "stay"
+    ],
+    [
+     "productive",
+     "quickly"
+    ],
+    [
+     "value",
+     "standard"
+    ]
+   ],
+   "model": "First, induction explains the hotel's fire and safety procedures, so new receptionists and cleaners know what to do in an emergency and make fewer mistakes. Second, new staff are introduced to colleagues and the hotel's service standards, so they settle in more quickly, feel valued and are less likely to leave."
+  },
+  {
+   "id": "0450-20",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Mia manages a team of designers at an advertising agency. Explain why a democratic leadership style might be suitable for her. [4]",
+   "marks": 4,
+   "points": [
+    "Designers are skilled/creative and can contribute ideas",
+    "Involving staff increases motivation (esteem/self-actualisation)",
+    "Better decisions from a range of ideas",
+    "Staff more committed to decisions they helped make",
+    "Limitation: decisions slower (not crucial in creative work)"
+   ],
+   "keywords": [
+    [
+     "skill",
+     "creative"
+    ],
+    [
+     "motivat",
+     "esteem",
+     "valued"
+    ],
+    [
+     "idea",
+     "better decision"
+    ],
+    [
+     "commit",
+     "support"
+    ],
+    [
+     "slow"
+    ]
+   ],
+   "model": "The designers are skilled and creative, so involving them in decisions about campaigns lets Mia use their ideas, leading to better advertisements. Being consulted makes them feel valued, raising motivation and meeting esteem needs, and they will be more committed to decisions they helped make. Although decisions take longer, this matters less in creative work than in a crisis."
+  },
+  {
+   "id": "0450-21",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two barriers to effective communication in a large manufacturing company with a tall organisational structure. [4]",
+   "marks": 4,
+   "points": [
+    "Long chain of command",
+    "Explanation: messages pass through many levels and may be distorted/slow",
+    "Noise in factory makes spoken messages hard to hear",
+    "Use of technical jargon",
+    "Wrong medium chosen",
+    "Language differences / poor attitude of receiver"
+   ],
+   "keywords": [
+    [
+     "chain of command",
+     "many levels",
+     "tall"
+    ],
+    [
+     "distort",
+     "slow",
+     "delay"
+    ],
+    [
+     "noise"
+    ],
+    [
+     "jargon",
+     "technical"
+    ],
+    [
+     "medium",
+     "method"
+    ],
+    [
+     "language",
+     "attitude"
+    ]
+   ],
+   "model": "One barrier is the long chain of command: instructions from senior managers pass through many levels before reaching factory workers, so they arrive late and may be changed along the way. A second barrier is noise from machinery on the factory floor, which makes spoken instructions hard to hear, so errors in production may occur."
+  },
+  {
+   "id": "0450-22",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Bloom Florists is considering using virtual meetings and social media to communicate with its staff in six shops. Explain one advantage and one disadvantage of these digital methods. [4]",
+   "marks": 4,
+   "points": [
+    "Advantage: fast/instant communication to all shops at once",
+    "Advantage: saves travel time and cost",
+    "Advantage: allows two-way feedback",
+    "Disadvantage: staff may lack skills/devices or have poor internet",
+    "Disadvantage: messages can be misunderstood / no body language / information overload",
+    "Disadvantage: security/privacy risks"
+   ],
+   "keywords": [
+    [
+     "fast",
+     "instant",
+     "quick"
+    ],
+    [
+     "travel",
+     "cost"
+    ],
+    [
+     "feedback",
+     "two-way"
+    ],
+    [
+     "skill",
+     "device",
+     "internet"
+    ],
+    [
+     "misunderst",
+     "body language",
+     "overload"
+    ],
+    [
+     "security",
+     "privacy"
+    ]
+   ],
+   "model": "An advantage is that the manager can speak to staff in all six shops at once without travelling, saving time and fuel costs. A disadvantage is that some staff may not have reliable internet or may ignore social media messages, so important information about deliveries could be missed."
+  },
+  {
+   "id": "0450-23",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Pixel Games has high labour turnover among its game testers. Recommend whether it should use financial or non-financial methods to motivate them. Justify your answer. [6]",
+   "marks": 6,
+   "points": [
+    "Financial: bonus/profit sharing links pay to performance",
+    "Financial: meets basic needs (Maslow lower levels) but may only motivate in short term / costly",
+    "Non-financial: job rotation reduces boredom of repetitive testing",
+    "Non-financial: job enrichment/training/promotion meets esteem/self-actualisation needs (Herzberg motivators)",
+    "Non-financial usually cheaper and longer lasting",
+    "Justified recommendation using context"
+   ],
+   "keywords": [
+    [
+     "bonus",
+     "profit shar",
+     "pay"
+    ],
+    [
+     "basic",
+     "short",
+     "cost"
+    ],
+    [
+     "rotation",
+     "bored"
+    ],
+    [
+     "enrich",
+     "training",
+     "promotion",
+     "esteem",
+     "motivator"
+    ],
+    [
+     "cheap",
+     "long"
+    ],
+    [
+     "recommend",
+     "therefore",
+     "should"
+    ]
+   ],
+   "model": "Financial methods such as a bonus for finding bugs link pay to performance and help satisfy basic needs, but they are costly and, according to Herzberg, pay is a hygiene factor that prevents dissatisfaction rather than creating lasting motivation. Game testing is repetitive, so non-financial methods such as job rotation between different games would reduce boredom, and job enrichment – letting experienced testers suggest design changes – would meet esteem needs. I recommend non-financial methods, because the main cause of high turnover is likely boredom rather than pay; however, Pixel Games should check its pay is competitive so that hygiene factors are met."
+  },
+  {
+   "id": "0450-24",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two ways employment laws affect a business such as a large supermarket. [4]",
+   "marks": 4,
+   "points": [
+    "Minimum wage – raises wage costs",
+    "Health and safety laws – must provide safe equipment/training, extra cost",
+    "Anti-discrimination laws – fair recruitment/promotion procedures",
+    "Unfair dismissal – must follow procedures before dismissing staff",
+    "Contracts of employment must be given",
+    "Benefit: protects reputation / motivated workforce"
+   ],
+   "keywords": [
+    [
+     "minimum wage",
+     "wage cost"
+    ],
+    [
+     "health and safety",
+     "safe"
+    ],
+    [
+     "discriminat"
+    ],
+    [
+     "dismissal"
+    ],
+    [
+     "contract"
+    ],
+    [
+     "reputation",
+     "motivat"
+    ]
+   ],
+   "model": "Minimum wage laws mean the supermarket must pay its checkout staff at least the legal rate, raising its wage costs and possibly prices. Health and safety laws require it to train staff to lift heavy boxes safely and provide equipment, which costs money but reduces accidents and compensation claims."
+  },
+  {
+   "id": "0450-25",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "A company sets a high price for its new, unique smartwatch when it is first launched. This is:",
+   "options": [
+    "Penetration pricing",
+    "Price skimming",
+    "Competitive pricing",
+    "Cost-plus pricing"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Skimming sets a high initial price for a new, unique product."
+  },
+  {
+   "id": "0450-26",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "A ride-hailing app raises fares automatically when many people request rides on a rainy evening. This is:",
+   "options": [
+    "Cost-plus pricing",
+    "Penetration pricing",
+    "Dynamic pricing",
+    "Price skimming"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Dynamic pricing changes prices in real time according to demand."
+  },
+  {
+   "id": "0450-27",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is an example of secondary market research?",
+   "options": [
+    "Reading a government report on population trends",
+    "Running a focus group",
+    "Interviewing customers outside a shop",
+    "Observing how shoppers move around a store"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Secondary research uses data already collected by others, such as government statistics."
+  },
+  {
+   "id": "0450-28",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Sales of a product have stopped growing and competition is intense. Which stage of the product life cycle is it most likely in?",
+   "options": [
+    "Introduction",
+    "Growth",
+    "Decline",
+    "Maturity"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Maturity: sales peak and level off, with strong competition."
+  },
+  {
+   "id": "0450-29",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "Total sales in the national sports-drink market were $35 million last year. FizzFit's sales were $4.2 million. Calculate FizzFit's market share.",
+   "answer": 12,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Market share = 4.2 ÷ 35 × 100 = 12%."
+  },
+  {
+   "id": "0450-30",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "A furniture maker uses cost-plus pricing. Each stool costs $12 to make and the mark-up is 40%. Calculate the selling price.",
+   "answer": 16.8,
+   "tol": 0.01,
+   "unit": "$",
+   "marks": 1,
+   "explain": "Price = 12 × 1.40 = $16.80."
+  },
+  {
+   "id": "0450-31",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Coco Bean is a small chocolate maker selling to a niche market of customers who want luxury vegan chocolate. Explain one advantage and one disadvantage of operating in a niche market. [4]",
+   "marks": 4,
+   "points": [
+    "Advantage: less competition from large firms",
+    "Advantage: can charge higher prices / higher margins",
+    "Advantage: loyal customers / meets specific needs",
+    "Disadvantage: small number of customers limits sales/growth",
+    "Disadvantage: vulnerable to change in tastes / large firm entering",
+    "Disadvantage: no economies of scale – higher costs"
+   ],
+   "keywords": [
+    [
+     "less competition",
+     "few competitor"
+    ],
+    [
+     "higher price",
+     "premium",
+     "margin"
+    ],
+    [
+     "loyal",
+     "specific need"
+    ],
+    [
+     "limited",
+     "small",
+     "few customers"
+    ],
+    [
+     "taste",
+     "vulnerable",
+     "enter"
+    ],
+    [
+     "economies of scale",
+     "higher cost"
+    ]
+   ],
+   "model": "An advantage is that there are few competitors making luxury vegan chocolate, so Coco Bean can charge premium prices and earn high profit margins. A disadvantage is that the number of customers is small, so sales are limited, and if a large chocolate company launches its own vegan range Coco Bean could lose many customers."
+  },
+  {
+   "id": "0450-32",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "TrailBlaze sells hiking boots. Its sales are in the maturity stage. Explain two extension strategies it could use. [4]",
+   "marks": 4,
+   "points": [
+    "Redesign the product / new features e.g. waterproof, lighter, new colours",
+    "Explanation: renews interest / attracts new customers",
+    "Find new markets e.g. sell abroad or to a new segment such as children",
+    "Explanation: new customers increase sales",
+    "More advertising / sales promotion",
+    "Change packaging / find new uses e.g. fashion streetwear"
+   ],
+   "keywords": [
+    [
+     "redesign",
+     "new feature",
+     "update",
+     "colour"
+    ],
+    [
+     "interest",
+     "attract",
+     "new customer"
+    ],
+    [
+     "new market",
+     "abroad",
+     "segment",
+     "children"
+    ],
+    [
+     "increase sales",
+     "more sales"
+    ],
+    [
+     "advertis",
+     "promotion"
+    ],
+    [
+     "packag",
+     "new use"
+    ]
+   ],
+   "model": "TrailBlaze could redesign the boots, for example making a lighter waterproof version in new colours, which gives existing customers a reason to buy again. It could also enter new markets, such as selling online to hikers in other countries or making a children's range, reaching new customers and increasing sales."
+  },
+  {
+   "id": "0450-33",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Lakeside Ice Cream wants to find out whether customers would buy a new mango flavour. Explain two primary research methods it could use. [4]",
+   "marks": 4,
+   "points": [
+    "Questionnaire/survey – ask customers if they would buy and at what price",
+    "Explanation: quantitative data from many people, but can be time-consuming / biased if poorly designed",
+    "Focus group / taste test – small group tries the flavour and discusses",
+    "Explanation: detailed opinions on taste, but small sample/costly",
+    "Interviews",
+    "Observation / test market in one shop"
+   ],
+   "keywords": [
+    [
+     "questionnaire",
+     "survey"
+    ],
+    [
+     "many",
+     "quantitative",
+     "bias"
+    ],
+    [
+     "focus group",
+     "taste"
+    ],
+    [
+     "detail",
+     "opinion",
+     "small sample"
+    ],
+    [
+     "interview"
+    ],
+    [
+     "observ",
+     "test market",
+     "trial"
+    ]
+   ],
+   "model": "Lakeside could give a questionnaire to customers in its shops, asking whether they would buy mango ice cream and at what price; this gives data from many people quickly. It could also run a taste test with a focus group, where a small group tries the flavour and discusses its sweetness and texture, giving detailed opinions that a questionnaire cannot."
+  },
+  {
+   "id": "0450-34",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why a market research sample might give inaccurate results. [3]",
+   "marks": 3,
+   "points": [
+    "Sample too small",
+    "Sample not representative of the target market",
+    "Questions badly designed / leading",
+    "Respondents may not tell the truth",
+    "Research is out of date / done at an unusual time"
+   ],
+   "keywords": [
+    [
+     "small"
+    ],
+    [
+     "representative",
+     "target"
+    ],
+    [
+     "leading",
+     "question",
+     "design"
+    ],
+    [
+     "truth",
+     "honest",
+     "lie"
+    ],
+    [
+     "out of date",
+     "time"
+    ]
+   ],
+   "model": "If the sample is too small or not representative – for example only surveying older people for a product aimed at teenagers – the results will not reflect the target market. Leading questions or respondents who do not answer honestly also make the results unreliable."
+  },
+  {
+   "id": "0450-35",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Harbour Crafts sells handmade jewellery through local gift shops. Explain one advantage and one disadvantage of also selling online through its own website. [4]",
+   "marks": 4,
+   "points": [
+    "Advantage: reaches a wider (national/global) market / open 24/7",
+    "Advantage: keeps all the profit – no retailer mark-up",
+    "Advantage: cheaper than renting premises",
+    "Disadvantage: customers cannot see/touch jewellery before buying",
+    "Disadvantage: cost of website, delivery and returns",
+    "Disadvantage: security risks / strong online competition"
+   ],
+   "keywords": [
+    [
+     "wider",
+     "global",
+     "24"
+    ],
+    [
+     "retailer",
+     "profit",
+     "no middle"
+    ],
+    [
+     "premises",
+     "rent"
+    ],
+    [
+     "see",
+     "touch",
+     "inspect"
+    ],
+    [
+     "website",
+     "delivery",
+     "return"
+    ],
+    [
+     "security",
+     "competition"
+    ]
+   ],
+   "model": "An advantage is that Harbour Crafts can reach customers all over the country, 24 hours a day, and keep the profit that gift shops currently take. A disadvantage is that customers cannot see or feel the quality of the handmade jewellery before buying, so some may be unwilling to buy, and the business must pay for website maintenance and postage."
+  },
+  {
+   "id": "0450-36",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "ZoomKids is launching a new electric scooter for teenagers. Recommend whether it should use social media advertising or leaflets to promote it. Justify your answer. [6]",
+   "marks": 6,
+   "points": [
+    "Social media: targets teenagers who use it heavily",
+    "Social media: can include videos, shareable, measurable, relatively low cost",
+    "Social media: may be ignored / negative comments spread quickly",
+    "Leaflets: cheap, local, physical reminder",
+    "Leaflets: often thrown away, poor targeting of teenagers",
+    "Justified recommendation"
+   ],
+   "keywords": [
+    [
+     "teen",
+     "target"
+    ],
+    [
+     "video",
+     "share",
+     "measur",
+     "cheap"
+    ],
+    [
+     "ignor",
+     "negative",
+     "comment"
+    ],
+    [
+     "leaflet",
+     "local",
+     "cheap"
+    ],
+    [
+     "thrown",
+     "waste",
+     "target"
+    ],
+    [
+     "recommend",
+     "therefore",
+     "should"
+    ]
+   ],
+   "model": "Social media advertising can be targeted at teenagers, who spend a lot of time on these platforms, and videos of the scooter in action can be shared widely at a relatively low cost; ZoomKids can also measure how many people clicked. However, teenagers may scroll past adverts and negative comments spread fast. Leaflets are cheap and can be delivered locally, but many are thrown away unread and they are not well targeted at teenagers, who may not see them. I recommend social media advertising, because it reaches the exact target market and suits an exciting product that benefits from video."
+  },
+  {
+   "id": "0450-37",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two ways consumer protection laws might affect a company that sells mobile phones. [4]",
+   "marks": 4,
+   "points": [
+    "Must not use misleading advertising/descriptions",
+    "Explanation: must change adverts / risk fines",
+    "Products must be safe and of satisfactory quality",
+    "Explanation: higher quality control costs / must offer refunds or repairs for faulty goods",
+    "Must use accurate weights/measures/specifications",
+    "Benefit: builds customer trust"
+   ],
+   "keywords": [
+    [
+     "mislead",
+     "false",
+     "advertis"
+    ],
+    [
+     "fine",
+     "change"
+    ],
+    [
+     "safe",
+     "quality"
+    ],
+    [
+     "refund",
+     "repair",
+     "cost"
+    ],
+    [
+     "accurate",
+     "specification"
+    ],
+    [
+     "trust",
+     "reputation"
+    ]
+   ],
+   "model": "First, the company cannot make misleading claims, such as overstating battery life, otherwise it could be fined, so it must check its adverts carefully. Second, phones must be safe and of satisfactory quality; if a battery overheats the company must refund or replace it, which raises its quality-control costs."
+  },
+  {
+   "id": "0450-38",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which method of production is most suitable for making a single wedding cake to a customer's own design?",
+   "options": [
+    "Flow",
+    "Job",
+    "Batch",
+    "Mass"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "A one-off, customised product uses job production."
+  },
+  {
+   "id": "0450-39",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is an example of a fixed cost for a restaurant?",
+   "options": [
+    "Food ingredients",
+    "Packaging for takeaway meals",
+    "Rent of the building",
+    "Electricity used by the ovens"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Rent does not change with the number of meals served."
+  },
+  {
+   "id": "0450-40",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Checking products at every stage of production so that faults are prevented is called:",
+   "options": [
+    "Quality assurance",
+    "Quality control",
+    "Just-in-time",
+    "Inspection"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Quality assurance builds checks into every stage to prevent faults; quality control inspects finished products."
+  },
+  {
+   "id": "0450-41",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which of these is most likely to be a diseconomy of scale?",
+   "options": [
+    "Bulk-buying discounts",
+    "Cheaper loans from banks",
+    "Specialist managers",
+    "Poor communication between departments"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "As firms grow too large, communication and coordination problems raise average costs."
+  },
+  {
+   "id": "0450-42",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "A garment factory employs 24 workers who produce 7,200 T-shirts per week. Calculate labour productivity per worker per week.",
+   "answer": 300,
+   "tol": 0.01,
+   "unit": "T-shirts",
+   "marks": 1,
+   "explain": "Labour productivity = 7,200 ÷ 24 = 300 T-shirts per worker per week."
+  },
+  {
+   "id": "0450-43",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "A company making garden chairs has fixed costs of $18,000 per month. Each chair sells for $25 and has variable costs of $13. Calculate the break-even output per month.",
+   "answer": 1500,
+   "tol": 0.5,
+   "unit": "chairs",
+   "marks": 2,
+   "explain": "Contribution per unit = 25 − 13 = $12. Break-even = 18,000 ÷ 12 = 1500 chairs."
+  },
+  {
+   "id": "0450-44",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "Using the garden chair data (break-even output 1500 chairs), the company actually sells 2,100 chairs a month. Calculate the margin of safety in units.",
+   "answer": 600,
+   "tol": 0.5,
+   "unit": "chairs",
+   "marks": 1,
+   "explain": "Margin of safety = 2,100 − 1,500 = 600 chairs."
+  },
+  {
+   "id": "0450-45",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "Using the same data (fixed costs $18,000, price $25, variable cost $13), calculate monthly profit when 2,100 chairs are sold.",
+   "answer": 7200,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Total contribution = 2,100 × 12 = 25,200. Profit = 25,200 − 18,000 = $7,200."
+  },
+  {
+   "id": "0450-46",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "A bakery has fixed costs of $5,000 a week and variable costs of $3.50 per cake. It makes 2,000 cakes a week. Calculate the average cost per cake.",
+   "answer": 6,
+   "tol": 0.01,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Total cost = 5,000 + 3.50 × 2,000 = 12,000. Average cost = 12,000 ÷ 2,000 = $6.00."
+  },
+  {
+   "id": "0450-47",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Sweet Treats makes biscuits using batch production. Explain one advantage and one disadvantage of changing to flow production. [4]",
+   "marks": 4,
+   "points": [
+    "Advantage: lower average cost per unit due to large-scale continuous output/economies of scale",
+    "Advantage: high output to meet large orders",
+    "Advantage: can use automation, consistent quality",
+    "Disadvantage: very high set-up cost of machinery",
+    "Disadvantage: inflexible – hard to change biscuit types",
+    "Disadvantage: repetitive work demotivates staff / breakdown stops whole line"
+   ],
+   "keywords": [
+    [
+     "lower",
+     "average cost",
+     "unit cost",
+     "economies"
+    ],
+    [
+     "high output",
+     "large order"
+    ],
+    [
+     "automat",
+     "consistent"
+    ],
+    [
+     "set-up",
+     "expensive",
+     "capital"
+    ],
+    [
+     "inflexib",
+     "change",
+     "variety"
+    ],
+    [
+     "repetitive",
+     "bored",
+     "breakdown"
+    ]
+   ],
+   "model": "An advantage is that continuous production of large quantities lowers the average cost of each packet, so Sweet Treats could sell to supermarkets at competitive prices. A disadvantage is that the automated production line is very expensive to install and inflexible, so it would be difficult to keep making many different biscuit flavours in small quantities."
+  },
+  {
+   "id": "0450-48",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two benefits to a car-parts manufacturer of using just-in-time (JIT) inventory control. [4]",
+   "marks": 4,
+   "points": [
+    "Lower inventory holding costs (storage, insurance)",
+    "Explanation: frees up cash/working capital",
+    "Less waste – less inventory becomes damaged/obsolete",
+    "Space freed for production",
+    "Risk/limitation: depends on reliable suppliers (credit if contrasted)"
+   ],
+   "keywords": [
+    [
+     "storage",
+     "holding cost",
+     "warehouse"
+    ],
+    [
+     "cash",
+     "working capital"
+    ],
+    [
+     "waste",
+     "damage",
+     "obsolete"
+    ],
+    [
+     "space"
+    ],
+    [
+     "supplier",
+     "reliab"
+    ]
+   ],
+   "model": "First, parts arrive only when needed, so the manufacturer does not need a large warehouse, cutting storage and insurance costs and freeing cash for other uses. Second, less inventory is held, so less becomes damaged or out of date, reducing waste."
+  },
+  {
+   "id": "0450-49",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how 3D printing could benefit a company that makes replacement parts for old machines. [4]",
+   "marks": 4,
+   "points": [
+    "Can produce one-off/small numbers of parts cheaply / no need for moulds",
+    "Parts made on demand – less inventory held",
+    "Faster production – quicker for customers / prototypes",
+    "Can produce complex designs accurately",
+    "Drawback: printers/materials costly, staff need training"
+   ],
+   "keywords": [
+    [
+     "one-off",
+     "small number",
+     "mould"
+    ],
+    [
+     "demand",
+     "inventory"
+    ],
+    [
+     "fast",
+     "quick",
+     "prototype"
+    ],
+    [
+     "complex",
+     "accura"
+    ],
+    [
+     "cost",
+     "training"
+    ]
+   ],
+   "model": "The company often needs only one or two of each replacement part. With 3D printing it can print a part from a digital design without making an expensive mould, so small orders become cheap. Parts can be printed on demand, so the firm holds less inventory and customers get parts faster."
+  },
+  {
+   "id": "0450-50",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Ecoware makes plastic food containers. Explain two ways it could make its production more sustainable. [4]",
+   "marks": 4,
+   "points": [
+    "Use renewable energy (solar panels)",
+    "Explanation: cuts emissions / long-run energy cost savings",
+    "Use recycled or biodegradable materials",
+    "Reduce waste / reuse scrap plastic in production",
+    "Recycling scheme – take back used containers",
+    "Eco-friendly packaging / efficient machinery"
+   ],
+   "keywords": [
+    [
+     "renewable",
+     "solar",
+     "wind"
+    ],
+    [
+     "emission",
+     "carbon",
+     "saving"
+    ],
+    [
+     "recycled",
+     "biodegrad",
+     "plant-based"
+    ],
+    [
+     "waste",
+     "scrap",
+     "reuse"
+    ],
+    [
+     "take back",
+     "recycl"
+    ],
+    [
+     "packag",
+     "efficient"
+    ]
+   ],
+   "model": "Ecoware could install solar panels on its factory roof, cutting carbon emissions and lowering electricity bills in the long run. It could also switch to recycled or plant-based plastic and grind up waste offcuts to reuse, which reduces the resources used and improves its environmental image with customers."
+  },
+  {
+   "id": "0450-51",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Bright Ideas Ltd is choosing between two locations for a new lamp factory: Site A near its suppliers, with cheap land; Site B near a large city with skilled workers and good motorway links. Recommend which site it should choose. Justify your answer. [6]",
+   "marks": 6,
+   "points": [
+    "Site A: near suppliers lowers transport cost of raw materials / reliable supply",
+    "Site A: cheap land lowers fixed costs",
+    "Site A: may lack skilled labour / far from market",
+    "Site B: skilled labour improves quality/productivity",
+    "Site B: motorway links reduce delivery costs to customers/market",
+    "Site B: likely higher land/wage costs",
+    "Justified recommendation weighing factors"
+   ],
+   "keywords": [
+    [
+     "supplier",
+     "raw material"
+    ],
+    [
+     "cheap land",
+     "fixed cost",
+     "rent"
+    ],
+    [
+     "lack",
+     "far"
+    ],
+    [
+     "skilled",
+     "quality",
+     "productiv"
+    ],
+    [
+     "motorway",
+     "delivery",
+     "market"
+    ],
+    [
+     "expensive",
+     "higher cost",
+     "wage"
+    ],
+    [
+     "recommend",
+     "therefore",
+     "should"
+    ]
+   ],
+   "model": "Site A would lower the cost of transporting components from suppliers and the cheap land reduces fixed costs, but it may be hard to recruit skilled workers and finished lamps would have to travel further to customers. Site B gives access to skilled workers, which improves quality and productivity, and motorway links make delivery to customers fast and cheap, although land and wages are likely to be higher. I recommend Site B because lamps are light and cheap to transport as components, so being near the market and skilled labour matters more than being near suppliers; the higher costs can be covered by higher productivity and sales."
+  },
+  {
+   "id": "0450-52",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two limitations of break-even analysis for a business planning a new product. [4]",
+   "marks": 4,
+   "points": [
+    "Assumes all output is sold / no inventory",
+    "Assumes costs and revenues are straight lines – constant prices/variable costs",
+    "Ignores bulk discounts/economies of scale or price discounts",
+    "Fixed costs may change (step fixed costs)",
+    "Based on forecasts – may be inaccurate for a new product"
+   ],
+   "keywords": [
+    [
+     "all output",
+     "sold"
+    ],
+    [
+     "straight",
+     "constant",
+     "linear"
+    ],
+    [
+     "discount",
+     "economies"
+    ],
+    [
+     "fixed cost",
+     "change",
+     "step"
+    ],
+    [
+     "forecast",
+     "estimate",
+     "inaccura"
+    ]
+   ],
+   "model": "First, it assumes all output is sold, but a new product may not sell as expected and unsold inventory means the break-even point is not reached. Second, it assumes the selling price and variable cost per unit stay constant, whereas the firm may need to cut prices to attract buyers or may get bulk discounts on materials, so the real break-even point will differ."
+  },
+  {
+   "id": "0450-53",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is an internal source of finance?",
+   "options": [
+    "Bank loan",
+    "Retained profit",
+    "Share issue",
+    "Crowdfunding"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Retained profit comes from within the business."
+  },
+  {
+   "id": "0450-54",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which source of finance is most suitable for a temporary cash shortage of two weeks?",
+   "options": [
+    "Mortgage",
+    "Share issue",
+    "Bank overdraft",
+    "Venture capital"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "An overdraft is flexible short-term finance; the others are long-term."
+  },
+  {
+   "id": "0450-55",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "What does the acid test ratio measure?",
+   "options": [
+    "Ability to pay short-term debts without selling inventory",
+    "Profitability",
+    "Return on capital",
+    "Market share"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Acid test = (current assets − inventory) ÷ current liabilities – a liquidity measure."
+  },
+  {
+   "id": "0450-56",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "A shop's cash flow forecast for March shows an opening balance of $3,200, total cash inflows of $14,500 and total cash outflows of $16,800. Calculate the closing balance (minus sign if negative).",
+   "answer": 900,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Net cash flow = 14,500 − 16,800 = −2,300. Closing = 3,200 − 2,300 = $900."
+  },
+  {
+   "id": "0450-57",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "A company has revenue of $240,000, cost of sales of $132,000 and expenses of $78,000. Calculate its gross profit margin.",
+   "answer": 45,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Gross profit = 240,000 − 132,000 = 108,000. GPM = 108,000 ÷ 240,000 × 100 = 45%."
+  },
+  {
+   "id": "0450-58",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "Using the same data (revenue $240,000, cost of sales $132,000, expenses $78,000), calculate the profit margin.",
+   "answer": 12.5,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Profit = 108,000 − 78,000 = 30,000. Profit margin = 30,000 ÷ 240,000 × 100 = 12.5%."
+  },
+  {
+   "id": "0450-59",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "The same company has capital employed of $250,000 and profit of $30,000. Calculate ROCE.",
+   "answer": 12,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "ROCE = 30,000 ÷ 250,000 × 100 = 12%."
+  },
+  {
+   "id": "0450-60",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "A business has current assets of $64,000, including inventory of $28,000, and current liabilities of $40,000. Calculate the current ratio.",
+   "answer": 1.6,
+   "tol": 0.01,
+   "unit": ": 1",
+   "marks": 2,
+   "explain": "Current ratio = 64,000 ÷ 40,000 = 1.6 : 1."
+  },
+  {
+   "id": "0450-61",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "Using the same data, calculate the acid test ratio.",
+   "answer": 0.9,
+   "tol": 0.01,
+   "unit": ": 1",
+   "marks": 2,
+   "explain": "Acid test = (64,000 − 28,000) ÷ 40,000 = 0.9 : 1."
+  },
+  {
+   "id": "0450-62",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Spice Route, a family-owned restaurant chain (private limited company), needs $200,000 to open a new branch. Explain two suitable sources of finance. [4]",
+   "marks": 4,
+   "points": [
+    "Bank loan – large sum, long-term, repaid with interest over years",
+    "Explanation: owners keep control but must pay interest / need collateral",
+    "Retained profit – no interest/no repayment",
+    "Explanation: may not be enough / less for dividends",
+    "Selling shares to family/friends/private investors – no repayment but control diluted",
+    "Venture capital / crowdfunding / leasing equipment / government grant"
+   ],
+   "keywords": [
+    [
+     "loan",
+     "bank"
+    ],
+    [
+     "interest",
+     "control",
+     "collateral",
+     "security"
+    ],
+    [
+     "retained profit"
+    ],
+    [
+     "enough",
+     "dividend",
+     "no interest"
+    ],
+    [
+     "share"
+    ],
+    [
+     "venture",
+     "crowdfund",
+     "leas",
+     "grant"
+    ]
+   ],
+   "model": "Spice Route could take a long-term bank loan; $200,000 is a large sum and repayments could be spread over several years from the new branch's profits, and the family keeps full control, although interest must be paid. It could also sell shares to private investors such as relatives; this money does not need to be repaid, but the family would share profits and some control."
+  },
+  {
+   "id": "0450-63",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why a profitable business can still run out of cash. [4]",
+   "marks": 4,
+   "points": [
+    "Profit is not the same as cash",
+    "Customers given long credit – sales made but cash not received",
+    "Too much money tied up in inventory",
+    "Large purchases of non-current assets paid from cash",
+    "Loan repayments/owner withdrawals reduce cash",
+    "Suppliers demand quick payment"
+   ],
+   "keywords": [
+    [
+     "not the same",
+     "differ"
+    ],
+    [
+     "credit",
+     "receivable",
+     "late pay"
+    ],
+    [
+     "inventory",
+     "stock"
+    ],
+    [
+     "non-current",
+     "equipment",
+     "machinery"
+    ],
+    [
+     "loan",
+     "drawing",
+     "dividend"
+    ],
+    [
+     "supplier"
+    ]
+   ],
+   "model": "Profit is not the same as cash. A business may sell goods on credit, recording the sale and profit, but customers may not pay for 60 days, while the firm must pay wages and suppliers now. It may also spend cash on new machinery or hold large amounts of inventory, so even though it is profitable it lacks the cash to pay bills."
+  },
+  {
+   "id": "0450-64",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "A cash flow forecast for Nova Electronics shows a negative closing balance in three months' time. Explain two ways it could improve its cash flow. [4]",
+   "marks": 4,
+   "points": [
+    "Arrange an overdraft",
+    "Explanation: covers short-term shortfall, but interest charged",
+    "Delay payments to suppliers / ask for longer trade credit",
+    "Ask customers to pay sooner / offer discounts for early payment",
+    "Postpone purchase of non-current assets",
+    "Sell unwanted assets / reduce inventory"
+   ],
+   "keywords": [
+    [
+     "overdraft"
+    ],
+    [
+     "interest",
+     "short-term"
+    ],
+    [
+     "delay",
+     "supplier",
+     "trade credit"
+    ],
+    [
+     "customer",
+     "sooner",
+     "early payment"
+    ],
+    [
+     "postpone",
+     "delay purchase"
+    ],
+    [
+     "sell",
+     "inventory",
+     "asset"
+    ]
+   ],
+   "model": "Nova could ask its customers to pay sooner, for example offering a 2% discount for payment within 10 days, bringing cash in faster. It could also arrange a bank overdraft to cover the shortfall for the three months, although it will have to pay interest."
+  },
+  {
+   "id": "0450-65",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two reasons why a bank would be interested in a company's financial statements before agreeing a loan. [4]",
+   "marks": 4,
+   "points": [
+    "To check profitability – ability to pay interest",
+    "To check liquidity (current/acid test ratio) – can it repay short-term",
+    "To see existing debts/gearing",
+    "To see assets available as security/collateral",
+    "Explanation applied to lending decision"
+   ],
+   "keywords": [
+    [
+     "profit",
+     "interest"
+    ],
+    [
+     "liquidity",
+     "current ratio",
+     "acid test",
+     "cash"
+    ],
+    [
+     "debt",
+     "borrow",
+     "loan"
+    ],
+    [
+     "asset",
+     "security",
+     "collateral"
+    ],
+    [
+     "repay",
+     "lend",
+     "risk"
+    ]
+   ],
+   "model": "First, the bank wants to see whether the company is profitable, as profits are needed to pay the interest and repay the loan. Second, it checks liquidity ratios; if the current ratio is low the company may struggle to pay its short-term debts and is a risky borrower."
+  },
+  {
+   "id": "0450-66",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two limitations of using ratios to judge a company's performance. [4]",
+   "marks": 4,
+   "points": [
+    "Based on past/historical data – may not predict the future",
+    "Do not show non-financial factors (staff morale, reputation)",
+    "Need comparison with other years/firms to be meaningful",
+    "Different firms use different accounting methods/year ends",
+    "Inflation distorts comparisons"
+   ],
+   "keywords": [
+    [
+     "past",
+     "historic"
+    ],
+    [
+     "non-financial",
+     "morale",
+     "reputation"
+    ],
+    [
+     "compar"
+    ],
+    [
+     "accounting method",
+     "year end",
+     "different"
+    ],
+    [
+     "inflation"
+    ]
+   ],
+   "model": "Ratios are based on past financial statements, so they may not show what will happen next year, for example if a new competitor opens. They also ignore non-financial factors such as staff skills or customer satisfaction, which affect future performance."
+  },
+  {
+   "id": "0450-67",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "During a recession, which type of business is likely to suffer the largest fall in sales?",
+   "options": [
+    "A supermarket selling basic food",
+    "A water supply company",
+    "A pharmacy",
+    "A luxury cruise holiday company"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Luxury goods are cut first when incomes fall."
+  },
+  {
+   "id": "0450-68",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "A country's currency depreciates. What is the likely effect on a business that imports its raw materials?",
+   "options": [
+    "Its costs fall",
+    "Its costs rise",
+    "No effect",
+    "Its exports become more expensive"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Depreciation makes imports dearer, so its raw material costs rise."
+  },
+  {
+   "id": "0450-69",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is an external benefit of a new factory?",
+   "options": [
+    "Higher profit for the owner",
+    "Increased traffic noise",
+    "Improved roads built near the factory used by local people",
+    "Higher wages paid to directors"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "External benefits are gains to third parties, such as better local infrastructure."
+  },
+  {
+   "id": "0450-70",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "A limit on the quantity of a good that can be imported is called:",
+   "options": [
+    "A quota",
+    "A tariff",
+    "A subsidy",
+    "An embargo on exports"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A quota limits the quantity of imports."
+  },
+  {
+   "id": "0450-71",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how a rise in interest rates might affect a furniture retailer such as HomeComfort. [4]",
+   "marks": 4,
+   "points": [
+    "Customers often buy furniture on credit – loans more expensive",
+    "So demand/sales for furniture fall",
+    "HomeComfort's own loan/overdraft interest costs rise – lower profit",
+    "May delay expansion plans/new stores",
+    "Consumers with mortgages have less disposable income"
+   ],
+   "keywords": [
+    [
+     "credit",
+     "loan",
+     "borrow"
+    ],
+    [
+     "demand",
+     "sales",
+     "fall"
+    ],
+    [
+     "interest cost",
+     "overdraft",
+     "own loan",
+     "profit"
+    ],
+    [
+     "expansion",
+     "delay",
+     "new store"
+    ],
+    [
+     "mortgage",
+     "disposable"
+    ]
+   ],
+   "model": "Many customers buy expensive sofas on credit; higher interest rates make this borrowing more expensive and households with mortgages have less disposable income, so demand for HomeComfort's furniture falls. HomeComfort's own overdraft costs also rise, reducing profit and possibly causing it to delay opening new stores."
+  },
+  {
+   "id": "0450-72",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two benefits and one drawback to a country when a multinational car company opens a factory there. [6]",
+   "marks": 6,
+   "points": [
+    "Benefit: jobs created – lower unemployment",
+    "Benefit: investment / new technology and skills",
+    "Benefit: more exports / tax revenue",
+    "Benefit: more choice for consumers / local suppliers gain orders",
+    "Drawback: local firms face strong competition and may close",
+    "Drawback: profits sent back to home country (repatriation)",
+    "Drawback: environmental damage / use of resources"
+   ],
+   "keywords": [
+    [
+     "job",
+     "employment"
+    ],
+    [
+     "investment",
+     "technolog",
+     "skill"
+    ],
+    [
+     "export",
+     "tax"
+    ],
+    [
+     "choice",
+     "supplier"
+    ],
+    [
+     "competition",
+     "local firm"
+    ],
+    [
+     "profit",
+     "repatriat",
+     "home country"
+    ],
+    [
+     "pollution",
+     "environment",
+     "resource"
+    ]
+   ],
+   "model": "First, the factory creates thousands of jobs, reducing unemployment and raising incomes. Second, local workers gain skills and new technology, and local suppliers of parts win orders. However, much of the profit may be sent back to the multinational's home country, so the host country gains less than it seems."
+  },
+  {
+   "id": "0450-73",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "A government places a tariff on imported steel. Explain how this might affect a domestic company that makes washing machines using imported steel. [4]",
+   "marks": 4,
+   "points": [
+    "Tariff raises the price of imported steel",
+    "Production costs of washing machines rise",
+    "Either raise prices (lose sales/competitiveness) or accept lower profit margins",
+    "Could switch to domestic steel – but may be dearer/lower quality",
+    "Protects domestic steel producers, not the washing machine maker"
+   ],
+   "keywords": [
+    [
+     "price",
+     "steel",
+     "dearer"
+    ],
+    [
+     "cost"
+    ],
+    [
+     "price rise",
+     "profit",
+     "margin",
+     "competitiv"
+    ],
+    [
+     "domestic steel",
+     "switch"
+    ],
+    [
+     "protect"
+    ]
+   ],
+   "model": "The tariff increases the price of imported steel, so the company's cost of making each washing machine rises. It must either raise its prices, which may reduce sales against foreign washing machines, or absorb the cost and accept lower profit margins. It could switch to domestic steel, but this may be more expensive or of lower quality."
+  },
+  {
+   "id": "0450-74",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Paradise Shrimp Ltd farms shrimp in coastal ponds that have replaced mangrove forests. Local pressure groups are calling for a boycott. Recommend whether the company should change to more environmentally friendly methods. Justify your answer. [6]",
+   "marks": 6,
+   "points": [
+    "Benefit: protects reputation / avoids boycott and loss of sales",
+    "Benefit: may attract eco-conscious customers / premium price / certification",
+    "Benefit: avoids fines or future environmental laws",
+    "Cost: higher costs – lower profit in short term",
+    "Cost: may reduce output / need new investment",
+    "Justified recommendation using context"
+   ],
+   "keywords": [
+    [
+     "reputation",
+     "boycott",
+     "image"
+    ],
+    [
+     "eco",
+     "premium",
+     "certif"
+    ],
+    [
+     "fine",
+     "law",
+     "regulat"
+    ],
+    [
+     "cost",
+     "profit"
+    ],
+    [
+     "output",
+     "invest"
+    ],
+    [
+     "recommend",
+     "therefore",
+     "should"
+    ]
+   ],
+   "model": "If Paradise Shrimp ignores the pressure group, a boycott spread through social media could cut sales, and the government may introduce laws protecting mangroves, leading to fines. Changing methods – for example replanting mangroves and reducing pond chemicals – would protect its reputation and could earn eco-certification, allowing a higher price. However, these changes raise costs and may reduce output in the short term, lowering profit. I recommend it changes its methods because the long-term risks of lost customers and legal action are greater than the short-term costs, and a sustainable image can become a selling point."
+  },
+  {
+   "id": "0450-75",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two ways globalisation could affect a small clothing manufacturer in a high-income country. [4]",
+   "marks": 4,
+   "points": [
+    "Threat: more competition from cheaper imports from low-wage countries",
+    "Explanation: lower sales/must cut prices",
+    "Opportunity: can sell to new markets abroad / online",
+    "Opportunity: can buy cheaper materials/inputs from abroad",
+    "Could relocate production / outsource",
+    "Exchange rate risk"
+   ],
+   "keywords": [
+    [
+     "competition",
+     "import",
+     "cheaper"
+    ],
+    [
+     "sales",
+     "price"
+    ],
+    [
+     "export",
+     "abroad",
+     "new market"
+    ],
+    [
+     "cheaper material",
+     "input",
+     "source"
+    ],
+    [
+     "relocat",
+     "outsourc"
+    ],
+    [
+     "exchange rate"
+    ]
+   ],
+   "model": "Globalisation means more cheap clothing is imported from countries with lower wages, so the small manufacturer faces stronger competition and may lose sales unless it cuts prices. On the other hand, it can sell its clothes to customers in other countries through online platforms, increasing its potential market."
+  },
+  {
+   "id": "0450-76",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two ethical issues a chocolate company might face when buying cocoa beans. [4]",
+   "marks": 4,
+   "points": [
+    "Child labour on cocoa farms",
+    "Explanation: damages reputation / should check suppliers",
+    "Paying fair prices to farmers (fair trade)",
+    "Explanation: higher costs but better image",
+    "Environmentally responsible suppliers (deforestation)",
+    "Fair wages/working conditions for workers"
+   ],
+   "keywords": [
+    [
+     "child labour",
+     "children"
+    ],
+    [
+     "reputation",
+     "check",
+     "audit"
+    ],
+    [
+     "fair price",
+     "fair trade",
+     "farmer"
+    ],
+    [
+     "cost",
+     "image"
+    ],
+    [
+     "deforest",
+     "environment"
+    ],
+    [
+     "wage",
+     "condition"
+    ]
+   ],
+   "model": "First, some cocoa farms use child labour; if the company buys from them and this is exposed, its reputation would suffer, so it should audit its suppliers. Second, it must decide whether to pay farmers a fair price; paying more raises costs but can attract customers who prefer ethically sourced chocolate."
+  }
+ ]
+}

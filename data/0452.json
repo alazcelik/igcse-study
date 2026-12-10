@@ -1,0 +1,613 @@
+{
+ "code": "0452",
+ "name": "Accounting",
+ "tiers": [
+  "All"
+ ],
+ "syllabusYears": "2027–2029 (version 1)",
+ "currentStructureFrom": 2027,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-accounting-0452/",
+  "https://www.cambridgeinternational.org/Images/718141-2027-2029-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/697149-2026-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/596935-2023-2025-syllabus.pdf"
+ ],
+ "unverified": [
+  "How far back the legacy Paper 1 format (35 MCQs, 1h15) goes was only checked in the 2023–2025 and 2026 syllabuses."
+ ],
+ "changes": [
+  "New syllabus for first exams in 2027. Paper 1 (multiple choice) now has 40 questions/40 marks in 1h30 (was 35 questions in 1h15). Still 30%.",
+  "Paper 2 (Structured Written Paper) is unchanged: 1h45, 100 marks, five compulsory 20-mark questions, 70%.",
+  "Topic 7 is renamed 'Accounting concepts and modern practice' and adds 7.2 Ethical considerations (integrity, objectivity, professional competence and due care, confidentiality, professional behaviour) and 7.3 Technology and sustainability (digital records, data storage, cloud). Old past papers will not have questions on these.",
+  "Ratios updated: inventory turnover in DAYS is new; ROCE now uses 'profit for the year before interest'; 'gross margin' is now 'gross profit margin'. Only the formulas printed in the syllabus are accepted.",
+  "Digital aspects added throughout: digital ledgers, digital business documents, card/online payments, effect of digital transactions on bank reconciliation and control accounts.",
+  "The list of international accounting standards has been removed from the syllabus.",
+  "When using 2023–2026 Paper 1 past papers, allow about 2 minutes 15 seconds per question (1h30 for 40 questions).",
+  "Still excluded: partnership dissolution, changes in profit-sharing ratio, admission/departure of partners, LLPs; incomplete records only for sole-trader trading businesses; folio columns not needed."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Multiple Choice",
+   "tier": "All",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 2,
+   "name": "Structured Written Paper",
+   "tier": "All",
+   "duration": "1h 45m",
+   "minutes": 105,
+   "marks": 100,
+   "weight": "70%",
+   "calculator": true,
+   "type": "written"
+  }
+ ],
+ "legacyComponents": [
+  {
+   "paper": 1,
+   "name": "Multiple Choice (2023–2026)",
+   "tier": "All",
+   "duration": "1h 15m",
+   "minutes": 75,
+   "marks": 35,
+   "weight": "30%",
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 2,
+   "name": "Structured Written Paper (2023–2026)",
+   "tier": "All",
+   "duration": "1h 45m",
+   "minutes": 105,
+   "marks": 100,
+   "weight": "70%",
+   "calculator": true,
+   "type": "written"
+  }
+ ],
+ "topics": [
+  {
+   "id": "1",
+   "title": "The fundamentals of accounting",
+   "ext": false,
+   "notes": [
+    "Book-keeping = recording financial transactions in detail. Accounting = summarising, analysing and interpreting those records to help users make decisions.",
+    "Profit is measured to judge performance, decide drawings/dividends, plan, and calculate tax.",
+    "Asset = resource owned/controlled with future benefit (e.g. premises, inventory, trade receivables). Liability = amount owed to others (e.g. loan, trade payables). Owner's equity (capital) = owner's investment in the business.",
+    "Accounting equation: Assets = Capital + Liabilities (or Capital = Assets − Liabilities).",
+    "Every transaction changes at least two items but the equation always stays in balance, e.g. buying inventory on credit raises inventory (asset) and trade payables (liability).",
+    "Profit increases capital; losses and drawings reduce capital. Capital introduced increases it."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Sources and recording of data",
+   "ext": false,
+   "notes": [
+    "Double entry: every transaction has an equal debit and credit. Debit increases assets, expenses and drawings; credit increases liabilities, capital and income.",
+    "Balancing an account: total both sides, put the difference on the smaller side as 'balance c/d', then bring it down on the opposite side as 'balance b/d'. Running-balance (three-column) format shows the balance after each entry.",
+    "Ledger divisions: sales ledger (credit customers), purchases ledger (credit suppliers), nominal/general ledger (assets, liabilities, income, expenses, capital).",
+    "Documents: invoice (credit sale details), credit note (reduces amount owed, e.g. returns or overcharge), debit note (request for a credit note), statement of account (summary of balance owed), receipt, cheque counterfoil, paying-in slip, bank statement.",
+    "Books of prime entry: sales journal, purchases journal, sales returns journal, purchases returns journal, cash book, petty cash book, general journal (for non-routine items such as buying non-current assets on credit, corrections, write-offs).",
+    "Trade discount is deducted on the invoice and never entered in the ledger. Cash discount for prompt payment is recorded: discount allowed = expense; discount received = income.",
+    "The cash book is both a book of prime entry and a ledger account (for cash and bank). Debit side = money received; credit side = money paid.",
+    "Imprest system: petty cashier starts each period with a fixed float; at period end is reimbursed exactly the amount spent, restoring the float.",
+    "Digital records (accounting software, online and card payments) are faster and reduce arithmetic errors but need security, backups and staff training; manual records are cheap but slow and error-prone.",
+    "Folio columns are not required."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Verification of accounting records",
+   "ext": false,
+   "notes": [
+    "A trial balance lists all ledger balances (debits and credits) to check arithmetic accuracy and help prepare financial statements. It does not prove the records are error-free.",
+    "Errors not revealed by a trial balance: commission (right type of account, wrong person), compensating (two errors cancel), complete reversal (debit and credit swapped), omission (not recorded at all), original entry (wrong amount in both entries), principle (wrong class of account, e.g. asset as expense).",
+    "Errors that DO cause disagreement go to a suspense account temporarily; correct them with journal entries and the suspense account should then clear to zero.",
+    "When correcting errors, decide whether each correction changes profit (income/expense accounts) or only the statement of financial position.",
+    "Bank reconciliation: first update the cash book for items only on the bank statement (bank charges, interest, direct debits, standing orders, credit transfers, dishonoured cheques, cash book errors).",
+    "Then reconcile the updated cash book balance with the bank statement: adjust for unpresented cheques (paid out in cash book but not yet on statement) and uncredited deposits (paid in but not yet on statement), plus any bank errors.",
+    "Sales ledger control account (debit balance): debit — opening balance, credit sales, dishonoured cheques, interest charged on overdue accounts, refunds to customers; credit — receipts, discounts allowed, sales returns, irrecoverable debts, contras.",
+    "Purchases ledger control account (credit balance): credit — opening balance, credit purchases, interest charged by suppliers, refunds received; debit — payments, discounts received, purchases returns, contras.",
+    "Control accounts check the accuracy of personal ledgers, help locate errors, give a quick total of receivables/payables and deter fraud. A contra is a set-off when a business both buys from and sells to the same firm.",
+    "Note: you do not need to reconcile control account balances with the individual ledger lists."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Accounting procedures",
+   "ext": false,
+   "notes": [
+    "Capital expenditure buys or improves non-current assets (including delivery and installation costs) → statement of financial position. Revenue expenditure is day-to-day running costs and repairs → statement of profit or loss.",
+    "Capital receipts: e.g. sale of non-current assets, loans, owner's capital. Revenue receipts: sales, rent received, commission received.",
+    "Treating capital spending as revenue understates profit and asset values; the reverse overstates both.",
+    "Depreciation: the fall in value of a non-current asset over its life, charged as an expense to match cost with the revenue it helps earn (matching and prudence).",
+    "Straight-line = (cost − residual value) ÷ useful life. Reducing balance = rate % × carrying amount (net book value). Revaluation = opening value + additions − closing valuation (used for small items such as loose tools).",
+    "Disposal account: debit with asset cost; credit with accumulated depreciation and sale proceeds. A debit balance left = loss on disposal; credit balance = profit on disposal.",
+    "Accrued expense: owed at year end → add to expense; show as other payable (current liability). Prepaid expense: paid in advance → deduct from expense; show as other receivable (current asset).",
+    "Accrued income → add to income, current asset. Income received in advance → deduct from income, current liability.",
+    "Irrecoverable debt: debit irrecoverable debts (expense), credit customer/trade receivables. Recovered debt: reinstate the debt, then record the cash received.",
+    "Allowance for irrecoverable debts: an increase is an expense; a decrease is added to income/profit. Statement of financial position shows trade receivables less the allowance.",
+    "Inventory is valued at the lower of cost and net realisable value (NRV = estimated selling price − costs to complete and sell). Overvaluing closing inventory overstates gross profit, profit for the year, current assets and capital."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Preparation of financial statements",
+   "ext": false,
+   "notes": [
+    "Statement of profit or loss: revenue − sales returns = net revenue; cost of sales = opening inventory + purchases + carriage inwards − purchases returns − closing inventory; gross profit; add other income; less expenses (carriage outwards is an expense) = profit for the year.",
+    "Statement of financial position: non-current assets (cost − accumulated depreciation), current assets, current liabilities, non-current liabilities, and capital (opening capital + profit − drawings).",
+    "Drawings include cash and goods taken by the owner and private expenses paid by the business; goods taken reduce purchases (credit purchases, debit drawings).",
+    "Partnership appropriation account: profit for year + interest on drawings − interest on capital − partners' salaries; remaining profit shared in the profit-sharing ratio. Interest on a partner's loan is an expense in the statement of profit or loss, not an appropriation.",
+    "Partners' capital accounts are normally fixed; current accounts record salaries, interest, profit shares and drawings.",
+    "Limited companies: equity = ordinary share capital + preference share capital + general reserve + retained earnings. Dividends and transfers to reserves are shown in the statement of changes in equity. Debentures are non-current liabilities; debenture interest is an expense.",
+    "Share capital terms: issued (shares actually issued), called-up (amount shareholders have been asked to pay), paid-up (amount actually received).",
+    "Manufacturing account: direct materials + direct labour (+ direct expenses) = prime cost; + factory overheads; + opening WIP − closing WIP = cost of production, which replaces purchases in the statement of profit or loss.",
+    "Clubs: receipts and payments account = summary of cash/bank; income and expenditure account (accruals basis) shows surplus or deficit; accumulated fund = assets − liabilities. Subscriptions in arrears = asset; in advance = liability.",
+    "Incomplete records (sole traders only): statement of affairs (assets − liabilities = capital). Profit = closing capital − opening capital + drawings − capital introduced. Use control-account style workings to find sales and purchases.",
+    "Mark-up = GP ÷ cost of sales × 100; margin = GP ÷ revenue × 100. Mark-up 25% ⇔ margin 20%; mark-up 50% ⇔ margin 33⅓%."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Analysis and interpretation",
+   "ext": false,
+   "notes": [
+    "Gross profit margin = GP ÷ revenue × 100. Mark-up = GP ÷ cost of sales × 100. Profit margin = profit for the year ÷ revenue × 100.",
+    "ROCE = profit for the year before interest ÷ capital employed × 100, where capital employed = issued shares + reserves + non-current liabilities.",
+    "Current (working capital) ratio = current assets ÷ current liabilities. Acid test (liquid) ratio = (current assets − inventory) ÷ current liabilities. Present both as a ratio, e.g. 1.6 : 1.",
+    "Rate of inventory turnover (times) = cost of sales ÷ average inventory. Inventory turnover (days) = average inventory ÷ cost of sales × 365. Average inventory = (opening + closing) ÷ 2.",
+    "Trade receivables turnover (days) = trade receivables ÷ credit sales × 365. Trade payables turnover (days) = trade payables ÷ credit purchases × 365.",
+    "Only the syllabus formulas are accepted — learn them exactly.",
+    "Improve gross margin: raise selling prices, find cheaper suppliers, reduce waste/theft. Improve profit margin: also cut expenses. Improve liquidity: reduce inventory, collect debts faster, long-term finance instead of overdraft.",
+    "Cash and profit differ because of credit sales/purchases, non-cash items (depreciation), capital spending, loans, drawings and inventory changes.",
+    "Inter-business comparison problems: different sizes, accounting policies (e.g. depreciation methods), year ends, business types and locations; data is historic.",
+    "Users: owners, managers, employees, banks, investors, lenders, suppliers, customers, government/tax authorities, club members, public and environmental bodies.",
+    "Limitations: historic cost (ignores inflation), choice of accounting policies, non-financial factors not shown (staff skill, location, economic climate)."
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Accounting concepts and modern practice",
+   "ext": false,
+   "notes": [
+    "Business entity: the business is treated as separate from its owner (owner's private spending = drawings).",
+    "Consistency: use the same methods (e.g. depreciation) each year so results are comparable.",
+    "Duality: every transaction has two aspects — the basis of double entry.",
+    "Going concern: assume the business will continue, so assets are valued at cost less depreciation, not break-up value.",
+    "Historic cost: record assets at their original cost. Money measurement: only record items that can be measured in money (not staff morale).",
+    "Matching/accruals: match income and expenses to the period they relate to, not when cash moves. Realisation: revenue is recognised when goods/services pass to the customer.",
+    "Materiality: low-value items may be treated simply (e.g. a stapler expensed). Prudence: do not overstate profits or assets; provide for likely losses (e.g. allowance for irrecoverable debts, lower of cost and NRV).",
+    "Ethical principles: integrity, objectivity, professional competence and due care, confidentiality, professional behaviour. They build trust of stakeholders and protect against fraud.",
+    "Data storage: manual, data storage devices, cloud services, other digital services. Risks of poor storage: loss, theft, hacking, legal penalties. Sustainable practice: less paper, energy-efficient digital storage, secure backups.",
+    "You do not need knowledge of specific accounting software packages."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "State the accounting equation.",
+   "a": "Assets = Capital + Liabilities (equivalently Capital = Assets − Liabilities).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Assets $85,000; liabilities $23,000. Capital?",
+   "a": "85,000 − 23,000 = $62,000.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Book-keeping vs accounting?",
+   "a": "Book-keeping records day-to-day transactions in the books. Accounting uses those records to prepare, analyse and interpret financial statements for decision-making.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Owner buys $4,000 of inventory on credit. Effect on the accounting equation?",
+   "a": "Assets (inventory) +$4,000 and liabilities (trade payables) +$4,000; capital unchanged — equation still balances.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Give two purposes of measuring profit.",
+   "a": "Assess performance/success; decide how much the owner can withdraw; help plan and obtain finance; calculate tax.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Which side records an increase in: an asset, an expense, a liability, income?",
+   "a": "Asset: debit. Expense: debit. Liability: credit. Income: credit. (Also capital increase: credit; drawings: debit.)",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Sold goods on credit to Ali, $600. Double entry?",
+   "a": "Debit Ali (sales ledger / trade receivable) $600; credit Sales $600. First recorded in the sales journal.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Paid rent by bank transfer, $900. Double entry?",
+   "a": "Debit Rent (expense) $900; credit Bank (cash book) $900.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Trade discount vs cash discount?",
+   "a": "Trade discount: reduction off list price for trade buyers; deducted on the invoice and not recorded in the ledger. Cash discount: reward for prompt payment; recorded as discount allowed (expense) or discount received (income).",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Who issues a credit note and why?",
+   "a": "The seller issues it to the buyer to reduce the amount owed, e.g. for returned, faulty goods or an overcharge.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What is a statement of account?",
+   "a": "A document a supplier sends to a credit customer summarising transactions in the period and the balance still owed.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Name the book of prime entry for each: credit purchases; goods returned by a customer; purchase of a machine on credit.",
+   "a": "Purchases journal; sales returns journal; general journal.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Petty cash float $200 (imprest). $155 spent this month. Reimbursement?",
+   "a": "$155 — restoring the float to $200.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why is the cash book called a book of prime entry AND a ledger?",
+   "a": "Cash and bank transactions are first recorded there, and it also serves as the cash and bank accounts in the ledger, so no separate ledger accounts are needed.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Give one benefit and one limitation of digital recording of transactions.",
+   "a": "Benefit: faster, automatic calculations and fewer arithmetic errors. Limitation: cost, staff training, and risks of data loss or hacking without backups and security.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Give the six errors not revealed by a trial balance.",
+   "a": "Commission, compensating, complete reversal, omission, original entry, principle.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Machinery repair $500 debited to Machinery account. Which error and what is the correction?",
+   "a": "Error of principle (revenue expenditure treated as capital). Correction: debit Repairs $500; credit Machinery $500. Profit was overstated by $500.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Sales total undercast by $300; trial balance does not agree. Correcting journal?",
+   "a": "Debit Suspense $300; credit Sales $300. Profit increases by $300.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What is the purpose of a suspense account?",
+   "a": "A temporary account used to make the trial balance agree until errors are found; correcting entries should clear it to zero.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What items appear on a bank statement but need writing into the cash book?",
+   "a": "Bank charges, interest paid/received, direct debits, standing orders, credit transfers (e.g. customer BACS receipts), dishonoured cheques — and any cash book errors.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Unpresented cheque vs uncredited deposit?",
+   "a": "Unpresented cheque: written and entered in the cash book but not yet cleared by the bank. Uncredited deposit: paid into the bank and in the cash book but not yet on the bank statement.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Updated cash book $2,400 (debit). Unpresented cheques $650; uncredited deposit $300. Bank statement balance?",
+   "a": "2,400 + 650 − 300 = $2,750 (favourable).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "List the main credit-side entries in a sales ledger control account.",
+   "a": "Cash/bank received from customers, discounts allowed, sales returns, irrecoverable debts written off, contra entries, closing debit balance c/d.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Where does a dishonoured cheque from a customer go in the sales ledger control account?",
+   "a": "Debit side — the amount is owed again by the customer.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Give three benefits of control accounts.",
+   "a": "Check arithmetical accuracy of personal ledgers; help locate errors; give quick totals of receivables/payables; help detect fraud.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Distinguish capital and revenue expenditure with an example each.",
+   "a": "Capital: buys or improves non-current assets (a new delivery van, installation costs). Revenue: day-to-day running costs (fuel, repairs, wages).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Machine cost $24,000, residual value $4,000, 5-year life. Annual straight-line depreciation?",
+   "a": "(24,000 − 4,000) ÷ 5 = $4,000 per year.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Vehicle cost $20,000, 25% reducing balance. Depreciation in years 1 and 2?",
+   "a": "Year 1: 25% × 20,000 = $5,000 (carrying amount $15,000). Year 2: 25% × 15,000 = $3,750.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Loose tools: opening value $1,200, bought $500, closing valuation $1,100. Depreciation (revaluation method)?",
+   "a": "1,200 + 500 − 1,100 = $600.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Asset cost $10,000, accumulated depreciation $6,500, sold for $3,000. Profit or loss on disposal?",
+   "a": "Carrying amount = 3,500. Proceeds 3,000 → loss on disposal $500.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Rent paid in year $11,000; $1,000 still owing at year end. Charge in SoPL and SoFP entry?",
+   "a": "Expense = $12,000. Accrued rent $1,000 shown as other payables under current liabilities.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Insurance paid $3,600 covering 15 months starting at the beginning of the year. Year's expense and prepayment?",
+   "a": "Monthly $240; expense 12 × 240 = $2,880; prepayment 3 × 240 = $720 shown as other receivables (current asset).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Allowance for irrecoverable debts rises from $800 to $1,100. Effect?",
+   "a": "Increase of $300 charged as an expense in the statement of profit or loss; trade receivables shown less $1,100 in the statement of financial position.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Inventory cost $5,000; can be sold for $4,600 after $200 selling costs. Value?",
+   "a": "NRV = 4,600 − 200 = $4,400. Lower of cost ($5,000) and NRV → $4,400.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Closing inventory overvalued by $1,000. Effect this year?",
+   "a": "Cost of sales understated → gross profit and profit for the year overstated by $1,000; current assets and capital overstated. Next year's profit will be understated.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Write the cost of sales formula for a trader.",
+   "a": "Opening inventory + purchases + carriage inwards − purchases returns − closing inventory (also deduct goods taken for own use).",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Carriage inwards vs carriage outwards — where does each go?",
+   "a": "Carriage inwards (delivery of purchases) is added to cost of sales. Carriage outwards (delivery to customers) is an expense below gross profit.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Opening capital $40,000; profit $15,000; drawings $9,000; additional capital $5,000. Closing capital?",
+   "a": "40,000 + 5,000 + 15,000 − 9,000 = $51,000.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Profit for year $60,000. Interest on capital: A $3,000, B $2,000. Salary B $10,000. Interest on drawings total $1,000. Share 3:2. Each partner's share of residual profit?",
+   "a": "Residual = 60,000 + 1,000 − 5,000 − 10,000 = 46,000. A: 3/5 = $27,600; B: 2/5 = $18,400.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Why is interest on a partner's loan not in the appropriation account?",
+   "a": "It is a cost of borrowing — an expense of the business — so it is deducted before profit for the year, like interest on any other loan.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Capital account vs current account for partners?",
+   "a": "Capital account: the fixed long-term capital invested. Current account: records each partner's share of profit, interest, salary and drawings, so it changes every year.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Where are company dividends shown?",
+   "a": "In the statement of changes in equity as a deduction from retained earnings — not as an expense in the statement of profit or loss.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Issued vs called-up vs paid-up share capital?",
+   "a": "Issued: shares actually allotted to shareholders. Called-up: the part of the issue price shareholders have been asked to pay so far. Paid-up: the amount actually received.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Direct materials $50,000; direct labour $30,000; factory overheads $20,000; opening WIP $4,000; closing WIP $6,000. Cost of production?",
+   "a": "Prime cost 80,000 + overheads 20,000 = 100,000; + 4,000 − 6,000 = $98,000.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Receipts and payments account vs income and expenditure account?",
+   "a": "R&P: summary of cash and bank received and paid (shows cash balance, includes capital items). I&E: prepared on accruals basis for the club's period, showing surplus or deficit, like a statement of profit or loss.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Subscriptions received $5,400 include $300 for next year; $200 for this year is still owed. Subscription income?",
+   "a": "5,400 − 300 + 200 = $5,300.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Incomplete records: opening capital $30,000; closing capital $38,000; drawings $12,000; no new capital. Profit?",
+   "a": "38,000 − 30,000 + 12,000 = $20,000.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Cost of sales $80,000, mark-up 25%. Find revenue and gross margin.",
+   "a": "GP = 25% × 80,000 = 20,000; revenue = $100,000; gross margin = 20,000 ÷ 100,000 = 20%.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Credit sales from incomplete records: receipts from customers $46,000; receivables opening $5,000, closing $7,000. Credit sales?",
+   "a": "46,000 − 5,000 + 7,000 = $48,000.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Revenue $250,000; GP $75,000; profit for year $25,000. Gross margin and profit margin?",
+   "a": "Gross margin 75,000 ÷ 250,000 × 100 = 30%; profit margin 25,000 ÷ 250,000 × 100 = 10%.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Profit before interest $36,000; issued shares $200,000; reserves $40,000; debentures $60,000. ROCE?",
+   "a": "Capital employed = 300,000. ROCE = 36,000 ÷ 300,000 × 100 = 12%.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Current assets $48,000 (inventory $18,000); current liabilities $24,000. Current and acid test ratios?",
+   "a": "Current = 48 ÷ 24 = 2 : 1. Acid test = 30 ÷ 24 = 1.25 : 1.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Cost of sales $120,000; opening inventory $14,000; closing $16,000. Inventory turnover in times and days?",
+   "a": "Average = 15,000. Times = 120,000 ÷ 15,000 = 8 times. Days = 15,000 ÷ 120,000 × 365 ≈ 45.6 days.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Trade receivables $9,000; credit sales $73,000. Trade receivables turnover?",
+   "a": "9,000 ÷ 73,000 × 365 = 45 days.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Trade receivables days rose from 30 to 48. Interpret and suggest action.",
+   "a": "Customers are paying more slowly, harming liquidity and raising irrecoverable debt risk. Action: chase overdue accounts, offer cash discounts, tighten credit checks/limits.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Suggest three ways to improve gross profit margin.",
+   "a": "Increase selling prices; buy from cheaper suppliers or negotiate bulk discounts; reduce waste, damage and theft of inventory.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Give four reasons why profit and cash balance differ.",
+   "a": "Credit sales/purchases not yet paid; depreciation is non-cash; capital expenditure and loans affect cash not profit; drawings and inventory build-up use cash.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Why may comparing two businesses' ratios mislead?",
+   "a": "Different sizes, accounting policies (e.g. depreciation methods, inventory valuation), year ends, locations and business types; figures are historic and may include one-off items.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "How might a supplier use a business's accounts?",
+   "a": "Check liquidity and payables days to judge whether the business can pay on time before offering credit and deciding credit limits.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Give three limitations of accounting statements.",
+   "a": "Historic cost ignores inflation; results depend on chosen accounting policies; non-financial factors (staff skill, location, economic climate) are not shown.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Explain the prudence concept with an example.",
+   "a": "Do not overstate profits or assets; recognise likely losses. E.g. creating an allowance for irrecoverable debts or valuing inventory at the lower of cost and NRV.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Explain the business entity concept.",
+   "a": "The business is a separate accounting unit from its owner, so only business transactions are recorded; the owner's personal spending from the business is drawings.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Which concept justifies recording a stapler as an expense rather than a non-current asset?",
+   "a": "Materiality — the amount is too small to affect users' decisions, so it can be treated in the simplest way.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Matching (accruals) vs realisation?",
+   "a": "Matching: expenses are charged to the period in which the related revenue is earned (hence accruals and prepayments). Realisation: revenue is recognised when goods/services are transferred to the customer, not when cash is received.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Which concept is broken if depreciation method changes every year?",
+   "a": "Consistency — results would not be comparable between years.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Why does the going concern concept matter for asset valuation?",
+   "a": "Assuming the business will continue lets assets be shown at cost less depreciation; if it were closing, assets would be valued at what they could be sold for (often much less).",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Name the five fundamental ethical principles for accountants.",
+   "a": "Integrity, objectivity, professional competence and due care, confidentiality, professional behaviour.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Give two advantages and one disadvantage of cloud storage for accounting records.",
+   "a": "Advantages: access from anywhere; automatic backups and easy sharing with accountants. Disadvantage: depends on internet access and has security/privacy risks.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Evaluation prompt: a manager asks an accountant to delay recording expenses to boost this year's profit. Discuss.",
+   "a": "This breaks matching and integrity/objectivity principles and misleads users (banks, investors). Short-term profit looks better but trust, legal and reputation risks are serious; the accountant should refuse and record correctly.",
+   "ext": false
+  }
+ ]
+}

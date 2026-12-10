@@ -1,0 +1,953 @@
+{
+ "code": "0470",
+ "name": "History",
+ "tiers": [
+  "All"
+ ],
+ "syllabusYears": "2027-2028",
+ "currentStructureFrom": 2024,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/Images/721327-2027-2028-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/649636-2024-2026-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/596950-2023-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/649612-2024-specimen-paper-1-mark-scheme.pdf",
+  "https://www.cambridgeinternational.org/Images/649620-2024-specimen-paper-4.pdf",
+  "https://www.cambridgeinternational.org/Images/663781-syllabus-changes-international-.pdf"
+ ],
+ "unverified": [
+  "Paper 1 sub-question marks (a) 4, (b) 6, (c) 10 and Paper 4 marks (a) 15, (b) 25 are taken from the 2024 specimen papers for the equivalent 9-1 syllabus 0977, which shares its papers with 0470. They are not stated in the 0470 syllabus itself.",
+  "The mark split across the five parts of Paper 2 was not verified; only the total (40) and the number of parts (five) are confirmed.",
+  "Legacy structure is verified from the 2023 syllabus only; it is assumed to apply back to 2018.",
+  "Component 3 'minutes' is null (coursework). Historical facts in notes and cards are standard textbook knowledge written for revision; they are not taken from the syllabus."
+ ],
+ "changes": [
+  "The 2027-2028 syllabus has no significant changes from 2024-2026, so 2024-2026 past papers match the 2027 exam format. Only the Paper 2 prescribed topics change by series.",
+  "Paper 2 prescribed topics for June 2027: Option A (19th century) 'Why, and with what effects, did nations gain and expand their overseas empires in the nineteenth century?'; Option B (20th century) 'How secure was the USSR's control over Eastern Europe, 1948-c.1989?'. You answer on the option your school teaches.",
+  "Other 2027 prescribed topics: March 2027 (India): Option A Germany's unification, Option B Treaty of Versailles. November 2027: Option A revolutions of 1848, Option B Treaty of Versailles.",
+  "Big change in 2024: Paper 2 went from 2 hours and 50 marks (six separate source questions, 33%) to 1 hour 45 minutes and 40 marks (one question in five parts on up to seven sources, 30%). Pre-2024 Paper 2 past papers are still useful for source skills, but timings and question layout differ.",
+  "From 2024, Component 3 Coursework and Paper 4 Alternative to Coursework rose from 27% to 30%. Paper 4 questions are now in two parts: (a) write an account (AO1) and (b) discuss importance/significance (AO2).",
+  "Content changes in 2024: new Depth Study E (Second World War in Europe and the Asia-Pacific, 1939-c.1945); depth studies on China, South Africa and Israelis and Palestinians were removed. Old past-paper questions on those removed topics are not relevant.",
+  "Also in 2024: Option A key question 5 now covers US imperialism (the Philippines, Cuba) as well as European empires; Option B key question 1 is now about the Treaty of Versailles; League of Nations questions were refocused. Older questions on the wider 1919-23 peace treaties may not fit exactly.",
+  "Paper 1 structure is unchanged in 2024 (2 hours, 60 marks, three structured questions). Since 2024, within each Core option two questions come from key questions 1-3 and two from key questions 4-6."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Structured Questions",
+   "tier": "All",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 60,
+   "weight": "40%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Document Questions",
+   "tier": "All",
+   "duration": "1h 45m",
+   "minutes": 105,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 3,
+   "name": "Coursework (alternative to Paper 4)",
+   "tier": "All",
+   "duration": null,
+   "minutes": null,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": null,
+   "type": "coursework"
+  },
+  {
+   "paper": 4,
+   "name": "Alternative to Coursework",
+   "tier": "All",
+   "duration": "1h",
+   "minutes": 60,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": null,
+   "type": "written"
+  }
+ ],
+ "legacyComponents": [
+  {
+   "paper": 1,
+   "name": "Written paper (structured questions) [to 2023]",
+   "tier": "All",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 60,
+   "weight": "40%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Written paper (document questions, six questions on one prescribed topic) [to 2023]",
+   "tier": "All",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 50,
+   "weight": "33%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 3,
+   "name": "Coursework [to 2023]",
+   "tier": "All",
+   "duration": null,
+   "minutes": null,
+   "marks": 40,
+   "weight": "27%",
+   "calculator": null,
+   "type": "coursework"
+  },
+  {
+   "paper": 4,
+   "name": "Alternative to Coursework [to 2023]",
+   "tier": "All",
+   "duration": "1h",
+   "minutes": 60,
+   "marks": 40,
+   "weight": "27%",
+   "calculator": null,
+   "type": "written"
+  }
+ ],
+ "topics": [
+  {
+   "id": "1",
+   "title": "Exam overview and Paper 1/Paper 4 technique",
+   "ext": false,
+   "notes": [
+    "All take Paper 1 (2h, 60 marks, 40%) and Paper 2 (1h 45m, 40 marks, 30%), plus EITHER Component 3 Coursework OR Paper 4 Alternative to Coursework (each 40 marks, 30%).",
+    "Core content: schools teach Option A (19th century, 1848-1914) OR Option B (20th century international relations from 1919), plus at least one depth study.",
+    "Paper 1: answer two questions from Section A (core) and one from Section B (depth studies). Each question has parts (a), (b) and (c), 20 marks per question.",
+    "Part (a) (4 marks) 'Describe...': give accurate, relevant facts; about four developed points.",
+    "Part (b) (6 marks) 'Why...?': explain two reasons fully, each linked clearly to the question.",
+    "Part (c) (10 marks) 'How far do you agree?': explain both sides with evidence, then reach a supported judgement on 'how far'.",
+    "Time in Paper 1: about 40 minutes per question; spend the most time on part (c).",
+    "Paper 4 (1h, one question on a depth study): part (a) 'Write an account of...' (15 marks) and part (b) 'Discuss the importance/impact of...' (25 marks).",
+    "Coursework: one essay of up to 2000 words on the significance of a person, event or development, from a depth study or a centre-devised topic (not core content).",
+    "Assessment objectives: AO1 knowledge (30%), AO2 explanation and analysis (45%), AO3 using sources (25%, Paper 2 only)."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Paper 2 source skills (and June 2027 prescribed topics)",
+   "ext": false,
+   "notes": [
+    "Paper 2: one question in five parts on the prescribed topic for your option, using up to seven sources (written and visual). 1h 45m, 40 marks.",
+    "June 2027 prescribed topics: Option A - overseas empires in the 19th century; Option B - USSR control over Eastern Europe, 1948-c.1989.",
+    "Comprehension: say what the source tells you and what it suggests, citing details.",
+    "Provenance: who made it, when, for whom and why. Use this to judge purpose and reliability, not just to label it 'biased'.",
+    "Reliability: check the content against your own knowledge and other sources; one-sided does not automatically mean useless.",
+    "Usefulness: a source can be useful even if unreliable, because it reveals the attitude or purpose of its creator.",
+    "Comparison: identify agreements and disagreements in details and in big messages, and explain them.",
+    "Cartoons: identify the symbols, the message, the cartoonist's view, and the context that explains why it was drawn then.",
+    "Purpose questions: explain what the author wanted the audience to think or do, and why at that moment.",
+    "Final 'how far do the sources show/support...' questions: group sources for and against, using evidence from each and judging their value."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Option B KQ1: Was the Treaty of Versailles fair?",
+   "ext": false,
+   "notes": [
+    "Signed 28 June 1919 at the Palace of Versailles; Germany was not invited to negotiate and called it a 'Diktat' (dictated peace).",
+    "Big Three: Clemenceau (France) wanted security and a weak Germany; Wilson (USA) wanted a fair peace based on his Fourteen Points, self-determination and a League of Nations; Lloyd George (Britain) wanted Germany punished but able to trade and recover.",
+    "War guilt clause (Article 231): Germany accepted blame for the war, which justified reparations.",
+    "Reparations were set in 1921 at 132 billion gold marks (about 6.6 billion pounds).",
+    "Military terms: army limited to 100,000 men, no conscription, no tanks, no air force, no submarines, six battleships; the Rhineland demilitarised.",
+    "Territory: Alsace-Lorraine to France; the Saar under the League for 15 years (France got its coal); the Polish Corridor; Danzig a free city; overseas colonies became League mandates; union with Austria (Anschluss) banned.",
+    "Germany lost about 13% of its European land and around 10% of its population.",
+    "Impact to 1923: political anger and instability (Spartacist rising 1919, Kapp Putsch 1920), failure to pay reparations, French and Belgian occupation of the Ruhr (January 1923) and hyperinflation (1923).",
+    "Fairness debate: harsh compared with Germany's own Treaty of Brest-Litovsk with Russia (1918) and the damage to France, but humiliating terms fed resentment that extremists later exploited.",
+    "The victors compromised: France did not get the Rhineland separated from Germany; Wilson's self-determination was applied unevenly; Britain gained colonies and naval security."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Option B KQ2: The League of Nations",
+   "ext": false,
+   "notes": [
+    "Set up in 1920 with headquarters in Geneva; aims: prevent war through collective security, encourage disarmament and improve living and working conditions.",
+    "Structure: Assembly (all members), Council (permanent members Britain, France, Italy, Japan), Secretariat, Permanent Court of International Justice, and agencies such as the International Labour Organisation.",
+    "Sanctions: moral condemnation, economic sanctions, and (in theory) military action, but the League had no army of its own.",
+    "Weaknesses: the USA never joined; Germany was excluded until 1926; the USSR joined only in 1934; decisions needed unanimity; Britain and France put their own interests first.",
+    "1920s: Aaland Islands (1921) - awarded to Finland and accepted by Sweden, a success; Vilna (1920) - seized by Poland from Lithuania and the League did not reverse it.",
+    "Corfu (1923): Mussolini occupied Corfu after an Italian general was murdered in Greece; the Conference of Ambassadors made Greece pay compensation, showing a great power could bully the League.",
+    "Bulgaria (1925): Greece invaded after a border incident; the League ordered withdrawal and Greece complied - a success, though it showed one rule for small states and another for great powers.",
+    "Humanitarian work: helping refugees and prisoners of war return home, health work against diseases such as leprosy and malaria, the ILO on working conditions, and action against slavery.",
+    "Manchuria (1931-33): Japan used the Mukden Incident to invade; the Lytton Report condemned Japan, which left the League in 1933. No effective action was taken.",
+    "Abyssinia (1935-36): Italy invaded; sanctions excluded oil and the Suez Canal stayed open; the secret Hoare-Laval Pact damaged trust; Italy completed its conquest and the League's credibility collapsed.",
+    "The Depression (from 1929) made countries more nationalist and unwilling to use economic sanctions, and encouraged aggressive regimes."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Option B KQ3: Hitler's foreign policy and the outbreak of war in 1939",
+   "ext": false,
+   "notes": [
+    "Hitler's aims: overturn the Treaty of Versailles, unite German-speaking people, gain living space (Lebensraum) in the East, and destroy communism.",
+    "Germany left the League and the Disarmament Conference in 1933; conscription and rearmament were announced openly in 1935.",
+    "Saar plebiscite (January 1935): about 90% voted to return to Germany, a propaganda boost.",
+    "Rhineland remilitarised (March 1936) in breach of Versailles and Locarno; Britain and France did nothing.",
+    "1936: the Rome-Berlin Axis and the Anti-Comintern Pact with Japan (Italy joined in 1937). German and Italian forces helped Franco in the Spanish Civil War, and German aircraft bombed Guernica in 1937.",
+    "Anschluss with Austria (March 1938), followed by a plebiscite showing overwhelming approval.",
+    "Sudeten crisis: the Munich Agreement (September 1938) gave the Sudetenland to Germany; Czechoslovakia was not consulted. In March 1939 Germany occupied the rest of Czechoslovakia.",
+    "Appeasement: supported because of memories of the First World War, a belief that Versailles was too harsh, fear of communism, and British unpreparedness; critics say it encouraged Hitler.",
+    "Nazi-Soviet Pact (23 August 1939): non-aggression plus a secret plan to divide Poland, so Hitler did not fear a two-front war.",
+    "Germany invaded Poland on 1 September 1939; Britain and France, having guaranteed Poland, declared war on 3 September."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Option B KQ4: Who was to blame for the Cold War?",
+   "ext": false,
+   "notes": [
+    "Wartime allies were divided by ideology: capitalism and democracy (USA) versus communism and one-party rule (USSR).",
+    "Yalta (February 1945): agreement to divide Germany into zones and to hold free elections in Eastern Europe; Stalin's control of Poland was a growing issue.",
+    "Potsdam (July-August 1945): Truman (replacing Roosevelt) and Attlee (replacing Churchill) met Stalin; disputes over reparations and Poland; the US atomic bomb raised mistrust.",
+    "Soviet expansion: by 1948 communists controlled Poland, Hungary, Romania, Bulgaria and Czechoslovakia (communist takeover February 1948), using 'salami tactics'.",
+    "Churchill's 'Iron Curtain' speech (March 1946) publicly described the division of Europe.",
+    "Truman Doctrine (March 1947): US support for free peoples resisting communism, the start of containment. Marshall Plan (1947): US economic aid to rebuild Europe.",
+    "Soviet reaction: Cominform (1947) and Comecon (1949) bound the Eastern bloc together and rejected Marshall Aid.",
+    "Berlin Blockade (June 1948-May 1949): Stalin cut land routes to West Berlin; the Western Allies supplied it by air (Berlin Airlift); Stalin backed down.",
+    "Consequences: Germany split into the Federal Republic (West) and the Democratic Republic (East) in 1949; NATO formed in April 1949; the Warsaw Pact followed in 1955.",
+    "Blame debate: traditional view blames Soviet expansion; revisionist view blames US economic and nuclear power; many historians stress mutual suspicion and misunderstanding."
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Option B KQ5: US containment in Korea, Cuba and Vietnam",
+   "ext": false,
+   "notes": [
+    "Korea: divided at the 38th parallel after 1945. North Korea invaded the South on 25 June 1950.",
+    "The UN Security Council (while the USSR was boycotting it) backed military action; UN forces were mainly American under General MacArthur.",
+    "The Inchon landings (September 1950) pushed the North back; UN forces advanced towards the Chinese border, so China intervened (October-November 1950).",
+    "MacArthur was dismissed in 1951 for wanting to widen the war; an armistice was signed in July 1953 near the 38th parallel. Containment succeeded but rollback failed.",
+    "Cuba: Castro took power in 1959; the US-backed Bay of Pigs invasion (April 1961) failed and pushed Cuba closer to the USSR.",
+    "Cuban Missile Crisis (October 1962): US spy planes found Soviet missile sites; Kennedy imposed a naval quarantine; Khrushchev removed the missiles in return for a US promise not to invade Cuba, with a secret agreement to remove US missiles from Turkey.",
+    "Aftermath: a hotline between Washington and Moscow (1963) and the Partial Test Ban Treaty (1963); Cuba remained communist.",
+    "Vietnam: divided at the 17th parallel in 1954; the US backed South Vietnam (Diem) against the communist North and the Viet Cong, citing the domino theory.",
+    "Escalation: Gulf of Tonkin incident (1964), Operation Rolling Thunder bombing (from 1965), large ground forces; the Viet Cong used guerrilla tactics.",
+    "The Tet Offensive (1968) undermined US public support; Nixon pursued 'Vietnamisation'; the Paris Peace Accords (1973) ended US involvement; Saigon fell in April 1975 - containment failed in Vietnam."
+   ]
+  },
+  {
+   "id": "8",
+   "title": "Option B KQ6: Soviet control of Eastern Europe, 1948-c.1989",
+   "ext": false,
+   "notes": [
+    "June 2027 Paper 2 prescribed topic for Option B, so know this key question in depth.",
+    "Control methods: communist one-party governments, secret police, Soviet troops, the Warsaw Pact (1955) and Comecon.",
+    "Hungary 1956: after Khrushchev's 'Secret Speech' criticising Stalin, Hungarians protested against hardline rule and Soviet control; Imre Nagy became leader and announced Hungary would leave the Warsaw Pact. Soviet tanks crushed the rising in November 1956; Kadar replaced Nagy, who was later executed.",
+    "Czechoslovakia 1968 (Prague Spring): Dubcek introduced reforms ('socialism with a human face') such as less censorship, but promised to stay in the Warsaw Pact. Warsaw Pact forces invaded in August 1968.",
+    "Brezhnev Doctrine (1968): the USSR claimed the right to intervene if socialism was threatened in any Eastern bloc country.",
+    "Comparing 1956 and 1968: both reform movements were crushed by force; Hungary tried to leave the Warsaw Pact and fought back, whereas Czechoslovakia stayed loyal to the Pact and resistance was mostly non-violent.",
+    "Berlin Wall (August 1961): built to stop large numbers of skilled East Germans escaping to the West via Berlin; it became a symbol of the Cold War divide.",
+    "Poland: the Solidarity trade union, led by Lech Walesa, began at the Gdansk shipyard in 1980; it was banned under martial law (December 1981) but survived and won partly free elections in 1989.",
+    "Gorbachev (leader from 1985): glasnost (openness) and perestroika (restructuring); the USSR could no longer afford to prop up Eastern Europe and he abandoned the Brezhnev Doctrine.",
+    "1989: Hungary opened its border with Austria, the Berlin Wall fell on 9 November, and communist governments collapsed across Eastern Europe, largely peacefully.",
+    "Debate: how far Gorbachev was personally responsible versus long-term economic failure, nationalism and popular movements such as Solidarity."
+   ]
+  },
+  {
+   "id": "9",
+   "title": "Option A KQ1-3: 1848 revolutions and the unification of Italy and Germany",
+   "ext": false,
+   "notes": [
+    "Liberalism (constitutions, rights, elected parliaments) and nationalism (rule by your own nation) spread after 1815, together with economic hardship such as poor harvests in 1846-47.",
+    "France 1848: King Louis-Philippe overthrown in February; the Second Republic was created; Louis Napoleon was elected president in December 1848 and later became Emperor Napoleon III (1852).",
+    "Austrian Empire 1848: Metternich fled Vienna; Hungary under Kossuth rebelled but was crushed in 1849 with Russian help. Most revolutions failed because of divisions between middle-class liberals and workers, loyal armies, and clashing nationalisms.",
+    "Italy: Austria dominated the north; Mazzini inspired nationalism; Piedmont's war on Austria failed in 1848-49 (Custoza, Novara), and the Roman Republic was crushed by French troops.",
+    "Cavour (Piedmont's prime minister from 1852) modernised Piedmont and won French support; at Plombieres (1858) Napoleon III agreed to help against Austria.",
+    "1859 war: Austria defeated at Magenta and Solferino; Piedmont gained Lombardy. In 1860 the central Italian states joined after plebiscites, and Nice and Savoy went to France.",
+    "Garibaldi's 'Thousand' (1860) conquered Sicily and Naples, then handed them to Victor Emmanuel II. The Kingdom of Italy was proclaimed in 1861.",
+    "Completion: Venetia was gained in 1866 (after Prussia beat Austria) and Rome in 1870 (when French troops left during the Franco-Prussian War).",
+    "Germany: the Zollverein customs union (Prussian-led) built economic unity; the Frankfurt Parliament (1848-49) failed when Frederick William IV of Prussia refused its crown.",
+    "Bismarck (Minister-President from 1862) used 'blood and iron': war with Denmark over Schleswig-Holstein (1864), the Austro-Prussian War (1866, Koniggratz) and the North German Confederation (1867).",
+    "The Ems Telegram (1870) provoked France into war; France was defeated at Sedan, and the German Empire was proclaimed at Versailles on 18 January 1871, taking Alsace-Lorraine."
+   ]
+  },
+  {
+   "id": "10",
+   "title": "Option A KQ4-6: US Civil War, empires and the causes of the First World War",
+   "ext": false,
+   "notes": [
+    "US Civil War causes: economic and social differences between the industrial North and slave-based plantation South; disputes over slavery in new territories (Missouri Compromise 1820, Kansas-Nebraska Act 1854, Dred Scott case 1857).",
+    "Lincoln's election (1860) on a platform opposing slavery's expansion led South Carolina and other states to secede; war began at Fort Sumter (April 1861).",
+    "Northern victory: greater population, industry and railways, a naval blockade, Lincoln's leadership and the turning point at Gettysburg (1863). Lee surrendered at Appomattox (April 1865).",
+    "Results: the 13th Amendment ended slavery (1865); Reconstruction brought citizenship and voting rights in law (14th and 15th Amendments) but ended in 1877, leaving Black Southerners facing segregation.",
+    "Imperialism motives: economic (raw materials, markets), strategic, political prestige, religious missions and racist 'civilising' ideas.",
+    "Models in Africa: French assimilation and direct rule (Faidherbe in Senegal); British indirect rule through local rulers (Lugard in Nigeria); Leopold II's private Congo Free State, notorious for forced labour and atrocities, taken over by Belgium in 1908.",
+    "India 1857: a rising that began among Indian soldiers (sepoys) spread across northern India; afterwards the East India Company lost power and the British Crown ruled India directly (1858).",
+    "USA: the Spanish-American War (1898) led to the Treaty of Paris, giving the USA the Philippines, Puerto Rico and Guam; Filipino resistance was crushed in the Philippine-American War; Cuba became independent but under heavy US influence (Platt Amendment).",
+    "Causes of the First World War: rival alliances (Triple Alliance 1882; France-Russia 1894; Entente Cordiale 1904; Anglo-Russian Entente 1907) and the Anglo-Japanese Alliance (1902).",
+    "Tension builders: the Anglo-German naval race (Dreadnought, 1906); Moroccan crises (1905, 1911); the Bosnian crisis (1908); the Balkan Wars (1912-13).",
+    "July 1914: Archduke Franz Ferdinand was assassinated in Sarajevo (28 June); Austria-Hungary's ultimatum to Serbia, Russian mobilisation and the Schlieffen Plan through Belgium led Britain to declare war on 4 August."
+   ]
+  },
+  {
+   "id": "11",
+   "title": "Depth study B: Germany, 1918-45",
+   "ext": false,
+   "notes": [
+    "1918: naval mutiny at Kiel and revolution; the Kaiser abdicated (9 November) and the new republic signed the armistice.",
+    "Weimar Constitution (1919): proportional representation led to many parties and weak coalitions; Article 48 let the president rule by decree in emergencies.",
+    "Threats 1919-23: Spartacist rising (left, January 1919), Kapp Putsch (right, 1920), the Ruhr occupation and hyperinflation (1923), and Hitler's Munich Putsch (November 1923).",
+    "Stresemann era (1923-29): the Rentenmark ended hyperinflation; the Dawes Plan (1924) and Young Plan (1929) eased reparations; Locarno (1925) and League membership (1926) improved relations; recovery depended on US loans.",
+    "Weimar culture flourished: Bauhaus design, cinema, cabaret and new art, though conservatives saw it as decadent.",
+    "Nazi rise: the Depression after 1929 caused mass unemployment; Nazi seats grew from 12 (1928) to 107 (1930) to 230 (July 1932). Propaganda, the SA, fear of communism and backroom deals led to Hitler becoming Chancellor on 30 January 1933.",
+    "Consolidation: Reichstag Fire (February 1933) used to arrest communists; the Enabling Act (March 1933) let Hitler make laws; trade unions and other parties banned; the Night of the Long Knives (June 1934) purged the SA; Hindenburg died (August 1934) and Hitler became Fuhrer with the army's oath.",
+    "Control: the SS and Gestapo, concentration camps, Goebbels' propaganda, censorship, rallies, and control of churches and youth (Hitler Youth, League of German Maidens).",
+    "Economy: public works and rearmament cut unemployment; Strength Through Joy offered leisure; but workers lost unions and women were pushed toward 'children, kitchen, church'.",
+    "Persecution: Nuremberg Laws (1935) removed Jewish citizenship; Kristallnacht (November 1938); the Final Solution, planned at Wannsee (January 1942), led to the Holocaust.",
+    "War years: rationing, bombing, total war under Speer and Goebbels, and limited opposition such as the White Rose and the July 1944 Bomb Plot."
+   ]
+  },
+  {
+   "id": "12",
+   "title": "Depth studies C and D: Russia 1905-41 and the USA 1919-41",
+   "ext": false,
+   "notes": [
+    "Russia: Bloody Sunday (January 1905) triggered revolution; the Tsar survived by issuing the October Manifesto (creating a Duma) and using the loyal army. Stolypin combined repression and land reform.",
+    "The First World War brought defeats, shortages and the Tsar's personal command; strikes and mutiny led to his abdication in March 1917.",
+    "The Provisional Government continued the war and delayed land reform; Lenin's slogan 'Peace, Bread, Land' and the Kornilov affair boosted the Bolsheviks, who seized power in November 1917.",
+    "Bolsheviks won the Civil War (1918-21) through Trotsky's Red Army, central control and divided Whites; War Communism caused hardship, the Kronstadt rising (1921) led to the New Economic Policy.",
+    "Stalin beat Trotsky after Lenin's death (1924) using his post as General Secretary; he launched Five-Year Plans (from 1928) for heavy industry and forced collectivisation, leading to famine and the persecution of kulaks.",
+    "Stalin's Purges (mid-late 1930s) used show trials and the secret police to remove rivals; propaganda built a cult of personality.",
+    "USA 1920s boom: mass production (Ford's assembly line), credit and hire purchase, Republican low taxes and tariffs; farmers and older industries such as coal and textiles did not share in it.",
+    "1920s society: jazz, cinema and flappers alongside intolerance - the Red Scare, Sacco and Vanzetti, immigration quotas, the Ku Klux Klan and Prohibition (1920-33) with its gangsters.",
+    "Wall Street Crash (October 1929) caused by speculation and buying on the margin; banks failed and unemployment soared. Hoover's limited response and the Bonus Army helped Roosevelt win in 1932.",
+    "Roosevelt's New Deal: the Hundred Days, alphabet agencies (such as the CCC, AAA, TVA, NRA), then the Second New Deal (WPA, Social Security Act). Opposition came from Republicans, business, the Supreme Court and critics like Huey Long; unemployment stayed high until rearmament."
+   ]
+  },
+  {
+   "id": "13",
+   "title": "Depth study A: The First World War, 1914-18",
+   "ext": false,
+   "notes": [
+    "The Schlieffen Plan aimed to defeat France quickly through Belgium, then turn east; it failed because of Belgian resistance, the BEF, Russian speed of mobilisation and the Battle of the Marne (Sept 1914).",
+    "After the 'race to the sea' a line of trenches ran from the Channel to Switzerland, creating stalemate on the Western Front.",
+    "Stalemate came from defensive technology (machine guns, barbed wire, artillery), similar strength on both sides and the difficulty of moving reserves quickly across devastated ground.",
+    "Verdun (1916): German attempt to 'bleed France white'; huge French losses but the fortress held. The Somme (July-Nov 1916) was launched partly to relieve Verdun; about 60,000 British casualties on day one.",
+    "Gallipoli (1915-16): plan to knock out Turkey and open a supply route to Russia; failed because of poor planning, strong Turkish defence and terrain; Allied evacuation in January 1916.",
+    "War at sea: Battle of Jutland (1916) was indecisive but the German fleet stayed in port; the British naval blockade caused serious food shortages in Germany. Unrestricted U-boat warfare helped bring the USA into the war in April 1917.",
+    "Germany's collapse in 1918: failure of the Ludendorff Spring Offensive, arrival of fresh US troops, Allied Hundred Days offensive using tanks, aircraft and combined tactics, plus starvation, strikes and mutiny at home.",
+    "Kaiser Wilhelm II abdicated on 9 November 1918; the armistice was signed on 11 November 1918.",
+    "Evaluation tip: for 'how far' questions on why Germany lost, weigh military defeat on the Western Front against the home front and the blockade, then reach a judgement."
+   ]
+  },
+  {
+   "id": "14",
+   "title": "Depth study E: The Second World War in Europe and the Asia-Pacific, 1939-c.1945",
+   "ext": false,
+   "notes": [
+    "Blitzkrieg ('lightning war') combined tanks, aircraft and fast-moving infantry; Poland fell in weeks (Sept 1939), then Denmark, Norway, the Low Countries and France in 1940.",
+    "Dunkirk (May-June 1940): over 300,000 Allied troops evacuated. The Battle of Britain (summer-autumn 1940) was won by the RAF, helped by radar, so Germany postponed invading Britain.",
+    "Operation Barbarossa (June 1941): German invasion of the USSR; early success but halted near Moscow in winter 1941. Stalingrad (1942-43) was a major turning point - the German Sixth Army surrendered in February 1943.",
+    "Pearl Harbor (7 December 1941): Japanese attack brought the USA into the war; Japan then rapidly took Malaya, Singapore, the Philippines and Burma.",
+    "Midway (June 1942) was the turning point in the Pacific: Japan lost four aircraft carriers. The US then used 'island hopping' to move towards Japan.",
+    "D-Day (6 June 1944): Allied landings in Normandy opened a second front in the west, supported by deception plans and air superiority.",
+    "Germany surrendered in May 1945 after Soviet forces reached Berlin. Japan surrendered in August 1945 after atomic bombs on Hiroshima and Nagasaki and the Soviet declaration of war.",
+    "Reasons for Allied victory: industrial production (especially US), manpower, control of the Atlantic, codebreaking, Hitler's strategic errors and fighting on several fronts.",
+    "Evaluation tip: compare factors (e.g. Soviet sacrifice on the Eastern Front vs US industrial power) rather than listing them."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "What are the components of 0470 for 2027?",
+   "a": "Paper 1 Structured Questions (2h, 60, 40%), Paper 2 Document Questions (1h 45m, 40, 30%), and either Component 3 Coursework or Paper 4 Alternative to Coursework (40 marks, 30%).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What do you answer in Paper 1?",
+   "a": "Two questions from Section A (core content) and one from Section B (depth studies). Each has parts (a), (b) and (c).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What does a 'Describe' part (a) need in Paper 1?",
+   "a": "Accurate, relevant factual detail about the event or issue, usually about four developed points, with no need for analysis. It is worth 4 marks.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "How do you reach the top level in a 6-mark 'Why' question?",
+   "a": "Fully explain two separate reasons, each clearly linked to the question with specific supporting detail.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "How do you reach the top level in a 10-mark 'How far' question?",
+   "a": "Explain both sides with supporting knowledge, then give a reasoned judgement on 'how far', saying which side is stronger and why.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What are the two parts of a Paper 4 question?",
+   "a": "(a) 'Write an account of...' (15 marks, AO1 knowledge) and (b) 'Discuss the importance/impact of...' (25 marks, AO2 analysis), on one depth study.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What must a History coursework essay focus on?",
+   "a": "The significance of an individual, group, development or event, answered as one evaluative question in up to 2000 words, with footnotes and a bibliography.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What weight does source work (AO3) carry?",
+   "a": "About 25% of the qualification, assessed only in Paper 2.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What are the June 2027 Paper 2 prescribed topics?",
+   "a": "Option A: why and with what effects nations gained overseas empires in the 19th century. Option B: how secure the USSR's control over Eastern Europe was, 1948-c.1989.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "How is Paper 2 structured since 2024?",
+   "a": "One question in five parts on your option's prescribed topic, with up to seven sources. 1h 45m, 40 marks.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What is provenance?",
+   "a": "The origin of a source: who produced it, when, for whom and why. It helps judge purpose and reliability.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Can an unreliable source still be useful? Explain.",
+   "a": "Yes. Even a biased source shows the attitudes, purpose or propaganda of its creator, which is valuable evidence about that viewpoint.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "How should you compare two sources?",
+   "a": "Identify specific agreements and disagreements in details and overall message, then explain differences using provenance and context.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "How do you interpret a cartoon?",
+   "a": "Identify the figures and symbols, state the message, explain the cartoonist's viewpoint and link it to the context in which it was published.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "How should you tackle the final 'how far do these sources support...' question?",
+   "a": "Group the sources into those that support and those that challenge the statement, use specific evidence from each, and weigh their reliability.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Name the Big Three at Versailles and one aim of each.",
+   "a": "Clemenceau (France): security and a weak Germany. Wilson (USA): a fair peace, self-determination and a League. Lloyd George (Britain): punishment but a Germany able to trade.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What was Article 231?",
+   "a": "The war guilt clause, under which Germany accepted responsibility for the war. It was used to justify reparations.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "State the military terms of the Treaty of Versailles.",
+   "a": "Army of 100,000, no conscription, no tanks, air force or submarines, only six battleships, and a demilitarised Rhineland.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What territory did Germany lose at Versailles?",
+   "a": "Alsace-Lorraine to France, land forming the Polish Corridor, Danzig (made a free city), the Saar (League-run for 15 years) and all colonies (became mandates).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "How much were reparations set at and when?",
+   "a": "132 billion gold marks (about 6.6 billion pounds), fixed in 1921.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why did the French occupy the Ruhr in 1923 and with what result?",
+   "a": "Germany fell behind on reparations. Workers' passive resistance and government money-printing caused hyperinflation in 1923.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Give one argument that Versailles was fair and one that it was unfair.",
+   "a": "Fair: Germany imposed harsher terms on Russia at Brest-Litovsk, and France suffered huge damage. Unfair: Germany had no say, and the war guilt and losses caused lasting resentment.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Why was the absence of the USA a weakness of the League?",
+   "a": "The world's most powerful economy was missing, so economic sanctions were less effective and the League lacked strength and prestige.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What were the League's three types of sanctions?",
+   "a": "Moral condemnation, economic sanctions, and military action, though it had no army of its own.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What happened in the Corfu crisis of 1923?",
+   "a": "Mussolini occupied Corfu after an Italian general was murdered. The Conference of Ambassadors made Greece pay compensation, showing a great power could ignore the League.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Why was the Bulgarian crisis of 1925 seen as a success?",
+   "a": "The League ordered Greece to withdraw from Bulgaria and Greece obeyed, ending the conflict quickly.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "How did the Manchurian crisis damage the League?",
+   "a": "Japan invaded in 1931. The Lytton Report condemned it, but Japan simply left the League in 1933 and kept Manchuria; no action was taken.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Why did sanctions against Italy over Abyssinia fail?",
+   "a": "Oil was not included, the Suez Canal stayed open, and Britain and France secretly offered Italy much of Abyssinia (Hoare-Laval Pact).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Give two examples of the League's humanitarian work.",
+   "a": "Returning prisoners of war and helping refugees, and health work against diseases such as malaria and leprosy. The ILO improved working conditions.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What were Hitler's main foreign policy aims?",
+   "a": "Overturn Versailles, unite German speakers in one Reich, gain Lebensraum in Eastern Europe, and defeat communism.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Why was the remilitarisation of the Rhineland (1936) significant?",
+   "a": "It broke Versailles and Locarno, yet Britain and France did nothing, which encouraged Hitler to take further risks.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What was decided at Munich in September 1938?",
+   "a": "Britain, France and Italy agreed that Germany could take the Sudetenland. Czechoslovakia was not consulted.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Give three reasons for appeasement.",
+   "a": "Fear of another world war, a belief that Versailles had been too harsh, and Britain's military unpreparedness. Fear of communism also played a part.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Why was the Nazi-Soviet Pact important?",
+   "a": "It removed the threat of a Soviet attack and secretly agreed to divide Poland, freeing Hitler to invade on 1 September 1939.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "When and why did Britain and France declare war on Germany?",
+   "a": "On 3 September 1939, because Germany invaded Poland, which they had guaranteed to protect.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What was agreed at Yalta (February 1945)?",
+   "a": "Germany would be divided into zones, there would be free elections in Eastern Europe, and the USSR would join the war against Japan.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Why did relations worsen at Potsdam?",
+   "a": "Truman was more hostile than Roosevelt, there were disputes over Poland and reparations, and the US atomic bomb increased Soviet suspicion.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What was the Truman Doctrine?",
+   "a": "A 1947 US pledge to support free peoples resisting communist takeover. It marked the start of the policy of containment.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What was the Marshall Plan and how did Stalin respond?",
+   "a": "Large-scale US economic aid to rebuild Europe (1947). Stalin banned Eastern bloc countries from accepting it and created Cominform and Comecon.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Describe the Berlin Blockade and its outcome.",
+   "a": "June 1948-May 1949: Stalin cut land routes to West Berlin. The West flew supplies in (Berlin Airlift). Stalin lifted the blockade, and Germany split into two states in 1949.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "When were NATO and the Warsaw Pact formed?",
+   "a": "NATO in April 1949 and the Warsaw Pact in 1955.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Why did China enter the Korean War?",
+   "a": "UN forces under MacArthur advanced north towards the Yalu River on China's border, which China saw as a threat.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "How did the Korean War end?",
+   "a": "With an armistice in July 1953 that left Korea divided near the 38th parallel.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "How was the Cuban Missile Crisis resolved?",
+   "a": "The USSR removed its missiles from Cuba. The USA promised not to invade Cuba and secretly agreed to remove its missiles from Turkey.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What was the domino theory?",
+   "a": "The US belief that if one country fell to communism, its neighbours would follow, which was used to justify involvement in Vietnam.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Why was the Tet Offensive (1968) a turning point?",
+   "a": "Although militarily defeated, the communist attacks shocked Americans, destroyed confidence that the war was being won, and boosted anti-war opinion.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What was Vietnamisation?",
+   "a": "Nixon's policy of withdrawing US troops while training and equipping South Vietnamese forces to fight the war.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Why did Hungary rise up in 1956 and what happened?",
+   "a": "Hungarians resented hardline rule, poverty and Soviet control. Nagy announced Hungary would leave the Warsaw Pact, so Soviet tanks crushed the rising in November 1956.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What was the Prague Spring?",
+   "a": "Dubcek's 1968 reforms in Czechoslovakia, including reduced censorship and more freedom ('socialism with a human face'). It ended with a Warsaw Pact invasion in August 1968.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Give one similarity and one difference between Hungary 1956 and Czechoslovakia 1968.",
+   "a": "Similarity: both were crushed by Soviet-led force. Difference: Hungary tried to leave the Warsaw Pact and fought back; Czechoslovakia stayed in the Pact and resisted mostly non-violently.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What was the Brezhnev Doctrine?",
+   "a": "The 1968 Soviet claim of the right to intervene in any Eastern bloc state where socialism was under threat.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Why was the Berlin Wall built in 1961?",
+   "a": "To stop East Germans, many young and skilled, escaping to the West through Berlin, which was draining and embarrassing East Germany.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Why was Solidarity significant?",
+   "a": "It was the first independent trade union in the Soviet bloc (1980, led by Walesa). It survived martial law and won elections in 1989, showing Soviet control could be challenged.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "How did Gorbachev contribute to the collapse of Soviet control in Eastern Europe?",
+   "a": "His reforms (glasnost, perestroika) encouraged openness, and he abandoned the Brezhnev Doctrine, refusing to use force as regimes fell in 1989.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "When did the Berlin Wall fall?",
+   "a": "9 November 1989.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Why did most of the 1848 revolutions fail?",
+   "a": "Revolutionaries were divided (middle-class liberals versus workers, rival nationalities), rulers kept loyal armies, and Russia helped crush Hungary.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What was agreed at Plombieres (1858)?",
+   "a": "Napoleon III secretly agreed to help Piedmont fight Austria in return for Nice and Savoy.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What was Garibaldi's contribution to Italian unification?",
+   "a": "In 1860 his Thousand conquered Sicily and Naples, then he handed them to Victor Emmanuel II, uniting north and south.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "How was Italian unification completed?",
+   "a": "Venetia was gained in 1866 after Austria's defeat by Prussia, and Rome in 1870 when French troops withdrew.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Name Bismarck's three wars of unification.",
+   "a": "Against Denmark (1864), Austria (1866) and France (1870-71).",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What was the Ems Telegram?",
+   "a": "A message about a meeting between the Prussian king and the French ambassador, edited by Bismarck in 1870 to provoke France into declaring war.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "When and where was the German Empire proclaimed?",
+   "a": "On 18 January 1871, in the Hall of Mirrors at Versailles.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Why did Lincoln's election trigger secession?",
+   "a": "Southern states feared a president who opposed the spread of slavery would threaten their economy and way of life, so South Carolina and others seceded.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Give three reasons the North won the US Civil War.",
+   "a": "A larger population and industry, a stronger railway network and naval blockade, and Lincoln's leadership. Gettysburg (1863) was a key turning point.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Compare French and British approaches to ruling African colonies.",
+   "a": "France used direct rule and assimilation, aiming to make Africans culturally French (Senegal). Britain often used indirect rule through local chiefs and emirs (Nigeria).",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "What changed in British rule of India after 1857?",
+   "a": "The East India Company's rule ended and the British Crown took direct control (1858), governing through a Viceroy.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "What did the USA gain from the 1898 Treaty of Paris?",
+   "a": "The Philippines, Puerto Rico and Guam. Cuba became nominally independent under strong US influence.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Name the two alliance blocs before 1914.",
+   "a": "Triple Alliance: Germany, Austria-Hungary, Italy. Triple Entente: Britain, France, Russia.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "How did the assassination at Sarajevo lead to a general war?",
+   "a": "Austria-Hungary issued Serbia an ultimatum, Russia mobilised to support Serbia, Germany declared war on Russia and France, and its invasion of Belgium brought Britain in.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Why was the Weimar Republic weak from the start?",
+   "a": "It was linked to defeat and Versailles, proportional representation produced unstable coalitions, Article 48 allowed rule by decree, and extremists attacked it from left and right.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "How did Stresemann help Germany recover?",
+   "a": "He introduced the Rentenmark, agreed the Dawes Plan for reparations and US loans, and improved relations through Locarno and League membership.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Why did the Nazis gain support after 1929?",
+   "a": "The Depression caused mass unemployment. Nazi propaganda, promises of jobs and strong leadership, and fear of communism drew voters.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "What was the Enabling Act (March 1933)?",
+   "a": "A law allowing Hitler's government to make laws without the Reichstag for four years, the legal basis of his dictatorship.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "What was the Night of the Long Knives?",
+   "a": "On 30 June 1934 Hitler had Rohm and other SA leaders and rivals killed, removing a threat and winning army support.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "How did the Tsar survive the 1905 Revolution?",
+   "a": "He issued the October Manifesto promising a Duma, which split the opposition, and used loyal troops to crush remaining unrest.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "Why did Lenin introduce the New Economic Policy in 1921?",
+   "a": "War Communism had caused famine and revolts such as the Kronstadt rising. The NEP allowed small private trade to revive the economy.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "What was collectivisation?",
+   "a": "Stalin's policy of merging peasant farms into large state-controlled collective farms, enforced violently and causing famine.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "What caused the Wall Street Crash of 1929?",
+   "a": "Over-speculation and buying shares on credit, combined with overproduction and weak demand. Panic selling in October 1929 led to collapse.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "Name three New Deal agencies and their purpose.",
+   "a": "CCC: work for young men in conservation. TVA: dams and electricity in the Tennessee Valley. AAA: paid farmers to cut production and raise prices.",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "What was the Schlieffen Plan?",
+   "a": "Germany's plan to avoid a two-front war: defeat France in about six weeks by attacking through Belgium, then turn to fight Russia.",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "Give three reasons the Schlieffen Plan failed.",
+   "a": "Belgian resistance slowed the advance; the BEF helped hold the line; Russia mobilised faster than expected; the Battle of the Marne stopped the German advance.",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "Why was there stalemate on the Western Front?",
+   "a": "Defensive weapons (machine guns, barbed wire, artillery) favoured defenders; both sides were evenly matched; it was hard to break through and exploit gains.",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "Why did the British attack at the Somme in 1916?",
+   "a": "To relieve pressure on the French at Verdun and to try to break through the German lines.",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "Why did the Gallipoli campaign fail?",
+   "a": "Poor planning and intelligence, difficult terrain, strong Turkish defence and delays that let Turkey reinforce.",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "What was the importance of the British naval blockade?",
+   "a": "It cut Germany off from imports, causing food shortages, hunger and unrest that weakened Germany's ability to keep fighting.",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "Why did the USA enter the war in 1917?",
+   "a": "Unrestricted German submarine warfare sinking US ships, and the Zimmermann Telegram proposing a German-Mexican alliance.",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "Why did the Ludendorff Offensive fail in 1918?",
+   "a": "Troops outran their supplies, losses could not be replaced, and the Allies (now with US help) counter-attacked in the Hundred Days.",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "When was the armistice signed?",
+   "a": "11 November 1918, two days after Kaiser Wilhelm II abdicated.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "What was Blitzkrieg?",
+   "a": "'Lightning war': fast, concentrated attacks using tanks and aircraft with motorised infantry to break through and encircle the enemy.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Why did Germany lose the Battle of Britain?",
+   "a": "The RAF used radar and a good control system, Britain produced fighters quickly, and the Luftwaffe switched to bombing cities, giving the RAF time to recover.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Why was Stalingrad a turning point?",
+   "a": "The German Sixth Army was surrounded and surrendered (Feb 1943); Germany lost huge numbers of men and the initiative on the Eastern Front.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Why did Japan attack Pearl Harbor?",
+   "a": "To destroy the US Pacific Fleet so Japan could seize resource-rich lands in South-East Asia before the US could respond.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Why was Midway a turning point?",
+   "a": "Japan lost four aircraft carriers and experienced pilots; the US gained the advantage in the Pacific.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "What was 'island hopping'?",
+   "a": "US strategy of capturing selected Pacific islands as bases while bypassing heavily defended ones, moving closer to Japan.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "What was the significance of D-Day?",
+   "a": "It opened a second front in Western Europe (June 1944), forcing Germany to fight on two fronts and leading to the liberation of France.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Give three reasons the Allies won the Second World War.",
+   "a": "Greater industrial output and resources (especially the USA), huge Soviet manpower and sacrifice, and Axis strategic mistakes such as invading the USSR.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Why did Japan surrender in August 1945?",
+   "a": "Atomic bombs on Hiroshima and Nagasaki and the Soviet declaration of war left Japan with no hope of a negotiated peace.",
+   "ext": false
+  }
+ ]
+}

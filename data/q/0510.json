@@ -1,0 +1,1140 @@
+{
+ "code": "0510",
+ "questions": [
+  {
+   "id": "0510-1",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "How many exercises are in Component 1 (Reading and Writing)?",
+   "options": [
+    "Six",
+    "Four",
+    "Five",
+    "Eight"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Four reading exercises (1-4) and two writing exercises (5-6)."
+  },
+  {
+   "id": "0510-2",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is Component 1 worth?",
+   "options": [
+    "80 marks, 50%",
+    "40 marks, 30%",
+    "60 marks, 70% of the qualification",
+    "40 marks, separately endorsed"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Component 1: 2 hours, 60 marks, 70%. Listening is 40 marks, 30%. Speaking is graded separately."
+  },
+  {
+   "id": "0510-3",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "You are unsure about a matching item in Exercise 2. What is the best strategy?",
+   "options": [
+    "Leave it blank to avoid losing marks",
+    "Skip the whole exercise",
+    "Write two letters",
+    "Eliminate unlikely options and give your best answer, because wrong answers are not penalised"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "There is no penalty for a wrong answer, so never leave an item blank."
+  },
+  {
+   "id": "0510-4",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Read the blog.\n\nBlog: My first month at the Harbour Aquarium (written for practice)\n\nWhen I signed up to volunteer at the Harbour Aquarium last June, I imagined feeding sharks. In fact, my first job was cleaning the glass of the small rock-pool tank, which children touch all day. It took me nearly two hours every morning!\n\nAfter a week, the education manager, Mr Osei, asked me to help with school visits. I was nervous about speaking to groups, but the younger children asked such funny questions that I soon relaxed. My favourite was: 'Do fish get thirsty?'\n\nThe aquarium is open seven days a week, but volunteers only work from Tuesday to Saturday. I do three mornings, and I travel there by ferry because it is quicker than the bus.\n\nThe most surprising thing I learned is that the octopus, Nell, has to be given puzzles to stop her getting bored. Last month she escaped from her tank and was found in a bucket in the staff kitchen.\n\nNext summer I hope to train as a guide, which means learning facts about all 40 species. I would also like to study marine biology at university.\n\nExercise 1-style. Answer briefly.\n(a) What was the writer's first job at the aquarium?\n(b) Why did the writer stop feeling nervous during school visits?\n(c) On which days do volunteers work?\n(d) Why does the writer travel by ferry?\n(e) What do staff give Nell to prevent boredom? [5]",
+   "marks": 5,
+   "points": [
+    "(a) cleaning the glass of the rock-pool tank",
+    "(b) the (younger) children asked funny questions",
+    "(c) Tuesday to Saturday",
+    "(d) it is quicker than the bus",
+    "(e) puzzles"
+   ],
+   "keywords": [
+    [
+     "clean",
+     "glass",
+     "rock-pool",
+     "rock pool"
+    ],
+    [
+     "funny",
+     "question",
+     "children"
+    ],
+    [
+     "tuesday",
+     "saturday"
+    ],
+    [
+     "quicker",
+     "faster",
+     "bus"
+    ],
+    [
+     "puzzle"
+    ]
+   ],
+   "model": "(a) Cleaning the glass of the rock-pool tank.\n(b) The younger children asked funny questions.\n(c) Tuesday to Saturday.\n(d) Because it is quicker than the bus.\n(e) Puzzles."
+  },
+  {
+   "id": "0510-5",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Read the blog.\n\nBlog: My first month at the Harbour Aquarium (written for practice)\n\nWhen I signed up to volunteer at the Harbour Aquarium last June, I imagined feeding sharks. In fact, my first job was cleaning the glass of the small rock-pool tank, which children touch all day. It took me nearly two hours every morning!\n\nAfter a week, the education manager, Mr Osei, asked me to help with school visits. I was nervous about speaking to groups, but the younger children asked such funny questions that I soon relaxed. My favourite was: 'Do fish get thirsty?'\n\nThe aquarium is open seven days a week, but volunteers only work from Tuesday to Saturday. I do three mornings, and I travel there by ferry because it is quicker than the bus.\n\nThe most surprising thing I learned is that the octopus, Nell, has to be given puzzles to stop her getting bored. Last month she escaped from her tank and was found in a bucket in the staff kitchen.\n\nNext summer I hope to train as a guide, which means learning facts about all 40 species. I would also like to study marine biology at university.\n\nGive THREE things the writer hopes to do in the future. [3]",
+   "marks": 3,
+   "points": [
+    "train as a guide",
+    "learn facts about all 40 species",
+    "study marine biology at university"
+   ],
+   "keywords": [
+    [
+     "guide",
+     "train"
+    ],
+    [
+     "40",
+     "species",
+     "facts"
+    ],
+    [
+     "marine",
+     "biology",
+     "university"
+    ]
+   ],
+   "model": "Train as a guide; learn facts about all 40 species; study marine biology at university."
+  },
+  {
+   "id": "0510-6",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the blog.\n\nBlog: My first month at the Harbour Aquarium (written for practice)\n\nWhen I signed up to volunteer at the Harbour Aquarium last June, I imagined feeding sharks. In fact, my first job was cleaning the glass of the small rock-pool tank, which children touch all day. It took me nearly two hours every morning!\n\nAfter a week, the education manager, Mr Osei, asked me to help with school visits. I was nervous about speaking to groups, but the younger children asked such funny questions that I soon relaxed. My favourite was: 'Do fish get thirsty?'\n\nThe aquarium is open seven days a week, but volunteers only work from Tuesday to Saturday. I do three mornings, and I travel there by ferry because it is quicker than the bus.\n\nThe most surprising thing I learned is that the octopus, Nell, has to be given puzzles to stop her getting bored. Last month she escaped from her tank and was found in a bucket in the staff kitchen.\n\nNext summer I hope to train as a guide, which means learning facts about all 40 species. I would also like to study marine biology at university.\n\nWhere was Nell found after she escaped?",
+   "options": [
+    "In the rock-pool tank",
+    "In a bucket in the staff kitchen",
+    "On the ferry",
+    "In Mr Osei's office"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The text says she 'was found in a bucket in the staff kitchen'. Exercise 1 answers should be short and exact."
+  },
+  {
+   "id": "0510-7",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Read the article.\n\nArticle: Bees on the roof (written for practice)\n\nThree years ago, the owners of the Grandview Hotel placed four beehives on its flat roof. The idea came from the head chef, Lina Park, who wanted local honey for the breakfast menu. The hives now produce about 60 kilograms of honey a year, and the hotel sells small jars in its shop.\n\nCity bees are healthier than many people expect. Parks, gardens and balconies offer a wide variety of flowers, and fewer farm chemicals are used in towns. However, beekeepers must check the hives every week in summer and protect them from strong winds, which is a particular problem on tall buildings.\n\nThe project has had other benefits. Guests can join a free monthly tour of the roof, wearing protective suits, and local schools visit to learn how bees pollinate plants. Staff say the bees have made them more aware of the environment: the hotel has since planted lavender on its terraces and stopped using pesticides in its garden.\n\nExercise 3-style. Complete the notes. Use brief phrases.\nThe roof hives\n- who suggested them: ...\n- why: ...\n- yearly honey production: ...\nWhy city bees can be healthy\n- ...\n- ...\nChallenges on tall buildings\n- ... [6]",
+   "marks": 6,
+   "points": [
+    "the head chef / Lina Park",
+    "to get local honey for the breakfast menu",
+    "about 60 kilograms",
+    "wide variety of flowers (parks, gardens, balconies)",
+    "fewer farm chemicals in towns",
+    "strong winds"
+   ],
+   "keywords": [
+    [
+     "chef",
+     "lina",
+     "park"
+    ],
+    [
+     "local honey",
+     "breakfast"
+    ],
+    [
+     "60",
+     "kilogram",
+     "kg"
+    ],
+    [
+     "variety",
+     "flower",
+     "garden",
+     "balcon"
+    ],
+    [
+     "chemical",
+     "fewer"
+    ],
+    [
+     "wind"
+    ]
+   ],
+   "model": "Who: the head chef, Lina Park\nWhy: to have local honey for breakfast\nProduction: about 60 kg a year\nHealthy: variety of flowers in parks and gardens; fewer farm chemicals\nChallenge: strong winds"
+  },
+  {
+   "id": "0510-8",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Read the article.\n\nArticle: Bees on the roof (written for practice)\n\nThree years ago, the owners of the Grandview Hotel placed four beehives on its flat roof. The idea came from the head chef, Lina Park, who wanted local honey for the breakfast menu. The hives now produce about 60 kilograms of honey a year, and the hotel sells small jars in its shop.\n\nCity bees are healthier than many people expect. Parks, gardens and balconies offer a wide variety of flowers, and fewer farm chemicals are used in towns. However, beekeepers must check the hives every week in summer and protect them from strong winds, which is a particular problem on tall buildings.\n\nThe project has had other benefits. Guests can join a free monthly tour of the roof, wearing protective suits, and local schools visit to learn how bees pollinate plants. Staff say the bees have made them more aware of the environment: the hotel has since planted lavender on its terraces and stopped using pesticides in its garden.\n\nComplete the notes under the heading 'Wider benefits of the project'. Give FOUR points. [4]",
+   "marks": 4,
+   "points": [
+    "free monthly roof tours for guests",
+    "school visits to learn about pollination",
+    "staff more aware of the environment",
+    "lavender planted on terraces",
+    "stopped using pesticides in the garden",
+    "honey sold in the hotel shop"
+   ],
+   "keywords": [
+    [
+     "tour",
+     "guest"
+    ],
+    [
+     "school",
+     "pollinat"
+    ],
+    [
+     "aware",
+     "environment"
+    ],
+    [
+     "lavender"
+    ],
+    [
+     "pesticide"
+    ],
+    [
+     "shop",
+     "sell",
+     "sold",
+     "jar"
+    ]
+   ],
+   "model": "- free monthly tours for guests\n- schools visit to learn about pollination\n- staff more environmentally aware\n- lavender planted; pesticides stopped"
+  },
+  {
+   "id": "0510-9",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the three texts.\n\nThree adults describe learning a musical instrument (written for practice).\n\nA - Daniel: I started the cello at 45. My teacher is half my age, which felt strange at first, but she is very patient. My only regret is that I didn't begin years ago, when my fingers were more flexible.\n\nB - Priya: I bought a second-hand saxophone after my children left home. I expected to practise every day, but in reality I manage twice a week. Still, playing in a local band has given me a whole new group of friends.\n\nC - Tomasz: I was sure I had no musical talent, so I was amazed when I passed my first piano exam with a distinction. I practise late at night with headphones on, so my neighbours never complain.\n\nWhich person was surprised by their own success?",
+   "options": [
+    "Daniel (A)",
+    "Priya (B)",
+    "None of them",
+    "Tomasz (C)"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Tomasz 'was amazed' when he passed with a distinction despite thinking he had no talent."
+  },
+  {
+   "id": "0510-10",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the three texts.\n\nThree adults describe learning a musical instrument (written for practice).\n\nA - Daniel: I started the cello at 45. My teacher is half my age, which felt strange at first, but she is very patient. My only regret is that I didn't begin years ago, when my fingers were more flexible.\n\nB - Priya: I bought a second-hand saxophone after my children left home. I expected to practise every day, but in reality I manage twice a week. Still, playing in a local band has given me a whole new group of friends.\n\nC - Tomasz: I was sure I had no musical talent, so I was amazed when I passed my first piano exam with a distinction. I practise late at night with headphones on, so my neighbours never complain.\n\nWhich person practises less than they intended?",
+   "options": [
+    "Priya (B)",
+    "Daniel (A)",
+    "Tomasz (C)",
+    "All three"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Priya 'expected to practise every day' but manages only twice a week."
+  },
+  {
+   "id": "0510-11",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the three texts.\n\nThree adults describe learning a musical instrument (written for practice).\n\nA - Daniel: I started the cello at 45. My teacher is half my age, which felt strange at first, but she is very patient. My only regret is that I didn't begin years ago, when my fingers were more flexible.\n\nB - Priya: I bought a second-hand saxophone after my children left home. I expected to practise every day, but in reality I manage twice a week. Still, playing in a local band has given me a whole new group of friends.\n\nC - Tomasz: I was sure I had no musical talent, so I was amazed when I passed my first piano exam with a distinction. I practise late at night with headphones on, so my neighbours never complain.\n\nWhich person wishes they had started earlier?",
+   "options": [
+    "Priya (B)",
+    "Daniel (A)",
+    "Tomasz (C)",
+    "Priya and Tomasz"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Daniel: 'My only regret is that I didn't begin years ago.'"
+  },
+  {
+   "id": "0510-12",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the three texts.\n\nThree adults describe learning a musical instrument (written for practice).\n\nA - Daniel: I started the cello at 45. My teacher is half my age, which felt strange at first, but she is very patient. My only regret is that I didn't begin years ago, when my fingers were more flexible.\n\nB - Priya: I bought a second-hand saxophone after my children left home. I expected to practise every day, but in reality I manage twice a week. Still, playing in a local band has given me a whole new group of friends.\n\nC - Tomasz: I was sure I had no musical talent, so I was amazed when I passed my first piano exam with a distinction. I practise late at night with headphones on, so my neighbours never complain.\n\nWhich person mentions a social benefit of playing?",
+   "options": [
+    "Daniel (A)",
+    "Tomasz (C)",
+    "Priya (B)",
+    "None of them"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Priya's band has given her 'a whole new group of friends'."
+  },
+  {
+   "id": "0510-13",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the article.\n\nArticle: Bees on the roof (written for practice)\n\nThree years ago, the owners of the Grandview Hotel placed four beehives on its flat roof. The idea came from the head chef, Lina Park, who wanted local honey for the breakfast menu. The hives now produce about 60 kilograms of honey a year, and the hotel sells small jars in its shop.\n\nCity bees are healthier than many people expect. Parks, gardens and balconies offer a wide variety of flowers, and fewer farm chemicals are used in towns. However, beekeepers must check the hives every week in summer and protect them from strong winds, which is a particular problem on tall buildings.\n\nThe project has had other benefits. Guests can join a free monthly tour of the roof, wearing protective suits, and local schools visit to learn how bees pollinate plants. Staff say the bees have made them more aware of the environment: the hotel has since planted lavender on its terraces and stopped using pesticides in its garden.\n\nExercise 4-style. According to the article, what is TRUE about city bees?",
+   "options": [
+    "They may be healthier than people expect",
+    "They never need checking in summer",
+    "They only visit hotel gardens",
+    "They always produce more honey than country bees"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The text says city bees are healthier 'than many people expect'. Options with 'never', 'only' and 'always' are too strong."
+  },
+  {
+   "id": "0510-14",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "In Exercise 4 multiple choice, an option repeats exact words from the text. What should you remember?",
+   "options": [
+    "It is always the correct answer",
+    "It must be wrong",
+    "It may be a trap that uses the same words but changes the meaning",
+    "You should choose it if unsure"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Distractors often reuse words from the text but alter the meaning; match meaning, not words."
+  },
+  {
+   "id": "0510-15",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Exercise 5 task: Your cousin is coming to stay with you for a week during the school holidays. Write an email to your cousin.\nIn your email:\n- say what you have planned for the week\n- explain what they should bring and why\n- suggest something you could do together on the last day.\nWrite 120-160 words. [6 content marks: list what a top-band answer must include]",
+   "marks": 6,
+   "points": [
+    "All three prompts covered",
+    "Plans developed with details (activities, places, days)",
+    "What to bring with a reason for each item",
+    "A suggestion for the last day with a reason/detail",
+    "Informal friendly register (greeting, contractions, questions to the reader, warm sign-off)",
+    "Clear paragraphs with a purpose stated early; 120-160 words"
+   ],
+   "keywords": [
+    [
+     "all three",
+     "prompt"
+    ],
+    [
+     "plan",
+     "activit",
+     "visit"
+    ],
+    [
+     "bring",
+     "because"
+    ],
+    [
+     "last day",
+     "suggest",
+     "could"
+    ],
+    [
+     "informal",
+     "hi",
+     "contraction",
+     "friendly"
+    ],
+    [
+     "paragraph",
+     "purpose",
+     "160"
+    ]
+   ],
+   "model": "Hi Jamal,\n\nI can't wait for your visit next week! I've planned quite a lot. On Monday we're going to the water park, and on Wednesday Dad will drive us to the mountains for a picnic by the lake.\n\nDon't forget to bring your swimming things, obviously, but also a warm jacket, because it gets surprisingly cold in the mountains in the evening. If you have walking boots, pack those too - the path to the waterfall is quite rocky.\n\nOn your last day, how about cooking a meal together for the whole family? You could show us that amazing curry your mum taught you, and we could eat in the garden if it's sunny.\n\nLet me know what time your train arrives and I'll meet you at the station.\n\nSee you soon,\nSara"
+  },
+  {
+   "id": "0510-16",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which closing is most suitable for an informal email to a friend?",
+   "options": [
+    "Yours faithfully,",
+    "I look forward to your reply regarding this matter.",
+    "Respectfully submitted,",
+    "Can't wait to see you - write back soon!"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Informal emails end warmly and personally."
+  },
+  {
+   "id": "0510-17",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "In Exercise 5, what is the result of leaving out one of the three prompts?",
+   "options": [
+    "Nothing, if the email is long enough",
+    "The content mark is limited",
+    "The language mark doubles",
+    "You get zero marks"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "All prompts must be covered and developed; missing one limits the content mark."
+  },
+  {
+   "id": "0510-18",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Rewrite this paragraph from an informal email so that it is better developed. Keep it informal (40-60 words).\n\n'The concert was good. The band was good. I had a good time. You should come next time.' [3]",
+   "marks": 3,
+   "points": [
+    "Replaces repeated 'good' with precise, varied vocabulary",
+    "Adds a detail, reason or example to develop the point",
+    "Keeps informal features (contractions, direct address, exclamation, phrasal verbs) and links ideas with connectives"
+   ],
+   "keywords": [
+    [
+     "amazing",
+     "brilliant",
+     "incredible",
+     "fantastic",
+     "vocabular"
+    ],
+    [
+     "because",
+     "when",
+     "detail",
+     "example"
+    ],
+    [
+     "you'd",
+     "you'll",
+     "i'm",
+     "!",
+     "contraction"
+    ]
+   ],
+   "model": "The concert was absolutely brilliant! The band played all their old hits, and when the singer jumped into the crowd, everyone went wild. I lost my voice from singing along, but it was worth it. You'd love them, so you've got to come with me next time they're in town!"
+  },
+  {
+   "id": "0510-19",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which feature belongs in a REPORT rather than an article?",
+   "options": [
+    "A catchy title and a joke in the first line",
+    "A story told in the past tense",
+    "Lots of contractions and slang",
+    "A neutral tone, sections organised by aspects, and recommendations at the end"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Reports are neutral and organised, ending with recommendations."
+  },
+  {
+   "id": "0510-20",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which sentence is most appropriate for a formal essay?",
+   "options": [
+    "Many students believe that homework places unnecessary pressure on them.",
+    "Loads of kids reckon homework is a pain.",
+    "Homework? Ugh, no thanks!",
+    "I dunno if homework's a good idea."
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Formal register avoids contractions and slang and uses precise vocabulary."
+  },
+  {
+   "id": "0510-21",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Exercise 6 task: Your school is deciding whether to replace the school trip abroad with a week of local community projects. Here are some comments from students:\n'Trips abroad help us practise languages.'\n'Not everyone can afford to travel.'\nWrite an essay for your teacher giving your views. Write 120-160 words. [6]\n(Write the essay.)",
+   "marks": 6,
+   "points": [
+    "Introduces the issue clearly",
+    "Uses and rephrases the language-practice idea (benefit of trips)",
+    "Uses and rephrases the cost/fairness idea",
+    "Adds at least one own idea (e.g. community skills, environmental cost of flights)",
+    "Formal register, no contractions, linking phrases (however, moreover)",
+    "Conclusion with a clear opinion"
+   ],
+   "keywords": [
+    [
+     "introduc",
+     "issue",
+     "decid"
+    ],
+    [
+     "language",
+     "practi",
+     "abroad"
+    ],
+    [
+     "afford",
+     "cost",
+     "expens",
+     "fair"
+    ],
+    [
+     "communit",
+     "environment",
+     "flight",
+     "skill"
+    ],
+    [
+     "however",
+     "moreover",
+     "formal"
+    ],
+    [
+     "conclusion",
+     "in my view",
+     "opinion",
+     "overall"
+    ]
+   ],
+   "model": "Should the trip abroad be replaced?\n\nOur school is considering replacing its annual trip abroad with a week of local community projects. Both options have clear advantages.\n\nOn the one hand, travelling to another country gives students a rare chance to use the languages they study in real situations, which builds confidence far more quickly than classroom practice. Moreover, experiencing a different culture broadens our understanding of the world.\n\nOn the other hand, the trip is expensive, and some families simply cannot pay, which means certain students are excluded. A community week would involve everyone. Students could gain practical skills, such as organising events or improving local parks, while also reducing the environmental impact of long flights.\n\nIn my view, the school should run community projects every year and offer a cheaper, optional trip every two years. This would be fairer while keeping the benefits of travel."
+  },
+  {
+   "id": "0510-22",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Exercise 6 task: Write a review of a cafe for your school magazine. List the four parts a good review should contain, with an example for each. [4]",
+   "marks": 4,
+   "points": [
+    "Introduce/name what is reviewed (e.g. 'The Green Cup on Station Road')",
+    "Brief description (setting, menu, prices)",
+    "Evaluation of strengths and weaknesses (e.g. tasty smoothies but slow service)",
+    "Recommendation to the reader (who would enjoy it)"
+   ],
+   "keywords": [
+    [
+     "name",
+     "introduc"
+    ],
+    [
+     "descri",
+     "menu",
+     "price",
+     "setting"
+    ],
+    [
+     "strength",
+     "weakness",
+     "but",
+     "evaluat"
+    ],
+    [
+     "recommend",
+     "should",
+     "worth"
+    ]
+   ],
+   "model": "1. Introduction naming the cafe: 'The Green Cup, a new cafe on Station Road...'\n2. Description: bright, plant-filled room; smoothies and wraps under 5 dollars.\n3. Evaluation: the mango smoothie is delicious, but service was slow at lunchtime.\n4. Recommendation: ideal for students after school, but avoid it if you are in a hurry."
+  },
+  {
+   "id": "0510-23",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "In Exercises 5 and 6, how are the 15 marks divided?",
+   "options": [
+    "10 content + 5 language",
+    "6 content + 9 language",
+    "7.5 content + 7.5 language",
+    "15 language"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Content (task fulfilment) is up to 6 marks; language (range, accuracy, organisation) up to 9."
+  },
+  {
+   "id": "0510-24",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which sentence would best demonstrate grammatical range to an examiner?",
+   "options": [
+    "I like the park. It is nice.",
+    "Park good. Very good.",
+    "The park, which was redesigned last year, would be even better if more benches were added.",
+    "I like the park and I like the trees and I like the lake."
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "It combines a relative clause, a passive and a second conditional, with good control."
+  },
+  {
+   "id": "0510-25",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "This student paragraph is accurate but simple. Rewrite it to show greater range of vocabulary and linking, then name two improvements. [4]\n\n'Our town has a problem. There is a lot of traffic. It is bad for the air. The council should do something. They should make more bike lanes.'",
+   "marks": 4,
+   "points": [
+    "Varied linking/cohesive devices (as a result, which, therefore)",
+    "Precise topic vocabulary replacing vague words (congestion, pollution, air quality)",
+    "Complex structures: relative clause, passive, modal, conditional",
+    "Correct identification of two improvements made"
+   ],
+   "keywords": [
+    [
+     "as a result",
+     "which",
+     "therefore",
+     "consequently",
+     "link"
+    ],
+    [
+     "congestion",
+     "pollution",
+     "air quality",
+     "vocabular"
+    ],
+    [
+     "relative",
+     "passive",
+     "conditional",
+     "modal",
+     "if"
+    ],
+    [
+     "improve",
+     "name"
+    ]
+   ],
+   "model": "Our town suffers from heavy traffic congestion, which is seriously damaging air quality. As a result, residents with breathing problems are increasingly affected. If the council created a network of safe cycle lanes, many short car journeys could be replaced, and pollution would fall.\nImprovements: (1) precise vocabulary such as 'congestion' and 'air quality' instead of 'a lot of traffic' and 'bad'; (2) linking and complex grammar - a relative clause ('which...'), 'As a result', a passive and a second conditional."
+  },
+  {
+   "id": "0510-26",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Listening practice - read the transcript (written for practice):\n'Woman: I was going to take the 8.15 train, but they've cancelled it, so I'll be on the 8.40 instead - the one that arrives at 10.05.'\n\nWhich train will the woman catch?",
+   "options": [
+    "The 8.40",
+    "The 8.15",
+    "The 10.05",
+    "The 8.50"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "She mentions 8.15 but it has been cancelled. Speakers often mention options that are then rejected."
+  },
+  {
+   "id": "0510-27",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Listening practice - transcript (written for practice):\n'Man: People assume I chose engineering because my father was an engineer. Actually, it was a school trip to a dam that did it - watching all that water controlled by one design.'\n\nWhy did the man choose engineering?",
+   "options": [
+    "His father wanted him to",
+    "He enjoyed water sports",
+    "He was inspired by a school trip to a dam",
+    "A teacher recommended it"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "'Actually' signals the real reason; the father is a distractor."
+  },
+  {
+   "id": "0510-28",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "How many times do you hear each recording in Component 2?",
+   "options": [
+    "Once",
+    "It depends on the exercise",
+    "Three times",
+    "Twice"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Each recording is heard twice; use the first listening to choose and the second to check."
+  },
+  {
+   "id": "0510-29",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "In Listening Exercise 4, six speakers are matched to eight statements. What does this mean?",
+   "options": [
+    "Each statement is used once",
+    "Two statements will not be used",
+    "Some speakers match two statements",
+    "You may leave two speakers blank"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "With eight statements for six speakers, two statements are distractors that are not used."
+  },
+  {
+   "id": "0510-30",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Describe three things you should do during Component 2 to avoid losing marks. [3]",
+   "marks": 3,
+   "points": [
+    "Use reading time to underline key words and predict what you might hear",
+    "Choose on the first listening and check on the second; do not get stuck on one item",
+    "Listen for the confirmed answer, not options that are rejected or corrected",
+    "Transfer answers carefully in the 6 minutes, checking question numbers line up"
+   ],
+   "keywords": [
+    [
+     "underline",
+     "predict",
+     "key word"
+    ],
+    [
+     "first",
+     "second",
+     "check",
+     "stuck"
+    ],
+    [
+     "reject",
+     "correct",
+     "distract",
+     "actually"
+    ],
+    [
+     "transfer",
+     "answer sheet",
+     "number"
+    ]
+   ],
+   "model": "I would use the reading time to underline key words and predict the type of answer. I would choose my answers on the first listening and confirm them on the second, ignoring options that the speaker mentions but then rejects. Finally, I would transfer my answers carefully during the 6 minutes, checking each question number matches the answer sheet."
+  },
+  {
+   "id": "0510-31",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "In Speaking Part 2, how long can you prepare, and can you write notes?",
+   "options": [
+    "5 minutes, with notes",
+    "No preparation time at all",
+    "2 minutes, with a cue card",
+    "Up to 1 minute, without written notes"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "You have up to one minute to prepare and may not write notes."
+  },
+  {
+   "id": "0510-32",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which of these is NOT one of the four Speaking assessment criteria?",
+   "options": [
+    "Handwriting",
+    "Pronunciation",
+    "Development",
+    "Grammar"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Speaking is marked on grammar, vocabulary, development and pronunciation (10 marks each)."
+  },
+  {
+   "id": "0510-33",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "The examiner asks a question you do not understand. What should you do?",
+   "options": [
+    "Stay silent until the next question",
+    "Ask politely for it to be repeated",
+    "Answer a different question",
+    "Switch to your first language"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Asking for repetition is natural and not penalised."
+  },
+  {
+   "id": "0510-34",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Examiner: 'Do you think young people spend too much time online?' A student answers: 'Yes, I think so.' Give a better-developed answer of 50-80 words. [4]",
+   "marks": 4,
+   "points": [
+    "States a clear view",
+    "Gives a reason",
+    "Gives a specific example",
+    "Adds a contrasting idea / balance, using discourse markers"
+   ],
+   "keywords": [
+    [
+     "think",
+     "view",
+     "opinion",
+     "believe"
+    ],
+    [
+     "because",
+     "reason"
+    ],
+    [
+     "example",
+     "for instance",
+     "my",
+     "friend"
+    ],
+    [
+     "on the other hand",
+     "however",
+     "although",
+     "but"
+    ]
+   ],
+   "model": "To be honest, I think many of us do spend too much time online, mainly because social media apps are designed to keep us scrolling. For example, my younger brother can spend three hours a night watching short videos. On the other hand, the internet is essential for schoolwork and keeping in touch with relatives abroad, so the real issue is balance rather than time alone."
+  },
+  {
+   "id": "0510-35",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Choose the correct sentence.",
+   "options": [
+    "I have visited Rome last year.",
+    "I have visit Rome last year.",
+    "I visited Rome last year.",
+    "I was visiting Rome last year since."
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "A finished time ('last year') needs the past simple."
+  },
+  {
+   "id": "0510-36",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "If I ___ more free time, I would learn to play the guitar.",
+   "options": [
+    "had",
+    "have",
+    "will have",
+    "would have"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Second conditional: If + past simple, would + infinitive."
+  },
+  {
+   "id": "0510-37",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "If she had left earlier, she ___ the bus.",
+   "options": [
+    "would catch",
+    "will catch",
+    "would have caught",
+    "had caught"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Third conditional: If + past perfect, would have + past participle."
+  },
+  {
+   "id": "0510-38",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "The woman ___ bag was stolen reported it to the police.",
+   "options": [
+    "who",
+    "which",
+    "where",
+    "whose"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "'Whose' shows possession in a relative clause."
+  },
+  {
+   "id": "0510-39",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Choose the correct verb: 'The number of students who cycle to school ___ increasing.'",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "have"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "'The number of...' takes a singular verb."
+  },
+  {
+   "id": "0510-40",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which sentence uses the passive correctly?",
+   "options": [
+    "The students were organised the concert.",
+    "The concert organised by the students was.",
+    "The concert was organise by students.",
+    "The concert was organised by the students."
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Passive: be + past participle (was organised)."
+  },
+  {
+   "id": "0510-41",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "I really enjoy ___ in the sea, but I have decided ___ a lifeguard course first.",
+   "options": [
+    "swimming / to take",
+    "to swim / taking",
+    "swim / take",
+    "swimming / taking"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "enjoy + -ing; decide + to-infinitive."
+  },
+  {
+   "id": "0510-42",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "Correct the error in each sentence.\n(a) She don't like spicy food.\n(b) I am living here since 2020.\n(c) He is more taller than his brother.\n(d) We should to leave now. [4]",
+   "marks": 4,
+   "points": [
+    "(a) She doesn't like spicy food.",
+    "(b) I have lived / have been living here since 2020.",
+    "(c) He is taller than his brother.",
+    "(d) We should leave now."
+   ],
+   "keywords": [
+    [
+     "doesn't",
+     "does not"
+    ],
+    [
+     "have lived",
+     "have been living",
+     "i've"
+    ],
+    [
+     "is taller"
+    ],
+    [
+     "should leave"
+    ]
+   ],
+   "model": "(a) She doesn't like spicy food.\n(b) I have lived here since 2020.\n(c) He is taller than his brother.\n(d) We should leave now."
+  },
+  {
+   "id": "0510-43",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is the more formal equivalent of 'put off' in 'They put off the meeting'?",
+   "options": [
+    "cancelled",
+    "postponed",
+    "organised",
+    "attended"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "put off = postpone (delay to a later time)."
+  },
+  {
+   "id": "0510-44",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Choose the natural collocation: 'We need to ___ a decision by Friday.'",
+   "options": [
+    "do",
+    "take up",
+    "make",
+    "get"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "'make a decision' is the standard collocation."
+  },
+  {
+   "id": "0510-45",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "'Although she agreed to help, she seemed ___, checking her watch and sighing.' Which word fits best?",
+   "options": [
+    "reluctant",
+    "enthusiastic",
+    "relieved",
+    "delighted"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Checking her watch and sighing suggests reluctance (unwillingness)."
+  },
+  {
+   "id": "0510-46",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which phrasal verb means 'discover information'?",
+   "options": [
+    "look forward to",
+    "set up",
+    "find out",
+    "put off"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "find out = discover."
+  },
+  {
+   "id": "0510-47",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Replace each informal word or phrase in brackets with a more formal alternative suitable for a report to a school principal.\n'Students (got) new laptops last term, and (a lot of) them say they (find out) information faster. However, some teachers are (not sure) about screen time.' [4]",
+   "marks": 4,
+   "points": [
+    "got -> received / obtained / were given",
+    "a lot of -> many / a large number of / a great deal of",
+    "find out -> discover / obtain",
+    "not sure -> uncertain / sceptical / concerned"
+   ],
+   "keywords": [
+    [
+     "received",
+     "obtained",
+     "given"
+    ],
+    [
+     "many",
+     "large number",
+     "majority",
+     "great deal"
+    ],
+    [
+     "discover",
+     "obtain",
+     "locate"
+    ],
+    [
+     "uncertain",
+     "sceptical",
+     "concerned",
+     "doubtful",
+     "unsure"
+    ]
+   ],
+   "model": "Students received new laptops last term, and many of them report that they discover information faster. However, some teachers are sceptical about screen time."
+  },
+  {
+   "id": "0510-48",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which text type usually ends with a recommendation to the reader about whether to try something?",
+   "options": [
+    "Informal email",
+    "Instruction leaflet",
+    "Narrative",
+    "Review"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A review describes, evaluates and recommends."
+  },
+  {
+   "id": "0510-49",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which feature is typical of an article for a school magazine?",
+   "options": [
+    "'Dear Sir or Madam'",
+    "A title and direct address to readers",
+    "Numbered recommendations only",
+    "A list of references"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Articles have a title, engaging opening, direct address and a memorable ending."
+  },
+  {
+   "id": "0510-50",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "Name the likely text type for each extract and give one feature that helped you decide.\n(a) 'Findings: 72% of students surveyed said the canteen queue was too long.'\n(b) 'Hey Leo! Guess what happened at the match yesterday...'\n(c) 'Have you ever wondered what your phone does while you sleep? Read on...' [3]",
+   "marks": 3,
+   "points": [
+    "(a) report - heading 'Findings' / statistics / neutral tone",
+    "(b) informal email - casual greeting, exclamation, chatty question",
+    "(c) article - rhetorical question engaging readers / direct address 'Read on'"
+   ],
+   "keywords": [
+    [
+     "report",
+     "finding",
+     "statistic",
+     "%"
+    ],
+    [
+     "email",
+     "hey",
+     "informal",
+     "greeting"
+    ],
+    [
+     "article",
+     "question",
+     "read on",
+     "direct address"
+    ]
+   ],
+   "model": "(a) Report: the heading 'Findings' and the neutral statistic.\n(b) Informal email: the casual greeting 'Hey Leo!'.\n(c) Article: it opens with a rhetorical question and addresses the reader directly ('Read on')."
+  }
+ ]
+}

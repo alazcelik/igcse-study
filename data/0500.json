@@ -1,0 +1,776 @@
+{
+ "code": "0500",
+ "name": "First Language English",
+ "tiers": [
+  "All"
+ ],
+ "syllabusYears": "2027-2029",
+ "currentStructureFrom": 2027,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/635230-2024-2026-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/663781-syllabus-changes-international-.pdf",
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-english-first-language-0500/",
+  "https://www.cienotes.com/wp-content/uploads/2018/07/357850-2019-syllabus.pdf (third-party copy of the official 2019 syllabus, used only for the pre-2020 legacy structure)"
+ ],
+ "unverified": [
+  "The exact number and mark split of sub-questions inside Paper 1 Question 1 and Question 3 in real 2027 papers (only the totals are fixed by the syllabus; check the 2027 specimen paper).",
+  "Legacy 2018 structure: assumed identical to the 2019 syllabus (verified from a copy of the 2019 syllabus only).",
+  "Legacy 2020-2023 structure: assumed identical to 2024-2026 apart from writing accuracy (W5) being assessed in Paper 1 before 2024; the 2024 syllabus says W5 was removed from Paper 1 Q1(f) and Q3, but the 2020-2023 syllabus itself was not read.",
+  "Component 4 'minutes' is given as 12 (upper end of the approx. 10-12 minute test); it is not a fixed duration.",
+  "Grade thresholds for 2027 are not published until after the exams."
+ ],
+ "changes": [
+  "New syllabus for 2027-2029. It is first examined in March 2027 (India only); everyone else meets it first in May/June 2027. So June 2027 is one of the first series in this format: few real past papers exist, so the 2027 specimen papers are the most accurate practice.",
+  "Paper 1 Reading is still 2 hours and 80 marks, but it now has FOUR compulsory questions worth 20 marks each (2020-2026 papers had three questions worth 30, 25 and 25).",
+  "Old Paper 1 Question 1 (comprehension on Text A plus summary on Text B, 30 marks) is now split: new Q1 = comprehension on Text A (20 marks, can test all five reading skills); new Q2 = summary on Text B.",
+  "New Q2: 2(a) is the selective summary (still max 120 words, 15 marks: 10 reading + 5 writing) and 2(b) is a NEW 5-mark short question on attitudes and opinions in Text B.",
+  "New Q3 (Text C, 20 marks): word-meaning questions are now worth 2 marks each and words are shown in bold instead of underlined. The language (writer's effects) task is now 200-250 words and worth 10 marks (old: 200-300 words, 15 marks).",
+  "New Q4 extended response to reading (Text C) is 20 marks: 10 reading + 10 writing, about 250-300 words (old Q3 was 25 marks: 15 reading + 10 writing, 250-350 words). Text types are still letter, report, journal, speech, interview or article.",
+  "Paper 1 texts now total about 1400 words (old papers: Texts A and B about 700-750 words each and Text C 500-650 words), so the reading load is lighter.",
+  "Paper 2 Section A Directed Writing (40 marks) is now two parts: 1(a) a 5-mark structured question analysing the source text(s), including how writers create effects (new for this paper), and 1(b) the 250-350 word speech/letter/article/report worth 35 (10 reading + 25 writing). Source texts are shorter: 550-650 words (was 650-750).",
+  "Paper 2 Section B Composition is unchanged: one of four titles (two descriptive, two narrative), 350-450 words, 40 marks. Marking criteria wording has been updated for all papers.",
+  "Coursework (Component 3) and the Speaking and Listening Test (Component 4) keep the same tasks and marks; their marking criteria and the forms allowed in coursework were updated.",
+  "Using 2020-2026 past papers: the texts and skills are still excellent practice, but renumber in your head (old Q1 comprehension+summary = new Q1+Q2; old Q2 = new Q3; old Q3 = new Q4) and scale your timing to the new marks.",
+  "Using 2018-2019 past papers: these come from an older tiered syllabus (Core Paper 1 or Extended Paper 2, each 50 marks; Paper 3 Directed Writing and Composition 50 marks). The task types are similar but mark totals and question order are different."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Reading",
+   "tier": "All",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Directed Writing and Composition (or Component 3)",
+   "tier": "All",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 3,
+   "name": "Coursework Portfolio (alternative to Paper 2)",
+   "tier": "All",
+   "duration": null,
+   "minutes": null,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": null,
+   "type": "coursework"
+  },
+  {
+   "paper": 4,
+   "name": "Speaking and Listening Test (optional, separately endorsed 1-5)",
+   "tier": "All",
+   "duration": "approx. 10-12 min",
+   "minutes": 12,
+   "marks": 40,
+   "weight": "Separately endorsed",
+   "calculator": null,
+   "type": "oral"
+  }
+ ],
+ "legacyComponents": [
+  {
+   "paper": 1,
+   "name": "Reading [2020-2026 papers: Q1 comprehension + summary 30, Q2 short answers + language task 25, Q3 extended response 25]",
+   "tier": "All",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Directed Writing and Composition [2020-2026: Section A single 40-mark directed writing task; Section B composition 40]",
+   "tier": "All",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 3,
+   "name": "Coursework Portfolio [2020-2026]",
+   "tier": "All",
+   "duration": null,
+   "minutes": null,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": null,
+   "type": "coursework"
+  },
+  {
+   "paper": 4,
+   "name": "Speaking and Listening Test [2020-2026, separately endorsed]",
+   "tier": "All",
+   "duration": "approx. 10-12 min",
+   "minutes": 12,
+   "marks": 40,
+   "weight": "Separately endorsed",
+   "calculator": null,
+   "type": "oral"
+  },
+  {
+   "paper": 1,
+   "name": "Reading Passages (Core) [2018-2019, grades C-G]",
+   "tier": "Core",
+   "duration": "1h 45m",
+   "minutes": 105,
+   "marks": 50,
+   "weight": "50%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Reading Passages (Extended) [2018-2019, grades A*-E]",
+   "tier": "Extended",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 50,
+   "weight": "50%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 3,
+   "name": "Directed Writing and Composition [2018-2019: directed writing 25 + composition 25]",
+   "tier": "All",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 50,
+   "weight": "50%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 4,
+   "name": "Coursework Portfolio [2018-2019, alternative to Paper 3]",
+   "tier": "All",
+   "duration": null,
+   "minutes": null,
+   "marks": 50,
+   "weight": "50%",
+   "calculator": null,
+   "type": "coursework"
+  },
+  {
+   "paper": 5,
+   "name": "Speaking and Listening Test [2018-2019, separately endorsed]",
+   "tier": "All",
+   "duration": "approx. 10-12 min",
+   "minutes": 12,
+   "marks": 30,
+   "weight": "Separately endorsed",
+   "calculator": null,
+   "type": "oral"
+  },
+  {
+   "paper": 6,
+   "name": "Speaking and Listening Coursework [2018-2019, separately endorsed]",
+   "tier": "All",
+   "duration": null,
+   "minutes": null,
+   "marks": 30,
+   "weight": "Separately endorsed",
+   "calculator": null,
+   "type": "oral"
+  }
+ ],
+ "topics": [
+  {
+   "id": "1",
+   "title": "Exam overview and timing",
+   "ext": false,
+   "notes": [
+    "Everyone takes Paper 1 (Reading) plus EITHER Paper 2 (Directed Writing and Composition) OR Component 3 (Coursework Portfolio). Each route is 50% + 50%; grades A* to G.",
+    "Paper 1: 2 hours, 80 marks, four compulsory 20-mark questions on three texts (A, B, C) printed in a separate insert, about 1400 words in total.",
+    "Spend roughly 15 minutes reading the three texts before writing; then aim for about 25 minutes per 20-mark question.",
+    "Paper 2: 2 hours, 80 marks. Section A directed writing (1(a) 5 marks + 1(b) 35 marks) and Section B composition (40 marks). Split your time roughly evenly between the two sections.",
+    "Component 4 Speaking and Listening is optional and graded separately (1 high to 5 low); it does not change your A*-G grade.",
+    "No dictionaries in Paper 1 or Paper 2. Answers are written in the spaces on the question paper.",
+    "Reading skills (R1-R5): explicit meaning, implicit meaning and attitudes, analysing and developing ideas, how writers create effects, selecting information for a purpose.",
+    "Writing skills (W1-W5): expressing thoughts and feelings, organising ideas for effect, range of vocabulary and sentences, suitable register for audience, and accurate spelling, punctuation and grammar.",
+    "Mark allocations tell you how much to write: a 2-mark answer needs two clear points or a precise explanation, not a paragraph.",
+    "Keep 5 minutes at the end of each paper to check spelling, missing words and that you answered every part."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Comprehension: explicit and implicit meaning (Paper 1 Q1)",
+   "ext": false,
+   "notes": [
+    "Q1 is about Text A and is made of short sub-questions worth 20 marks in total.",
+    "Explicit questions ask for what the text states directly: locate the exact detail, then answer briefly and precisely.",
+    "Implicit questions ask what the text suggests: thoughts, feelings, attitudes or reasons that are hinted at rather than stated.",
+    "When asked to 'give' or 'identify', a short phrase is fine; when asked to 'explain', add why or how.",
+    "If a question asks for your own words, do not lift the key words from the text; rephrase them with accurate synonyms.",
+    "Look at line references: answers must come from the section of text named in the question.",
+    "One clear point per mark is a safe guide; do not hide a correct answer among wrong guesses, as contradictions can cancel credit.",
+    "Questions may now cover all five reading skills, including a small question on how the writer creates an effect.",
+    "Read the whole question stem twice and underline the focus word (for example 'feelings', 'reasons', 'two ways').",
+    "Use brief quotations only when the question invites them; otherwise explain in your own phrasing."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Summary writing (Paper 1 Q2)",
+   "ext": false,
+   "notes": [
+    "Q2 is based on Text B. Part 2(a) is a selective summary of no more than 120 words, worth 15 marks (10 for reading content, 5 for writing quality).",
+    "Selective means only the points that answer the focus of the question, such as 'the challenges of' or 'the benefits of'; ignore everything else.",
+    "Step 1: highlight relevant points in the text. Step 2: list them as brief notes in your own words. Step 3: turn the notes into one fluent paragraph.",
+    "Aim for around 10-12 distinct relevant points; group related points into single sentences to save words.",
+    "Write in continuous prose (no bullet points) and in your own words as far as possible; copying long chunks earns little writing credit.",
+    "Do not add opinions, examples, introductions or conclusions; every sentence should carry content.",
+    "Stay at or under 120 words: material beyond the limit is unlikely to be credited and wastes time.",
+    "Part 2(b) is a new 5-mark short question asking about attitudes or opinions in Text B; explain the attitude and support it with evidence from the text.",
+    "Use linking words that compress ideas (also, however, as well as, because) rather than repeating sentence openings.",
+    "Check that every point is distinct: two ways of saying the same idea earn credit only once."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Vocabulary and short-answer questions (Paper 1 Q3)",
+   "ext": false,
+   "notes": [
+    "Q3 is based on Text C and has short-answer sub-questions (10 marks) plus a language task (10 marks).",
+    "Word-meaning questions now show the words in bold and are worth 2 marks each, so give a precise meaning that fits the context.",
+    "Test your synonym by substituting it into the original sentence: it must keep the same sense and tone.",
+    "Explain words in your own words; repeating the word or a form of it (for example 'gloomy' for 'gloom') earns nothing.",
+    "Some questions ask what a phrase suggests about a character, place or situation; answer the 'suggests' part, not just the literal meaning.",
+    "Keep answers concise and matched to the mark allocation.",
+    "If asked for two things, number them (1) and (2) so the examiner can see both.",
+    "Build vocabulary by keeping a personal list of precise words for emotions, atmosphere, movement and sound."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Analysing language and writer's effects (Paper 1 Q3 language task)",
+   "ext": false,
+   "notes": [
+    "The language task asks you to explain how the writer uses language to convey meaning and create effect in two specified paragraphs of Text C; write about 200-250 words.",
+    "Choose around 3-4 strong word choices or phrases from EACH paragraph rather than commenting on many weak ones.",
+    "For each choice: quote it briefly, explain its literal meaning, then explain the connotations and what it makes the reader see, feel or think.",
+    "Focus on images: similes, metaphors, personification, sound effects and strong verbs, and explain how they work, not just their names.",
+    "Naming a device earns nothing on its own; marks come from explaining the effect in context.",
+    "Show how choices combine to build an overall impression or atmosphere in each paragraph.",
+    "Avoid general comments like 'it makes the reader want to read on' or 'it creates a picture'; be specific about what picture and why.",
+    "Short embedded quotations are best: the writer's phrase 'X' suggests...",
+    "Explore more than one possible connotation where it helps (the word may suggest both danger and excitement).",
+    "Useful verbs for analysis: suggests, implies, conveys, emphasises, evokes, contrasts, intensifies."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Extended response to reading (Paper 1 Q4)",
+   "ext": false,
+   "notes": [
+    "Q4 uses Text C. You write about 250-300 words in a set form: letter, report, journal, speech, interview or article. 20 marks: 10 reading + 10 writing.",
+    "Reading marks come from using and developing ideas from the text, including inferences, not just listing facts.",
+    "Address every bullet point in the task, roughly equally; each bullet usually targets a different part of the text.",
+    "Write in role if asked (for example as a character); stay consistent with the text's events and feelings.",
+    "Develop ideas: go beyond what is written by explaining likely thoughts, reasons or consequences that the text supports.",
+    "Writing marks reward a clear structure, a convincing voice and a register suitable for the audience.",
+    "Use the conventions of the form lightly: a greeting and sign-off for a letter, a clear purpose line for a report, dated personal reflection for a journal.",
+    "Do not copy long phrases from the text; transform the material into your own words.",
+    "Plan for 3-4 minutes: list the bullet points and note 2-3 text details for each."
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Directed writing: argue, discuss and persuade (Paper 2 Section A)",
+   "ext": false,
+   "notes": [
+    "Section A is based on one or two texts of about 550-650 words. Question 1(a) (5 marks) checks your analysis of the text(s), including the writer's views and methods.",
+    "Question 1(b) (35 marks: 10 reading + 25 writing) asks for a speech, letter, article or report of about 250-350 words that uses and evaluates ideas from the text(s).",
+    "Evaluate, do not just repeat: question how convincing an idea is, weigh evidence and show where views agree or conflict.",
+    "Decide your purpose: discursive (balanced), argumentative (taking a clear side with reasons) or persuasive (moving the reader to act).",
+    "Match register to audience: a speech to classmates can be lively; a letter to a council or head teacher should be formal and polite.",
+    "Plan: list key ideas from the text, decide your stance, then order points from strong to strongest with a clear conclusion.",
+    "Persuasive techniques: direct address, rhetorical questions, the rule of three, emotive language, counter-argument and rebuttal, a call to action.",
+    "Use discourse markers to guide the reader: firstly, furthermore, on the other hand, nevertheless, consequently, in conclusion.",
+    "Start strongly by stating the purpose of your piece; end with a memorable conclusion or call to action.",
+    "Accuracy matters: spelling, punctuation and grammar are part of the writing marks."
+   ]
+  },
+  {
+   "id": "8",
+   "title": "Descriptive writing (Paper 2 Section B)",
+   "ext": false,
+   "notes": [
+    "Section B offers four titles: two descriptive and two narrative. Write about 350-450 words; 40 marks for writing.",
+    "Description creates a picture and atmosphere; it should not turn into a story with a plot.",
+    "Use a structure: for example zoom from wide view to close detail, move through time (dawn to dusk), or move through a place.",
+    "Appeal to several senses: sight, sound, smell, touch and taste, not only what you see.",
+    "Choose precise nouns and verbs before adding adjectives; avoid stacking clichés.",
+    "Use imagery sparingly and freshly: one striking simile or metaphor is better than five tired ones.",
+    "Vary sentence lengths for effect: short sentences for impact, longer ones for flowing detail.",
+    "Keep a consistent tense and viewpoint (often present tense, first or third person).",
+    "Create a mood and develop it (calm turning tense, or busy turning empty) to give the piece shape.",
+    "End with an image that echoes the opening or captures the overall mood."
+   ]
+  },
+  {
+   "id": "9",
+   "title": "Narrative writing (Paper 2 Section B)",
+   "ext": false,
+   "notes": [
+    "A narrative tells a story with a clear shape: opening, development, complication, climax and resolution.",
+    "With only 350-450 words, keep to a few characters, a short time span and one main event.",
+    "Open in an engaging way: in the middle of action, with dialogue, or with an intriguing detail.",
+    "Show character through actions, speech and thoughts rather than long explanations.",
+    "Build tension by delaying information, using shorter sentences and focusing on small details.",
+    "Use dialogue sparingly and punctuate it correctly; start a new line for each new speaker.",
+    "Make the ending credible: avoid 'it was all a dream' or sudden unexplained rescues.",
+    "A twist or circular ending can be effective if prepared for earlier in the story.",
+    "Keep tense consistent, usually past tense, and control paragraphing to mark changes of time, place or speaker.",
+    "Plan for five minutes: decide the ending first so the story has direction."
+   ]
+  },
+  {
+   "id": "10",
+   "title": "Accuracy and style: spelling, punctuation and grammar",
+   "ext": false,
+   "notes": [
+    "Writing accuracy is assessed in Paper 2, coursework and the summary and extended response writing marks.",
+    "Common errors: comma splices (two sentences joined by a comma), missing apostrophes, its/it's, their/there/they're, affect/effect.",
+    "Use a range of punctuation for effect: semicolons to link related clauses, colons to introduce, dashes for asides, question marks for rhetorical questions.",
+    "Vary sentence openings: begin with an adverb, a verb ending in -ing, a prepositional phrase or a subordinate clause.",
+    "Vary sentence types: simple for impact, compound for balance, complex for explaining causes and conditions.",
+    "Paragraph clearly: a new paragraph for each new idea, time, place or speaker.",
+    "Prefer precise vocabulary to show range, but never use a word you are unsure of.",
+    "Keep tense and person consistent throughout a piece.",
+    "Proofread for missing words, especially when writing quickly at the end of a paper."
+   ]
+  },
+  {
+   "id": "11",
+   "title": "Coursework Portfolio and Speaking and Listening",
+   "ext": false,
+   "notes": [
+    "Component 3 (instead of Paper 2): three assignments of about 500-800 words each, 80 marks total.",
+    "Assignment 1 (30 marks): discuss, argue and/or persuade in response to a text or texts; it also tests reading (15 of the 30 marks).",
+    "Assignment 2 (25 marks): descriptive writing. Assignment 3 (25 marks): narrative writing.",
+    "One first draft must be included in the portfolio; it is not marked. Teachers may only give general feedback on drafts.",
+    "Dictionaries may be used for coursework, and work may be handwritten or word-processed.",
+    "Component 4 (optional) Part 1: a 3-4 minute individual talk on a topic you choose; you may use one small cue card with key points only (not sentences).",
+    "Component 4 Part 2: a 7-8 minute conversation with the teacher that develops your topic into wider issues; 20 marks (10 speaking + 10 listening).",
+    "In the talk, show organisation, awareness of audience and a range of spoken techniques; creative formats such as a monologue are allowed.",
+    "In the conversation, extend answers with reasons and examples, and respond to what the examiner actually says."
+   ]
+  },
+  {
+   "id": "12",
+   "title": "Command words and question focus",
+   "ext": false,
+   "notes": [
+    "Analyse: look closely at parts and show how they relate and create meaning.",
+    "Evaluate: judge how important, convincing or effective something is.",
+    "Explain: give reasons or show how and why, supported with evidence.",
+    "Identify / Give: pick out or state an answer from the text without long explanation.",
+    "Describe: give the main features of something.",
+    "Suggest: put forward reasonable ideas where more than one answer may be valid.",
+    "Justify: back up a view with evidence or argument.",
+    "Outline: give the main points briefly.",
+    "Assess / Consider: weigh the given information and reach a reasoned view."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "How many questions are in the 2027 Paper 1 Reading and how are marks split?",
+   "a": "Four compulsory questions, each worth 20 marks, for a total of 80 marks in 2 hours.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Which two routes can you take for the second half of 0500?",
+   "a": "Paper 2 Directed Writing and Composition (2 hours, 80 marks) or Component 3 Coursework Portfolio (80 marks). Each is worth 50%.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Does the Speaking and Listening Test affect your 0500 grade?",
+   "a": "No. Component 4 is optional and reported separately as grade 1 (high) to 5 (low); it does not change the A*-G grade.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Roughly how long should you spend reading the texts in Paper 1?",
+   "a": "About 15 minutes for the three texts, leaving about 25 minutes per 20-mark question.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "How long are the Paper 1 texts in total under the 2027 syllabus?",
+   "a": "About 1400 words across Texts A, B and C, printed in a separate insert.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "When is the 2027 0500 syllabus first examined?",
+   "a": "March 2027 in India; May/June 2027 for other schools. It runs for 2027, 2028 and 2029.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What is the difference between an explicit and an implicit question?",
+   "a": "Explicit: the answer is stated directly in the text. Implicit: you must infer an idea, feeling or attitude that is suggested but not stated.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "A comprehension question says 'in your own words'. What must you avoid?",
+   "a": "Copying the key words of the text. Replace them with accurate words of your own that keep the meaning.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why should you avoid writing several guesses in a short answer?",
+   "a": "A wrong idea alongside a right one can contradict it and cost the mark. Give one clear, confident answer per mark.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Which text is Question 1 based on?",
+   "a": "Text A. Question 2 uses Text B and Questions 3 and 4 use Text C.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "How should you answer an 'explain' comprehension question worth 2 marks?",
+   "a": "Make the point, then add why or how it is so, using the text as support. Two linked ideas usually match two marks.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What is the word limit for the Paper 1 summary?",
+   "a": "No more than 120 words of continuous writing (Question 2(a)).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "How are the 15 marks for the summary 2(a) split?",
+   "a": "10 marks for reading (selecting relevant points) and 5 marks for writing (organisation, own words, concise style).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What does 'selective' summary mean?",
+   "a": "Including only the points that match the question's focus and leaving out everything else in the text, even interesting material.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Give a three-step method for the summary.",
+   "a": "1) Highlight relevant points in Text B. 2) Note them briefly in your own words. 3) Combine them into one fluent paragraph within 120 words.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Should a summary have an introduction and conclusion?",
+   "a": "No. Start straight with relevant content and stop when the points are covered. Opinions and examples waste words.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What is the new Question 2(b) in the 2027 Paper 1?",
+   "a": "A 5-mark short-answer question about attitudes or opinions in Text B, asking you to interpret them and support your view with the text.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Can a summary be written in bullet points?",
+   "a": "No. It must be continuous prose, written as a paragraph.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "How many marks is each word-meaning question in Q3 worth under the 2027 syllabus?",
+   "a": "2 marks each. The target words are printed in bold (older papers underlined them).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "How can you test whether your synonym is right?",
+   "a": "Put it into the original sentence in place of the word. It should keep the same meaning and tone in that context.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "A question asks what a phrase 'suggests'. What does a full answer include?",
+   "a": "The implied meaning or impression, such as a feeling, attitude or quality, not just a dictionary definition of the words.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is the length and value of the 2027 language task?",
+   "a": "About 200-250 words, worth 10 marks, analysing how the writer uses language in two named paragraphs of Text C.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Why does naming a device not earn marks by itself?",
+   "a": "Marks are for explaining how the chosen words create meaning and effect. A label without explanation shows no understanding.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Give a three-part method for analysing a word choice.",
+   "a": "Quote it briefly, explain what it literally means in context, then explore its connotations and the effect on the reader's view or feelings.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What are connotations?",
+   "a": "The associations and feelings a word carries beyond its dictionary meaning. For example, 'lair' suggests danger and hiding, not just a home.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "How many choices should you analyse per paragraph in the language task?",
+   "a": "Around three or four well-chosen ones per paragraph, explored in depth, rather than many brief comments.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Why is 'it makes the reader want to read on' a weak comment?",
+   "a": "It could apply to almost any text. Good analysis says exactly what impression or feeling the specific words create, and why.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is personification? Give an original example.",
+   "a": "Giving human qualities to something non-human, for example 'the old house groaned under the wind', suggesting age, strain and suffering.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is the effect of an extended metaphor?",
+   "a": "A comparison developed across several phrases or sentences, building a strong unified impression, such as describing a city as a living body.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Which forms can the Paper 1 Q4 extended response take?",
+   "a": "Letter, report, journal, speech, interview or article.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "How are the 20 marks for Q4 divided?",
+   "a": "10 marks for reading (using and developing ideas from Text C) and 10 for writing (structure, voice, register). Write about 250-300 words.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What does it mean to 'develop' ideas from the text in Q4?",
+   "a": "Going beyond repeating facts: inferring thoughts, reasons or consequences that are supported by details in the text.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Why should you cover every bullet point in the Q4 task?",
+   "a": "Each bullet usually directs you to different material in the text. Missing one limits your reading mark.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "How is Paper 2 Section A divided from 2027?",
+   "a": "Question 1(a) is a 5-mark structured question analysing the text(s). Question 1(b) is the directed writing task worth 35 (10 reading + 25 writing).",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What is the length guide for the directed writing in 1(b)?",
+   "a": "About 250-350 words.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What does 'evaluate' mean in directed writing?",
+   "a": "Judging the ideas in the source texts by weighing how convincing, reliable or important they are, rather than just repeating them.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Name four persuasive techniques.",
+   "a": "Direct address (you), rhetorical questions, the rule of three, and counter-argument followed by rebuttal. Others include emotive language and a call to action.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What is the difference between discursive and argumentative writing?",
+   "a": "Discursive writing explores several sides in a balanced way before concluding. Argumentative writing takes a clear position and defends it.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "How should register change for a letter to a head teacher compared with a speech to classmates?",
+   "a": "The letter needs a formal, polite tone and standard conventions. The speech can be more direct, lively and personal, while staying controlled.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What is a call to action?",
+   "a": "A closing instruction or appeal urging the audience to do something specific, for example to sign a petition or change a habit.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What is the main difference between descriptive and narrative writing?",
+   "a": "Descriptive writing builds a picture and atmosphere with little plot. Narrative writing tells a story with events, development and an ending.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Give two ways to structure a descriptive piece.",
+   "a": "Move through time (morning to night), or zoom from a wide panorama to a small detail. Moving through a space also works.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What is the length guide for the composition?",
+   "a": "About 350-450 words, for 40 marks.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Why use more than one sense in description?",
+   "a": "Sound, smell, touch and taste make the scene feel real and immersive. Sight alone can make writing flat.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What is sibilance and what effect can it have?",
+   "a": "Repeated 's' sounds close together. It can suggest softness, whispering, hissing or menace, depending on context.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What five stages give a narrative a clear shape?",
+   "a": "Opening (exposition), rising action or development, complication, climax, and resolution.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Why keep a short story to a few characters and a short time span?",
+   "a": "With only 350-450 words, a narrow focus allows detail, tension and a satisfying ending instead of a rushed summary.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What does 'show, don't tell' mean?",
+   "a": "Revealing feelings and character through actions, speech and details instead of stating them. For example, shaking hands instead of 'she was nervous'.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "State two rules for punctuating dialogue.",
+   "a": "Put spoken words inside speech marks with punctuation inside the closing mark, and start a new line for each new speaker.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Why are 'it was all a dream' endings risky?",
+   "a": "They undo the story's events and seem unplanned, which weakens structure and reader engagement.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "What is a comma splice? How do you fix it?",
+   "a": "Two full sentences joined only by a comma. Fix it with a full stop, a semicolon, or a connective such as 'because' or 'but'.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "When do you use a semicolon?",
+   "a": "To join two closely related complete sentences without a connective, or to separate items in a complex list.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Explain its vs it's.",
+   "a": "'It's' is short for 'it is' or 'it has'. 'Its' shows possession, as in 'the dog wagged its tail'.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Name three ways to vary sentence openings.",
+   "a": "Start with an adverb (Slowly,...), a present participle (Running,...), or a subordinate clause (Although it was late,...).",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Why use a short sentence after several long ones?",
+   "a": "The contrast creates sudden emphasis or shock, highlighting a key moment.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "What are the three coursework assignments and their marks?",
+   "a": "1) Discuss/argue/persuade in response to a text or texts (30 marks). 2) Descriptive (25). 3) Narrative (25). Each is about 500-800 words.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "What must be included in the portfolio besides the final pieces?",
+   "a": "The first draft of one of the three assignments. It is not marked.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "What can you bring to the Individual Talk?",
+   "a": "One small cue card with key points only (not full sentences), plus limited illustrative material such as pictures or charts.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "How long are the two parts of the Speaking and Listening Test?",
+   "a": "Part 1 Individual Talk is about 3-4 minutes (20 marks). Part 2 Conversation is about 7-8 minutes (20 marks: 10 speaking, 10 listening).",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "What does the command word 'analyse' require?",
+   "a": "Examining parts of something in detail and showing how they work together to create meaning or effect.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "What does 'evaluate' require?",
+   "a": "Making a judgement about quality, importance or effectiveness, supported by reasons and evidence.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "What does 'justify' mean?",
+   "a": "Supporting a view or decision with evidence or argument.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "What does 'suggest' mean in an exam question?",
+   "a": "Offer reasonable ideas or proposals where more than one answer can be valid, based on your understanding.",
+   "ext": false
+  }
+ ]
+}

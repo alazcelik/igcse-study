@@ -1,0 +1,3030 @@
+{
+ "code": "0654",
+ "questions": [
+  {
+   "id": "0654-1",
+   "t": "B1",
+   "ext": false,
+   "type": "mcq",
+   "q": "A mammal removes urea from its body in urine. Which characteristic of living organisms does this show?",
+   "options": [
+    "Egestion",
+    "Sensitivity",
+    "Nutrition",
+    "Excretion"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Excretion is the removal of toxic waste products of metabolism (such as urea and CO₂) and excess substances. Egestion is the removal of undigested food, which was never part of metabolism."
+  },
+  {
+   "id": "0654-2",
+   "t": "B1",
+   "ext": false,
+   "type": "text",
+   "q": "Define the term growth and state one way growth differs from simply getting bigger by absorbing water. [2]",
+   "marks": 2,
+   "points": [
+    "Growth is a permanent increase in size",
+    "and in dry mass (water uptake alone is temporary / does not increase dry mass)"
+   ],
+   "keywords": [
+    [
+     "permanent",
+     "increase in size"
+    ],
+    [
+     "dry mass",
+     "temporary",
+     "water"
+    ]
+   ],
+   "model": "Growth is a permanent increase in size and dry mass. Swelling by absorbing water is not growth because it can be reversed and does not increase the dry mass."
+  },
+  {
+   "id": "0654-3",
+   "t": "B2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which structure is found in a leaf palisade cell but NOT in a cheek cell?",
+   "options": [
+    "Cell wall",
+    "Ribosome",
+    "Mitochondrion",
+    "Cell membrane"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Plant cells have a cellulose cell wall, chloroplasts and a large permanent vacuole; animal cells do not. Both cell types have mitochondria, ribosomes and a cell membrane."
+  },
+  {
+   "id": "0654-4",
+   "t": "B2",
+   "ext": false,
+   "type": "num",
+   "q": "A drawing of a pollen grain is 36 mm wide. The real pollen grain is 0.12 mm wide. Calculate the magnification of the drawing.",
+   "answer": 300,
+   "tol": 0.5,
+   "unit": "",
+   "marks": 2,
+   "explain": "magnification = image size ÷ actual size = 36 ÷ 0.12 = ×300 (both sizes in mm, so no units)."
+  },
+  {
+   "id": "0654-5",
+   "t": "B2",
+   "ext": true,
+   "type": "num",
+   "q": "A photomicrograph shows a cell that is 45 mm long. The magnification is ×1500. Calculate the actual length of the cell. Give your answer in µm.",
+   "answer": 30,
+   "tol": 0.2,
+   "unit": "µm",
+   "marks": 2,
+   "explain": "actual size = image size ÷ magnification = 45 ÷ 1500 = 0.030 mm. 1 mm = 1000 µm, so 0.030 × 1000 = 30 µm."
+  },
+  {
+   "id": "0654-6",
+   "t": "B2",
+   "ext": false,
+   "type": "text",
+   "q": "State two structures present in a bacterial cell that are not present in an animal cell, and one structure present in an animal cell that bacteria lack. [3]",
+   "marks": 3,
+   "points": [
+    "Cell wall",
+    "Plasmids / circular DNA (loop of DNA free in cytoplasm)",
+    "Bacteria lack a nucleus (animal cells have a nucleus)",
+    "Bacteria lack mitochondria"
+   ],
+   "keywords": [
+    [
+     "cell wall",
+     "wall"
+    ],
+    [
+     "plasmid",
+     "circular dna",
+     "loop"
+    ],
+    [
+     "nucleus"
+    ],
+    [
+     "mitochondri"
+    ]
+   ],
+   "model": "A bacterial cell has a cell wall and plasmids (its DNA is a circular loop free in the cytoplasm); an animal cell has neither. An animal cell has a nucleus, which a bacterium lacks."
+  },
+  {
+   "id": "0654-7",
+   "t": "B3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which statement describes osmosis?",
+   "options": [
+    "Movement of any particles from high to low concentration",
+    "Movement of water through a partially permeable membrane from a dilute to a more concentrated solution",
+    "Movement of ions against a concentration gradient using energy",
+    "Movement of water from a concentrated to a dilute solution through a fully permeable membrane"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Osmosis is the net movement of water molecules across a partially permeable membrane from a dilute solution (more water) to a more concentrated solution."
+  },
+  {
+   "id": "0654-8",
+   "t": "B3",
+   "ext": false,
+   "type": "num",
+   "q": "A cylinder of potato has a mass of 2.50 g. After 30 minutes in a concentrated sugar solution its mass is 2.15 g. Calculate the percentage change in mass. Give your answer in % (use a negative sign for a decrease).",
+   "answer": -14,
+   "tol": 0.2,
+   "unit": "%",
+   "marks": 2,
+   "explain": "change = 2.15 − 2.50 = −0.35 g. % change = −0.35 ÷ 2.50 × 100 = −14%."
+  },
+  {
+   "id": "0654-9",
+   "t": "B3",
+   "ext": true,
+   "type": "text",
+   "q": "Root hair cells take up nitrate ions from soil water, even though the nitrate concentration is higher inside the cells. Explain how. [3]",
+   "marks": 3,
+   "points": [
+    "By active transport",
+    "moving ions against the concentration gradient (from low to high concentration)",
+    "using energy from respiration",
+    "using carrier proteins in the cell membrane"
+   ],
+   "keywords": [
+    [
+     "active transport"
+    ],
+    [
+     "against",
+     "low to high",
+     "lower to higher"
+    ],
+    [
+     "energy",
+     "respiration",
+     "atp"
+    ],
+    [
+     "carrier",
+     "protein"
+    ]
+   ],
+   "model": "The ions are taken in by active transport. Carrier proteins in the root hair cell membrane move nitrate ions against their concentration gradient, from the lower concentration in the soil to the higher concentration in the cell, using energy released by respiration."
+  },
+  {
+   "id": "0654-10",
+   "t": "B4",
+   "ext": false,
+   "type": "mcq",
+   "q": "A student adds biuret reagent to a food sample and the colour changes from blue to purple. Which nutrient is present?",
+   "options": [
+    "Starch",
+    "Reducing sugar",
+    "Protein",
+    "Fat"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Biuret reagent turns from blue to purple/violet when protein is present."
+  },
+  {
+   "id": "0654-11",
+   "t": "B4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which chemical elements are found in ALL proteins but not in starch?",
+   "options": [
+    "Carbon",
+    "Hydrogen",
+    "Oxygen",
+    "Nitrogen"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Starch is a carbohydrate containing only C, H and O. Proteins contain C, H, O and also nitrogen."
+  },
+  {
+   "id": "0654-12",
+   "t": "B4",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how to test a sample of fruit juice for reducing sugar, and state the result if a large amount of reducing sugar is present. [3]",
+   "marks": 3,
+   "points": [
+    "Add (an equal volume of) Benedict's solution",
+    "Heat in a (hot) water bath (for a few minutes)",
+    "Colour changes from blue to brick-red / orange-red (large amount)"
+   ],
+   "keywords": [
+    [
+     "benedict"
+    ],
+    [
+     "heat",
+     "water bath",
+     "warm"
+    ],
+    [
+     "brick",
+     "red",
+     "orange"
+    ]
+   ],
+   "model": "Add Benedict's solution to the juice and heat the tube in a hot water bath for a few minutes. If a large amount of reducing sugar is present the colour changes from blue to brick-red."
+  },
+  {
+   "id": "0654-13",
+   "t": "B5",
+   "ext": false,
+   "type": "mcq",
+   "q": "An enzyme from the human stomach is kept at 70 °C for ten minutes and then cooled to 37 °C. It no longer works. Why?",
+   "options": [
+    "The enzyme has been denatured",
+    "The enzyme was killed",
+    "The enzyme was used up",
+    "The temperature is now too low"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "High temperature changes the shape of the enzyme permanently (denaturation). Enzymes are proteins, not living things, so they are not 'killed', and cooling does not reverse denaturation."
+  },
+  {
+   "id": "0654-14",
+   "t": "B5",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why the rate of an enzyme-catalysed reaction increases from 20 °C to 37 °C but falls rapidly above about 45 °C. [4]",
+   "marks": 4,
+   "points": [
+    "As temperature rises enzyme and substrate molecules gain kinetic energy",
+    "more frequent (effective) collisions / more enzyme–substrate complexes form",
+    "Above the optimum the active site changes shape / enzyme is denatured",
+    "so substrate no longer fits the active site (not complementary)"
+   ],
+   "keywords": [
+    [
+     "kinetic energy",
+     "move faster",
+     "energy"
+    ],
+    [
+     "collision",
+     "enzyme-substrate",
+     "complex"
+    ],
+    [
+     "active site",
+     "denatur",
+     "shape"
+    ],
+    [
+     "fit",
+     "complementary",
+     "bind"
+    ]
+   ],
+   "model": "Between 20 °C and 37 °C the molecules gain kinetic energy and move faster, so enzyme and substrate collide more often and more enzyme–substrate complexes form. Above the optimum, the enzyme is denatured: the shape of its active site changes, so the substrate no longer fits the complementary active site and the rate falls."
+  },
+  {
+   "id": "0654-15",
+   "t": "B5",
+   "ext": false,
+   "type": "text",
+   "q": "State what is meant by a catalyst and explain why enzymes are important in living organisms. [2]",
+   "marks": 2,
+   "points": [
+    "A catalyst is a substance that increases the rate of a reaction and is not changed (by the reaction)",
+    "Enzymes keep reactions in cells fast enough to sustain life (at body temperature)"
+   ],
+   "keywords": [
+    [
+     "speed",
+     "rate",
+     "increase"
+    ],
+    [
+     "sustain",
+     "fast enough",
+     "life",
+     "alive",
+     "too slow",
+     "body temperature"
+    ]
+   ],
+   "model": "A catalyst is a substance that speeds up a chemical reaction without being changed itself. Enzymes are biological catalysts; without them reactions in cells would be far too slow to keep the organism alive."
+  },
+  {
+   "id": "0654-16",
+   "t": "B6",
+   "ext": false,
+   "type": "mcq",
+   "q": "In which part of a leaf does most photosynthesis take place?",
+   "options": [
+    "Upper epidermis",
+    "Palisade mesophyll",
+    "Xylem",
+    "Waxy cuticle"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Palisade mesophyll cells are near the upper surface and are packed with chloroplasts, so most photosynthesis happens there."
+  },
+  {
+   "id": "0654-17",
+   "t": "B6",
+   "ext": true,
+   "type": "mcq",
+   "q": "Pondweed is placed in a sealed tube of red hydrogencarbonate indicator and left in complete darkness for several hours. What colour does the indicator become, and why?",
+   "options": [
+    "Purple, because CO₂ is removed by photosynthesis",
+    "Red, because no gas exchange occurs",
+    "Yellow, because CO₂ is released by respiration",
+    "Purple, because O₂ is released by respiration"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "In the dark the plant cannot photosynthesise but continues to respire, adding CO₂ to the water. Higher CO₂ makes the indicator turn yellow."
+  },
+  {
+   "id": "0654-18",
+   "t": "B6",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how to test a leaf for starch. Give a reason for each main step. [4]",
+   "marks": 4,
+   "points": [
+    "Boil the leaf in water – to kill cells / stop reactions / break membranes",
+    "Place in hot ethanol (in a water bath, no flame) – to remove chlorophyll",
+    "Rinse in (warm) water – to soften the leaf",
+    "Add iodine solution – blue-black shows starch (orange-brown = none)"
+   ],
+   "keywords": [
+    [
+     "boil",
+     "water"
+    ],
+    [
+     "ethanol",
+     "chlorophyll",
+     "decolour"
+    ],
+    [
+     "rinse",
+     "soften"
+    ],
+    [
+     "iodine",
+     "blue-black",
+     "blue black"
+    ]
+   ],
+   "model": "Boil the leaf in water for a minute to kill the cells and stop reactions. Put it in a tube of ethanol heated in a water bath (not a flame, as ethanol is flammable) to remove the chlorophyll. Rinse it in warm water to soften it, spread it on a tile and add iodine solution: blue-black areas contain starch."
+  },
+  {
+   "id": "0654-19",
+   "t": "B6",
+   "ext": true,
+   "type": "text",
+   "q": "A plant in a greenhouse is in bright light, but its rate of photosynthesis stops increasing when the light is made even brighter. Explain why and suggest how the grower could increase the rate. [3]",
+   "marks": 3,
+   "points": [
+    "Light is no longer the limiting factor",
+    "Another factor (CO₂ concentration or temperature) is now limiting",
+    "Increase the CO₂ concentration (e.g. paraffin heater/CO₂ supply) or raise the temperature"
+   ],
+   "keywords": [
+    [
+     "no longer",
+     "not the limiting",
+     "not limiting"
+    ],
+    [
+     "carbon dioxide",
+     "co2",
+     "temperature",
+     "limiting"
+    ],
+    [
+     "increase",
+     "raise",
+     "add",
+     "heater"
+    ]
+   ],
+   "model": "Light intensity is no longer the limiting factor. Some other factor in short supply, such as carbon dioxide concentration or temperature, is now limiting the rate. The grower could increase the CO₂ concentration or raise the temperature to increase the rate further."
+  },
+  {
+   "id": "0654-20",
+   "t": "B7",
+   "ext": false,
+   "type": "mcq",
+   "q": "A child has soft, weak bones that bend. A lack of which nutrient is the most likely cause?",
+   "options": [
+    "Vitamin C",
+    "Iron",
+    "Fibre",
+    "Vitamin D"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Vitamin D (with calcium) is needed for strong bones and teeth; deficiency causes rickets. Lack of vitamin C causes scurvy and lack of iron causes anaemia."
+  },
+  {
+   "id": "0654-21",
+   "t": "B7",
+   "ext": true,
+   "type": "mcq",
+   "q": "What is the role of bile in digestion?",
+   "options": [
+    "It emulsifies fats and neutralises stomach acid",
+    "It digests proteins into amino acids",
+    "It absorbs fatty acids into the blood",
+    "It breaks down starch into maltose"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Bile contains no enzymes. It breaks fat into small droplets (emulsifies), increasing the surface area for lipase, and its alkalinity neutralises the acid leaving the stomach."
+  },
+  {
+   "id": "0654-22",
+   "t": "B7",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the difference between mechanical digestion and chemical digestion, giving one example of each. [4]",
+   "marks": 4,
+   "points": [
+    "Mechanical digestion breaks food into smaller pieces without changing the molecules",
+    "increases surface area for enzymes",
+    "Example of mechanical: chewing by teeth / churning in the stomach",
+    "Chemical digestion breaks large insoluble molecules into small soluble molecules using enzymes",
+    "Example of chemical: amylase breaking starch into sugar / protease breaking protein"
+   ],
+   "keywords": [
+    [
+     "smaller pieces",
+     "physical",
+     "without chemical"
+    ],
+    [
+     "surface area"
+    ],
+    [
+     "teeth",
+     "chew",
+     "churn"
+    ],
+    [
+     "enzyme",
+     "insoluble",
+     "soluble",
+     "large molecules"
+    ],
+    [
+     "amylase",
+     "protease",
+     "lipase",
+     "starch"
+    ]
+   ],
+   "model": "Mechanical digestion physically breaks food into smaller pieces, for example chewing with teeth, increasing the surface area for enzymes without changing the molecules. Chemical digestion uses enzymes to break large insoluble molecules into small soluble ones, for example amylase breaking starch into simple sugars."
+  },
+  {
+   "id": "0654-23",
+   "t": "B8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which tissue transports water and mineral ions from the roots to the leaves?",
+   "options": [
+    "Phloem",
+    "Xylem",
+    "Palisade mesophyll",
+    "Epidermis"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Xylem vessels carry water and mineral ions upwards and help to support the plant. Phloem carries sucrose and amino acids."
+  },
+  {
+   "id": "0654-24",
+   "t": "B8",
+   "ext": false,
+   "type": "num",
+   "q": "In a potometer experiment, an air bubble moves 45 mm along the capillary tube in 5.0 minutes. Calculate the rate of water uptake. Give your answer in mm/min.",
+   "answer": 9,
+   "tol": 0.05,
+   "unit": "mm/min",
+   "marks": 1,
+   "explain": "rate = distance moved ÷ time = 45 ÷ 5.0 = 9.0 mm/min."
+  },
+  {
+   "id": "0654-25",
+   "t": "B8",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why a plant loses water faster on a windy day than on a still day. [2]",
+   "marks": 2,
+   "points": [
+    "Wind removes / blows away water vapour from around the leaf (stomata)",
+    "which keeps a steep diffusion (concentration) gradient between the air spaces and outside air, so more water vapour diffuses out"
+   ],
+   "keywords": [
+    [
+     "remov",
+     "blow",
+     "carries away",
+     "moves away",
+     "away"
+    ],
+    [
+     "gradient",
+     "diffus",
+     "concentration"
+    ]
+   ],
+   "model": "Wind carries water vapour away from the surface of the leaf as soon as it diffuses out of the stomata. This maintains a steep concentration gradient of water vapour between the air spaces in the leaf and the outside air, so water vapour diffuses out faster."
+  },
+  {
+   "id": "0654-26",
+   "t": "B8",
+   "ext": true,
+   "type": "text",
+   "q": "Describe translocation in a plant. [2]",
+   "marks": 2,
+   "points": [
+    "Movement of sucrose and amino acids in the phloem",
+    "from sources (e.g. leaves) to sinks (e.g. roots, fruits, storage organs)"
+   ],
+   "keywords": [
+    [
+     "sucrose",
+     "amino acid",
+     "phloem"
+    ],
+    [
+     "source",
+     "sink",
+     "leaves to",
+     "to roots",
+     "fruit",
+     "storage"
+    ]
+   ],
+   "model": "Translocation is the movement of sucrose and amino acids through the phloem, from regions where they are made or released (sources, such as leaves) to regions where they are used or stored (sinks, such as roots and fruits)."
+  },
+  {
+   "id": "0654-27",
+   "t": "B9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why does the left ventricle have a thicker muscle wall than the right ventricle?",
+   "options": [
+    "It pumps blood to the lungs only",
+    "It receives blood from the body",
+    "It pumps blood at higher pressure around the whole body",
+    "It contains deoxygenated blood"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The left ventricle must pump blood at high pressure all round the body, so it needs more muscle. The right ventricle only pumps blood the short distance to the lungs."
+  },
+  {
+   "id": "0654-28",
+   "t": "B9",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which blood vessel carries oxygenated blood from the lungs back to the heart?",
+   "options": [
+    "Pulmonary artery",
+    "Vena cava",
+    "Aorta",
+    "Pulmonary vein"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "The pulmonary vein returns oxygenated blood from the lungs to the left atrium. The pulmonary artery is the only artery carrying deoxygenated blood."
+  },
+  {
+   "id": "0654-29",
+   "t": "B9",
+   "ext": false,
+   "type": "text",
+   "q": "Compare the structure of arteries and veins and relate each difference to the vessel's function. [4]",
+   "marks": 4,
+   "points": [
+    "Arteries have thick, muscular, elastic walls",
+    "to withstand / maintain high pressure (blood pumped from heart)",
+    "Veins have thinner walls and a wider lumen",
+    "Veins have valves to prevent backflow of low-pressure blood"
+   ],
+   "keywords": [
+    [
+     "thick",
+     "muscular",
+     "elastic"
+    ],
+    [
+     "high pressure"
+    ],
+    [
+     "thinner",
+     "thin wall",
+     "wide lumen",
+     "wider"
+    ],
+    [
+     "valve",
+     "backflow",
+     "back flow"
+    ]
+   ],
+   "model": "Arteries have thick walls containing muscle and elastic tissue because they carry blood at high pressure away from the heart. Veins carry blood at low pressure back to the heart, so they have thinner walls and a wider lumen, and they contain valves to prevent blood flowing backwards."
+  },
+  {
+   "id": "0654-30",
+   "t": "B10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is a body defence that stops pathogens entering through the airways?",
+   "options": [
+    "Mucus and cilia in the trachea",
+    "Platelets in the blood",
+    "Bile in the small intestine",
+    "Insulin from the pancreas"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Mucus traps pathogens and dust in the airways, and cilia sweep the mucus up and away from the lungs."
+  },
+  {
+   "id": "0654-31",
+   "t": "B10",
+   "ext": true,
+   "type": "text",
+   "q": "Explain how a vaccination gives a person long-term protection against a disease. [4]",
+   "marks": 4,
+   "points": [
+    "Vaccine contains weakened / dead pathogen or its antigens",
+    "Lymphocytes recognise the antigens and produce (specific) antibodies",
+    "Memory cells are produced",
+    "On later infection memory cells cause a faster, larger antibody response so pathogen is destroyed before illness (active immunity)"
+   ],
+   "keywords": [
+    [
+     "weakened",
+     "dead",
+     "harmless",
+     "antigen"
+    ],
+    [
+     "lymphocyte",
+     "antibod"
+    ],
+    [
+     "memory"
+    ],
+    [
+     "faster",
+     "quicker",
+     "rapid",
+     "larger",
+     "before"
+    ]
+   ],
+   "model": "The vaccine contains weakened or harmless forms of the pathogen, or just its antigens. Lymphocytes with complementary receptors are stimulated to produce specific antibodies, and memory cells are made. If the real pathogen later enters the body, the memory cells cause a much faster and larger antibody response, so the pathogen is destroyed before the person becomes ill – this is active immunity."
+  },
+  {
+   "id": "0654-32",
+   "t": "B10",
+   "ext": false,
+   "type": "text",
+   "q": "Suggest three ways a town can reduce the spread of transmissible diseases among its residents. [3]",
+   "marks": 3,
+   "points": [
+    "Provide a clean (treated) water supply",
+    "Treat sewage properly / sanitation",
+    "Hygienic food preparation",
+    "Good personal hygiene (e.g. hand washing)",
+    "Proper waste disposal (refuse collection)",
+    "Vaccination programmes"
+   ],
+   "keywords": [
+    [
+     "clean water",
+     "water supply",
+     "treated water"
+    ],
+    [
+     "sewage",
+     "sanitation"
+    ],
+    [
+     "food"
+    ],
+    [
+     "hand",
+     "personal hygiene",
+     "wash"
+    ],
+    [
+     "waste",
+     "refuse",
+     "rubbish"
+    ],
+    [
+     "vaccin"
+    ]
+   ],
+   "model": "Supply clean, treated drinking water; treat sewage so it does not contaminate water; and make sure waste is collected and disposed of properly. Encouraging hand washing and hygienic food preparation also helps."
+  },
+  {
+   "id": "0654-33",
+   "t": "B11",
+   "ext": false,
+   "type": "mcq",
+   "q": "A student breathes out through limewater. What happens and why?",
+   "options": [
+    "It turns pink because of oxygen",
+    "It turns milky because expired air contains more carbon dioxide",
+    "It stays clear because expired air contains no carbon dioxide",
+    "It turns blue because of water vapour"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Limewater turns milky (cloudy) with carbon dioxide. Expired air contains more CO₂ than inspired air because of respiration."
+  },
+  {
+   "id": "0654-34",
+   "t": "B11",
+   "ext": true,
+   "type": "text",
+   "q": "State three features of the alveoli that make them efficient gas exchange surfaces and explain how one of them helps. [4]",
+   "marks": 4,
+   "points": [
+    "Large surface area (many alveoli)",
+    "Thin walls / one cell thick / short diffusion distance",
+    "Good blood supply (many capillaries)",
+    "Good ventilation",
+    "Explanation: e.g. steep concentration gradient maintained / faster diffusion / short distance for diffusion"
+   ],
+   "keywords": [
+    [
+     "surface area",
+     "many alveoli"
+    ],
+    [
+     "thin",
+     "one cell",
+     "short distance"
+    ],
+    [
+     "blood supply",
+     "capillar"
+    ],
+    [
+     "ventilat",
+     "breathing"
+    ],
+    [
+     "gradient",
+     "faster diffusion",
+     "diffus"
+    ]
+   ],
+   "model": "Alveoli have a very large total surface area, very thin walls (one cell thick) and a dense network of capillaries giving a good blood supply; they are also well ventilated. The good blood supply carries oxygen away and brings CO₂, keeping a steep concentration gradient so diffusion is fast."
+  },
+  {
+   "id": "0654-35",
+   "t": "B12",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is the word equation for aerobic respiration?",
+   "options": [
+    "carbon dioxide + water → glucose + oxygen",
+    "glucose → lactic acid",
+    "glucose + oxygen → carbon dioxide + water",
+    "glucose → ethanol + carbon dioxide"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Aerobic respiration uses oxygen to break down glucose, releasing energy and producing carbon dioxide and water. The equation carbon dioxide + water → glucose + oxygen is photosynthesis."
+  },
+  {
+   "id": "0654-36",
+   "t": "B12",
+   "ext": true,
+   "type": "text",
+   "q": "After a 400 m sprint an athlete keeps breathing deeply and quickly for several minutes. Explain why. [3]",
+   "marks": 3,
+   "points": [
+    "During the sprint anaerobic respiration produced lactic acid",
+    "an oxygen debt builds up",
+    "Fast heart rate carries lactic acid to the liver",
+    "Extra oxygen is needed for aerobic respiration of (to break down) the lactic acid in the liver"
+   ],
+   "keywords": [
+    [
+     "anaerobic",
+     "lactic"
+    ],
+    [
+     "oxygen debt"
+    ],
+    [
+     "liver",
+     "heart rate",
+     "blood"
+    ],
+    [
+     "break down",
+     "oxygen",
+     "aerobic",
+     "remove"
+    ]
+   ],
+   "model": "During the sprint the muscles could not get enough oxygen, so they respired anaerobically and lactic acid built up, creating an oxygen debt. Afterwards the heart keeps beating fast to carry the lactic acid to the liver, and deep, fast breathing supplies the extra oxygen needed for aerobic respiration to break down the lactic acid."
+  },
+  {
+   "id": "0654-37",
+   "t": "B12",
+   "ext": false,
+   "type": "text",
+   "q": "A student investigates respiration by measuring the temperature in a flask of germinating peas. Explain why she also sets up a flask of boiled peas. [2]",
+   "marks": 2,
+   "points": [
+    "It is a control",
+    "Boiled peas are dead / cannot respire (enzymes denatured), so any temperature rise in the first flask must be due to respiration"
+   ],
+   "keywords": [
+    [
+     "control",
+     "compar"
+    ],
+    [
+     "dead",
+     "cannot respire",
+     "denatur",
+     "not respir"
+    ]
+   ],
+   "model": "The boiled peas act as a control. Boiling kills the peas (denatures their enzymes) so they cannot respire. Comparing the two flasks shows that the temperature rise in the germinating peas is caused by respiration and not by something else."
+  },
+  {
+   "id": "0654-38",
+   "t": "B13",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which sequence shows the path of a nerve impulse in a reflex arc?",
+   "options": [
+    "receptor → motor neurone → relay neurone → sensory neurone → effector",
+    "effector → sensory neurone → relay neurone → motor neurone → receptor",
+    "receptor → relay neurone → sensory neurone → effector → motor neurone",
+    "receptor → sensory neurone → relay neurone → motor neurone → effector"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A stimulus is detected by a receptor; the impulse goes along a sensory neurone to a relay neurone in the CNS, then along a motor neurone to an effector (muscle or gland)."
+  },
+  {
+   "id": "0654-39",
+   "t": "B13",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which set of changes is caused by adrenaline?",
+   "options": [
+    "Heart rate rises, breathing rate rises, pupils widen",
+    "Heart rate falls, breathing rate falls, pupils narrow",
+    "Heart rate rises, breathing rate falls, pupils narrow",
+    "Heart rate falls, breathing rate rises, pupils widen"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Adrenaline prepares the body for 'fight or flight': it increases heart rate and breathing rate and widens (dilates) the pupils."
+  },
+  {
+   "id": "0654-40",
+   "t": "B13",
+   "ext": true,
+   "type": "text",
+   "q": "Describe how the skin helps to cool the body when its core temperature rises. [3]",
+   "marks": 3,
+   "points": [
+    "Sweat is secreted and evaporates, transferring heat away from the skin",
+    "Vasodilation – arterioles supplying skin capillaries widen",
+    "More blood flows near the skin surface so more heat is lost by radiation",
+    "Hairs lie flat"
+   ],
+   "keywords": [
+    [
+     "sweat",
+     "evaporat"
+    ],
+    [
+     "vasodilat",
+     "widen",
+     "dilat"
+    ],
+    [
+     "more blood",
+     "surface",
+     "radiat"
+    ],
+    [
+     "hair",
+     "flat"
+    ]
+   ],
+   "model": "Sweat glands secrete sweat, which evaporates from the skin and removes heat. Arterioles supplying the skin capillaries widen (vasodilation), so more blood flows close to the surface and more heat is lost by radiation."
+  },
+  {
+   "id": "0654-41",
+   "t": "B13",
+   "ext": false,
+   "type": "text",
+   "q": "Give two differences between nervous control and hormonal control in the body. [2]",
+   "marks": 2,
+   "points": [
+    "Nervous is faster; hormonal is slower",
+    "Nervous effects are short-lived; hormonal effects last longer",
+    "Nervous uses electrical impulses along neurones; hormonal uses chemicals carried in the blood",
+    "Nervous is precise / targeted; hormonal is more widespread"
+   ],
+   "keywords": [
+    [
+     "faster",
+     "slower",
+     "quick"
+    ],
+    [
+     "short",
+     "longer",
+     "last"
+    ],
+    [
+     "electrical",
+     "impulse",
+     "chemical",
+     "blood"
+    ],
+    [
+     "precise",
+     "specific",
+     "widespread"
+    ]
+   ],
+   "model": "Nervous responses are much faster and short-lived, whereas hormonal responses are slower but last longer. Nerves carry electrical impulses along neurones, whereas hormones are chemicals transported in the blood."
+  },
+  {
+   "id": "0654-42",
+   "t": "B14",
+   "ext": false,
+   "type": "mcq",
+   "q": "A doctor does not prescribe antibiotics for a patient with a cold. What is the reason?",
+   "options": [
+    "Antibiotics only work on fungi",
+    "Colds are caused by viruses, which antibiotics do not affect",
+    "The cold will become resistant to antibiotics",
+    "Antibiotics make viruses reproduce faster"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Colds are caused by viruses. Antibiotics kill bacteria (or stop their growth) but do not affect viruses."
+  },
+  {
+   "id": "0654-43",
+   "t": "B14",
+   "ext": true,
+   "type": "text",
+   "q": "Explain how a population of bacteria can become resistant to an antibiotic. [3]",
+   "marks": 3,
+   "points": [
+    "A random mutation gives some bacteria an allele for resistance",
+    "When the antibiotic is used, non-resistant bacteria are killed but resistant ones survive",
+    "Resistant bacteria reproduce and pass on the resistance allele, so the proportion of resistant bacteria increases (natural selection)"
+   ],
+   "keywords": [
+    [
+     "mutation",
+     "variation",
+     "allele"
+    ],
+    [
+     "survive",
+     "killed"
+    ],
+    [
+     "reproduc",
+     "pass on",
+     "multiply",
+     "natural selection"
+    ]
+   ],
+   "model": "Random mutations mean a few bacteria carry an allele that makes them resistant. When the antibiotic is used, the non-resistant bacteria die but the resistant ones survive. These reproduce and pass on the resistance allele, so over time most of the population is resistant – natural selection."
+  },
+  {
+   "id": "0654-44",
+   "t": "B15",
+   "ext": false,
+   "type": "mcq",
+   "q": "In humans, where does fertilisation normally take place?",
+   "options": [
+    "Ovary",
+    "Uterus",
+    "Oviduct",
+    "Cervix"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The egg is released from the ovary and fertilised by a sperm in the oviduct; the embryo then moves to the uterus."
+  },
+  {
+   "id": "0654-45",
+   "t": "B15",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which feature is typical of an insect-pollinated flower?",
+   "options": [
+    "No scent and small green petals",
+    "Long feathery stigmas hanging outside the flower",
+    "Huge amounts of very light, smooth pollen",
+    "Large, brightly coloured petals and nectar"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Insect-pollinated flowers attract insects with large coloured petals, scent and nectar; they produce sticky or spiky pollen in smaller amounts. The other features describe wind-pollinated flowers."
+  },
+  {
+   "id": "0654-46",
+   "t": "B15",
+   "ext": true,
+   "type": "text",
+   "q": "Strawberry plants reproduce asexually using runners. Give one advantage and one disadvantage of asexual reproduction for the plant. [2]",
+   "marks": 2,
+   "points": [
+    "Advantage: fast / only one parent needed / no pollination needed / offspring well suited to same environment",
+    "Disadvantage: no variation (genetically identical), so the population may not survive a change in environment or a new disease"
+   ],
+   "keywords": [
+    [
+     "fast",
+     "quick",
+     "one parent",
+     "no mate",
+     "no pollinat"
+    ],
+    [
+     "variation",
+     "identical",
+     "disease",
+     "change"
+    ]
+   ],
+   "model": "Asexual reproduction is quick and needs only one parent, so no pollination is needed. However, the offspring are genetically identical, so there is no variation; a new disease or change in conditions could wipe out the whole population."
+  },
+  {
+   "id": "0654-47",
+   "t": "B16",
+   "ext": false,
+   "type": "mcq",
+   "q": "What does the term heterozygous mean?",
+   "options": [
+    "Having two different alleles of a gene",
+    "Having two identical alleles of a gene",
+    "Having only recessive alleles",
+    "Showing the recessive phenotype"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A heterozygous organism has two different alleles for a gene (e.g. Tt). Homozygous means two identical alleles."
+  },
+  {
+   "id": "0654-48",
+   "t": "B16",
+   "ext": false,
+   "type": "num",
+   "q": "In a type of pea plant, the allele for round seeds (R) is dominant to the allele for wrinkled seeds (r). A plant with genotype Rr is crossed with a plant with genotype rr. Calculate the percentage of offspring expected to have wrinkled seeds. Give your answer in %.",
+   "answer": 50,
+   "tol": 0,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Gametes: R or r from the first parent; r only from the second. Offspring: Rr, Rr, rr, rr → 2 of 4 are rr (wrinkled) = 50%."
+  },
+  {
+   "id": "0654-49",
+   "t": "B16",
+   "ext": false,
+   "type": "text",
+   "q": "In a species of flowering plant, the allele for purple petals (P) is dominant to the allele for white petals (p). Two plants that are both heterozygous are crossed. Using a genetic diagram described in words, state the genotypes of the gametes and offspring, and give the expected ratio of phenotypes. [4]",
+   "marks": 4,
+   "points": [
+    "Parental genotypes Pp × Pp",
+    "Gametes P and p from each parent",
+    "Offspring genotypes PP, Pp, Pp, pp (1 : 2 : 1)",
+    "Phenotype ratio 3 purple : 1 white"
+   ],
+   "keywords": [
+    [
+     "pp x pp",
+     "pp   pp",
+     "heterozygous",
+     "pp and pp"
+    ],
+    [
+     "gamete"
+    ],
+    [
+     "1 2 1",
+     "1   2   1",
+     "pp  pp  pp",
+     "pp pp pp"
+    ],
+    [
+     "3 1",
+     "3   1",
+     "3 purple"
+    ]
+   ],
+   "model": "Parents: Pp × Pp. Each parent produces gametes P and p. Offspring genotypes: PP, Pp, Pp and pp (1 : 2 : 1). PP and Pp give purple petals and pp gives white, so the expected phenotype ratio is 3 purple : 1 white."
+  },
+  {
+   "id": "0654-50",
+   "t": "B16",
+   "ext": true,
+   "type": "text",
+   "q": "Explain the difference between mitosis and meiosis in terms of the cells produced and their uses. [3]",
+   "marks": 3,
+   "points": [
+    "Mitosis produces genetically identical cells",
+    "Mitosis is used for growth, repair, replacing cells, asexual reproduction",
+    "Meiosis halves the chromosome number / produces haploid cells",
+    "Meiosis produces genetically different cells (gametes)"
+   ],
+   "keywords": [
+    [
+     "identical"
+    ],
+    [
+     "growth",
+     "repair",
+     "replac",
+     "asexual"
+    ],
+    [
+     "halv",
+     "haploid",
+     "reduction"
+    ],
+    [
+     "different",
+     "gamete",
+     "variation"
+    ]
+   ],
+   "model": "Mitosis produces diploid cells that are genetically identical to the parent cell; it is used for growth, repair, replacement of cells and asexual reproduction. Meiosis is a reduction division that halves the chromosome number to produce haploid gametes, which are genetically different from one another."
+  },
+  {
+   "id": "0654-51",
+   "t": "B17",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is an example of continuous variation in humans?",
+   "options": [
+    "Blood group",
+    "Body mass",
+    "Whether a person can roll their tongue",
+    "Biological sex"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Continuous variation shows a full range of values between two extremes, like body mass or height. Blood group and tongue rolling fall into distinct categories (discontinuous)."
+  },
+  {
+   "id": "0654-52",
+   "t": "B17",
+   "ext": false,
+   "type": "text",
+   "q": "A species of moth lives on tree bark. Some moths are pale and some are dark. After pollution blackened the bark, the proportion of dark moths increased over many generations. Explain how this happened by natural selection. [4]",
+   "marks": 4,
+   "points": [
+    "There was variation in colour in the population (due to different alleles / mutation)",
+    "Pale moths were more easily seen against dark bark and eaten by predators (birds)",
+    "Dark moths were camouflaged, so more survived and reproduced",
+    "They passed on the allele for dark colour, so the frequency of dark moths increased over generations"
+   ],
+   "keywords": [
+    [
+     "variation",
+     "mutation",
+     "allele"
+    ],
+    [
+     "seen",
+     "visible",
+     "eaten",
+     "predator"
+    ],
+    [
+     "camouflag",
+     "survive"
+    ],
+    [
+     "pass on",
+     "offspring",
+     "alleles",
+     "generation",
+     "reproduc"
+    ]
+   ],
+   "model": "The moth population showed variation in colour caused by different alleles. On blackened bark the pale moths were easily seen and eaten by birds, while dark moths were camouflaged, so more of them survived to reproduce. The dark moths passed on their alleles to their offspring, so over many generations the proportion of dark moths increased."
+  },
+  {
+   "id": "0654-53",
+   "t": "B17",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how a farmer could use selective breeding to produce cattle that give a high milk yield. [3]",
+   "marks": 3,
+   "points": [
+    "Choose (select) cows with the highest milk yield (and bulls from high-yielding mothers)",
+    "Breed them together",
+    "Select the offspring with the highest yield and breed them",
+    "Repeat over many generations"
+   ],
+   "keywords": [
+    [
+     "select",
+     "choose"
+    ],
+    [
+     "breed",
+     "cross"
+    ],
+    [
+     "offspring"
+    ],
+    [
+     "repeat",
+     "many generations",
+     "generations"
+    ]
+   ],
+   "model": "The farmer chooses the cows that produce the most milk and breeds them with bulls whose mothers had high yields. From the offspring, the highest-yielding animals are selected and bred again, and this is repeated over many generations."
+  },
+  {
+   "id": "0654-54",
+   "t": "B18",
+   "ext": false,
+   "type": "mcq",
+   "q": "In a food chain, what do the arrows represent?",
+   "options": [
+    "The direction in which carbon is lost",
+    "Which animal is the largest",
+    "The direction of energy transfer",
+    "Which organism eats the arrow's target"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Arrows point from the organism eaten to the organism that eats it, showing the direction in which energy is transferred."
+  },
+  {
+   "id": "0654-55",
+   "t": "B18",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which process removes carbon dioxide from the atmosphere?",
+   "options": [
+    "Respiration",
+    "Combustion",
+    "Decomposition",
+    "Photosynthesis"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Photosynthesis takes in carbon dioxide to make glucose. Respiration, combustion and decomposition all release CO₂."
+  },
+  {
+   "id": "0654-56",
+   "t": "B18",
+   "ext": true,
+   "type": "num",
+   "q": "Grass in a field captures 12 000 kJ of energy per square metre per year. The rabbits that eat the grass gain 960 kJ per square metre per year. Calculate the percentage of energy transferred from grass to rabbits. Give your answer in %.",
+   "answer": 8,
+   "tol": 0.1,
+   "unit": "%",
+   "marks": 2,
+   "explain": "efficiency = 960 ÷ 12 000 × 100 = 8.0%."
+  },
+  {
+   "id": "0654-57",
+   "t": "B18",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why food chains rarely have more than five trophic levels. [3]",
+   "marks": 3,
+   "points": [
+    "Energy is lost at each trophic level",
+    "as heat from respiration / used in movement / lost in excretion / uneaten parts / egestion",
+    "so there is too little energy left to support a further level (only ~10% passes on)"
+   ],
+   "keywords": [
+    [
+     "energy lost",
+     "lost at each",
+     "less energy",
+     "loss",
+     "not passed on",
+     "lost"
+    ],
+    [
+     "heat",
+     "respiration",
+     "movement",
+     "excret",
+     "uneaten",
+     "faeces"
+    ],
+    [
+     "too little",
+     "not enough",
+     "insufficient",
+     "10"
+    ]
+   ],
+   "model": "At every trophic level much of the energy is not passed on: it is lost as heat from respiration, used for movement, or lost in uneaten parts and waste. Only a small fraction (about 10%) reaches the next level, so after four or five levels there is not enough energy left to support another population."
+  },
+  {
+   "id": "0654-58",
+   "t": "B19",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the main purpose of a seed bank?",
+   "options": [
+    "To store seeds of many species so they can be regrown if wild populations are lost",
+    "To sell seeds to farmers cheaply",
+    "To grow genetically modified crops",
+    "To provide food for birds in winter"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Seed banks store seeds in cold, dry conditions to conserve plant species and their genetic diversity, so they can be regrown if they become rare or extinct in the wild."
+  },
+  {
+   "id": "0654-59",
+   "t": "B19",
+   "ext": true,
+   "type": "text",
+   "q": "Describe three effects of large-scale deforestation on the environment. [3]",
+   "marks": 3,
+   "points": [
+    "Loss of habitats / reduced biodiversity / extinction of species",
+    "Soil erosion (fewer roots to hold soil)",
+    "More flooding (less water absorbed/transpired)",
+    "Increase in atmospheric carbon dioxide (less photosynthesis, burning trees) → climate change"
+   ],
+   "keywords": [
+    [
+     "habitat",
+     "biodiversity",
+     "extinct"
+    ],
+    [
+     "erosion",
+     "soil"
+    ],
+    [
+     "flood"
+    ],
+    [
+     "carbon dioxide",
+     "co2",
+     "climate",
+     "global warming"
+    ]
+   ],
+   "model": "Deforestation destroys habitats, reducing biodiversity and possibly causing species to become extinct. Without tree roots, soil is washed away (erosion) and flooding becomes more likely. Fewer trees photosynthesise, and burning trees releases CO₂, so atmospheric carbon dioxide increases, contributing to climate change."
+  },
+  {
+   "id": "0654-60",
+   "t": "C1",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the name of the change of state when steam turns into liquid water on a cold window?",
+   "options": [
+    "Evaporation",
+    "Condensation",
+    "Freezing",
+    "Sublimation"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "A gas turning into a liquid is condensation."
+  },
+  {
+   "id": "0654-61",
+   "t": "C1",
+   "ext": true,
+   "type": "mcq",
+   "q": "Cotton wool soaked in ammonia solution is put at one end of a long glass tube and cotton wool soaked in hydrochloric acid at the other. A white ring of ammonium chloride forms. Where does it form, and why?",
+   "options": [
+    "In the exact middle, because all gases diffuse at the same rate",
+    "Nearer the NH₃ end, because NH₃ has a lower Mr and diffuses faster",
+    "Nearer the HCl end, because NH₃ has a lower Mr and diffuses faster",
+    "Nearer the HCl end, because HCl has a lower Mr"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "NH₃ (Mr 17) is lighter than HCl (Mr 36.5), so its molecules move faster and travel further before the gases meet; the ring forms closer to the HCl end."
+  },
+  {
+   "id": "0654-62",
+   "t": "C1",
+   "ext": false,
+   "type": "text",
+   "q": "Describe what happens to the arrangement and motion of the particles when a solid melts. [2]",
+   "marks": 2,
+   "points": [
+    "Particles gain (kinetic) energy and vibrate more",
+    "The regular arrangement breaks down; particles stay close together but can move past each other"
+   ],
+   "keywords": [
+    [
+     "energy",
+     "vibrat"
+    ],
+    [
+     "move past",
+     "slide",
+     "irregular",
+     "break"
+    ]
+   ],
+   "model": "As the solid is heated the particles gain energy and vibrate more strongly about their fixed positions. At the melting point they overcome the forces holding them in a regular lattice; they stay close together but can now move past one another in an irregular arrangement."
+  },
+  {
+   "id": "0654-63",
+   "t": "C1",
+   "ext": true,
+   "type": "text",
+   "q": "A heating curve for a pure substance has a flat section at its melting point. Explain why the temperature does not change during this section. [2]",
+   "marks": 2,
+   "points": [
+    "Energy supplied is used to overcome (weaken) the forces of attraction between particles",
+    "rather than increasing the kinetic energy of the particles, so temperature stays constant"
+   ],
+   "keywords": [
+    [
+     "forces",
+     "attraction",
+     "bonds between"
+    ],
+    [
+     "kinetic energy",
+     "not increas",
+     "constant"
+    ]
+   ],
+   "model": "While the substance is melting, the energy supplied is used to overcome the forces of attraction between the particles rather than to increase their kinetic energy, so the temperature stays constant until all of it has melted."
+  },
+  {
+   "id": "0654-64",
+   "t": "C2",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the electronic configuration of a magnesium atom (proton number 12)?",
+   "options": [
+    "2, 8, 2",
+    "2, 10",
+    "2, 2, 8",
+    "8, 2, 2"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "12 electrons fill shells 2, then 8, then the remaining 2 go in the third shell: 2, 8, 2. Magnesium is in Group II, Period 3."
+  },
+  {
+   "id": "0654-65",
+   "t": "C2",
+   "ext": false,
+   "type": "num",
+   "q": "An atom of chlorine has a proton number of 17 and a nucleon (mass) number of 37. How many neutrons does it have?",
+   "answer": 20,
+   "tol": 0,
+   "unit": "",
+   "marks": 1,
+   "explain": "neutrons = nucleon number − proton number = 37 − 17 = 20."
+  },
+  {
+   "id": "0654-66",
+   "t": "C2",
+   "ext": false,
+   "type": "text",
+   "q": "Graphite and diamond are both forms of carbon. Explain why graphite conducts electricity but diamond does not. [2]",
+   "marks": 2,
+   "points": [
+    "In graphite each carbon forms 3 bonds, leaving delocalised (free) electrons that can move",
+    "In diamond every carbon forms 4 bonds, so there are no free electrons"
+   ],
+   "keywords": [
+    [
+     "delocalised",
+     "free electron",
+     "mobile electron",
+     "3 bonds",
+     "three"
+    ],
+    [
+     "4 bonds",
+     "four",
+     "no free",
+     "all electrons"
+    ]
+   ],
+   "model": "In graphite each carbon atom is bonded to only three others, so one outer electron per atom is delocalised and can move between the layers, carrying charge. In diamond each carbon uses all four outer electrons in covalent bonds, so there are no free electrons."
+  },
+  {
+   "id": "0654-67",
+   "t": "C2",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why sodium chloride has a high melting point but conducts electricity only when molten or dissolved. [3]",
+   "marks": 3,
+   "points": [
+    "Giant ionic lattice with strong electrostatic attraction between oppositely charged ions",
+    "Lots of energy needed to overcome these forces → high melting point",
+    "When solid, ions are fixed in place; when molten/dissolved ions are free to move and carry charge"
+   ],
+   "keywords": [
+    [
+     "electrostatic",
+     "strong",
+     "lattice",
+     "oppositely charged"
+    ],
+    [
+     "energy",
+     "overcome",
+     "high melting"
+    ],
+    [
+     "free to move",
+     "mobile",
+     "fixed",
+     "move"
+    ]
+   ],
+   "model": "Sodium chloride is a giant lattice of Na⁺ and Cl⁻ ions held by strong electrostatic attraction between oppositely charged ions; a lot of energy is needed to overcome these, so the melting point is high. In the solid the ions cannot move, but when molten or dissolved the ions are free to move and carry charge, so it conducts."
+  },
+  {
+   "id": "0654-68",
+   "t": "C2",
+   "ext": true,
+   "type": "mcq",
+   "q": "Why do isotopes of the same element have identical chemical properties?",
+   "options": [
+    "They have the same number of neutrons",
+    "They have the same nucleon number",
+    "They have the same mass",
+    "They have the same electronic configuration"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Chemical reactions involve electrons. Isotopes have the same number of protons and therefore the same number and arrangement of electrons."
+  },
+  {
+   "id": "0654-69",
+   "t": "C3",
+   "ext": false,
+   "type": "num",
+   "q": "Calculate the relative formula mass (Mr) of calcium carbonate, CaCO₃. (Ar: Ca = 40, C = 12, O = 16)",
+   "answer": 100,
+   "tol": 0,
+   "unit": "",
+   "marks": 1,
+   "explain": "Mr = 40 + 12 + (3 × 16) = 100."
+  },
+  {
+   "id": "0654-70",
+   "t": "C3",
+   "ext": true,
+   "type": "num",
+   "q": "Calculate the number of moles in 4.4 g of carbon dioxide, CO₂. (Ar: C = 12, O = 16) Give your answer in mol.",
+   "answer": 0.1,
+   "tol": 0.002,
+   "unit": "mol",
+   "marks": 2,
+   "explain": "Mr(CO₂) = 12 + 2 × 16 = 44. moles = mass ÷ Mr = 4.4 ÷ 44 = 0.10 mol."
+  },
+  {
+   "id": "0654-71",
+   "t": "C3",
+   "ext": true,
+   "type": "num",
+   "q": "Calculate the volume occupied by 0.25 mol of oxygen gas at room temperature and pressure. Give your answer in dm³.",
+   "answer": 6,
+   "tol": 0.05,
+   "unit": "dm³",
+   "marks": 1,
+   "explain": "volume = moles × 24 dm³ = 0.25 × 24 = 6.0 dm³."
+  },
+  {
+   "id": "0654-72",
+   "t": "C3",
+   "ext": false,
+   "type": "num",
+   "q": "5.0 g of sodium hydroxide is dissolved in water to make 250 cm³ of solution. Calculate the concentration. Give your answer in g/dm³.",
+   "answer": 20,
+   "tol": 0.1,
+   "unit": "g/dm³",
+   "marks": 2,
+   "explain": "250 cm³ = 0.250 dm³. concentration = mass ÷ volume = 5.0 ÷ 0.250 = 20 g/dm³."
+  },
+  {
+   "id": "0654-73",
+   "t": "C3",
+   "ext": true,
+   "type": "num",
+   "q": "Magnesium burns in oxygen: 2Mg + O₂ → 2MgO. Calculate the mass of magnesium oxide formed when 6.0 g of magnesium burns completely. (Ar: Mg = 24, O = 16) Give your answer in g.",
+   "answer": 10,
+   "tol": 0.05,
+   "unit": "g",
+   "marks": 3,
+   "explain": "moles Mg = 6.0 ÷ 24 = 0.25 mol. Ratio Mg : MgO = 2 : 2 = 1 : 1, so 0.25 mol MgO. Mr(MgO) = 40, mass = 0.25 × 40 = 10 g."
+  },
+  {
+   "id": "0654-74",
+   "t": "C3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which equation is correctly balanced?",
+   "options": [
+    "H₂ + O₂ → H₂O",
+    "2H₂ + O₂ → 2H₂O",
+    "H₂ + 2O₂ → 2H₂O",
+    "2H₂ + 2O₂ → H₂O"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "2H₂ + O₂ → 2H₂O has 4 H atoms and 2 O atoms on each side."
+  },
+  {
+   "id": "0654-75",
+   "t": "C4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Molten lead(II) bromide is electrolysed using inert electrodes. What forms at each electrode?",
+   "options": [
+    "Cathode: bromine; anode: lead",
+    "Cathode: hydrogen; anode: bromine",
+    "Cathode: lead; anode: bromine",
+    "Cathode: lead; anode: oxygen"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Positive Pb²⁺ ions are attracted to the negative cathode and gain electrons to form lead; negative Br⁻ ions go to the positive anode and form brown bromine vapour."
+  },
+  {
+   "id": "0654-76",
+   "t": "C4",
+   "ext": false,
+   "type": "text",
+   "q": "Concentrated aqueous sodium chloride is electrolysed. Name the products at the anode and the cathode, the substance left in solution, and give a test for the gas at the anode. [4]",
+   "marks": 4,
+   "points": [
+    "Anode: chlorine",
+    "Cathode: hydrogen",
+    "Sodium hydroxide remains in solution",
+    "Test for chlorine: bleaches damp (blue) litmus paper"
+   ],
+   "keywords": [
+    [
+     "chlorine"
+    ],
+    [
+     "hydrogen"
+    ],
+    [
+     "sodium hydroxide",
+     "naoh"
+    ],
+    [
+     "bleach",
+     "litmus"
+    ]
+   ],
+   "model": "Chlorine gas forms at the anode, and it bleaches damp litmus paper. Hydrogen forms at the cathode. Sodium hydroxide solution is left behind."
+  },
+  {
+   "id": "0654-77",
+   "t": "C4",
+   "ext": true,
+   "type": "text",
+   "q": "Aqueous copper(II) sulfate is electrolysed with copper electrodes. Write the half-equation at the cathode and describe what happens at the anode. [3]",
+   "marks": 3,
+   "points": [
+    "Cu²⁺ + 2e⁻ → Cu (at cathode)",
+    "Anode loses mass / copper atoms form Cu²⁺ ions and dissolve",
+    "Colour (blue) of the solution stays the same"
+   ],
+   "keywords": [
+    [
+     "2e",
+     "electrons",
+     "gain"
+    ],
+    [
+     "dissolve",
+     "loses mass",
+     "gets smaller"
+    ],
+    [
+     "stays",
+     "same",
+     "colour",
+     "does not change"
+    ]
+   ],
+   "model": "Cathode: Cu²⁺ + 2e⁻ → Cu, so copper is deposited and the cathode gains mass. At the anode copper atoms lose electrons to form Cu²⁺ ions and dissolve, so the anode loses mass. The blue colour of the solution stays the same because Cu²⁺ ions are replaced as fast as they are removed."
+  },
+  {
+   "id": "0654-78",
+   "t": "C5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which process is endothermic?",
+   "options": [
+    "Burning methane",
+    "Neutralising an acid with an alkali",
+    "Rusting of iron",
+    "Thermal decomposition of calcium carbonate"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Thermal decomposition needs a continuous supply of heat, so it takes in thermal energy from the surroundings – endothermic. The others release heat."
+  },
+  {
+   "id": "0654-79",
+   "t": "C5",
+   "ext": true,
+   "type": "text",
+   "q": "Use ideas about bond breaking and bond making to explain why a reaction is exothermic. [2]",
+   "marks": 2,
+   "points": [
+    "Bond breaking is endothermic (takes in energy) and bond making is exothermic (releases energy)",
+    "More energy is released making bonds in the products than is taken in breaking bonds in the reactants (ΔH negative)"
+   ],
+   "keywords": [
+    [
+     "breaking",
+     "take in",
+     "absorb",
+     "endothermic"
+    ],
+    [
+     "more energy",
+     "released",
+     "making",
+     "negative"
+    ]
+   ],
+   "model": "Breaking bonds in the reactants takes in energy, while making bonds in the products releases energy. A reaction is exothermic when more energy is released by bond making than is used in bond breaking, so overall energy is given out and ΔH is negative."
+  },
+  {
+   "id": "0654-80",
+   "t": "C5",
+   "ext": true,
+   "type": "mcq",
+   "q": "On a reaction pathway diagram, what does the activation energy represent?",
+   "options": [
+    "The minimum energy that colliding particles need in order to react",
+    "The energy difference between reactants and products",
+    "The total energy of the products",
+    "The energy released by the reaction"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Activation energy (Ea) is the minimum energy colliding particles must have to react; it is shown as the height from the reactants to the top of the energy hump."
+  },
+  {
+   "id": "0654-81",
+   "t": "C6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Marble chips react with hydrochloric acid. Which change would increase the rate of reaction?",
+   "options": [
+    "Using larger marble chips",
+    "Using powdered marble",
+    "Using more dilute acid",
+    "Cooling the acid"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Powder has a much larger surface area, so there are more frequent collisions between acid particles and marble."
+  },
+  {
+   "id": "0654-82",
+   "t": "C6",
+   "ext": true,
+   "type": "text",
+   "q": "Use collision theory to explain why increasing the temperature increases the rate of a reaction. [3]",
+   "marks": 3,
+   "points": [
+    "Particles have more kinetic energy / move faster",
+    "so they collide more frequently",
+    "A greater proportion of collisions have energy equal to or greater than the activation energy (more successful collisions)"
+   ],
+   "keywords": [
+    [
+     "kinetic energy",
+     "faster",
+     "more energy"
+    ],
+    [
+     "frequent",
+     "more often",
+     "more collisions"
+    ],
+    [
+     "activation energy",
+     "successful",
+     "effective"
+    ]
+   ],
+   "model": "At a higher temperature the particles have more kinetic energy and move faster, so they collide more often. Also a greater proportion of the collisions have energy at least equal to the activation energy, so more collisions are successful and the rate increases."
+  },
+  {
+   "id": "0654-83",
+   "t": "C6",
+   "ext": true,
+   "type": "mcq",
+   "q": "In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, which statement is correct?",
+   "options": [
+    "Zinc is reduced because it gains electrons",
+    "Copper(II) ions are oxidised because they lose electrons",
+    "Zinc is oxidised because it loses electrons",
+    "No electron transfer takes place"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Zinc atoms lose two electrons to become Zn²⁺ – oxidation is loss of electrons. Cu²⁺ ions gain electrons and are reduced."
+  },
+  {
+   "id": "0654-84",
+   "t": "C6",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how to measure the rate of the reaction between magnesium ribbon and dilute hydrochloric acid by collecting the gas. [3]",
+   "marks": 3,
+   "points": [
+    "Connect the flask to a gas syringe (or inverted measuring cylinder over water)",
+    "Start the stopwatch as the magnesium is added",
+    "Record the volume of gas at regular time intervals",
+    "Plot volume against time – gradient gives rate / steeper = faster"
+   ],
+   "keywords": [
+    [
+     "gas syringe",
+     "measuring cylinder",
+     "syringe"
+    ],
+    [
+     "stopwatch",
+     "timer",
+     "start"
+    ],
+    [
+     "regular",
+     "interval",
+     "every",
+     "volume"
+    ],
+    [
+     "graph",
+     "gradient",
+     "steep",
+     "plot"
+    ]
+   ],
+   "model": "Add the magnesium to the acid in a conical flask and immediately connect it to a gas syringe while starting a stopwatch. Record the volume of hydrogen collected at regular intervals (e.g. every 10 s). Plot volume against time; the steeper the gradient, the faster the rate."
+  },
+  {
+   "id": "0654-85",
+   "t": "C7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Dilute nitric acid is added to calcium carbonate. Which products form?",
+   "options": [
+    "Calcium nitrate and hydrogen",
+    "Calcium hydroxide and carbon dioxide",
+    "Calcium oxide and nitrogen",
+    "Calcium nitrate, water and carbon dioxide"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "acid + carbonate → salt + water + carbon dioxide. Nitric acid makes nitrate salts, so the salt is calcium nitrate."
+  },
+  {
+   "id": "0654-86",
+   "t": "C7",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how to prepare pure, dry crystals of copper(II) sulfate from copper(II) oxide and dilute sulfuric acid. [4]",
+   "marks": 4,
+   "points": [
+    "Warm the acid and add copper(II) oxide until it is in excess (no more dissolves)",
+    "Filter to remove the excess copper(II) oxide",
+    "Heat (evaporate) the filtrate until crystallisation point / some water evaporates, then leave to cool so crystals form",
+    "Filter off the crystals, wash with a little cold water and dry them (between filter paper)"
+   ],
+   "keywords": [
+    [
+     "excess",
+     "add copper",
+     "until no more"
+    ],
+    [
+     "filter"
+    ],
+    [
+     "evaporat",
+     "heat",
+     "crystallisation point",
+     "cool"
+    ],
+    [
+     "dry",
+     "filter paper",
+     "wash"
+    ]
+   ],
+   "model": "Warm the dilute sulfuric acid and add copper(II) oxide a little at a time until some remains undissolved (excess). Filter off the excess solid. Heat the blue filtrate to evaporate some water until it reaches its crystallisation point, then leave it to cool so crystals form. Filter off the crystals, rinse with a little cold water and dry them between filter papers."
+  },
+  {
+   "id": "0654-87",
+   "t": "C7",
+   "ext": true,
+   "type": "mcq",
+   "q": "Zinc oxide reacts with dilute hydrochloric acid and also with aqueous sodium hydroxide. What type of oxide is zinc oxide?",
+   "options": [
+    "Amphoteric",
+    "Basic",
+    "Neutral",
+    "Acidic"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "An oxide that reacts with both acids and bases is amphoteric. Aluminium oxide is another example."
+  },
+  {
+   "id": "0654-88",
+   "t": "C7",
+   "ext": false,
+   "type": "mcq",
+   "q": "A farmer's soil is too acidic. What should be added to it?",
+   "options": [
+    "Ammonium nitrate",
+    "Calcium hydroxide (slaked lime)",
+    "Sulfuric acid",
+    "Sodium chloride"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Lime (calcium oxide or hydroxide) is a base that neutralises acidity in soil."
+  },
+  {
+   "id": "0654-89",
+   "t": "C8",
+   "ext": false,
+   "type": "mcq",
+   "q": "How does the reactivity of the Group I metals change down the group, and how does their melting point change?",
+   "options": [
+    "Reactivity increases; melting point decreases",
+    "Reactivity decreases; melting point increases",
+    "Both increase",
+    "Both decrease"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Down Group I (Li → Na → K) the metals become more reactive and their melting points decrease."
+  },
+  {
+   "id": "0654-90",
+   "t": "C8",
+   "ext": true,
+   "type": "mcq",
+   "q": "Chlorine water is added to aqueous potassium iodide. Which observation and explanation are correct?",
+   "options": [
+    "No change, because iodine is more reactive than chlorine",
+    "A white precipitate forms, because potassium chloride is insoluble",
+    "The solution turns brown, because chlorine displaces iodine",
+    "The solution turns green, because chlorine dissolves"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Chlorine is more reactive than iodine, so it displaces iodine from the iodide: Cl₂ + 2KI → 2KCl + I₂. The iodine colours the solution brown."
+  },
+  {
+   "id": "0654-91",
+   "t": "C8",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why argon is used to fill electric light bulbs and why it is unreactive. [2]",
+   "marks": 2,
+   "points": [
+    "Argon is unreactive (inert) so the hot filament does not react / burn",
+    "because its atoms have a full outer shell of electrons (stable)"
+   ],
+   "keywords": [
+    [
+     "unreactive",
+     "inert",
+     "does not react",
+     "not burn"
+    ],
+    [
+     "full outer shell",
+     "full shell",
+     "stable"
+    ]
+   ],
+   "model": "Argon is a noble gas whose atoms have a full outer shell of electrons, so it does not need to gain, lose or share electrons and is unreactive. The hot filament therefore does not react with it, unlike with oxygen in air."
+  },
+  {
+   "id": "0654-92",
+   "t": "C8",
+   "ext": false,
+   "type": "text",
+   "q": "State three properties of transition elements that are different from Group I metals. [3]",
+   "marks": 3,
+   "points": [
+    "High density",
+    "High melting point",
+    "Form coloured compounds",
+    "Act as catalysts",
+    "Have variable oxidation numbers / form ions with different charges"
+   ],
+   "keywords": [
+    [
+     "dens"
+    ],
+    [
+     "melting"
+    ],
+    [
+     "colour"
+    ],
+    [
+     "catalys"
+    ],
+    [
+     "oxidation",
+     "variable",
+     "different charges"
+    ]
+   ],
+   "model": "Transition elements have high densities and high melting points, form coloured compounds, often act as catalysts, and can have more than one oxidation number."
+  },
+  {
+   "id": "0654-93",
+   "t": "C9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Iron nails are placed in four test tubes. In which tube will the nail rust?",
+   "options": [
+    "Boiled water with a layer of oil on top",
+    "Dry air with anhydrous calcium chloride",
+    "Dry nitrogen gas",
+    "Tap water open to the air"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Rusting needs both water and oxygen. Only the nail in tap water open to the air has both."
+  },
+  {
+   "id": "0654-94",
+   "t": "C9",
+   "ext": true,
+   "type": "text",
+   "q": "Steel bridges are often galvanised. Explain how galvanising protects steel even when the zinc coating is scratched. [3]",
+   "marks": 3,
+   "points": [
+    "Galvanising coats steel with zinc (barrier to water and oxygen)",
+    "Zinc is more reactive than iron",
+    "Zinc loses electrons / is oxidised in preference to iron (sacrificial protection)"
+   ],
+   "keywords": [
+    [
+     "zinc",
+     "coat",
+     "barrier"
+    ],
+    [
+     "more reactive"
+    ],
+    [
+     "sacrificial",
+     "loses electrons",
+     "oxidised",
+     "corrodes instead",
+     "instead"
+    ]
+   ],
+   "model": "Galvanising covers the steel with a layer of zinc, which keeps out water and oxygen. If the coating is scratched, zinc, being more reactive than iron, still loses electrons and corrodes in preference to the iron, so the steel is protected sacrificially."
+  },
+  {
+   "id": "0654-95",
+   "t": "C9",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why the alloy brass is harder than pure copper. [2]",
+   "marks": 2,
+   "points": [
+    "Brass contains atoms of a different size (zinc) in the copper lattice",
+    "which disrupt the layers so they cannot slide over each other easily"
+   ],
+   "keywords": [
+    [
+     "different size",
+     "different-sized",
+     "zinc atoms"
+    ],
+    [
+     "slide",
+     "layers",
+     "disrupt"
+    ]
+   ],
+   "model": "In pure copper the identical atoms are in regular layers that can slide over each other. In brass, zinc atoms of a different size distort the lattice, so the layers cannot slide easily and the alloy is harder."
+  },
+  {
+   "id": "0654-96",
+   "t": "C9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which metal must be extracted from its ore by electrolysis rather than by heating with carbon?",
+   "options": [
+    "Iron",
+    "Aluminium",
+    "Copper",
+    "Zinc"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Aluminium is above carbon in the reactivity series, so carbon cannot reduce its oxide; electrolysis is used. Zinc, iron and copper are below carbon."
+  },
+  {
+   "id": "0654-97",
+   "t": "C10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is the approximate composition of clean, dry air?",
+   "options": [
+    "21% nitrogen, 78% oxygen",
+    "78% nitrogen, 21% oxygen",
+    "50% nitrogen, 50% oxygen",
+    "78% oxygen, 21% carbon dioxide"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Clean dry air is about 78% nitrogen and 21% oxygen, with the remainder mainly argon (noble gases) and a small amount of carbon dioxide."
+  },
+  {
+   "id": "0654-98",
+   "t": "C10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which test shows that a liquid contains water?",
+   "options": [
+    "Universal indicator turns purple",
+    "Limewater turns milky",
+    "Anhydrous cobalt(II) chloride turns from blue to pink",
+    "A glowing splint relights"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Water turns anhydrous cobalt(II) chloride from blue to pink (and anhydrous copper(II) sulfate from white to blue). This shows water is present, not that it is pure."
+  },
+  {
+   "id": "0654-99",
+   "t": "C10",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the main stages in treating water from a river to make it safe to drink. [3]",
+   "marks": 3,
+   "points": [
+    "Sedimentation – large particles settle out",
+    "Filtration (through sand/gravel) removes small insoluble particles",
+    "Carbon removes tastes and odours",
+    "Chlorination kills microbes / bacteria"
+   ],
+   "keywords": [
+    [
+     "sediment",
+     "settle"
+    ],
+    [
+     "filtr",
+     "sand"
+    ],
+    [
+     "carbon",
+     "taste",
+     "odour",
+     "smell"
+    ],
+    [
+     "chlorin",
+     "kill",
+     "microb",
+     "bacteria"
+    ]
+   ],
+   "model": "The water is left so large particles settle (sedimentation), then filtered through layers of sand and gravel to remove small insoluble particles. Carbon may be used to remove tastes and smells, and finally chlorine is added to kill harmful microbes."
+  },
+  {
+   "id": "0654-100",
+   "t": "C10",
+   "ext": false,
+   "type": "text",
+   "q": "Car engines produce carbon monoxide. Explain how it is formed and why it is dangerous. [2]",
+   "marks": 2,
+   "points": [
+    "Formed by incomplete combustion of carbon-containing fuels (limited oxygen)",
+    "It is toxic – it reduces the blood's ability to carry oxygen (combines with haemoglobin)"
+   ],
+   "keywords": [
+    [
+     "incomplete",
+     "limited oxygen",
+     "not enough oxygen"
+    ],
+    [
+     "toxic",
+     "poison",
+     "haemoglobin",
+     "oxygen"
+    ]
+   ],
+   "model": "Carbon monoxide forms when a carbon-containing fuel burns with too little oxygen (incomplete combustion). It is toxic because it combines with haemoglobin and stops the blood carrying oxygen around the body."
+  },
+  {
+   "id": "0654-101",
+   "t": "C11",
+   "ext": false,
+   "type": "mcq",
+   "q": "A few drops of bromine water are shaken with a hydrocarbon and the orange colour disappears. What does this show?",
+   "options": [
+    "The hydrocarbon is an alkane",
+    "The hydrocarbon is saturated",
+    "The hydrocarbon is an alcohol",
+    "The hydrocarbon contains a C=C double bond"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Bromine water is decolourised (orange → colourless) by unsaturated compounds containing C=C double bonds, such as alkenes."
+  },
+  {
+   "id": "0654-102",
+   "t": "C11",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which statement about members of a homologous series is correct?",
+   "options": [
+    "They share the same general formula and similar chemical properties",
+    "They have identical boiling points",
+    "They all contain the same number of carbon atoms",
+    "They are all isomers of each other"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A homologous series has the same general formula and functional group, similar chemical properties and a gradual trend in physical properties such as boiling point."
+  },
+  {
+   "id": "0654-103",
+   "t": "C11",
+   "ext": false,
+   "type": "text",
+   "q": "Petroleum is separated into fractions. Name two fractions and give one use for each. [2]",
+   "marks": 2,
+   "points": [
+    "Refinery gas – heating/cooking (bottled gas)",
+    "Gasoline (petrol) – fuel for cars",
+    "Naphtha – feedstock for making chemicals",
+    "Diesel oil / gas oil – fuel for diesel engines",
+    "Bitumen – making roads"
+   ],
+   "keywords": [
+    [
+     "refinery gas",
+     "heating",
+     "cooking"
+    ],
+    [
+     "gasoline",
+     "petrol",
+     "car"
+    ],
+    [
+     "naphtha",
+     "feedstock",
+     "chemicals"
+    ],
+    [
+     "diesel",
+     "gas oil"
+    ],
+    [
+     "bitumen",
+     "road"
+    ]
+   ],
+   "model": "Gasoline is used as fuel for cars; bitumen is used to surface roads. (Others: refinery gas for heating and cooking, naphtha as a chemical feedstock, diesel oil for diesel engines.)"
+  },
+  {
+   "id": "0654-104",
+   "t": "C11",
+   "ext": true,
+   "type": "text",
+   "q": "Explain what is meant by cracking and why it is carried out. [3]",
+   "marks": 3,
+   "points": [
+    "Breaking large (long-chain) alkane molecules into smaller molecules",
+    "Using high temperature and a catalyst",
+    "Products include smaller alkanes and alkenes (and hydrogen)",
+    "Demand for smaller molecules (e.g. petrol) is greater than supply / alkenes are needed to make polymers"
+   ],
+   "keywords": [
+    [
+     "break",
+     "large",
+     "long"
+    ],
+    [
+     "temperature",
+     "catalyst",
+     "heat"
+    ],
+    [
+     "alkene",
+     "smaller alkane",
+     "hydrogen"
+    ],
+    [
+     "demand",
+     "petrol",
+     "polymer",
+     "plastic",
+     "useful"
+    ]
+   ],
+   "model": "Cracking breaks large, long-chain alkane molecules into smaller, more useful ones using a high temperature and a catalyst. It produces smaller alkanes, alkenes and sometimes hydrogen. It is done because there is more demand for short-chain fuels like petrol than is present in crude oil, and alkenes are needed to make polymers."
+  },
+  {
+   "id": "0654-105",
+   "t": "C12",
+   "ext": true,
+   "type": "num",
+   "q": "In a paper chromatogram, the solvent front moves 8.0 cm from the baseline and a dye spot moves 3.6 cm. Calculate the Rf value of the dye.",
+   "answer": 0.45,
+   "tol": 0.01,
+   "unit": "",
+   "marks": 2,
+   "explain": "Rf = distance moved by substance ÷ distance moved by solvent = 3.6 ÷ 8.0 = 0.45."
+  },
+  {
+   "id": "0654-106",
+   "t": "C12",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which test identifies oxygen gas?",
+   "options": [
+    "It turns limewater milky",
+    "It gives a squeaky pop with a lighted splint",
+    "It relights a glowing splint",
+    "It bleaches damp litmus paper"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Oxygen relights a glowing splint. Hydrogen pops, carbon dioxide turns limewater milky and chlorine bleaches damp litmus."
+  },
+  {
+   "id": "0654-107",
+   "t": "C12",
+   "ext": false,
+   "type": "mcq",
+   "q": "Aqueous sodium hydroxide is added to a solution and a red-brown precipitate forms. Which ion is present?",
+   "options": [
+    "Cu²⁺",
+    "Fe²⁺",
+    "Zn²⁺",
+    "Fe³⁺"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Iron(III) ions give a red-brown precipitate of iron(III) hydroxide. Fe²⁺ gives green, Cu²⁺ light blue and Zn²⁺ white."
+  },
+  {
+   "id": "0654-108",
+   "t": "C12",
+   "ext": false,
+   "type": "text",
+   "q": "Describe a test to show that a solution contains sulfate ions, and give the positive result. [2]",
+   "marks": 2,
+   "points": [
+    "Add dilute (hydrochloric/nitric) acid then aqueous barium chloride / barium nitrate",
+    "White precipitate forms"
+   ],
+   "keywords": [
+    [
+     "barium"
+    ],
+    [
+     "white precipitate",
+     "white ppt"
+    ]
+   ],
+   "model": "Acidify the solution with dilute hydrochloric acid (or nitric acid), then add aqueous barium chloride (or barium nitrate). A white precipitate of barium sulfate shows sulfate ions are present."
+  },
+  {
+   "id": "0654-109",
+   "t": "C12",
+   "ext": false,
+   "type": "text",
+   "q": "A student has a mixture of salt and sand. Describe how she could obtain a dry sample of sand and crystals of salt. [4]",
+   "marks": 4,
+   "points": [
+    "Add water and stir to dissolve the salt",
+    "Filter – sand stays on the filter paper (residue)",
+    "Wash and dry the sand",
+    "Heat the filtrate to evaporate some water, then leave to crystallise / evaporate"
+   ],
+   "keywords": [
+    [
+     "water",
+     "dissolve"
+    ],
+    [
+     "filter",
+     "residue"
+    ],
+    [
+     "dry",
+     "wash"
+    ],
+    [
+     "evaporat",
+     "crystal",
+     "heat"
+    ]
+   ],
+   "model": "Add water and stir so that the salt dissolves. Filter the mixture: the sand remains on the filter paper and the salt solution passes through. Rinse the sand with water and leave it to dry. Heat the filtrate to evaporate some of the water, then leave it to cool so salt crystals form."
+  },
+  {
+   "id": "0654-110",
+   "t": "P1",
+   "ext": false,
+   "type": "mcq",
+   "q": "What does the area under a speed–time graph represent?",
+   "options": [
+    "Distance travelled",
+    "Acceleration",
+    "Force",
+    "Average speed"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Area under a speed–time graph = speed × time = distance travelled. The gradient gives acceleration."
+  },
+  {
+   "id": "0654-111",
+   "t": "P1",
+   "ext": false,
+   "type": "num",
+   "q": "A bus starts from rest and accelerates steadily to 12 m/s in 4.0 s. Calculate the distance it travels in this time. Give your answer in m.",
+   "answer": 24,
+   "tol": 0.2,
+   "unit": "m",
+   "marks": 2,
+   "explain": "Distance = area under speed–time graph = ½ × base × height = ½ × 4.0 × 12 = 24 m."
+  },
+  {
+   "id": "0654-112",
+   "t": "P1",
+   "ext": false,
+   "type": "num",
+   "q": "Calculate the weight of a 65 kg student on Earth. Take g = 9.8 N/kg. Give your answer in N.",
+   "answer": 637,
+   "tol": 1,
+   "unit": "N",
+   "marks": 1,
+   "explain": "W = mg = 65 × 9.8 = 637 N."
+  },
+  {
+   "id": "0654-113",
+   "t": "P1",
+   "ext": true,
+   "type": "num",
+   "q": "A uniform metre rule is pivoted at its centre. A 3.0 N weight hangs 20 cm to the left of the pivot. A weight W hangs 30 cm to the right and the rule balances. Calculate W. Give your answer in N.",
+   "answer": 2,
+   "tol": 0.02,
+   "unit": "N",
+   "marks": 2,
+   "explain": "Principle of moments: W × 30 = 3.0 × 20 = 60 N cm, so W = 60 ÷ 30 = 2.0 N."
+  },
+  {
+   "id": "0654-114",
+   "t": "P1",
+   "ext": true,
+   "type": "num",
+   "q": "A 2.5 kg bag of shopping is lifted 4.0 m up a flight of stairs. Calculate the gain in gravitational potential energy. Take g = 9.8 N/kg. Give your answer in J.",
+   "answer": 98,
+   "tol": 0.5,
+   "unit": "J",
+   "marks": 2,
+   "explain": "ΔEp = mgΔh = 2.5 × 9.8 × 4.0 = 98 J."
+  },
+  {
+   "id": "0654-115",
+   "t": "P1",
+   "ext": false,
+   "type": "text",
+   "q": "State three effects a force can have on an object. [3]",
+   "marks": 3,
+   "points": [
+    "Change its shape",
+    "Change its speed",
+    "Change its direction of motion"
+   ],
+   "keywords": [
+    [
+     "shape",
+     "deform",
+     "stretch",
+     "squash"
+    ],
+    [
+     "speed",
+     "accelerat",
+     "slow"
+    ],
+    [
+     "direction"
+    ]
+   ],
+   "model": "A force can change the shape of an object, change its speed (speed it up or slow it down) and change its direction of motion."
+  },
+  {
+   "id": "0654-116",
+   "t": "P1",
+   "ext": false,
+   "type": "mcq",
+   "q": "An ice cube has a density of 0.92 g/cm³. In which liquid will it float?",
+   "options": [
+    "Ethanol, density 0.79 g/cm³",
+    "Salt water, density 1.03 g/cm³",
+    "Petrol, density 0.74 g/cm³",
+    "Paraffin, density 0.80 g/cm³"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "An object floats in a liquid that is denser than itself. Only salt water (1.03 g/cm³) is denser than ice (0.92 g/cm³)."
+  },
+  {
+   "id": "0654-117",
+   "t": "P2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why are saucepans usually made of metal with a plastic handle?",
+   "options": [
+    "Metal is a good conductor; plastic is a good insulator",
+    "Metal is a good insulator; plastic is a good conductor",
+    "Both are good conductors",
+    "Plastic reflects infrared radiation"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The metal base conducts thermal energy quickly to the food, while the plastic handle is a poor conductor (insulator) so it stays cool to hold."
+  },
+  {
+   "id": "0654-118",
+   "t": "P2",
+   "ext": false,
+   "type": "text",
+   "q": "A vacuum flask keeps hot drinks hot. Explain how the vacuum and the silvered walls reduce thermal energy transfer. [3]",
+   "marks": 3,
+   "points": [
+    "The vacuum has no particles, so there is no conduction",
+    "and no convection through the vacuum",
+    "Silvered surfaces are poor emitters/good reflectors of infrared radiation, reducing radiation"
+   ],
+   "keywords": [
+    [
+     "conduction"
+    ],
+    [
+     "convection"
+    ],
+    [
+     "silver",
+     "reflect",
+     "radiation",
+     "infrared"
+    ]
+   ],
+   "model": "Conduction and convection both need particles, and the vacuum between the walls has almost none, so these transfers are greatly reduced. The silvered surfaces are poor emitters and reflect infrared radiation back towards the drink, reducing transfer by radiation."
+  },
+  {
+   "id": "0654-119",
+   "t": "P2",
+   "ext": true,
+   "type": "mcq",
+   "q": "Wet washing on a line dries fastest on which day?",
+   "options": [
+    "A cold, still day",
+    "A cold, windy, humid day",
+    "A warm, windy day",
+    "A warm, still, humid day"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The rate of evaporation increases with higher temperature and with moving air, which carries water vapour away."
+  },
+  {
+   "id": "0654-120",
+   "t": "P2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which statement about thermal expansion is correct?",
+   "options": [
+    "Solids expand more than gases for the same temperature rise",
+    "Gases expand most and solids least for the same temperature rise",
+    "Liquids do not expand when heated",
+    "All states expand by the same amount"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "For the same temperature rise, gases expand the most, liquids less and solids the least."
+  },
+  {
+   "id": "0654-121",
+   "t": "P3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which electromagnetic wave is used to send signals to and from satellites and mobile phones?",
+   "options": [
+    "Gamma rays",
+    "Ultraviolet",
+    "X-rays",
+    "Microwaves"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Microwaves pass through the atmosphere easily and are used for satellite communications and mobile phone networks."
+  },
+  {
+   "id": "0654-122",
+   "t": "P3",
+   "ext": false,
+   "type": "num",
+   "q": "A tuning fork produces a sound of frequency 680 Hz. The wavelength in air is 0.50 m. Calculate the speed of sound in air. Give your answer in m/s.",
+   "answer": 340,
+   "tol": 1,
+   "unit": "m/s",
+   "marks": 2,
+   "explain": "v = fλ = 680 × 0.50 = 340 m/s."
+  },
+  {
+   "id": "0654-123",
+   "t": "P3",
+   "ext": true,
+   "type": "num",
+   "q": "Light passes from air into a liquid. The angle of incidence is 50° and the angle of refraction is 35°. Calculate the refractive index of the liquid.",
+   "answer": 1.335558,
+   "tol": 0.02,
+   "unit": "",
+   "marks": 2,
+   "explain": "n = sin i ÷ sin r = sin 50° ÷ sin 35° = 0.766 ÷ 0.574 = 1.34."
+  },
+  {
+   "id": "0654-124",
+   "t": "P3",
+   "ext": false,
+   "type": "text",
+   "q": "A boy claps his hands 85 m from a tall wall and hears an echo. Explain how he could use the echo, a stopwatch and a measuring tape to find the speed of sound. [3]",
+   "marks": 3,
+   "points": [
+    "Measure the distance to the wall (85 m) with the tape",
+    "Time the interval between the clap and the echo (repeat/average, or time many claps in rhythm)",
+    "Speed = 2 × distance ÷ time (sound travels to the wall and back)"
+   ],
+   "keywords": [
+    [
+     "distance",
+     "tape",
+     "measure"
+    ],
+    [
+     "time",
+     "stopwatch",
+     "average",
+     "repeat"
+    ],
+    [
+     "2 x",
+     "2x",
+     "twice",
+     "and back",
+     "double"
+    ]
+   ],
+   "model": "He measures the distance to the wall with the tape. He claps and measures the time until he hears the echo, repeating several times and averaging (or clapping in time with the echoes and timing many intervals). The sound travels to the wall and back, so speed = 2 × 85 m ÷ time."
+  },
+  {
+   "id": "0654-125",
+   "t": "P3",
+   "ext": false,
+   "type": "mcq",
+   "q": "A ray of light passes from air into a glass block at an angle to the normal. What happens to the ray?",
+   "options": [
+    "It speeds up and bends away from the normal",
+    "It slows down and bends away from the normal",
+    "It slows down and bends towards the normal",
+    "It continues in a straight line at the same speed"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Light slows down when it enters glass, which is optically denser, so it bends towards the normal."
+  },
+  {
+   "id": "0654-126",
+   "t": "P4",
+   "ext": false,
+   "type": "mcq",
+   "q": "How should a voltmeter be connected to measure the potential difference across a lamp?",
+   "options": [
+    "In series with the lamp",
+    "It does not matter how it is connected",
+    "In series with the battery only",
+    "In parallel with the lamp"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A voltmeter is connected in parallel (across) the component; an ammeter is connected in series."
+  },
+  {
+   "id": "0654-127",
+   "t": "P4",
+   "ext": false,
+   "type": "num",
+   "q": "Resistors of 3.0 Ω, 5.0 Ω and 10 Ω are connected in series with a 9.0 V battery. Calculate the current in the circuit. Give your answer in A.",
+   "answer": 0.5,
+   "tol": 0.01,
+   "unit": "A",
+   "marks": 3,
+   "explain": "Total resistance = 3.0 + 5.0 + 10 = 18 Ω. I = V ÷ R = 9.0 ÷ 18 = 0.50 A."
+  },
+  {
+   "id": "0654-128",
+   "t": "P4",
+   "ext": false,
+   "type": "num",
+   "q": "A 12 V lamp takes a current of 2.0 A and is left on for 5.0 minutes. Calculate the electrical energy transferred. Give your answer in J.",
+   "answer": 7200,
+   "tol": 10,
+   "unit": "J",
+   "marks": 2,
+   "explain": "t = 5.0 × 60 = 300 s. E = IVt = 2.0 × 12 × 300 = 7200 J."
+  },
+  {
+   "id": "0654-129",
+   "t": "P4",
+   "ext": true,
+   "type": "num",
+   "q": "Two resistors of 20 Ω and 30 Ω are connected in parallel. Calculate their combined resistance. Give your answer in Ω.",
+   "answer": 12,
+   "tol": 0.05,
+   "unit": "Ω",
+   "marks": 2,
+   "explain": "1/R = 1/20 + 1/30 = 3/60 + 2/60 = 5/60, so R = 60 ÷ 5 = 12 Ω."
+  },
+  {
+   "id": "0654-130",
+   "t": "P4",
+   "ext": false,
+   "type": "text",
+   "q": "A wire is moved down between the poles of a magnet and a sensitive voltmeter connected to the wire shows a reading. State two ways of increasing the induced e.m.f. and what happens when the wire stops moving. [3]",
+   "marks": 3,
+   "points": [
+    "Move the wire faster",
+    "Use a stronger magnet / stronger magnetic field",
+    "Use a coil with more turns (more wire in the field)",
+    "When the wire stops the reading falls to zero / no e.m.f. is induced"
+   ],
+   "keywords": [
+    [
+     "faster",
+     "speed",
+     "quicker"
+    ],
+    [
+     "stronger"
+    ],
+    [
+     "turns",
+     "coil",
+     "loops"
+    ],
+    [
+     "zero",
+     "no reading",
+     "stops",
+     "no e.m.f"
+    ]
+   ],
+   "model": "The e.m.f. can be increased by moving the wire faster or by using a stronger magnet (or by using a coil of many turns). When the wire stops moving it no longer cuts the field lines, so no e.m.f. is induced and the reading drops to zero."
+  },
+  {
+   "id": "0654-131",
+   "t": "P4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why it is dangerous to use a mains appliance with damaged cable insulation in a damp bathroom. [2]",
+   "marks": 2,
+   "points": [
+    "Exposed (live) wire / water conducts electricity",
+    "Current could pass through a person, causing an electric shock (or a short circuit/fire)"
+   ],
+   "keywords": [
+    [
+     "exposed",
+     "live",
+     "water conducts",
+     "conduct"
+    ],
+    [
+     "shock",
+     "electrocut",
+     "through a person",
+     "fire",
+     "short circuit"
+    ]
+   ],
+   "model": "Damaged insulation can leave the live wire exposed, and water conducts electricity. A person touching the cable or wet surfaces could provide a path for current to flow through their body, giving a possibly fatal electric shock."
+  },
+  {
+   "id": "0654-132",
+   "t": "P5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which material is needed to absorb most beta radiation?",
+   "options": [
+    "A few millimetres of aluminium",
+    "A sheet of paper",
+    "Several centimetres of air only",
+    "Nothing – beta cannot be absorbed"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Beta particles pass through paper but are absorbed by a few millimetres of aluminium."
+  },
+  {
+   "id": "0654-133",
+   "t": "P5",
+   "ext": false,
+   "type": "num",
+   "q": "A radioactive sample has an activity of 2400 Bq. Its half-life is 8 days. Calculate its activity after 24 days. Give your answer in Bq.",
+   "answer": 300,
+   "tol": 0,
+   "unit": "Bq",
+   "marks": 2,
+   "explain": "24 days = 3 half-lives. 2400 → 1200 → 600 → 300 Bq."
+  },
+  {
+   "id": "0654-134",
+   "t": "P5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain what is meant by the statement 'radioactive decay is random' and define half-life. [2]",
+   "marks": 2,
+   "points": [
+    "Random: it is impossible to predict which nucleus will decay next / when a particular nucleus will decay",
+    "Half-life: the time taken for half the nuclei in a sample to decay / for the activity to halve"
+   ],
+   "keywords": [
+    [
+     "predict",
+     "cannot tell",
+     "which nucleus",
+     "when"
+    ],
+    [
+     "half",
+     "halve"
+    ]
+   ],
+   "model": "Random means we cannot predict which nucleus will decay next or when any particular nucleus will decay. The half-life is the time taken for half of the unstable nuclei in a sample to decay (or for its activity to fall to half)."
+  },
+  {
+   "id": "0654-135",
+   "t": "P5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which radiation is used in a smoke detector, and why?",
+   "options": [
+    "Gamma, because it is very penetrating",
+    "Alpha, because it ionises air strongly and is easily absorbed by smoke",
+    "Beta, because it is stopped by smoke particles",
+    "X-rays, because they are not ionising"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Alpha particles ionise the air in the detector, allowing a small current. Smoke absorbs the alpha particles, reducing the current and triggering the alarm."
+  },
+  {
+   "id": "0654-136",
+   "t": "P6",
+   "ext": false,
+   "type": "mcq",
+   "q": "How does a star begin to form?",
+   "options": [
+    "A planet heats up until it glows",
+    "A supernova shrinks into a white dwarf",
+    "A cloud of gas and dust collapses under gravity to form a protostar",
+    "Two galaxies collide"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Stars form when clouds of gas and dust collapse under their own gravity to form a protostar, which heats up until fusion begins."
+  },
+  {
+   "id": "0654-137",
+   "t": "P6",
+   "ext": false,
+   "type": "num",
+   "q": "Light from the Sun travels 1.5 × 10¹¹ m to reach the Earth at 3.0 × 10⁸ m/s. Calculate the time taken in minutes. Give your answer in minutes.",
+   "answer": 8.333333,
+   "tol": 0.05,
+   "unit": "minutes",
+   "marks": 2,
+   "explain": "t = d ÷ v = 1.5 × 10¹¹ ÷ 3.0 × 10⁸ = 500 s. 500 ÷ 60 = 8.3 minutes."
+  },
+  {
+   "id": "0654-138",
+   "t": "P6",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the life cycle of a star that is much more massive than the Sun, after it leaves its stable stage. [3]",
+   "marks": 3,
+   "points": [
+    "It expands to become a red supergiant",
+    "It explodes as a supernova",
+    "The remnant becomes a neutron star or (if very massive) a black hole"
+   ],
+   "keywords": [
+    [
+     "red supergiant",
+     "supergiant"
+    ],
+    [
+     "supernova",
+     "explod"
+    ],
+    [
+     "neutron star",
+     "black hole"
+    ]
+   ],
+   "model": "When it runs out of hydrogen in its core, a very massive star swells to become a red supergiant. It then collapses and explodes as a supernova, leaving behind a neutron star or, for the most massive stars, a black hole."
+  },
+  {
+   "id": "0654-139",
+   "t": "P6",
+   "ext": true,
+   "type": "text",
+   "q": "State what the Big Bang theory says about the origin of the Universe and give one observation that supports it. [2]",
+   "marks": 2,
+   "points": [
+    "The Universe began (about 13.8 billion years ago) from a single point and has been expanding ever since",
+    "Light from distant galaxies is redshifted / galaxies are moving away from us (or CMBR)"
+   ],
+   "keywords": [
+    [
+     "single point",
+     "expand",
+     "began",
+     "small"
+    ],
+    [
+     "redshift",
+     "red shift",
+     "moving away",
+     "cmbr",
+     "microwave"
+    ]
+   ],
+   "model": "The Big Bang theory says the Universe began from a single, extremely hot and dense point and has been expanding ever since. Light from distant galaxies is redshifted, showing they are moving away from us, which supports this."
+  }
+ ]
+}

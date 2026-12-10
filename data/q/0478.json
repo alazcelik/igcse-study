@@ -1,0 +1,2398 @@
+{
+ "code": "0478",
+ "questions": [
+  {
+   "id": "0478-1",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "Convert the 8-bit binary number 10110110 into denary.",
+   "answer": 182,
+   "tol": 0,
+   "unit": "",
+   "marks": 1,
+   "explain": "Place values 128 64 32 16 8 4 2 1. 10110110 = 128 + 32 + 16 + 4 + 2 = 182."
+  },
+  {
+   "id": "0478-2",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "Convert the hexadecimal number 3F into denary.",
+   "answer": 63,
+   "tol": 0,
+   "unit": "",
+   "marks": 1,
+   "explain": "3F = (3 × 16) + 15 = 48 + 15 = 63."
+  },
+  {
+   "id": "0478-3",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "Convert the hexadecimal number 2A7 into denary.",
+   "answer": 679,
+   "tol": 0,
+   "unit": "",
+   "marks": 2,
+   "explain": "2A7 = (2 × 256) + (10 × 16) + 7 = 512 + 160 + 7 = 679."
+  },
+  {
+   "id": "0478-4",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "The 8-bit register below holds a two's complement integer: 11101100. Convert it into denary.",
+   "answer": -20,
+   "tol": 0,
+   "unit": "",
+   "marks": 2,
+   "explain": "In two's complement the MSB is worth −128. 11101100 = −128 + 64 + 32 + 8 + 4 = −20. (Check: invert → 00010011, add 1 → 00010100 = 20, so the value is −20.)"
+  },
+  {
+   "id": "0478-5",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "A bitmap image is 800 pixels wide and 600 pixels high and has a colour depth of 24 bits. Calculate the file size in KiB.",
+   "answer": 1406.25,
+   "tol": 0.01,
+   "unit": "KiB",
+   "marks": 3,
+   "explain": "Bits = 800 × 600 × 24 = 11 520 000 bits. ÷ 8 = 1 440 000 bytes. ÷ 1024 = 1406.25 KiB."
+  },
+  {
+   "id": "0478-6",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "A mono sound clip lasts 10 seconds. It is sampled 44 100 times per second with a sample resolution of 16 bits. Calculate the file size in bytes.",
+   "answer": 882000,
+   "tol": 0,
+   "unit": "bytes",
+   "marks": 2,
+   "explain": "Bits = 44 100 × 16 × 10 = 7 056 000 bits. ÷ 8 = 882 000 bytes."
+  },
+  {
+   "id": "0478-7",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "The binary number 00010110 is given a logical left shift of 2 places. What is the denary value of the result?",
+   "answer": 88,
+   "tol": 0,
+   "unit": "",
+   "marks": 2,
+   "explain": "00010110 = 22. Shifting left 2 places gives 01011000, which is 22 × 2² = 88."
+  },
+  {
+   "id": "0478-8",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why do programmers often use hexadecimal instead of binary when looking at memory contents?",
+   "options": [
+    "Hexadecimal uses less memory inside the computer",
+    "Hexadecimal is shorter and easier for humans to read, so mistakes are less likely",
+    "The CPU processes hexadecimal faster than binary",
+    "Hexadecimal can store negative numbers but binary cannot"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The computer still stores binary. Hex is just a human-friendly representation: each hex digit stands for 4 bits, so values are shorter and fewer errors are made when reading or copying them."
+  },
+  {
+   "id": "0478-9",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why does Unicode text usually need more storage than ASCII text?",
+   "options": [
+    "Unicode is always compressed with lossy compression",
+    "Unicode stores each character twice for error checking",
+    "Unicode uses more bits per character so it can represent many more characters",
+    "Unicode can only store capital letters"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Unicode uses more bits per character (e.g. 16 or 32) so that it can represent characters from many languages and symbol sets; ASCII uses 7 or 8 bits but has a much smaller character set."
+  },
+  {
+   "id": "0478-10",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which compression method keeps all of the original data, so the file can be restored exactly?",
+   "options": [
+    "Reducing the colour depth of an image",
+    "Removing sounds that humans cannot hear",
+    "Reducing the image resolution",
+    "Run-length encoding (RLE)"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "RLE is lossless: it replaces runs of repeated values with one value and a count, and the original can be rebuilt exactly. The other methods are lossy – they permanently remove data."
+  },
+  {
+   "id": "0478-11",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Two 8-bit binary numbers are added and the correct result needs 9 bits. What is this called?",
+   "options": [
+    "Overflow",
+    "A parity error",
+    "Underflow",
+    "A logical shift"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The result is too large to be stored in the 8-bit register, so an overflow error occurs."
+  },
+  {
+   "id": "0478-12",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Add the two 8-bit binary numbers 01011011 and 00110110. Give your answer as an 8-bit binary number. [2]",
+   "marks": 2,
+   "points": [
+    "Correct answer 10010001",
+    "Correct carries shown / working (e.g. 91 + 54 = 145)"
+   ],
+   "keywords": [
+    [
+     "10010001"
+    ],
+    [
+     "carry",
+     "carries",
+     "145"
+    ]
+   ],
+   "model": "01011011 + 00110110 = 10010001 (91 + 54 = 145). Carries occur where a column adds to 2 or 3."
+  },
+  {
+   "id": "0478-13",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Convert the denary number 214 into hexadecimal. [1]",
+   "marks": 1,
+   "points": [
+    "D6"
+   ],
+   "keywords": [
+    [
+     "d6"
+    ]
+   ],
+   "model": "214 ÷ 16 = 13 remainder 6. 13 = D, so 214 = D6."
+  },
+  {
+   "id": "0478-14",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Convert the denary number 77 into an 8-bit binary number. [1]",
+   "marks": 1,
+   "points": [
+    "01001101"
+   ],
+   "keywords": [
+    [
+     "01001101"
+    ]
+   ],
+   "model": "77 = 64 + 8 + 4 + 1, so 77 = 01001101."
+  },
+  {
+   "id": "0478-15",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Give the 8-bit two's complement representation of −45. [2]",
+   "marks": 2,
+   "points": [
+    "45 = 00101101 / invert to 11010010 and add 1",
+    "Answer 11010011"
+   ],
+   "keywords": [
+    [
+     "00101101",
+     "11010010",
+     "invert"
+    ],
+    [
+     "11010011"
+    ]
+   ],
+   "model": "+45 = 00101101. Invert all bits: 11010010. Add 1: 11010011. So −45 = 11010011."
+  },
+  {
+   "id": "0478-16",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "The binary number 10011010 is given a logical right shift of 2 places. Give the result and explain why it is not exactly the original value divided by 4. [3]",
+   "marks": 3,
+   "points": [
+    "Result: 00100110",
+    "Bits shifted off the right-hand end (the 1 in the 2s column) are lost",
+    "so the result is 38 instead of 38.5 / precision is lost"
+   ],
+   "keywords": [
+    [
+     "00100110"
+    ],
+    [
+     "lost",
+     "shifted out",
+     "discarded",
+     "fall off"
+    ],
+    [
+     "38",
+     "precision",
+     "inaccura"
+    ]
+   ],
+   "model": "10011010 (154) shifted right 2 places gives 00100110 (38). The bits that move off the right-hand end are lost – one of them was a 1 – so the result is 38 rather than 154 ÷ 4 = 38.5."
+  },
+  {
+   "id": "0478-17",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "A photographer wants to email a large photo. Explain how lossy compression could reduce the file size and give one drawback. [3]",
+   "marks": 3,
+   "points": [
+    "Reduce the resolution / number of pixels",
+    "Reduce the colour depth / number of colours / bits per pixel",
+    "Remove detail the human eye is unlikely to notice (e.g. JPEG grouping similar colours)",
+    "Drawback: data is permanently removed – the original quality cannot be restored"
+   ],
+   "keywords": [
+    [
+     "resolution",
+     "pixels"
+    ],
+    [
+     "colour depth",
+     "colours",
+     "bits per pixel"
+    ],
+    [
+     "eye",
+     "notice",
+     "similar colours",
+     "detail"
+    ],
+    [
+     "permanent",
+     "cannot be restored",
+     "quality",
+     "lost"
+    ]
+   ],
+   "model": "Lossy compression permanently removes data, for example by reducing the resolution or the colour depth, or by removing detail the eye is unlikely to notice. This makes the file smaller and quicker to send, but the removed data cannot be recovered, so some image quality is lost."
+  },
+  {
+   "id": "0478-18",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the effect of increasing the sample resolution when recording sound. [2]",
+   "marks": 2,
+   "points": [
+    "More bits per sample, so the amplitude is recorded more accurately / more possible values – better quality",
+    "File size increases"
+   ],
+   "keywords": [
+    [
+     "accura",
+     "quality",
+     "more values",
+     "precise",
+     "closer"
+    ],
+    [
+     "file size",
+     "larger",
+     "bigger",
+     "more storage"
+    ]
+   ],
+   "model": "Each sample uses more bits, so there are more possible amplitude values and each sample is recorded more accurately, giving better sound quality. The file size increases."
+  },
+  {
+   "id": "0478-19",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Data can be sent in both directions along a cable, but only in one direction at a time. What is this called?",
+   "options": [
+    "Simplex",
+    "Half-duplex",
+    "Full-duplex",
+    "Parallel"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Half-duplex allows two-way transmission but not simultaneously. Simplex is one way only; full-duplex is both ways at the same time."
+  },
+  {
+   "id": "0478-20",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "An even parity system is used. Which byte has been received with an error?",
+   "options": [
+    "10110100",
+    "01100110",
+    "11010110",
+    "00011011"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "With even parity every byte should contain an even number of 1s. 11010110 has five 1s (odd), so an error has occurred. The others have four 1s."
+  },
+  {
+   "id": "0478-21",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which item is found in the header of a data packet?",
+   "options": [
+    "The web browser's history",
+    "The actual data being sent",
+    "The error-checking checksum only",
+    "The destination IP address"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "The header contains the destination and source IP addresses and the packet number. The payload contains the data; the trailer marks the end and may hold error-checking data."
+  },
+  {
+   "id": "0478-22",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "In asymmetric encryption, which key is used to decrypt a message that was encrypted with Sam's public key?",
+   "options": [
+    "Sam's private key",
+    "Sam's public key",
+    "The sender's public key",
+    "Any key generated by the router"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Asymmetric encryption uses a matching key pair: data encrypted with Sam's public key can only be decrypted with Sam's private key, which only Sam holds."
+  },
+  {
+   "id": "0478-23",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how packet switching is used to send a file across the internet. [4]",
+   "marks": 4,
+   "points": [
+    "The file is split into packets (each with a header including destination address and packet number)",
+    "Each packet is sent independently / may take a different route",
+    "Routers decide the route for each packet (based on IP address / traffic)",
+    "Packets may arrive out of order and are reassembled in the correct order using the packet numbers",
+    "Missing packets are requested again"
+   ],
+   "keywords": [
+    [
+     "split",
+     "broken",
+     "packets"
+    ],
+    [
+     "different route",
+     "independent",
+     "separately"
+    ],
+    [
+     "router"
+    ],
+    [
+     "reassembl",
+     "order",
+     "packet number",
+     "sequence"
+    ],
+    [
+     "missing",
+     "resend",
+     "request"
+    ]
+   ],
+   "model": "The file is broken into packets, each with a header holding the destination IP address and a packet number. Each packet is sent separately and routers choose the best available route for each, so packets may travel different routes and arrive out of order. At the destination they are reassembled in the correct order using their packet numbers, and any missing packets are requested again."
+  },
+  {
+   "id": "0478-24",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how Automatic Repeat reQuest (ARQ) makes sure data is received correctly. [4]",
+   "marks": 4,
+   "points": [
+    "Receiver checks the data for errors (e.g. using a check such as parity/checksum)",
+    "If correct it sends a positive acknowledgement back to the sender",
+    "If an error is found it sends a negative acknowledgement / requests the data again",
+    "Sender starts a timer (timeout) when sending",
+    "If no acknowledgement arrives before the timeout, the data is resent"
+   ],
+   "keywords": [
+    [
+     "check",
+     "error"
+    ],
+    [
+     "positive acknowledgement",
+     "acknowledg",
+     "ack"
+    ],
+    [
+     "negative",
+     "request again",
+     "resend"
+    ],
+    [
+     "timer",
+     "timeout",
+     "time-out"
+    ],
+    [
+     "no acknowledgement",
+     "resent",
+     "retransmit"
+    ]
+   ],
+   "model": "The receiver checks the data for errors. If it is correct, a positive acknowledgement is sent back; if not, a negative acknowledgement asks for it again. The sender starts a timer when it sends the data; if no acknowledgement arrives before the timeout, it automatically resends the data."
+  },
+  {
+   "id": "0478-25",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why USB uses serial transmission rather than parallel transmission. [2]",
+   "marks": 2,
+   "points": [
+    "Serial sends bits one at a time on a single wire, so there is no skew (bits stay in order/in sync)",
+    "Fewer wires – cheaper, thinner cable / more reliable over longer distances"
+   ],
+   "keywords": [
+    [
+     "skew",
+     "one at a time",
+     "single wire",
+     "sync"
+    ],
+    [
+     "fewer wires",
+     "cheaper",
+     "reliable",
+     "distance",
+     "thinner"
+    ]
+   ],
+   "model": "In serial transmission bits travel one after another down a single wire, so they cannot arrive out of step (no skew), which makes it reliable over longer cables. It also needs fewer wires, so cables are cheaper and thinner."
+  },
+  {
+   "id": "0478-26",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how a checksum is used to detect errors in transmitted data. [3]",
+   "marks": 3,
+   "points": [
+    "The sender calculates a value from the data (using an agreed algorithm)",
+    "The checksum is sent with the data",
+    "The receiver recalculates the checksum from the received data",
+    "If the two values do not match an error has occurred and the data is re-sent"
+   ],
+   "keywords": [
+    [
+     "calculat",
+     "algorithm"
+    ],
+    [
+     "sent with",
+     "sends it with",
+     "with the data",
+     "transmitted with",
+     "attached"
+    ],
+    [
+     "receiver",
+     "recalculat"
+    ],
+    [
+     "match",
+     "compare",
+     "differ",
+     "re-sent",
+     "resend",
+     "again"
+    ]
+   ],
+   "model": "Before sending, the sender calculates a checksum value from the block of data using an agreed algorithm and sends it with the data. The receiver uses the same algorithm to recalculate the checksum. If the two values differ, an error has occurred and the data is requested again."
+  },
+  {
+   "id": "0478-27",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why encrypting data sent over a network does not stop it being intercepted, and what it does achieve. [2]",
+   "marks": 2,
+   "points": [
+    "Encrypted data can still be intercepted / copied",
+    "but it is ciphertext, so without the key it cannot be understood"
+   ],
+   "keywords": [
+    [
+     "still",
+     "intercept",
+     "copied"
+    ],
+    [
+     "cannot be understood",
+     "meaningless",
+     "ciphertext",
+     "key",
+     "unreadable"
+    ]
+   ],
+   "model": "Encryption does not prevent a hacker from intercepting the data. However, the data is scrambled into ciphertext, so without the decryption key the interceptor cannot understand it."
+  },
+  {
+   "id": "0478-28",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which register stores the address of the next instruction to be fetched?",
+   "options": [
+    "Memory Data Register (MDR)",
+    "Program Counter (PC)",
+    "Accumulator (ACC)",
+    "Current Instruction Register (CIR)"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The PC holds the address of the next instruction. It is copied to the MAR at the start of the fetch stage and then incremented."
+  },
+  {
+   "id": "0478-29",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which statement about RAM is correct?",
+   "options": [
+    "It is non-volatile and stores the bootstrap program",
+    "It can only be read, not written to",
+    "It is volatile and stores the programs and data currently in use",
+    "It is a type of secondary storage"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "RAM is volatile primary storage: its contents are lost when the power is switched off, and it holds data and programs currently being used. ROM is non-volatile and stores start-up instructions."
+  },
+  {
+   "id": "0478-30",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why is a solid-state drive (SSD) more suitable than a hard disk drive for a laptop that is carried around?",
+   "options": [
+    "It is volatile so data is safer",
+    "It stores data magnetically",
+    "It uses a laser to read pits and lands",
+    "It has no moving parts so it is more durable"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "An SSD uses flash memory with no moving parts, so it is less likely to be damaged if dropped, and it is also faster and uses less power."
+  },
+  {
+   "id": "0478-31",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "A sensor's reading must be converted before a microprocessor can process it. Which device is needed?",
+   "options": [
+    "Analogue-to-digital converter (ADC)",
+    "Digital-to-analogue converter (DAC)",
+    "Actuator",
+    "Router"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Sensors produce analogue signals; an ADC converts them into digital data that the microprocessor can process."
+  },
+  {
+   "id": "0478-32",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the fetch stage of the fetch–decode–execute cycle. [4]",
+   "marks": 4,
+   "points": [
+    "The address in the PC is copied to the MAR (via the address bus)",
+    "The PC is incremented",
+    "The instruction at that address is fetched from memory and sent to the MDR (via the data bus)",
+    "The instruction is copied from the MDR to the CIR",
+    "Control bus sends a read signal"
+   ],
+   "keywords": [
+    [
+     "pc",
+     "program counter",
+     "mar"
+    ],
+    [
+     "increment"
+    ],
+    [
+     "mdr",
+     "data bus"
+    ],
+    [
+     "cir",
+     "current instruction"
+    ],
+    [
+     "control bus",
+     "read signal"
+    ]
+   ],
+   "model": "The address held in the program counter is copied into the MAR using the address bus, and the PC is incremented. A read signal is sent on the control bus and the instruction at that address is copied into the MDR via the data bus. It is then copied from the MDR into the CIR, ready to be decoded."
+  },
+  {
+   "id": "0478-33",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain what virtual memory is and why it is used. [3]",
+   "marks": 3,
+   "points": [
+    "Part of secondary storage used as if it were RAM",
+    "When RAM is full, data/pages not currently needed are moved to secondary storage and swapped back when needed",
+    "Prevents the computer crashing / allows more programs to run at once (but slows performance)"
+   ],
+   "keywords": [
+    [
+     "secondary storage",
+     "hard disk",
+     "ssd"
+    ],
+    [
+     "ram is full",
+     "swap",
+     "pages",
+     "moved"
+    ],
+    [
+     "crash",
+     "more programs",
+     "slow",
+     "run"
+    ]
+   ],
+   "model": "Virtual memory is an area of secondary storage that is used as an extension of RAM. When RAM becomes full, pages of data that are not currently needed are moved to secondary storage and swapped back into RAM when required. This stops programs crashing when RAM runs out, although it slows the computer down."
+  },
+  {
+   "id": "0478-34",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why doubling the number of cores in a CPU does not always double its performance. [2]",
+   "marks": 2,
+   "points": [
+    "Not all programs/tasks can be split to run in parallel on several cores",
+    "Cores must communicate / share resources (e.g. memory, cache), which takes time"
+   ],
+   "keywords": [
+    [
+     "parallel",
+     "split",
+     "divided",
+     "same time",
+     "not all programs",
+     "software"
+    ],
+    [
+     "communicat",
+     "share",
+     "overhead",
+     "coordinat"
+    ]
+   ],
+   "model": "Only some tasks can be divided so that parts run at the same time on different cores. Also the cores must communicate and share resources such as memory, which takes time, so performance rarely doubles."
+  },
+  {
+   "id": "0478-35",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Give three differences between a MAC address and an IP address. [3]",
+   "marks": 3,
+   "points": [
+    "MAC address is assigned by the manufacturer; IP address is assigned by the network/ISP/router",
+    "MAC address is fixed/permanent; IP address can change (dynamic)",
+    "MAC is written in hexadecimal (6 pairs); IPv4 is 4 denary numbers (0–255)",
+    "MAC identifies the device/NIC; IP identifies the device's location on a network"
+   ],
+   "keywords": [
+    [
+     "manufacturer",
+     "network",
+     "isp",
+     "router",
+     "assigned"
+    ],
+    [
+     "fixed",
+     "permanent",
+     "change",
+     "dynamic"
+    ],
+    [
+     "hex",
+     "denary"
+    ],
+    [
+     "identif",
+     "location",
+     "nic"
+    ]
+   ],
+   "model": "A MAC address is given to the network interface card by the manufacturer and does not change, whereas an IP address is assigned by the network and may be dynamic. A MAC address is written as hexadecimal pairs, while an IPv4 address is four denary numbers from 0 to 255. The MAC identifies the device itself; the IP address identifies its location on the network."
+  },
+  {
+   "id": "0478-36",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "An embedded system controls a washing machine. Explain what is meant by an embedded system and give two features of it. [3]",
+   "marks": 3,
+   "points": [
+    "A computer system built into a larger device to perform a dedicated / specific function",
+    "Uses a microprocessor/microcontroller with limited, specific inputs and outputs",
+    "Program stored in ROM/firmware and rarely changed / cannot be easily reprogrammed by the user",
+    "Low cost / low power / small size"
+   ],
+   "keywords": [
+    [
+     "built into",
+     "inside",
+     "dedicated",
+     "specific function"
+    ],
+    [
+     "microprocessor",
+     "microcontroller"
+    ],
+    [
+     "rom",
+     "firmware",
+     "rarely",
+     "reprogram"
+    ],
+    [
+     "cheap",
+     "low cost",
+     "low power",
+     "small"
+    ]
+   ],
+   "model": "An embedded system is a computer system built into a larger device to carry out one dedicated function. It uses a microprocessor, with its program stored in ROM (firmware) that is rarely changed, and it is small, cheap and uses little power."
+  },
+  {
+   "id": "0478-37",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "A printer runs out of paper while printing. What does it send to the CPU?",
+   "options": [
+    "A compiler",
+    "An interrupt",
+    "A cookie",
+    "A packet trailer"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Hardware such as a printer sends an interrupt signal; the CPU pauses its current task to run an interrupt service routine before resuming."
+  },
+  {
+   "id": "0478-38",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which software is an example of a utility program?",
+   "options": [
+    "A spreadsheet",
+    "A web browser",
+    "Anti-virus software",
+    "A video game"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Utilities help maintain or protect the computer, e.g. anti-virus, defragmentation and backup software. The others are application software."
+  },
+  {
+   "id": "0478-39",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which statement describes an interpreter?",
+   "options": [
+    "It translates the whole program and produces an executable file",
+    "It produces machine code that runs without the translator",
+    "It translates assembly language into machine code",
+    "It translates and executes the program one line at a time, stopping at the first error"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "An interpreter translates and runs each line in turn and stops when it meets an error, which is useful during development. A compiler produces an executable file."
+  },
+  {
+   "id": "0478-40",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Give two advantages of using a compiler instead of an interpreter when distributing a finished program. [2]",
+   "marks": 2,
+   "points": [
+    "The executable file runs without the translator being installed",
+    "The source code is not distributed, so it cannot easily be copied or changed",
+    "The compiled program usually runs faster (already translated)"
+   ],
+   "keywords": [
+    [
+     "executable",
+     "without the",
+     "no translator",
+     "no compiler"
+    ],
+    [
+     "source code",
+     "copied",
+     "hidden"
+    ],
+    [
+     "faster",
+     "quick"
+    ]
+   ],
+   "model": "The compiled executable can be run on users' computers without a compiler or interpreter installed, and the source code is not given out, so it is harder to copy or alter. The program also runs faster because it has already been translated."
+  },
+  {
+   "id": "0478-41",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Describe three functions of an operating system. [3]",
+   "marks": 3,
+   "points": [
+    "Memory management – allocates RAM to programs/ manages transfer between memory and storage",
+    "File management – creating, naming, saving, deleting, organising files and folders",
+    "Handles interrupts",
+    "Provides a user interface",
+    "Manages peripherals / device drivers",
+    "Multitasking – shares processor time between processes",
+    "Security – user accounts / passwords / access rights"
+   ],
+   "keywords": [
+    [
+     "memory"
+    ],
+    [
+     "file"
+    ],
+    [
+     "interrupt"
+    ],
+    [
+     "interface",
+     "gui"
+    ],
+    [
+     "peripheral",
+     "driver"
+    ],
+    [
+     "multitask",
+     "processor time",
+     "process"
+    ],
+    [
+     "security",
+     "user account",
+     "password"
+    ]
+   ],
+   "model": "The OS manages memory by allocating RAM to programs; it manages files, allowing them to be saved, named, organised and deleted; and it provides a user interface so the user can interact with the computer. (It also handles interrupts, manages peripherals and drivers, and provides security.)"
+  },
+  {
+   "id": "0478-42",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "State three features of an IDE that help a programmer write and debug code. [3]",
+   "marks": 3,
+   "points": [
+    "Code editor",
+    "Error diagnostics / highlighting errors",
+    "Auto-completion",
+    "Auto-correction",
+    "Prettyprinting (colour coding / indentation)",
+    "Run-time environment",
+    "Built-in translator"
+   ],
+   "keywords": [
+    [
+     "editor"
+    ],
+    [
+     "error",
+     "diagnos",
+     "debug"
+    ],
+    [
+     "auto-complet",
+     "autocomplet"
+    ],
+    [
+     "auto-correct",
+     "autocorrect"
+    ],
+    [
+     "prettyprint",
+     "colour",
+     "indent"
+    ],
+    [
+     "run-time",
+     "runtime"
+    ],
+    [
+     "translator",
+     "compiler",
+     "interpreter"
+    ]
+   ],
+   "model": "An IDE provides error diagnostics that highlight and explain errors, auto-completion that suggests identifiers and keywords as they are typed, and prettyprinting that colour-codes and indents code so it is easier to read."
+  },
+  {
+   "id": "0478-43",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how the CPU handles an interrupt. [3]",
+   "marks": 3,
+   "points": [
+    "The CPU checks for interrupts (at the end of each FDE cycle)",
+    "Current task is paused and the contents of registers are saved (e.g. on a stack)",
+    "The interrupt service routine (ISR) for that interrupt is run (according to priority)",
+    "The saved values are restored and the original task resumes"
+   ],
+   "keywords": [
+    [
+     "check",
+     "end of",
+     "cycle"
+    ],
+    [
+     "pause",
+     "save",
+     "stack",
+     "suspend"
+    ],
+    [
+     "service routine",
+     "isr",
+     "handler",
+     "priority"
+    ],
+    [
+     "restor",
+     "resume",
+     "continue"
+    ]
+   ],
+   "model": "At the end of each fetch–decode–execute cycle the CPU checks for interrupts. If one has a higher priority than the current task, the current task is paused and its register contents are saved. The appropriate interrupt service routine runs, then the saved values are restored and the original task resumes."
+  },
+  {
+   "id": "0478-44",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Give one advantage of writing a program in a high-level language and one advantage of writing it in assembly language. [2]",
+   "marks": 2,
+   "points": [
+    "High-level: easier to read/write/debug (close to English) / portable – runs on different processors",
+    "Assembly: direct control of hardware / more efficient (faster, less memory)"
+   ],
+   "keywords": [
+    [
+     "easier",
+     "english",
+     "portable",
+     "debug",
+     "understand"
+    ],
+    [
+     "hardware",
+     "efficient",
+     "faster",
+     "less memory",
+     "direct"
+    ]
+   ],
+   "model": "A high-level language is closer to English, so it is easier to write, understand and debug, and it is portable between different types of processor. Assembly language gives direct control of the hardware and can produce more efficient code that runs faster and uses less memory."
+  },
+  {
+   "id": "0478-45",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the role of a DNS server when a user types a URL into a browser?",
+   "options": [
+    "It translates the domain name into an IP address",
+    "It stores the web page",
+    "It encrypts the data",
+    "It blocks malware"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The DNS server finds the IP address that matches the domain name so the browser can request the page from the correct web server."
+  },
+  {
+   "id": "0478-46",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "A user is sent an email that looks as though it is from their bank, asking them to click a link and enter their password. What is this?",
+   "options": [
+    "Pharming",
+    "Phishing",
+    "A brute-force attack",
+    "A DDoS attack"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Phishing uses fake emails to trick users into revealing personal data. Pharming redirects users to a fake website by altering DNS or installing malicious code, without needing them to click an email link."
+  },
+  {
+   "id": "0478-47",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "An online shop uses a cookie to remember items in a basket, and the cookie is deleted when the browser is closed. What type of cookie is this?",
+   "options": [
+    "Persistent cookie",
+    "Tracking cookie",
+    "Session cookie",
+    "Third-party cookie"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Session cookies are stored only temporarily and are deleted when the browser closes. Persistent cookies stay on the device for later visits."
+  },
+  {
+   "id": "0478-48",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is the best description of the World Wide Web?",
+   "options": [
+    "The global network of connected computers",
+    "The cables under the ocean",
+    "A type of web browser",
+    "A collection of web pages and resources accessed using the internet"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "The internet is the infrastructure of connected networks; the World Wide Web is the collection of websites and pages accessed over it."
+  },
+  {
+   "id": "0478-49",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how a firewall helps to protect a computer network. [3]",
+   "marks": 3,
+   "points": [
+    "Monitors incoming and outgoing traffic",
+    "Checks traffic against a set of rules / criteria",
+    "Blocks traffic that does not meet the rules / from blacklisted addresses",
+    "Can log suspicious attempts / warn the user"
+   ],
+   "keywords": [
+    [
+     "monitor",
+     "incoming",
+     "outgoing"
+    ],
+    [
+     "rule",
+     "criteria"
+    ],
+    [
+     "block",
+     "reject",
+     "prevent"
+    ],
+    [
+     "log",
+     "warn",
+     "alert"
+    ]
+   ],
+   "model": "A firewall sits between the network and the internet and monitors all incoming and outgoing traffic. It checks each item against a set of rules (for example allowed addresses and ports) and blocks traffic that does not meet them, and it can log or warn the user about suspicious attempts."
+  },
+  {
+   "id": "0478-50",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how a web page is located and displayed after a user types its URL into a browser. [4]",
+   "marks": 4,
+   "points": [
+    "Browser sends the domain name (URL) to a DNS server",
+    "DNS server looks up the matching IP address (or passes the request to another DNS server)",
+    "IP address is returned to the browser",
+    "Browser sends a request to the web server at that IP address",
+    "Web server sends the page (HTML) back and the browser renders it"
+   ],
+   "keywords": [
+    [
+     "dns"
+    ],
+    [
+     "look up",
+     "lookup",
+     "ip address",
+     "another dns"
+    ],
+    [
+     "return",
+     "sent back"
+    ],
+    [
+     "web server",
+     "request"
+    ],
+    [
+     "html",
+     "render",
+     "display"
+    ]
+   ],
+   "model": "The browser sends the domain name to a DNS server, which looks up the matching IP address (asking another DNS server if it does not have it) and returns it to the browser. The browser then sends a request to the web server at that IP address. The server sends back the HTML for the page, which the browser renders and displays."
+  },
+  {
+   "id": "0478-51",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how blockchain helps to keep digital currency transactions secure. [3]",
+   "marks": 3,
+   "points": [
+    "A decentralised digital ledger – copies held by many computers, not one central authority",
+    "Each block of transactions is time-stamped",
+    "Each block is linked to the previous block (e.g. by its hash)",
+    "Altering one block would change the links, so tampering is obvious / rejected"
+   ],
+   "keywords": [
+    [
+     "decentralis",
+     "many computers",
+     "ledger"
+    ],
+    [
+     "time-stamp",
+     "timestamp",
+     "time stamp"
+    ],
+    [
+     "linked",
+     "previous",
+     "hash",
+     "chain"
+    ],
+    [
+     "tamper",
+     "obvious",
+     "detect",
+     "change"
+    ]
+   ],
+   "model": "Blockchain is a decentralised digital ledger: a copy is held by many computers rather than by one authority. Each block of transactions is time-stamped and linked to the previous block, so changing any record would break the links and be obvious to all the other copies."
+  },
+  {
+   "id": "0478-52",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how malware called ransomware affects a user and give one way to protect against it. [3]",
+   "marks": 3,
+   "points": [
+    "Ransomware encrypts the user's files / locks the computer",
+    "Demands payment (ransom) to provide the key / unlock",
+    "Protection: keep regular backups (offline) / anti-malware / don't open unknown attachments / keep software updated"
+   ],
+   "keywords": [
+    [
+     "encrypt",
+     "lock"
+    ],
+    [
+     "payment",
+     "ransom",
+     "pay"
+    ],
+    [
+     "backup",
+     "anti-malware",
+     "anti-virus",
+     "attachment",
+     "update"
+    ]
+   ],
+   "model": "Ransomware encrypts the user's files or locks their system so they cannot be accessed, then demands a payment for the decryption key. Keeping regular offline backups (and using up-to-date anti-malware) protects against it."
+  },
+  {
+   "id": "0478-53",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the difference between HTTP and HTTPS and why HTTPS is used for online banking. [2]",
+   "marks": 2,
+   "points": [
+    "HTTPS uses encryption (SSL/TLS) between browser and server; HTTP does not",
+    "so intercepted data (e.g. passwords, card details) cannot be understood"
+   ],
+   "keywords": [
+    [
+     "encrypt",
+     "ssl",
+     "tls",
+     "secure"
+    ],
+    [
+     "intercept",
+     "cannot be read",
+     "understood",
+     "password",
+     "bank"
+    ]
+   ],
+   "model": "HTTPS is HTTP with SSL/TLS encryption added. Data passing between the browser and the bank's server is encrypted, so if it is intercepted the passwords and account details cannot be understood."
+  },
+  {
+   "id": "0478-54",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which part of an expert system applies the rules to the facts entered to reach a conclusion?",
+   "options": [
+    "Inference engine",
+    "User interface",
+    "Knowledge base",
+    "Explanation screen"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The inference engine uses the rule base to reason with the knowledge base and the user's answers, deciding which questions to ask and what conclusion to give."
+  },
+  {
+   "id": "0478-55",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "An email program becomes better at spotting junk mail as users mark more messages as spam, without being reprogrammed. What is this an example of?",
+   "options": [
+    "An expert system's user interface",
+    "Machine learning",
+    "A sensor",
+    "Lossless compression"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Machine learning: the program changes its own data/rules based on experience so its performance improves without being explicitly reprogrammed."
+  },
+  {
+   "id": "0478-56",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "An automated greenhouse keeps the temperature between 20 °C and 25 °C. Describe how the sensor, microprocessor and actuators work together to do this. [5]",
+   "marks": 5,
+   "points": [
+    "A temperature sensor continuously measures the temperature",
+    "The analogue reading is converted to digital by an ADC",
+    "The microprocessor compares the reading with the stored values (20 and 25)",
+    "If below 20 °C the microprocessor sends a signal to an actuator to switch on the heater / close the windows",
+    "If above 25 °C a signal is sent to an actuator to open windows / turn on a fan / turn off heater",
+    "The process repeats continuously (feedback loop)"
+   ],
+   "keywords": [
+    [
+     "temperature sensor",
+     "sensor"
+    ],
+    [
+     "adc",
+     "analogue",
+     "digital"
+    ],
+    [
+     "compare",
+     "stored"
+    ],
+    [
+     "heater",
+     "below",
+     "close"
+    ],
+    [
+     "fan",
+     "window",
+     "open",
+     "above"
+    ],
+    [
+     "repeat",
+     "continuous",
+     "loop"
+    ]
+   ],
+   "model": "A temperature sensor constantly measures the air temperature; the analogue signal is converted to digital by an ADC and sent to the microprocessor. The microprocessor compares the reading with the stored limits. If it is below 20 °C, a signal is sent to an actuator to switch on the heater; if it is above 25 °C, a signal is sent to actuators to open the windows and switch on a fan. This process repeats continuously."
+  },
+  {
+   "id": "0478-57",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "A car factory replaces human workers on its painting line with robots. Give two advantages and two disadvantages to the factory owner. [4]",
+   "marks": 4,
+   "points": [
+    "Robots can work 24/7 without breaks",
+    "More consistent quality / fewer errors",
+    "Safer – humans not exposed to paint fumes",
+    "Lower wage costs in the long term",
+    "Expensive to buy, set up and maintain",
+    "Cannot easily adapt to unexpected situations / need reprogramming for new tasks",
+    "Breakdowns halt production / need skilled technicians"
+   ],
+   "keywords": [
+    [
+     "24 7",
+     "continuous",
+     "without breaks",
+     "non-stop"
+    ],
+    [
+     "consistent",
+     "accura",
+     "fewer errors",
+     "quality"
+    ],
+    [
+     "safe",
+     "fumes",
+     "hazard"
+    ],
+    [
+     "wage",
+     "salary",
+     "labour cost"
+    ],
+    [
+     "expensive",
+     "cost to buy",
+     "maintenance",
+     "set up"
+    ],
+    [
+     "adapt",
+     "unexpected",
+     "reprogram"
+    ],
+    [
+     "break down",
+     "breakdown",
+     "technician",
+     "fault"
+    ]
+   ],
+   "model": "Advantages: the robots can work 24 hours a day without breaks, and they paint with consistent quality, reducing wasted materials. Disadvantages: they are expensive to buy, install and maintain, and if a robot breaks down the line may stop until a skilled technician repairs it."
+  },
+  {
+   "id": "0478-58",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "State three characteristics of a robot. [3]",
+   "marks": 3,
+   "points": [
+    "Has a mechanical structure / framework",
+    "Has electrical components such as sensors, actuators and a microprocessor",
+    "Is programmable"
+   ],
+   "keywords": [
+    [
+     "mechanical",
+     "structure",
+     "framework"
+    ],
+    [
+     "sensor",
+     "actuator",
+     "electrical",
+     "microprocessor"
+    ],
+    [
+     "programmable",
+     "program"
+    ]
+   ],
+   "model": "A robot has a mechanical structure or framework, electrical components such as sensors, actuators and a microprocessor, and it is programmable."
+  },
+  {
+   "id": "0478-59",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the main characteristics of artificial intelligence (AI). [3]",
+   "marks": 3,
+   "points": [
+    "Collects/stores data and facts",
+    "Applies rules to the data",
+    "Can reason / make decisions",
+    "Can learn and adapt its rules from experience"
+   ],
+   "keywords": [
+    [
+     "collect",
+     "data",
+     "facts"
+    ],
+    [
+     "rule"
+    ],
+    [
+     "reason",
+     "decision"
+    ],
+    [
+     "learn",
+     "adapt"
+    ]
+   ],
+   "model": "An AI system collects data, applies rules to that data, uses reasoning to reach decisions, and can learn from experience and adapt its own rules so its behaviour improves."
+  },
+  {
+   "id": "0478-60",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "A program accepts exam marks from 0 to 100 inclusive. Which pair of values is boundary test data for the upper limit?",
+   "options": [
+    "50 and 51",
+    "100 and 101",
+    "0 and 100",
+    "−1 and 0"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Boundary data tests either side of a limit: 100 should be accepted and 101 rejected."
+  },
+  {
+   "id": "0478-61",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "A program crashes when it tries to divide a number by zero. What type of error is this?",
+   "options": [
+    "Syntax error",
+    "Logic error",
+    "Run-time error",
+    "Verification error"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The program translates and starts running, but fails during execution – a run-time error."
+  },
+  {
+   "id": "0478-62",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which validation check makes sure a password contains at least 8 characters?",
+   "options": [
+    "Range check",
+    "Type check",
+    "Presence check",
+    "Length check"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A length check makes sure data has a required number of characters."
+  },
+  {
+   "id": "0478-63",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "In a flowchart, which symbol is used for a decision?",
+   "options": [
+    "Diamond",
+    "Parallelogram",
+    "Rectangle",
+    "Rounded rectangle (terminator)"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A diamond is a decision (with Yes/No exits). Rectangles are processes, parallelograms input/output, and rounded rectangles start/stop."
+  },
+  {
+   "id": "0478-64",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the difference between validation and verification, giving one example method of each. [4]",
+   "marks": 4,
+   "points": [
+    "Validation: automatic check that data is reasonable / sensible / meets rules",
+    "Example of validation: range / length / type / presence / format check / check digit",
+    "Verification: check that data has been entered/copied accurately (matches the original)",
+    "Example of verification: double entry / visual (screen) check"
+   ],
+   "keywords": [
+    [
+     "reasonable",
+     "sensible",
+     "rules",
+     "accept"
+    ],
+    [
+     "range",
+     "length",
+     "type",
+     "presence",
+     "format",
+     "check digit"
+    ],
+    [
+     "accurate",
+     "copied",
+     "matches",
+     "correctly",
+     "original"
+    ],
+    [
+     "double entry",
+     "visual",
+     "screen",
+     "proofread"
+    ]
+   ],
+   "model": "Validation is an automatic check by the computer that data is reasonable and follows set rules, e.g. a range check. Verification checks that the data has been entered or copied accurately, matching the original, e.g. double entry or a visual check."
+  },
+  {
+   "id": "0478-65",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how a bubble sort puts a list of numbers into ascending order. [4]",
+   "marks": 4,
+   "points": [
+    "Compare the first two (adjacent) items",
+    "If they are in the wrong order, swap them",
+    "Move along and repeat for each adjacent pair to the end of the list (one pass)",
+    "Repeat passes until a pass is made with no swaps (or n−1 passes)"
+   ],
+   "keywords": [
+    [
+     "compare",
+     "adjacent",
+     "pair"
+    ],
+    [
+     "swap"
+    ],
+    [
+     "move",
+     "next pair",
+     "end of the list",
+     "pass"
+    ],
+    [
+     "no swaps",
+     "until",
+     "repeat"
+    ]
+   ],
+   "model": "Compare the first two adjacent items; if the first is larger, swap them. Move one place along and compare the next pair, continuing to the end of the list – this is one pass. Repeat passes through the list until a complete pass makes no swaps; the list is then sorted."
+  },
+  {
+   "id": "0478-66",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "A program asks for a student's age, which must be a whole number from 11 to 18 inclusive. Give one example of normal, erroneous and extreme test data, and state the expected result for each. [3]",
+   "marks": 3,
+   "points": [
+    "Normal: any whole number 12–17 (e.g. 14) – accepted",
+    "Erroneous: e.g. 25 / −3 / 'ten' / 15.5 – rejected",
+    "Extreme: 11 or 18 – accepted"
+   ],
+   "keywords": [
+    [
+     "normal",
+     "accepted"
+    ],
+    [
+     "erroneous",
+     "abnormal",
+     "rejected"
+    ],
+    [
+     "extreme",
+     "11",
+     "18"
+    ]
+   ],
+   "model": "Normal: 14 – accepted. Erroneous: 'abc' or 25 – rejected with an error message. Extreme: 18 (or 11) – accepted, as it is the largest (smallest) allowed value."
+  },
+  {
+   "id": "0478-67",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Write an algorithm in pseudocode that inputs 30 temperatures, then outputs the average temperature. [5]",
+   "marks": 5,
+   "points": [
+    "Initialise a total to 0 (before the loop)",
+    "Loop that repeats exactly 30 times (e.g. FOR Count ← 1 TO 30)",
+    "INPUT a temperature inside the loop",
+    "Add each temperature to the total",
+    "Calculate average = total / 30 after the loop",
+    "OUTPUT the average"
+   ],
+   "keywords": [
+    [
+     "total   0",
+     "total  - 0",
+     "total 0",
+     "initialis"
+    ],
+    [
+     "for",
+     "1 to 30",
+     "repeat",
+     "30"
+    ],
+    [
+     "input"
+    ],
+    [
+     "total   total +",
+     "total  - total +",
+     "total total +",
+     "add"
+    ],
+    [
+     "total   30",
+     "total 30",
+     "average"
+    ],
+    [
+     "output"
+    ]
+   ],
+   "model": "Total ← 0\nFOR Count ← 1 TO 30\n   INPUT Temperature\n   Total ← Total + Temperature\nNEXT Count\nAverage ← Total / 30\nOUTPUT \"Average temperature: \", Average"
+  },
+  {
+   "id": "0478-68",
+   "t": "7",
+   "ext": false,
+   "type": "num",
+   "q": "Trace the following pseudocode and give the value that is output.\nTotal ← 0\nFOR Count ← 1 TO 5\n   IF Count MOD 2 = 1\n      THEN\n         Total ← Total + Count\n      ELSE\n         Total ← Total - 1\n   ENDIF\nNEXT Count\nOUTPUT Total",
+   "answer": 7,
+   "tol": 0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Count 1 (odd): Total = 1. Count 2: 0. Count 3: 3. Count 4: 2. Count 5: 7. Output 7."
+  },
+  {
+   "id": "0478-69",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how a linear search finds whether a name is in an array of 50 names. [3]",
+   "marks": 3,
+   "points": [
+    "Start at the first element",
+    "Compare each element in turn with the search name",
+    "If a match is found, output found / stop searching",
+    "If the end of the array is reached without a match, output not found"
+   ],
+   "keywords": [
+    [
+     "first",
+     "start",
+     "index 1"
+    ],
+    [
+     "compare",
+     "each",
+     "in turn"
+    ],
+    [
+     "match",
+     "found",
+     "stop"
+    ],
+    [
+     "end",
+     "not found"
+    ]
+   ],
+   "model": "Start at the first element of the array and compare it with the name being searched for. Move through the array checking each element in turn. If a match is found, report that the name is found (and its position) and stop; if the end of the array is reached with no match, report that it is not found."
+  },
+  {
+   "id": "0478-70",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Explain what is meant by decomposition and abstraction in the analysis stage of the program development life cycle. [2]",
+   "marks": 2,
+   "points": [
+    "Decomposition: breaking a problem into smaller sub-problems (easier to solve)",
+    "Abstraction: removing unnecessary details / keeping only what is needed"
+   ],
+   "keywords": [
+    [
+     "break",
+     "smaller",
+     "sub-problem",
+     "parts"
+    ],
+    [
+     "remov",
+     "unnecessary",
+     "detail",
+     "only what"
+    ]
+   ],
+   "model": "Decomposition is breaking a complex problem down into smaller sub-problems that are easier to understand and solve. Abstraction is removing unnecessary details so that only the information needed to solve the problem is kept."
+  },
+  {
+   "id": "0478-71",
+   "t": "8",
+   "ext": false,
+   "type": "num",
+   "q": "Trace the following pseudocode and give the value that is output.\nX ← 47\nY ← 0\nWHILE X > 0 DO\n   Y ← Y + X MOD 10\n   X ← X DIV 10\nENDWHILE\nOUTPUT Y",
+   "answer": 11,
+   "tol": 0,
+   "unit": "",
+   "marks": 2,
+   "explain": "First pass: Y = 0 + 7 = 7, X = 4. Second pass: Y = 7 + 4 = 11, X = 0. Loop ends; output 11 (the digit sum of 47)."
+  },
+  {
+   "id": "0478-72",
+   "t": "8",
+   "ext": false,
+   "type": "num",
+   "q": "An array Values[1:6] contains 12, 7, 19, 4, 19, 8 in that order. What is output by this pseudocode?\nPos ← 1\nFOR I ← 2 TO 6\n   IF Values[I] > Values[Pos]\n      THEN\n         Pos ← I\n   ENDIF\nNEXT I\nOUTPUT Pos",
+   "answer": 3,
+   "tol": 0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Pos starts at 1 (12). I=2: 7 > 12 no. I=3: 19 > 12 → Pos = 3. I=4: 4 no. I=5: 19 > 19 is false, so Pos stays 3. I=6: 8 no. Output 3 – the position of the first largest value."
+  },
+  {
+   "id": "0478-73",
+   "t": "8",
+   "ext": false,
+   "type": "num",
+   "q": "What is the value of 29 DIV 4 + 29 MOD 4?",
+   "answer": 8,
+   "tol": 0,
+   "unit": "",
+   "marks": 1,
+   "explain": "29 DIV 4 = 7 (integer division) and 29 MOD 4 = 1 (remainder). 7 + 1 = 8."
+  },
+  {
+   "id": "0478-74",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "State the output of this pseudocode. [3]\nNum ← 3\nREPEAT\n   OUTPUT Num\n   Num ← Num * 2 - 1\nUNTIL Num > 20",
+   "marks": 3,
+   "points": [
+    "3 and 5 output first",
+    "9 output",
+    "17 output (and nothing else – loop stops when Num = 33)"
+   ],
+   "keywords": [
+    [
+     "3",
+     "5"
+    ],
+    [
+     "9"
+    ],
+    [
+     "17"
+    ]
+   ],
+   "model": "Outputs: 3, 5, 9, 17. After outputting 17, Num becomes 33, which is greater than 20, so the loop stops."
+  },
+  {
+   "id": "0478-75",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Word ← \"KEYBOARD\". State the value of SUBSTRING(Word, 4, 3) and of LENGTH(Word). [2]",
+   "marks": 2,
+   "points": [
+    "BOA",
+    "8"
+   ],
+   "keywords": [
+    [
+     "boa"
+    ],
+    [
+     "8"
+    ]
+   ],
+   "model": "Positions start at 1: K1 E2 Y3 B4 O5 A6 R7 D8. SUBSTRING(Word, 4, 3) = \"BOA\". LENGTH(Word) = 8."
+  },
+  {
+   "id": "0478-76",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which loop structure always executes its body at least once?",
+   "options": [
+    "FOR … TO … NEXT with a start value larger than the end value",
+    "WHILE … DO … ENDWHILE",
+    "REPEAT … UNTIL",
+    "IF … THEN … ENDIF"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "REPEAT … UNTIL is post-condition: the condition is tested after the body, so it always runs at least once. A WHILE loop may run zero times."
+  },
+  {
+   "id": "0478-77",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is the most suitable data type for storing the price of an item, such as 4.75?",
+   "options": [
+    "INTEGER",
+    "BOOLEAN",
+    "CHAR",
+    "REAL"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A price can have a fractional part, so REAL is needed."
+  },
+  {
+   "id": "0478-78",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the main difference between a function and a procedure?",
+   "options": [
+    "A function always returns a single value; a procedure does not have to",
+    "A procedure cannot have parameters",
+    "A function can only be used once",
+    "A procedure must be written in assembly language"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A function returns a value that can be used in an expression (e.g. X ← Square(4)); a procedure is called with CALL to carry out a task."
+  },
+  {
+   "id": "0478-79",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Write pseudocode that inputs 20 whole numbers and outputs the largest number entered. [5]",
+   "marks": 5,
+   "points": [
+    "Initialise Largest (e.g. to a very small value / to the first number input)",
+    "Loop to input 20 numbers",
+    "Input a number in the loop",
+    "IF number > Largest THEN Largest ← number",
+    "Output Largest after the loop"
+   ],
+   "keywords": [
+    [
+     "largest  ",
+     "max  ",
+     "initialis",
+     "-9999"
+    ],
+    [
+     "for",
+     "1 to 20",
+     "20"
+    ],
+    [
+     "input"
+    ],
+    [
+     "if ",
+     "then"
+    ],
+    [
+     "output"
+    ]
+   ],
+   "model": "INPUT Number\nLargest ← Number\nFOR Count ← 2 TO 20\n   INPUT Number\n   IF Number > Largest\n      THEN\n         Largest ← Number\n   ENDIF\nNEXT Count\nOUTPUT Largest"
+  },
+  {
+   "id": "0478-80",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the difference between a local variable and a global variable, and why local variables are preferred. [3]",
+   "marks": 3,
+   "points": [
+    "Local variable can only be accessed within the subroutine where it is declared",
+    "Global variable can be accessed anywhere in the program",
+    "Local variables avoid accidental changes / name clashes elsewhere; memory freed when subroutine ends; subroutines easier to reuse/test"
+   ],
+   "keywords": [
+    [
+     "only",
+     "within",
+     "inside",
+     "subroutine"
+    ],
+    [
+     "anywhere",
+     "whole program",
+     "everywhere"
+    ],
+    [
+     "accidental",
+     "clash",
+     "memory",
+     "reuse",
+     "test",
+     "unintended"
+    ]
+   ],
+   "model": "A local variable is declared inside a subroutine and can only be used there. A global variable can be accessed from anywhere in the program. Local variables are preferred because other parts of the program cannot change them by accident, the same name can be reused safely, and subroutines are easier to test and reuse."
+  },
+  {
+   "id": "0478-81",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Write pseudocode to store the 50 names from an array Names[1:50] in a text file called \"names.txt\". [4]",
+   "marks": 4,
+   "points": [
+    "OPENFILE \"names.txt\" FOR WRITE",
+    "Loop through all 50 elements (FOR I ← 1 TO 50)",
+    "WRITEFILE \"names.txt\", Names[I] inside the loop",
+    "CLOSEFILE \"names.txt\" after the loop"
+   ],
+   "keywords": [
+    [
+     "openfile",
+     "for write"
+    ],
+    [
+     "for",
+     "1 to 50"
+    ],
+    [
+     "writefile"
+    ],
+    [
+     "closefile"
+    ]
+   ],
+   "model": "OPENFILE \"names.txt\" FOR WRITE\nFOR I ← 1 TO 50\n   WRITEFILE \"names.txt\", Names[I]\nNEXT I\nCLOSEFILE \"names.txt\""
+  },
+  {
+   "id": "0478-82",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "A 2D array Scores[1:10, 1:4] stores 4 test scores for each of 10 students. Write pseudocode to output the total score for each student. [5]",
+   "marks": 5,
+   "points": [
+    "Outer loop for students 1 to 10",
+    "Total reset to 0 for each student (inside outer loop)",
+    "Inner loop for tests 1 to 4",
+    "Add Scores[Student, Test] to Total",
+    "Output the total for each student (inside outer loop, after inner loop)"
+   ],
+   "keywords": [
+    [
+     "1 to 10",
+     "student"
+    ],
+    [
+     "total   0",
+     "total  - 0",
+     "total 0",
+     "reset"
+    ],
+    [
+     "1 to 4",
+     "test"
+    ],
+    [
+     "scores",
+     "total   total +"
+    ],
+    [
+     "output"
+    ]
+   ],
+   "model": "FOR Student ← 1 TO 10\n   Total ← 0\n   FOR Test ← 1 TO 4\n      Total ← Total + Scores[Student, Test]\n   NEXT Test\n   OUTPUT \"Student \", Student, \" total: \", Total\nNEXT Student"
+  },
+  {
+   "id": "0478-83",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Give three ways a programmer can make a program easier to maintain. [3]",
+   "marks": 3,
+   "points": [
+    "Meaningful identifiers (variable/subroutine names)",
+    "Comments explaining the code",
+    "Use procedures and functions (modular code)",
+    "Consistent indentation / white space",
+    "Use constants for fixed values"
+   ],
+   "keywords": [
+    [
+     "meaningful",
+     "identifier",
+     "variable name"
+    ],
+    [
+     "comment"
+    ],
+    [
+     "procedure",
+     "function",
+     "subroutine",
+     "modul"
+    ],
+    [
+     "indent",
+     "white space"
+    ],
+    [
+     "constant"
+    ]
+   ],
+   "model": "Use meaningful identifiers, add comments to explain what sections do, and split the program into procedures and functions. (Indentation and constants also help.)"
+  },
+  {
+   "id": "0478-84",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "A database table Books has fields BookID, Title, Genre, Pages and Price. It contains six records:\nB01, River Lights, Fantasy, 420, 8.99\nB02, Code of Ash, Thriller, 310, 7.50\nB03, Glass Harbour, Fantasy, 280, 6.25\nB04, Northern Gate, Fantasy, 515, 9.99\nB05, Quiet Sums, Science, 190, 12.00\nB06, Ember Road, Fantasy, 360, 8.50\nWhat number is returned by this query?\nSELECT COUNT(*) FROM Books WHERE Genre = 'Fantasy' AND Pages > 300;",
+   "answer": 3,
+   "tol": 0,
+   "unit": "",
+   "marks": 1,
+   "explain": "Fantasy books with more than 300 pages: B01 (420), B04 (515), B06 (360). B03 has only 280. COUNT = 3."
+  },
+  {
+   "id": "0478-85",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "A database table Books has fields BookID, Title, Genre, Pages and Price. It contains six records:\nB01, River Lights, Fantasy, 420, 8.99\nB02, Code of Ash, Thriller, 310, 7.50\nB03, Glass Harbour, Fantasy, 280, 6.25\nB04, Northern Gate, Fantasy, 515, 9.99\nB05, Quiet Sums, Science, 190, 12.00\nB06, Ember Road, Fantasy, 360, 8.50\nWhat value is returned by this query?\nSELECT SUM(Price) FROM Books WHERE Genre = 'Fantasy';",
+   "answer": 33.73,
+   "tol": 0.001,
+   "unit": "",
+   "marks": 1,
+   "explain": "Fantasy prices: 8.99 + 6.25 + 9.99 + 8.50 = 33.73."
+  },
+  {
+   "id": "0478-86",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "A database table Books has fields BookID, Title, Genre, Pages and Price. It contains six records:\nB01, River Lights, Fantasy, 420, 8.99\nB02, Code of Ash, Thriller, 310, 7.50\nB03, Glass Harbour, Fantasy, 280, 6.25\nB04, Northern Gate, Fantasy, 515, 9.99\nB05, Quiet Sums, Science, 190, 12.00\nB06, Ember Road, Fantasy, 360, 8.50\nWrite an SQL query to display the Title and Price of every book that costs less than 9.00, sorted from cheapest to most expensive. [4]",
+   "marks": 4,
+   "points": [
+    "SELECT Title, Price",
+    "FROM Books",
+    "WHERE Price < 9.00 (or 9)",
+    "ORDER BY Price (ASC)"
+   ],
+   "keywords": [
+    [
+     "select title"
+    ],
+    [
+     "from books"
+    ],
+    [
+     "where price   9",
+     "where price 9",
+     "where price  9"
+    ],
+    [
+     "order by price"
+    ]
+   ],
+   "model": "SELECT Title, Price\nFROM Books\nWHERE Price < 9.00\nORDER BY Price ASC;"
+  },
+  {
+   "id": "0478-87",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "A database table Books has fields BookID, Title, Genre, Pages and Price. It contains six records:\nB01, River Lights, Fantasy, 420, 8.99\nB02, Code of Ash, Thriller, 310, 7.50\nB03, Glass Harbour, Fantasy, 280, 6.25\nB04, Northern Gate, Fantasy, 515, 9.99\nB05, Quiet Sums, Science, 190, 12.00\nB06, Ember Road, Fantasy, 360, 8.50\nState the output of this query. [2]\nSELECT Title FROM Books WHERE Pages < 300 ORDER BY Pages DESC;",
+   "marks": 2,
+   "points": [
+    "Glass Harbour first",
+    "Quiet Sums second (only these two)"
+   ],
+   "keywords": [
+    [
+     "glass harbour"
+    ],
+    [
+     "quiet sums"
+    ]
+   ],
+   "model": "Books with fewer than 300 pages are Glass Harbour (280) and Quiet Sums (190). Sorted by pages, largest first: Glass Harbour, then Quiet Sums."
+  },
+  {
+   "id": "0478-88",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "A database table Books has fields BookID, Title, Genre, Pages and Price. It contains six records:\nB01, River Lights, Fantasy, 420, 8.99\nB02, Code of Ash, Thriller, 310, 7.50\nB03, Glass Harbour, Fantasy, 280, 6.25\nB04, Northern Gate, Fantasy, 515, 9.99\nB05, Quiet Sums, Science, 190, 12.00\nB06, Ember Road, Fantasy, 360, 8.50\nWhich field is the most suitable primary key?",
+   "options": [
+    "Title",
+    "BookID",
+    "Genre",
+    "Price"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "BookID is unique for each record. Titles, genres and prices could be repeated."
+  },
+  {
+   "id": "0478-89",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "A database table Books has fields BookID, Title, Genre, Pages and Price. It contains six records:\nB01, River Lights, Fantasy, 420, 8.99\nB02, Code of Ash, Thriller, 310, 7.50\nB03, Glass Harbour, Fantasy, 280, 6.25\nB04, Northern Gate, Fantasy, 515, 9.99\nB05, Quiet Sums, Science, 190, 12.00\nB06, Ember Road, Fantasy, 360, 8.50\nState the most appropriate data type for the fields BookID, Pages and Price. [3]",
+   "marks": 3,
+   "points": [
+    "BookID – text / alphanumeric",
+    "Pages – integer",
+    "Price – real (or currency)"
+   ],
+   "keywords": [
+    [
+     "text",
+     "alphanumeric",
+     "string"
+    ],
+    [
+     "integer"
+    ],
+    [
+     "real",
+     "currency",
+     "decimal"
+    ]
+   ],
+   "model": "BookID: text/alphanumeric (it contains a letter). Pages: integer. Price: real."
+  },
+  {
+   "id": "0478-90",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which logic gate gives an output of 1 only when its two inputs are different?",
+   "options": [
+    "AND",
+    "OR",
+    "XOR",
+    "NAND"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "XOR (exclusive OR) outputs 1 when exactly one input is 1, i.e. the inputs differ."
+  },
+  {
+   "id": "0478-91",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "A NOR gate has inputs A = 0 and B = 1. What is the output?",
+   "options": [
+    "It cannot be determined",
+    "1",
+    "It depends on the previous output",
+    "0"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A OR B = 1, and NOR is NOT OR, so the output is 0. A NOR gate outputs 1 only when both inputs are 0."
+  },
+  {
+   "id": "0478-92",
+   "t": "10",
+   "ext": false,
+   "type": "num",
+   "q": "How many rows (excluding the heading row) are needed in a truth table for a logic circuit with 3 inputs?",
+   "answer": 8,
+   "tol": 0,
+   "unit": "",
+   "marks": 1,
+   "explain": "Each input can be 0 or 1, so there are 2³ = 8 combinations."
+  },
+  {
+   "id": "0478-93",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Complete the output column of the truth table for X = (A AND B) OR (NOT C). The rows are in the order ABC = 000, 001, 010, 011, 100, 101, 110, 111. Give the 8 output bits in order. [4]",
+   "marks": 4,
+   "points": [
+    "Rows 000–011 give 1, 0, 1, 0",
+    "Rows 100–101 give 1, 0",
+    "Row 110 gives 1",
+    "Row 111 gives 1 (full answer 10101011)"
+   ],
+   "keywords": [
+    [
+     "1010"
+    ],
+    [
+     "10101"
+    ],
+    [
+     "1010101"
+    ],
+    [
+     "10101011"
+    ]
+   ],
+   "model": "NOT C is 1 when C = 0; A AND B is 1 only for rows 110 and 111. X = 1, 0, 1, 0, 1, 0, 1, 1 → 10101011."
+  },
+  {
+   "id": "0478-94",
+   "t": "10",
+   "ext": false,
+   "type": "num",
+   "q": "For the expression X = (A AND B) OR (NOT C), how many of the 8 input combinations give X = 1?",
+   "answer": 5,
+   "tol": 0,
+   "unit": "",
+   "marks": 2,
+   "explain": "X = 1 for ABC = 000, 010, 100, 110 (C = 0) and 111 (A AND B = 1). That is 5 combinations."
+  },
+  {
+   "id": "0478-95",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "A safe alarm (X) sounds if the door is open (D = 1) and the time lock is on (T = 1), or if the tilt sensor is triggered (S = 1). Write a logic expression for X. [3]",
+   "marks": 3,
+   "points": [
+    "(D AND T)",
+    "OR",
+    "S"
+   ],
+   "keywords": [
+    [
+     "d and t",
+     "t and d"
+    ],
+    [
+     "or"
+    ],
+    [
+     "s"
+    ]
+   ],
+   "model": "X = (D AND T) OR S"
+  },
+  {
+   "id": "0478-96",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "State the output of a NAND gate for each of the four input combinations A, B = 00, 01, 10, 11. [2]",
+   "marks": 2,
+   "points": [
+    "00 → 1, 01 → 1, 10 → 1",
+    "11 → 0 (outputs 1110)"
+   ],
+   "keywords": [
+    [
+     "111",
+     "00   1",
+     "01   1"
+    ],
+    [
+     "1110",
+     "11   0"
+    ]
+   ],
+   "model": "NAND is NOT AND: 00 → 1, 01 → 1, 10 → 1, 11 → 0."
+  },
+  {
+   "id": "0478-97",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "A logic circuit has inputs P and Q. P passes through a NOT gate, and the result is combined with Q in an AND gate; this output and P go into an OR gate to give output Z. Write the logic expression for Z and state Z when P = 0 and Q = 1. [3]",
+   "marks": 3,
+   "points": [
+    "Z = ((NOT P) AND Q) OR P",
+    "NOT P = 1, (1 AND 1) = 1",
+    "Z = 1"
+   ],
+   "keywords": [
+    [
+     "not p",
+     "and q",
+     "or p"
+    ],
+    [
+     "not p   1",
+     "not p 1",
+     "1 and 1"
+    ],
+    [
+     "z   1",
+     "z 1",
+     "output 1"
+    ]
+   ],
+   "model": "Z = ((NOT P) AND Q) OR P. With P = 0 and Q = 1: NOT P = 1, 1 AND 1 = 1, 1 OR 0 = 1, so Z = 1."
+  }
+ ]
+}

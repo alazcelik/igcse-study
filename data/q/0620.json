@@ -1,0 +1,2225 @@
+{
+ "code": "0620",
+ "questions": [
+  {
+   "id": "0620-1",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which describes the particles in a liquid?",
+   "options": [
+    "Close together, regular arrangement, vibrating about fixed positions",
+    "Far apart, random arrangement, moving quickly",
+    "Close together, random arrangement, moving past each other",
+    "Far apart, regular arrangement, moving slowly"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Liquid particles are close together but randomly arranged and can slide past one another."
+  },
+  {
+   "id": "0620-2",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the name of the change of state when steam turns into water on a cold window?",
+   "options": [
+    "Evaporation",
+    "Sublimation",
+    "Freezing",
+    "Condensation"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Gas → liquid is condensation."
+  },
+  {
+   "id": "0620-3",
+   "t": "1",
+   "ext": true,
+   "type": "text",
+   "q": "A substance is heated steadily. Its temperature stays constant at 80 °C for several minutes while it melts. Explain why the temperature does not rise during melting. [2]",
+   "marks": 2,
+   "points": [
+    "Energy (heat) supplied is used to overcome / break the forces of attraction between particles",
+    "Not to increase the kinetic energy of the particles, so temperature stays constant"
+   ],
+   "keywords": [
+    [
+     "forces",
+     "attraction",
+     "overcome",
+     "break"
+    ],
+    [
+     "kinetic energy",
+     "not raise",
+     "not increase",
+     "constant"
+    ]
+   ],
+   "model": "The energy supplied is used to overcome the forces of attraction between the particles as the solid changes into a liquid, rather than increasing their kinetic energy, so the temperature stays constant."
+  },
+  {
+   "id": "0620-4",
+   "t": "1",
+   "ext": true,
+   "type": "text",
+   "q": "Cotton wool soaked in concentrated ammonia is placed at one end of a long glass tube and cotton wool soaked in concentrated hydrochloric acid at the other end. A white ring of ammonium chloride forms nearer the hydrochloric acid end. Explain why. [3]",
+   "marks": 3,
+   "points": [
+    "Ammonia (Mr 17) has a lower relative molecular mass than hydrogen chloride (Mr 36.5)",
+    "So ammonia molecules move / diffuse faster",
+    "Ammonia travels further in the same time, so the gases meet nearer the HCl end"
+   ],
+   "keywords": [
+    [
+     "17",
+     "36.5",
+     "lower",
+     "lighter",
+     "smaller mr",
+     "molecular mass"
+    ],
+    [
+     "faster",
+     "quicker",
+     "diffuse"
+    ],
+    [
+     "further",
+     "meet",
+     "nearer"
+    ]
+   ],
+   "model": "Ammonia has a smaller Mr (17) than hydrogen chloride (36.5), so its molecules diffuse faster. In the same time ammonia travels further along the tube, so the two gases meet and react nearer the hydrochloric acid end."
+  },
+  {
+   "id": "0620-5",
+   "t": "1",
+   "ext": true,
+   "type": "text",
+   "q": "A sealed container of gas is heated. Use the kinetic particle theory to explain why the pressure increases. [2]",
+   "marks": 2,
+   "points": [
+    "Particles gain kinetic energy / move faster",
+    "Collide with the container walls more frequently and with more force"
+   ],
+   "keywords": [
+    [
+     "kinetic energy",
+     "faster",
+     "more energy"
+    ],
+    [
+     "collide",
+     "collision",
+     "walls",
+     "frequent",
+     "force"
+    ]
+   ],
+   "model": "Heating gives the particles more kinetic energy so they move faster. They hit the walls of the container more often and with greater force, so the pressure increases."
+  },
+  {
+   "id": "0620-6",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which statement about evaporation is correct?",
+   "options": [
+    "It only happens at the boiling point",
+    "It happens at the surface of a liquid below its boiling point",
+    "It takes place throughout the liquid",
+    "It is the change from solid to gas"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Evaporation occurs at the surface at temperatures below the boiling point; boiling happens throughout the liquid at the boiling point."
+  },
+  {
+   "id": "0620-7",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "An atom of chlorine has proton number 17 and nucleon (mass) number 37. How many neutrons does it contain?",
+   "answer": 20,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 1,
+   "explain": "Neutrons = nucleon number − proton number = 37 − 17 = 20."
+  },
+  {
+   "id": "0620-8",
+   "t": "2",
+   "ext": true,
+   "type": "num",
+   "q": "A sample of copper contains 69% of the isotope ⁶³Cu and 31% of the isotope ⁶⁵Cu. Calculate the relative atomic mass of copper, to 1 decimal place.",
+   "answer": 63.6,
+   "tol": 0.05,
+   "unit": "",
+   "marks": 2,
+   "explain": "Ar = (63 × 69 + 65 × 31) ÷ 100 = 6362 ÷ 100 = 63.62 ≈ 63.6."
+  },
+  {
+   "id": "0620-9",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the electronic configuration of a magnesium ion, Mg²⁺?",
+   "options": [
+    "2,8,2",
+    "2,8,8",
+    "2,8,4",
+    "2,8"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Mg (2,8,2) loses its two outer electrons to form Mg²⁺ with configuration 2,8."
+  },
+  {
+   "id": "0620-10",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how sodium and chlorine atoms form the ions in sodium chloride. [3]",
+   "marks": 3,
+   "points": [
+    "Sodium atom loses one electron (from its outer shell) to form Na⁺",
+    "Chlorine atom gains one electron to form Cl⁻",
+    "Electron is transferred from sodium to chlorine; both ions have full outer shells / noble gas configuration",
+    "Oppositely charged ions attract (ionic bond)"
+   ],
+   "keywords": [
+    [
+     "loses",
+     "lose"
+    ],
+    [
+     "gains",
+     "gain"
+    ],
+    [
+     "transfer",
+     "full outer shell",
+     "noble gas"
+    ],
+    [
+     "attract",
+     "electrostatic",
+     "opposite"
+    ]
+   ],
+   "model": "Sodium (2,8,1) loses its single outer electron to become Na⁺ (2,8). Chlorine (2,8,7) gains that electron to become Cl⁻ (2,8,8). Both ions now have full outer shells, and the oppositely charged ions are held together by strong electrostatic attraction."
+  },
+  {
+   "id": "0620-11",
+   "t": "2",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why graphite conducts electricity but diamond does not. [3]",
+   "marks": 3,
+   "points": [
+    "In graphite each carbon atom forms three covalent bonds",
+    "Leaving one delocalised electron per atom which can move (between layers) and carry charge",
+    "In diamond each carbon forms four bonds, so there are no delocalised / free electrons"
+   ],
+   "keywords": [
+    [
+     "three",
+     "3 bonds",
+     "3 covalent"
+    ],
+    [
+     "delocalised",
+     "free electron",
+     "move"
+    ],
+    [
+     "four",
+     "4 bonds",
+     "no free",
+     "no delocalised"
+    ]
+   ],
+   "model": "In graphite each carbon atom is bonded to only three others, so one outer electron per atom is delocalised and free to move along the layers, carrying charge. In diamond every carbon uses all four outer electrons in covalent bonds, so there are no free electrons."
+  },
+  {
+   "id": "0620-12",
+   "t": "2",
+   "ext": true,
+   "type": "text",
+   "q": "Describe metallic bonding and use it to explain why metals are malleable. [3]",
+   "marks": 3,
+   "points": [
+    "Lattice of positive metal ions",
+    "In a sea of delocalised electrons; strong attraction between them",
+    "Layers of ions can slide over each other without breaking the bonding (electrons still hold them)"
+   ],
+   "keywords": [
+    [
+     "positive ion",
+     "lattice",
+     "cation"
+    ],
+    [
+     "delocalised",
+     "sea of electrons",
+     "attraction"
+    ],
+    [
+     "slide",
+     "layers"
+    ]
+   ],
+   "model": "Metallic bonding is the electrostatic attraction between a lattice of positive metal ions and a 'sea' of delocalised electrons. When a force is applied, the layers of ions can slide over each other, and the delocalised electrons still hold them together, so the metal changes shape without breaking."
+  },
+  {
+   "id": "0620-13",
+   "t": "2",
+   "ext": true,
+   "type": "mcq",
+   "q": "Why do the isotopes ³⁵Cl and ³⁷Cl have the same chemical properties?",
+   "options": [
+    "They have the same number of neutrons",
+    "They have the same electronic configuration",
+    "They have the same mass number",
+    "They have the same number of nucleons"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Chemical properties depend on electrons; both isotopes have 17 electrons arranged 2,8,7."
+  },
+  {
+   "id": "0620-14",
+   "t": "2",
+   "ext": true,
+   "type": "text",
+   "q": "Methane, CH₄, has strong covalent bonds but a very low boiling point (−162 °C). Explain why. [2]",
+   "marks": 2,
+   "points": [
+    "Methane is a simple molecular substance with weak intermolecular forces (between molecules)",
+    "Little energy needed to overcome them; covalent bonds are not broken when it boils"
+   ],
+   "keywords": [
+    [
+     "intermolecular",
+     "between molecules",
+     "weak forces"
+    ],
+    [
+     "little energy",
+     "not broken",
+     "covalent bonds are not"
+    ]
+   ],
+   "model": "Methane is made of small, separate molecules. The forces between the molecules (intermolecular forces) are weak, so little energy is needed to overcome them. The strong covalent bonds inside the molecules are not broken when it boils."
+  },
+  {
+   "id": "0620-15",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which of these is a mixture?",
+   "options": [
+    "Sodium chloride",
+    "Carbon dioxide",
+    "Air",
+    "Copper"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Air is a mixture of gases (mainly nitrogen and oxygen) that are not chemically joined."
+  },
+  {
+   "id": "0620-16",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "Calculate the relative formula mass (Mr) of calcium hydroxide, Ca(OH)₂. [Ar: Ca = 40, O = 16, H = 1]",
+   "answer": 74,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 1,
+   "explain": "Mr = 40 + 2 × (16 + 1) = 40 + 34 = 74."
+  },
+  {
+   "id": "0620-17",
+   "t": "3",
+   "ext": true,
+   "type": "num",
+   "q": "How many moles of carbon dioxide are in 8.8 g of CO₂? [Ar: C = 12, O = 16]",
+   "answer": 0.2,
+   "tol": 0.001,
+   "unit": "mol",
+   "marks": 1,
+   "explain": "Mr CO₂ = 12 + 32 = 44. Moles = 8.8 ÷ 44 = 0.2 mol."
+  },
+  {
+   "id": "0620-18",
+   "t": "3",
+   "ext": true,
+   "type": "num",
+   "q": "What volume does 0.25 mol of oxygen gas occupy at room temperature and pressure? [Molar gas volume = 24 dm³ at r.t.p.]",
+   "answer": 6,
+   "tol": 0.01,
+   "unit": "dm³",
+   "marks": 1,
+   "explain": "Volume = 0.25 × 24 = 6 dm³."
+  },
+  {
+   "id": "0620-19",
+   "t": "3",
+   "ext": true,
+   "type": "num",
+   "q": "Calcium carbonate decomposes on heating: CaCO₃ → CaO + CO₂. Calculate the mass of calcium oxide formed from 25 g of calcium carbonate. [Ar: Ca = 40, C = 12, O = 16]",
+   "answer": 14,
+   "tol": 0.05,
+   "unit": "g",
+   "marks": 3,
+   "explain": "Mr CaCO₃ = 100, so moles = 25 ÷ 100 = 0.25 mol. 1 : 1 ratio, so 0.25 mol CaO. Mr CaO = 56, mass = 0.25 × 56 = 14 g."
+  },
+  {
+   "id": "0620-20",
+   "t": "3",
+   "ext": true,
+   "type": "num",
+   "q": "25.0 cm³ of sodium hydroxide solution was neutralised by 20.0 cm³ of 0.150 mol/dm³ sulfuric acid. 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O. Calculate the concentration of the sodium hydroxide in mol/dm³.",
+   "answer": 0.24,
+   "tol": 0.002,
+   "unit": "mol/dm³",
+   "marks": 3,
+   "explain": "Moles H₂SO₄ = 0.150 × 20.0/1000 = 0.0030 mol. Moles NaOH = 2 × 0.0030 = 0.0060 mol. Concentration = 0.0060 ÷ 0.0250 = 0.240 mol/dm³."
+  },
+  {
+   "id": "0620-21",
+   "t": "3",
+   "ext": true,
+   "type": "num",
+   "q": "A student expected to make 14.0 g of calcium oxide but obtained 11.9 g. Calculate the percentage yield.",
+   "answer": 85,
+   "tol": 0.5,
+   "unit": "%",
+   "marks": 1,
+   "explain": "Percentage yield = actual ÷ theoretical × 100 = 11.9 ÷ 14.0 × 100 = 85%."
+  },
+  {
+   "id": "0620-22",
+   "t": "3",
+   "ext": true,
+   "type": "mcq",
+   "q": "A hydrocarbon contains 2.4 g of carbon and 0.6 g of hydrogen. What is its empirical formula? [Ar: C = 12, H = 1]",
+   "options": [
+    "CH₂",
+    "C₂H₆",
+    "CH₄",
+    "CH₃"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Moles C = 2.4 ÷ 12 = 0.2; moles H = 0.6 ÷ 1 = 0.6. Ratio 0.2 : 0.6 = 1 : 3, so CH₃. (C₂H₆ could be the molecular formula, but it is not the simplest ratio.)"
+  },
+  {
+   "id": "0620-23",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "5.85 g of sodium chloride is dissolved in water to make 250 cm³ of solution. Calculate the concentration in g/dm³.",
+   "answer": 23.4,
+   "tol": 0.05,
+   "unit": "g/dm³",
+   "marks": 2,
+   "explain": "250 cm³ = 0.250 dm³. Concentration = 5.85 ÷ 0.250 = 23.4 g/dm³."
+  },
+  {
+   "id": "0620-24",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which equation is correctly balanced?",
+   "options": [
+    "Al + Cl₂ → AlCl₃",
+    "2Al + 3Cl₂ → 2AlCl₃",
+    "2Al + 2Cl₂ → 2AlCl₃",
+    "Al + 3Cl₂ → AlCl₃"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Left: 2 Al, 6 Cl. Right: 2 Al, 6 Cl. Balanced by changing coefficients only."
+  },
+  {
+   "id": "0620-25",
+   "t": "3",
+   "ext": true,
+   "type": "num",
+   "q": "4.8 g of magnesium is added to a solution containing 0.30 mol of hydrochloric acid. Mg + 2HCl → MgCl₂ + H₂. Calculate the volume of hydrogen produced at r.t.p., in dm³. [Ar: Mg = 24; molar gas volume 24 dm³]",
+   "answer": 3.6,
+   "tol": 0.05,
+   "unit": "dm³",
+   "marks": 4,
+   "explain": "Moles Mg = 4.8 ÷ 24 = 0.20 mol, which would need 0.40 mol HCl. Only 0.30 mol HCl is present, so HCl is limiting. Moles H₂ = 0.30 ÷ 2 = 0.15 mol. Volume = 0.15 × 24 = 3.6 dm³."
+  },
+  {
+   "id": "0620-26",
+   "t": "3",
+   "ext": true,
+   "type": "num",
+   "q": "2.0 g of impure calcium carbonate reacts with excess hydrochloric acid, producing 0.792 g of carbon dioxide. CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Calculate the percentage purity of the calcium carbonate. [Mr: CaCO₃ = 100, CO₂ = 44]",
+   "answer": 90,
+   "tol": 0.5,
+   "unit": "%",
+   "marks": 3,
+   "explain": "Moles CO₂ = 0.792 ÷ 44 = 0.018 mol = moles CaCO₃. Mass CaCO₃ = 0.018 × 100 = 1.8 g. Purity = 1.8 ÷ 2.0 × 100 = 90%."
+  },
+  {
+   "id": "0620-27",
+   "t": "3",
+   "ext": true,
+   "type": "num",
+   "q": "The number of molecules in 0.50 mol of water is written as A × 10²³. Find A. [Avogadro constant = 6.02 × 10²³ per mol]",
+   "answer": 3.01,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 1,
+   "explain": "Number = 0.50 × 6.02 × 10²³ = 3.01 × 10²³ molecules, so A = 3.01."
+  },
+  {
+   "id": "0620-28",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Molten lead(II) bromide is electrolysed using inert electrodes. What forms at each electrode?",
+   "options": [
+    "Cathode: lead; anode: bromine",
+    "Cathode: bromine; anode: lead",
+    "Cathode: hydrogen; anode: bromine",
+    "Cathode: lead; anode: oxygen"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Positive Pb²⁺ ions go to the cathode and are discharged as lead; Br⁻ ions go to the anode and form red-brown bromine."
+  },
+  {
+   "id": "0620-29",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Concentrated aqueous sodium chloride is electrolysed. Which products form?",
+   "options": [
+    "Sodium at the cathode, chlorine at the anode",
+    "Hydrogen at the cathode, oxygen at the anode",
+    "Hydrogen at the cathode, chlorine at the anode",
+    "Sodium at the cathode, oxygen at the anode"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Hydrogen is discharged instead of the more reactive sodium; chloride ions are concentrated so chlorine forms at the anode. Sodium hydroxide remains in solution."
+  },
+  {
+   "id": "0620-30",
+   "t": "4",
+   "ext": true,
+   "type": "text",
+   "q": "Aqueous copper(II) sulfate is electrolysed using carbon electrodes. Write the half-equation for the reaction at the cathode and explain why the blue colour of the solution fades. [3]",
+   "marks": 3,
+   "points": [
+    "Cu²⁺ + 2e⁻ → Cu",
+    "Copper(II) ions are removed from the solution as copper metal is deposited on the cathode",
+    "Cu²⁺ ions cause the blue colour, so the colour fades as their concentration falls (oxygen forms at the anode, not copper ions)"
+   ],
+   "keywords": [
+    [
+     "cu²⁺ + 2e⁻ → cu",
+     "cu2+ + 2e",
+     "2e"
+    ],
+    [
+     "deposit",
+     "removed",
+     "discharged",
+     "plated"
+    ],
+    [
+     "concentration",
+     "fewer",
+     "blue"
+    ]
+   ],
+   "model": "Cathode: Cu²⁺ + 2e⁻ → Cu. Copper ions are discharged and deposited as copper on the cathode, while oxygen (not copper ions) forms at the carbon anode. So the concentration of blue Cu²⁺ ions in solution decreases and the colour fades."
+  },
+  {
+   "id": "0620-31",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "A student wants to electroplate an iron key with nickel. Describe how the apparatus should be set up. [3]",
+   "marks": 3,
+   "points": [
+    "The key is the cathode (negative electrode)",
+    "A nickel anode (positive electrode)",
+    "Electrolyte contains nickel ions, e.g. nickel(II) sulfate solution",
+    "Connected to a d.c. power supply"
+   ],
+   "keywords": [
+    [
+     "key",
+     "cathode",
+     "negative"
+    ],
+    [
+     "nickel anode",
+     "anode",
+     "positive"
+    ],
+    [
+     "nickel ion",
+     "nickel sulfate",
+     "nickel(ii)",
+     "electrolyte"
+    ],
+    [
+     "d.c",
+     "power supply",
+     "battery",
+     "cell"
+    ]
+   ],
+   "model": "Make the iron key the cathode (connected to the negative terminal of a d.c. supply) and a piece of nickel the anode. Both dip into an electrolyte containing nickel ions, e.g. aqueous nickel(II) sulfate. Nickel ions are discharged on the key, coating it."
+  },
+  {
+   "id": "0620-32",
+   "t": "4",
+   "ext": true,
+   "type": "text",
+   "q": "Give one advantage and one disadvantage of using hydrogen–oxygen fuel cells instead of petrol engines in cars. [2]",
+   "marks": 2,
+   "points": [
+    "Advantage: only product is water / no CO₂ (or CO, NOx) at point of use / more efficient",
+    "Disadvantage: hydrogen is difficult to store (flammable gas, high pressure) / often made from fossil fuels / few refuelling stations / expensive"
+   ],
+   "keywords": [
+    [
+     "water",
+     "no carbon dioxide",
+     "no co₂",
+     "no co2",
+     "efficient",
+     "pollut"
+    ],
+    [
+     "store",
+     "storage",
+     "fossil",
+     "refuel",
+     "expensive",
+     "flammable",
+     "explosive"
+    ]
+   ],
+   "model": "Advantage: the only product is water, so no carbon dioxide is released at the point of use. Disadvantage: hydrogen is a flammable gas that is difficult to store safely, and it is often produced from fossil fuels."
+  },
+  {
+   "id": "0620-33",
+   "t": "4",
+   "ext": true,
+   "type": "mcq",
+   "q": "Dilute aqueous sodium chloride is electrolysed with inert electrodes. Which gas is formed at the anode?",
+   "options": [
+    "Oxygen",
+    "Chlorine",
+    "Hydrogen",
+    "Sodium vapour"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "With a dilute halide solution, hydroxide ions are discharged at the anode: 4OH⁻ → O₂ + 2H₂O + 4e⁻."
+  },
+  {
+   "id": "0620-34",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why solid sodium chloride does not conduct electricity, but molten sodium chloride does. [2]",
+   "marks": 2,
+   "points": [
+    "In the solid the ions are held in fixed positions in a lattice and cannot move",
+    "When molten the ions are free to move and carry the charge (current)"
+   ],
+   "keywords": [
+    [
+     "fixed",
+     "cannot move",
+     "can't move",
+     "lattice"
+    ],
+    [
+     "free to move",
+     "move",
+     "mobile"
+    ]
+   ],
+   "model": "In solid sodium chloride the ions are held in fixed positions in the lattice and cannot move. When it is melted the ions are free to move, so they can carry charge through the liquid."
+  },
+  {
+   "id": "0620-35",
+   "t": "4",
+   "ext": true,
+   "type": "text",
+   "q": "Molten sodium chloride is electrolysed. Write the half-equations for the reactions at the cathode and at the anode, and state which is oxidation. [3]",
+   "marks": 3,
+   "points": [
+    "Cathode: Na⁺ + e⁻ → Na",
+    "Anode: 2Cl⁻ → Cl₂ + 2e⁻",
+    "The anode reaction is oxidation (loss of electrons)"
+   ],
+   "keywords": [
+    [
+     "na⁺ + e⁻",
+     "na+ + e"
+    ],
+    [
+     "2cl⁻",
+     "2cl-",
+     "cl₂ + 2e⁻",
+     "cl2 + 2e"
+    ],
+    [
+     "anode",
+     "loss of electrons",
+     "lose electrons"
+    ]
+   ],
+   "model": "Cathode: Na⁺ + e⁻ → Na (reduction, gain of electrons). Anode: 2Cl⁻ → Cl₂ + 2e⁻. The anode reaction is oxidation because chloride ions lose electrons."
+  },
+  {
+   "id": "0620-36",
+   "t": "5",
+   "ext": true,
+   "type": "num",
+   "q": "Use the bond energies to calculate the enthalpy change for H₂ + Cl₂ → 2HCl. Bond energies in kJ/mol: H–H 436, Cl–Cl 242, H–Cl 431.",
+   "answer": -184,
+   "tol": 0.0,
+   "unit": "kJ/mol",
+   "marks": 3,
+   "explain": "Bonds broken = 436 + 242 = 678 kJ. Bonds made = 2 × 431 = 862 kJ. ΔH = 678 − 862 = -184 kJ/mol (exothermic)."
+  },
+  {
+   "id": "0620-37",
+   "t": "5",
+   "ext": true,
+   "type": "num",
+   "q": "Use the bond energies to calculate the enthalpy change for the combustion of methane: CH₄ + 2O₂ → CO₂ + 2H₂O. Bond energies in kJ/mol: C–H 413, O=O 498, C=O 805, O–H 464.",
+   "answer": -818,
+   "tol": 0.0,
+   "unit": "kJ/mol",
+   "marks": 4,
+   "explain": "Broken: 4 × 413 + 2 × 498 = 2648 kJ. Made: 2 × 805 + 4 × 464 = 3466 kJ. ΔH = 2648 − 3466 = -818 kJ/mol."
+  },
+  {
+   "id": "0620-38",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "When solid ammonium nitrate dissolves in water, the temperature of the water falls from 21 °C to 14 °C. Which statement is correct?",
+   "options": [
+    "The process is endothermic",
+    "The process is exothermic",
+    "Energy is released to the surroundings",
+    "The products have less energy than the reactants"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A fall in temperature means thermal energy is taken in from the surroundings: endothermic, so products have more energy than reactants."
+  },
+  {
+   "id": "0620-39",
+   "t": "5",
+   "ext": true,
+   "type": "mcq",
+   "q": "What is the activation energy of a reaction?",
+   "options": [
+    "The minimum energy colliding particles need to react",
+    "The energy released when bonds are made",
+    "The overall energy change of the reaction",
+    "The energy needed to melt the reactants"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Ea is the minimum energy that colliding particles must have for a reaction to occur."
+  },
+  {
+   "id": "0620-40",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Describe a reaction pathway diagram for an endothermic reaction. [3]",
+   "marks": 3,
+   "points": [
+    "Products are drawn at a higher energy level than reactants",
+    "Energy (curve) rises to a peak / hump between them",
+    "Arrow from reactants level to products level labelled as the energy (enthalpy) change, pointing upward"
+   ],
+   "keywords": [
+    [
+     "higher",
+     "above"
+    ],
+    [
+     "peak",
+     "hump",
+     "activation"
+    ],
+    [
+     "arrow",
+     "upward",
+     "energy change",
+     "δh"
+    ]
+   ],
+   "model": "Energy is on the vertical axis and the progress of the reaction on the horizontal. The reactants line is lower and the products line higher. The curve rises from the reactants to a peak (the activation energy) and down to the products. An upward arrow from reactants to products shows the (positive) energy change."
+  },
+  {
+   "id": "0620-41",
+   "t": "5",
+   "ext": true,
+   "type": "text",
+   "q": "In terms of bond breaking and bond making, explain why a reaction is exothermic. [2]",
+   "marks": 2,
+   "points": [
+    "Bond breaking is endothermic / takes in energy; bond making is exothermic / releases energy",
+    "More energy is released making new bonds than is taken in breaking bonds"
+   ],
+   "keywords": [
+    [
+     "breaking",
+     "take in",
+     "absorb"
+    ],
+    [
+     "more energy",
+     "released",
+     "making"
+    ]
+   ],
+   "model": "Breaking bonds takes in energy and making bonds releases energy. A reaction is exothermic when more energy is released in forming the bonds of the products than is taken in breaking the bonds of the reactants."
+  },
+  {
+   "id": "0620-42",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Equal masses of calcium carbonate are added to the same volume and concentration of hydrochloric acid at the same temperature. Which form of calcium carbonate reacts fastest?",
+   "options": [
+    "One large lump",
+    "Several small lumps",
+    "They all react at the same rate",
+    "Fine powder"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Powder has the largest surface area, so there are more frequent collisions between acid particles and the solid."
+  },
+  {
+   "id": "0620-43",
+   "t": "6",
+   "ext": true,
+   "type": "text",
+   "q": "Use collision theory to explain why increasing the temperature increases the rate of a reaction. [3]",
+   "marks": 3,
+   "points": [
+    "Particles have more kinetic energy / move faster",
+    "So they collide more frequently",
+    "A greater proportion of collisions have energy greater than or equal to the activation energy (more successful collisions)"
+   ],
+   "keywords": [
+    [
+     "kinetic energy",
+     "faster",
+     "more energy"
+    ],
+    [
+     "frequent",
+     "more collisions",
+     "collide more"
+    ],
+    [
+     "activation energy",
+     "successful",
+     "ea"
+    ]
+   ],
+   "model": "At a higher temperature, particles have more kinetic energy and move faster, so they collide more frequently. More importantly, a greater proportion of collisions have energy equal to or greater than the activation energy, so there are more successful collisions per second."
+  },
+  {
+   "id": "0620-44",
+   "t": "6",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why increasing the concentration of an acid increases the rate of its reaction with magnesium. [2]",
+   "marks": 2,
+   "points": [
+    "More acid particles per unit volume",
+    "So more frequent collisions (with magnesium)"
+   ],
+   "keywords": [
+    [
+     "per unit volume",
+     "more particles",
+     "closer together",
+     "more crowded"
+    ],
+    [
+     "frequent",
+     "more collisions"
+    ]
+   ],
+   "model": "A more concentrated acid has more acid particles per unit volume, so collisions between acid particles and the magnesium surface happen more frequently."
+  },
+  {
+   "id": "0620-45",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "In a reaction, 48 cm³ of gas was collected in the first 30 seconds. Calculate the mean rate of reaction in cm³/s.",
+   "answer": 1.6,
+   "tol": 0.01,
+   "unit": "cm³/s",
+   "marks": 1,
+   "explain": "Mean rate = 48 ÷ 30 = 1.6 cm³/s."
+  },
+  {
+   "id": "0620-46",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which statement about a catalyst is correct?",
+   "options": [
+    "It is used up during the reaction",
+    "It increases the yield of product",
+    "It slows down a reaction",
+    "It speeds up a reaction and is chemically unchanged at the end"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A catalyst increases the rate and is unchanged at the end. It does not change the amount of product."
+  },
+  {
+   "id": "0620-47",
+   "t": "6",
+   "ext": true,
+   "type": "text",
+   "q": "In the Haber process, N₂(g) + 3H₂(g) ⇌ 2NH₃(g). Explain the effect of increasing the pressure on the yield of ammonia. [3]",
+   "marks": 3,
+   "points": [
+    "The yield of ammonia increases",
+    "The equilibrium position shifts to the right",
+    "Because there are fewer moles/molecules of gas on the right (2) than on the left (4)"
+   ],
+   "keywords": [
+    [
+     "increase",
+     "more ammonia",
+     "higher yield"
+    ],
+    [
+     "right",
+     "forward",
+     "shift"
+    ],
+    [
+     "fewer",
+     "4",
+     "2",
+     "moles of gas",
+     "molecules of gas"
+    ]
+   ],
+   "model": "Increasing the pressure increases the yield of ammonia. The position of equilibrium shifts to the right, the side with fewer gas molecules (2 molecules of NH₃ compared with 4 of reactants), which reduces the pressure."
+  },
+  {
+   "id": "0620-48",
+   "t": "6",
+   "ext": true,
+   "type": "text",
+   "q": "The forward reaction in the Haber process is exothermic. Explain why a temperature of about 450 °C is used, rather than a lower temperature. [3]",
+   "marks": 3,
+   "points": [
+    "A lower temperature would give a higher yield (equilibrium shifts towards exothermic / forward direction)",
+    "But the rate would be too slow",
+    "450 °C is a compromise between a reasonable yield and a fast enough rate (also iron catalyst works)"
+   ],
+   "keywords": [
+    [
+     "lower temperature",
+     "higher yield",
+     "exothermic"
+    ],
+    [
+     "slow",
+     "rate"
+    ],
+    [
+     "compromise"
+    ]
+   ],
+   "model": "Because the forward reaction is exothermic, a lower temperature would shift the equilibrium to the right and give a higher yield. However the rate would be far too slow. 450 °C is a compromise that gives a reasonable yield at an acceptable rate."
+  },
+  {
+   "id": "0620-49",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is observed when hydrated copper(II) sulfate is heated?",
+   "options": [
+    "Blue crystals turn white",
+    "White crystals turn blue",
+    "Pink crystals turn blue",
+    "Blue crystals turn pink"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Heating removes the water of crystallisation: blue hydrated CuSO₄ → white anhydrous CuSO₄. Adding water reverses it."
+  },
+  {
+   "id": "0620-50",
+   "t": "6",
+   "ext": true,
+   "type": "mcq",
+   "q": "In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, which species is the oxidising agent?",
+   "options": [
+    "Zn",
+    "Zn²⁺",
+    "Cu²⁺",
+    "Cu"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Cu²⁺ gains electrons (is reduced), so it is the oxidising agent; Zn is oxidised and is the reducing agent."
+  },
+  {
+   "id": "0620-51",
+   "t": "6",
+   "ext": true,
+   "type": "text",
+   "q": "Magnesium reacts with iron(II) ions: Mg + Fe²⁺ → Mg²⁺ + Fe. In terms of electrons, explain which substance is oxidised. [2]",
+   "marks": 2,
+   "points": [
+    "Magnesium is oxidised",
+    "Because it loses (two) electrons (Mg → Mg²⁺ + 2e⁻)"
+   ],
+   "keywords": [
+    [
+     "magnesium",
+     "mg"
+    ],
+    [
+     "loses electrons",
+     "loss of electrons",
+     "lose",
+     "2e"
+    ]
+   ],
+   "model": "Magnesium is oxidised because each atom loses two electrons to form Mg²⁺ (Mg → Mg²⁺ + 2e⁻). Oxidation is loss of electrons."
+  },
+  {
+   "id": "0620-52",
+   "t": "6",
+   "ext": true,
+   "type": "num",
+   "q": "What is the oxidation number of manganese in potassium manganate(VII), KMnO₄?",
+   "answer": 7,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 1,
+   "explain": "K is +1, each O is −2 (total −8). For a neutral compound: +1 + x − 8 = 0, so x = +7 (as the name manganate(VII) shows)."
+  },
+  {
+   "id": "0620-53",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "What colour is thymolphthalein indicator in an alkaline solution?",
+   "options": [
+    "Colourless",
+    "Red",
+    "Blue",
+    "Yellow"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Thymolphthalein is colourless in acid and blue in alkali."
+  },
+  {
+   "id": "0620-54",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how to prepare pure, dry crystals of copper(II) sulfate from copper(II) oxide and dilute sulfuric acid. [4]",
+   "marks": 4,
+   "points": [
+    "Add excess copper(II) oxide to warm dilute sulfuric acid and stir",
+    "Filter to remove the excess (unreacted) copper(II) oxide",
+    "Heat the filtrate to evaporate some water until saturated / crystallisation point, then leave to cool and crystallise",
+    "Filter off the crystals, wash with a little cold water and dry (between filter paper)"
+   ],
+   "keywords": [
+    [
+     "excess"
+    ],
+    [
+     "filter"
+    ],
+    [
+     "evaporat",
+     "heat",
+     "crystallis",
+     "saturat",
+     "cool"
+    ],
+    [
+     "dry",
+     "filter paper",
+     "wash"
+    ]
+   ],
+   "model": "Warm dilute sulfuric acid and add copper(II) oxide a little at a time, stirring, until some remains unreacted (excess). Filter off the excess oxide. Heat the blue filtrate to evaporate some water until it is saturated, then leave it to cool so crystals form. Filter off the crystals, rinse with a little cold distilled water and dry them between filter papers."
+  },
+  {
+   "id": "0620-55",
+   "t": "7",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which oxide reacts with both hydrochloric acid and aqueous sodium hydroxide?",
+   "options": [
+    "Calcium oxide",
+    "Zinc oxide",
+    "Sulfur dioxide",
+    "Copper(II) oxide"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Zinc oxide is amphoteric. CaO and CuO are basic; SO₂ is acidic."
+  },
+  {
+   "id": "0620-56",
+   "t": "7",
+   "ext": true,
+   "type": "text",
+   "q": "Hydrochloric acid and ethanoic acid of the same concentration are compared. Explain why hydrochloric acid has the lower pH. [2]",
+   "marks": 2,
+   "points": [
+    "Hydrochloric acid is a strong acid that fully dissociates / ionises in water",
+    "Ethanoic acid is weak and only partially dissociates, so HCl gives a higher concentration of H⁺ ions"
+   ],
+   "keywords": [
+    [
+     "fully",
+     "completely",
+     "strong"
+    ],
+    [
+     "partially",
+     "weak",
+     "h⁺",
+     "h+",
+     "hydrogen ion"
+    ]
+   ],
+   "model": "Hydrochloric acid is a strong acid: it fully dissociates into H⁺ and Cl⁻ ions. Ethanoic acid is weak and only partially dissociates. So at the same concentration, hydrochloric acid has a higher concentration of H⁺ ions and a lower pH."
+  },
+  {
+   "id": "0620-57",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "What are the products when zinc carbonate reacts with dilute nitric acid?",
+   "options": [
+    "Zinc nitrate, water and carbon dioxide",
+    "Zinc nitrate and hydrogen",
+    "Zinc oxide and carbon dioxide",
+    "Zinc nitrate and water only"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Acid + carbonate → salt + water + carbon dioxide."
+  },
+  {
+   "id": "0620-58",
+   "t": "7",
+   "ext": true,
+   "type": "text",
+   "q": "Describe how to make a pure, dry sample of insoluble barium sulfate. [3]",
+   "marks": 3,
+   "points": [
+    "Mix solutions of a soluble barium salt (e.g. barium chloride/nitrate) and a soluble sulfate (e.g. sodium sulfate / sulfuric acid)",
+    "Filter to collect the precipitate",
+    "Wash the precipitate with distilled water",
+    "Dry it (in a warm oven / between filter papers)"
+   ],
+   "keywords": [
+    [
+     "barium chloride",
+     "barium nitrate",
+     "sodium sulfate",
+     "sulfuric acid",
+     "mix"
+    ],
+    [
+     "filter"
+    ],
+    [
+     "wash"
+    ],
+    [
+     "dry"
+    ]
+   ],
+   "model": "Mix aqueous barium chloride with aqueous sodium sulfate; a white precipitate of barium sulfate forms. Filter the mixture, wash the precipitate on the filter paper with distilled water to remove soluble impurities, and dry it in a warm oven."
+  },
+  {
+   "id": "0620-59",
+   "t": "7",
+   "ext": true,
+   "type": "num",
+   "q": "4.92 g of hydrated magnesium sulfate, MgSO₄·xH₂O, is heated until all the water is removed. 2.40 g of anhydrous MgSO₄ remains. Calculate x. [Mr: MgSO₄ = 120, H₂O = 18]",
+   "answer": 7,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "Mass of water = 4.92 − 2.40 = 2.52 g → 2.52 ÷ 18 = 0.14 mol. Moles MgSO₄ = 2.40 ÷ 120 = 0.02 mol. x = 0.14 ÷ 0.02 = 7."
+  },
+  {
+   "id": "0620-60",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which salt is insoluble in water?",
+   "options": [
+    "Sodium sulfate",
+    "Potassium carbonate",
+    "Barium sulfate",
+    "Calcium nitrate"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Sulfates are soluble except those of barium, calcium and lead; all sodium, potassium salts and all nitrates are soluble."
+  },
+  {
+   "id": "0620-61",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which trend is seen going down Group I from lithium to potassium?",
+   "options": [
+    "Reactivity decreases",
+    "Melting point increases",
+    "Density decreases",
+    "Reactivity increases"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Down Group I, reactivity and density increase and melting point decreases."
+  },
+  {
+   "id": "0620-62",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Chlorine water is added to aqueous potassium bromide. Describe what is seen and explain why a reaction takes place. [3]",
+   "marks": 3,
+   "points": [
+    "Solution turns orange / yellow-orange (brown)",
+    "Bromine is formed / chlorine displaces bromine (Cl₂ + 2KBr → 2KCl + Br₂)",
+    "Chlorine is more reactive than bromine"
+   ],
+   "keywords": [
+    [
+     "orange",
+     "brown",
+     "yellow"
+    ],
+    [
+     "displace",
+     "bromine",
+     "br₂",
+     "br2"
+    ],
+    [
+     "more reactive"
+    ]
+   ],
+   "model": "The colourless solution turns orange. Chlorine is more reactive than bromine, so it displaces bromine from the bromide: Cl₂ + 2KBr → 2KCl + Br₂."
+  },
+  {
+   "id": "0620-63",
+   "t": "8",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which property is typical of transition elements but NOT of Group I metals?",
+   "options": [
+    "They form coloured compounds and have variable oxidation numbers",
+    "They conduct electricity",
+    "They are shiny when freshly cut",
+    "They react with water to form hydrogen"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Transition elements form coloured compounds, act as catalysts and have variable oxidation numbers, e.g. iron(II) and iron(III)."
+  },
+  {
+   "id": "0620-64",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "A small piece of potassium is added to water containing universal indicator. Describe three observations. [3]",
+   "marks": 3,
+   "points": [
+    "Floats on the surface",
+    "Moves around rapidly / fizzes (bubbles of gas)",
+    "Melts into a ball",
+    "Lilac flame / burns",
+    "Indicator turns purple / blue (alkaline solution formed)",
+    "Disappears"
+   ],
+   "keywords": [
+    [
+     "float"
+    ],
+    [
+     "fizz",
+     "bubbl",
+     "moves around"
+    ],
+    [
+     "melt",
+     "ball"
+    ],
+    [
+     "lilac",
+     "flame"
+    ],
+    [
+     "purple",
+     "blue",
+     "violet"
+    ],
+    [
+     "disappear"
+    ]
+   ],
+   "model": "The potassium floats, melts into a ball and moves rapidly around the surface, fizzing. It burns with a lilac flame and disappears. The indicator turns purple because potassium hydroxide (an alkali) is formed."
+  },
+  {
+   "id": "0620-65",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why are the noble gases unreactive?",
+   "options": [
+    "They have a full outer shell of electrons",
+    "They have no electrons",
+    "They are gases at room temperature",
+    "They have very high melting points"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A full outer shell is stable, so noble gas atoms do not readily gain, lose or share electrons."
+  },
+  {
+   "id": "0620-66",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Astatine is below iodine in Group VII. Which is the most likely description of astatine at room temperature?",
+   "options": [
+    "Black solid",
+    "Pale yellow gas",
+    "Red-brown liquid",
+    "Colourless gas"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Down Group VII the halogens get darker and their melting points increase: iodine is a grey-black solid, so astatine is predicted to be a black solid."
+  },
+  {
+   "id": "0620-67",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Explain, in terms of electrons, why elements in the same group of the Periodic Table have similar chemical properties. [2]",
+   "marks": 2,
+   "points": [
+    "They have the same number of outer-shell electrons",
+    "Chemical reactions involve the outer electrons, so they react in similar ways"
+   ],
+   "keywords": [
+    [
+     "same number",
+     "outer"
+    ],
+    [
+     "react",
+     "reactions involve"
+    ]
+   ],
+   "model": "Elements in the same group have the same number of electrons in their outer shell, and it is the outer electrons that take part in reactions, so they react in similar ways."
+  },
+  {
+   "id": "0620-68",
+   "t": "9",
+   "ext": true,
+   "type": "mcq",
+   "q": "Metal X displaces copper from copper(II) sulfate solution but does not displace zinc from zinc sulfate solution. Which could X be?",
+   "options": [
+    "Magnesium",
+    "Silver",
+    "Gold",
+    "Iron"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "X must be more reactive than copper but less reactive than zinc: iron fits. Magnesium would displace zinc; silver and gold would not displace copper."
+  },
+  {
+   "id": "0620-69",
+   "t": "9",
+   "ext": true,
+   "type": "text",
+   "q": "Iron can be protected from rusting by galvanising. Explain how galvanising protects iron even when the coating is scratched. [3]",
+   "marks": 3,
+   "points": [
+    "Iron is coated with zinc",
+    "Zinc is more reactive than iron",
+    "Zinc oxidises/corrodes instead of iron (sacrificial protection), losing electrons in preference to iron"
+   ],
+   "keywords": [
+    [
+     "zinc"
+    ],
+    [
+     "more reactive"
+    ],
+    [
+     "sacrificial",
+     "instead",
+     "corrode",
+     "loses electrons",
+     "oxidised"
+    ]
+   ],
+   "model": "Galvanising coats iron with zinc. Zinc is more reactive than iron, so even if the coating is scratched, zinc loses electrons and corrodes in preference to iron. This is sacrificial protection."
+  },
+  {
+   "id": "0620-70",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how iron(III) oxide is reduced to iron in the blast furnace. [3]",
+   "marks": 3,
+   "points": [
+    "Coke (carbon) burns in air to form carbon dioxide, releasing heat",
+    "Carbon dioxide reacts with more coke to form carbon monoxide",
+    "Carbon monoxide reduces iron(III) oxide to iron (Fe₂O₃ + 3CO → 2Fe + 3CO₂)"
+   ],
+   "keywords": [
+    [
+     "coke",
+     "carbon burns",
+     "c + o₂"
+    ],
+    [
+     "carbon monoxide",
+     "co₂ + c",
+     "co2 + c"
+    ],
+    [
+     "reduces",
+     "removes oxygen",
+     "fe₂o₃ + 3co",
+     "fe2o3"
+    ]
+   ],
+   "model": "Coke burns in hot air to form carbon dioxide, releasing heat. The carbon dioxide reacts with more coke to form carbon monoxide. Carbon monoxide then reduces iron(III) oxide to molten iron: Fe₂O₃ + 3CO → 2Fe + 3CO₂."
+  },
+  {
+   "id": "0620-71",
+   "t": "9",
+   "ext": true,
+   "type": "text",
+   "q": "In the extraction of aluminium, explain why aluminium oxide is dissolved in molten cryolite and why the carbon anodes must be replaced regularly. [3]",
+   "marks": 3,
+   "points": [
+    "Cryolite lowers the operating temperature (melting point of the electrolyte)",
+    "Saving energy / cost",
+    "Oxygen is formed at the anode and reacts with the carbon to form carbon dioxide, so the anodes burn away"
+   ],
+   "keywords": [
+    [
+     "lower",
+     "melting point",
+     "temperature"
+    ],
+    [
+     "energy",
+     "cost",
+     "cheaper"
+    ],
+    [
+     "oxygen",
+     "carbon dioxide",
+     "burn",
+     "react"
+    ]
+   ],
+   "model": "Dissolving aluminium oxide in molten cryolite lowers the temperature needed, saving energy and cost. Oxygen is produced at the hot carbon anodes and reacts with them to form carbon dioxide, so the anodes gradually burn away and must be replaced."
+  },
+  {
+   "id": "0620-72",
+   "t": "9",
+   "ext": true,
+   "type": "mcq",
+   "q": "Why are alloys usually harder than the pure metals they are made from?",
+   "options": [
+    "Alloys have stronger covalent bonds",
+    "Alloys contain no delocalised electrons",
+    "Different-sized atoms disrupt the layers so they cannot slide easily",
+    "The atoms in alloys are all the same size"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Atoms of different sizes distort the regular lattice, making it harder for layers to slide over each other."
+  },
+  {
+   "id": "0620-73",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which conditions are needed for iron to rust?",
+   "options": [
+    "Oxygen only",
+    "Water only",
+    "Carbon dioxide and water",
+    "Both water and oxygen"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Rusting needs both water and oxygen; without either, iron does not rust."
+  },
+  {
+   "id": "0620-74",
+   "t": "9",
+   "ext": true,
+   "type": "num",
+   "q": "Calculate the maximum mass of iron, in kg, that can be obtained from 320 kg of iron(III) oxide, Fe₂O₃. [Ar: Fe = 56, O = 16]",
+   "answer": 224,
+   "tol": 0.0,
+   "unit": "kg",
+   "marks": 2,
+   "explain": "Mr Fe₂O₃ = 2 × 56 + 3 × 16 = 160. Each 160 kg contains 112 kg of iron. Mass Fe = 320 × 112/160 = 224 kg."
+  },
+  {
+   "id": "0620-75",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why is aluminium used to make aircraft bodies?",
+   "options": [
+    "It is a good conductor of electricity",
+    "It is very reactive",
+    "It has a low melting point",
+    "It has a low density and resists corrosion"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Aluminium is light (low density) and protected by an oxide layer, so it resists corrosion."
+  },
+  {
+   "id": "0620-76",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Approximately what percentage of clean, dry air is nitrogen?",
+   "options": [
+    "21%",
+    "78%",
+    "50%",
+    "99%"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Clean dry air is about 78% nitrogen, 21% oxygen, plus small amounts of noble gases and carbon dioxide."
+  },
+  {
+   "id": "0620-77",
+   "t": "10",
+   "ext": true,
+   "type": "text",
+   "q": "Explain how carbon dioxide in the atmosphere contributes to the greenhouse effect. [3]",
+   "marks": 3,
+   "points": [
+    "The Earth's surface emits thermal (infrared) radiation",
+    "Carbon dioxide absorbs this infrared radiation and re-emits it (in all directions)",
+    "Less thermal energy escapes to space so the atmosphere warms (global warming / climate change)"
+   ],
+   "keywords": [
+    [
+     "infrared",
+     "thermal",
+     "heat"
+    ],
+    [
+     "absorb",
+     "re-emit",
+     "reemit"
+    ],
+    [
+     "less energy",
+     "escape",
+     "space",
+     "warm"
+    ]
+   ],
+   "model": "The Earth absorbs energy from the Sun and emits thermal (infrared) radiation. Carbon dioxide molecules absorb this infrared radiation and re-emit it in all directions, including back towards the Earth. Less energy is lost to space, so the lower atmosphere warms."
+  },
+  {
+   "id": "0620-78",
+   "t": "10",
+   "ext": true,
+   "type": "text",
+   "q": "Explain how oxides of nitrogen form in a car engine and how a catalytic converter removes them, with an equation. [3]",
+   "marks": 3,
+   "points": [
+    "Nitrogen and oxygen from the air react at the high temperature in the engine",
+    "In the catalytic converter nitrogen monoxide reacts with carbon monoxide",
+    "2CO + 2NO → 2CO₂ + N₂"
+   ],
+   "keywords": [
+    [
+     "high temperature",
+     "nitrogen and oxygen",
+     "n₂ and o₂"
+    ],
+    [
+     "carbon monoxide",
+     "react",
+     "catalyst"
+    ],
+    [
+     "2co + 2no",
+     "2co₂ + n₂",
+     "2co2 + n2"
+    ]
+   ],
+   "model": "At the very high temperatures in an engine, nitrogen and oxygen from the air react to form nitrogen oxides. In the catalytic converter these react with carbon monoxide on the catalyst surface, forming harmless gases: 2CO + 2NO → 2CO₂ + N₂."
+  },
+  {
+   "id": "0620-79",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the stages in treating river water to make it safe to drink. [3]",
+   "marks": 3,
+   "points": [
+    "Sedimentation – large particles settle out",
+    "Filtration – removes small insoluble particles",
+    "Carbon / activated charcoal – removes tastes and odours",
+    "Chlorination – kills microbes / bacteria"
+   ],
+   "keywords": [
+    [
+     "sediment",
+     "settle"
+    ],
+    [
+     "filtr"
+    ],
+    [
+     "carbon",
+     "charcoal",
+     "taste",
+     "odour",
+     "smell"
+    ],
+    [
+     "chlorin",
+     "kill",
+     "bacteria",
+     "microbe"
+    ]
+   ],
+   "model": "The water is allowed to stand so large particles settle out (sedimentation). It is then filtered through sand and gravel to remove smaller insoluble particles. Carbon may be used to remove tastes and smells. Finally chlorine is added to kill microbes."
+  },
+  {
+   "id": "0620-80",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which test shows that a liquid contains water?",
+   "options": [
+    "Limewater turns milky",
+    "Anhydrous copper(II) sulfate turns from white to blue",
+    "Blue litmus turns red",
+    "Anhydrous cobalt(II) chloride turns from pink to blue"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Water turns anhydrous copper(II) sulfate from white to blue (and anhydrous cobalt(II) chloride from blue to pink)."
+  },
+  {
+   "id": "0620-81",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "State the source of carbon monoxide in the air and explain why it is harmful. [2]",
+   "marks": 2,
+   "points": [
+    "Incomplete combustion of carbon-containing fuels",
+    "It is toxic / combines with haemoglobin so blood carries less oxygen"
+   ],
+   "keywords": [
+    [
+     "incomplete combustion",
+     "incomplete"
+    ],
+    [
+     "toxic",
+     "poison",
+     "haemoglobin",
+     "oxygen"
+    ]
+   ],
+   "model": "Carbon monoxide is produced by the incomplete combustion of carbon-containing fuels (e.g. in car engines). It is toxic because it binds to haemoglobin, reducing the blood's ability to carry oxygen."
+  },
+  {
+   "id": "0620-82",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which compound in a fertiliser supplies both nitrogen and potassium?",
+   "options": [
+    "Ammonium phosphate",
+    "Ammonium sulfate",
+    "Potassium nitrate",
+    "Calcium phosphate"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Potassium nitrate, KNO₃, contains K and N."
+  },
+  {
+   "id": "0620-83",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Sulfur dioxide is released when fossil fuels containing sulfur are burned. Describe one environmental effect and one way to reduce emissions. [2]",
+   "marks": 2,
+   "points": [
+    "Forms acid rain, which damages buildings/limestone, kills trees or harms aquatic life",
+    "Use low-sulfur fuels / remove sulfur from fuels / flue gas desulfurisation (calcium oxide)"
+   ],
+   "keywords": [
+    [
+     "acid rain"
+    ],
+    [
+     "low-sulfur",
+     "low sulfur",
+     "remove sulfur",
+     "desulfuris",
+     "calcium oxide",
+     "scrub"
+    ]
+   ],
+   "model": "Sulfur dioxide dissolves in rainwater to form acid rain, which damages limestone buildings, trees and lakes. Emissions can be reduced by removing sulfur from fuels before burning (using low-sulfur fuels)."
+  },
+  {
+   "id": "0620-84",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the general formula of the alkenes?",
+   "options": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ₋₂",
+    "CₙH₂ₙ₊₁OH",
+    "CₙH₂ₙ"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Alkenes have one C=C double bond: CₙH₂ₙ (e.g. ethene C₂H₄)."
+  },
+  {
+   "id": "0620-85",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "Describe a chemical test to distinguish between ethane and ethene, giving the result for each. [2]",
+   "marks": 2,
+   "points": [
+    "Add aqueous bromine (bromine water)",
+    "Ethene: orange → colourless; ethane: stays orange"
+   ],
+   "keywords": [
+    [
+     "bromine"
+    ],
+    [
+     "colourless",
+     "decolouris",
+     "stays orange",
+     "remains orange"
+    ]
+   ],
+   "model": "Shake each gas with aqueous bromine. Ethene decolourises it (orange → colourless) because it is unsaturated; with ethane the bromine water stays orange."
+  },
+  {
+   "id": "0620-86",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which petroleum fraction is used as jet fuel?",
+   "options": [
+    "Naphtha",
+    "Bitumen",
+    "Refinery gas",
+    "Kerosene"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Kerosene (paraffin) is used as aircraft fuel."
+  },
+  {
+   "id": "0620-87",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "Give two reasons why long-chain alkanes are cracked. [2]",
+   "marks": 2,
+   "points": [
+    "To meet the demand for shorter-chain molecules such as petrol (more demand than supply)",
+    "To produce alkenes, used to make polymers / other chemicals",
+    "To produce hydrogen"
+   ],
+   "keywords": [
+    [
+     "petrol",
+     "demand",
+     "shorter",
+     "fuel"
+    ],
+    [
+     "alkene",
+     "polymer",
+     "plastic"
+    ],
+    [
+     "hydrogen"
+    ]
+   ],
+   "model": "Cracking converts long-chain alkanes, which are in low demand, into shorter alkanes such as petrol, which are in high demand. It also produces alkenes, which are used to make polymers."
+  },
+  {
+   "id": "0620-88",
+   "t": "11",
+   "ext": true,
+   "type": "text",
+   "q": "Ethanol can be made by fermentation of glucose or by the catalytic addition of steam to ethene. Give one advantage and one disadvantage of fermentation compared with the hydration of ethene. [2]",
+   "marks": 2,
+   "points": [
+    "Advantage: uses a renewable raw material (sugar from plants) / low temperature, less energy",
+    "Disadvantage: slow / batch process / produces impure (dilute) ethanol that needs distilling"
+   ],
+   "keywords": [
+    [
+     "renewable",
+     "low temperature",
+     "less energy"
+    ],
+    [
+     "slow",
+     "impure",
+     "batch",
+     "dilute",
+     "distil"
+    ]
+   ],
+   "model": "Fermentation uses a renewable resource (sugar from crops) and low temperatures. However it is slow and the ethanol produced is impure (dilute) and must be distilled, whereas hydration is fast and gives pure ethanol but uses non-renewable ethene."
+  },
+  {
+   "id": "0620-89",
+   "t": "11",
+   "ext": true,
+   "type": "mcq",
+   "q": "What is the name of the ester formed from ethanol and propanoic acid?",
+   "options": [
+    "Propyl ethanoate",
+    "Ethyl propanoate",
+    "Ethyl ethanoate",
+    "Propyl propanoate"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The alcohol gives the first part (ethyl) and the acid the second part (propanoate)."
+  },
+  {
+   "id": "0620-90",
+   "t": "11",
+   "ext": true,
+   "type": "mcq",
+   "q": "How many structural isomers have the molecular formula C₄H₁₀?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Butane (straight chain) and methylpropane (branched)."
+  },
+  {
+   "id": "0620-91",
+   "t": "11",
+   "ext": true,
+   "type": "text",
+   "q": "State two differences between addition polymerisation and condensation polymerisation. [2]",
+   "marks": 2,
+   "points": [
+    "Addition: only one product (the polymer); condensation: a small molecule such as water is also formed",
+    "Addition monomers contain a C=C double bond; condensation monomers have two functional groups (e.g. –COOH and –NH₂ / –OH)",
+    "Addition often uses one type of monomer; condensation often two different monomers"
+   ],
+   "keywords": [
+    [
+     "water",
+     "small molecule",
+     "only product"
+    ],
+    [
+     "c=c",
+     "double bond",
+     "functional group"
+    ],
+    [
+     "two different",
+     "one type",
+     "two monomers"
+    ]
+   ],
+   "model": "In addition polymerisation the monomers have a C=C double bond and the polymer is the only product. In condensation polymerisation the monomers have two functional groups (often two different monomers) and a small molecule such as water is eliminated each time a link forms."
+  },
+  {
+   "id": "0620-92",
+   "t": "11",
+   "ext": true,
+   "type": "num",
+   "q": "Propane burns completely: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. What volume of carbon dioxide is produced when 20 cm³ of propane burns completely? (All volumes measured at the same temperature and pressure.)",
+   "answer": 60,
+   "tol": 0.0,
+   "unit": "cm³",
+   "marks": 2,
+   "explain": "Equal volumes of gases contain equal numbers of moles. 1 mol C₃H₈ gives 3 mol CO₂, so 20 cm³ gives 3 × 20 = 60 cm³."
+  },
+  {
+   "id": "0620-93",
+   "t": "11",
+   "ext": false,
+   "type": "num",
+   "q": "Calculate the relative molecular mass of ethanol, C₂H₅OH. [Ar: C = 12, H = 1, O = 16]",
+   "answer": 46,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 1,
+   "explain": "Mr = 2 × 12 + 6 × 1 + 16 = 46."
+  },
+  {
+   "id": "0620-94",
+   "t": "11",
+   "ext": true,
+   "type": "text",
+   "q": "Methane reacts with chlorine to form chloromethane. State the condition needed, the type of reaction and write the equation. [3]",
+   "marks": 3,
+   "points": [
+    "Ultraviolet (UV) light",
+    "Substitution (photochemical) reaction",
+    "CH₄ + Cl₂ → CH₃Cl + HCl"
+   ],
+   "keywords": [
+    [
+     "ultraviolet",
+     "uv"
+    ],
+    [
+     "substitution"
+    ],
+    [
+     "ch₃cl",
+     "ch3cl",
+     "hcl"
+    ]
+   ],
+   "model": "Condition: ultraviolet light. Type: substitution (a photochemical reaction), in which a hydrogen atom is replaced by a chlorine atom. CH₄ + Cl₂ → CH₃Cl + HCl."
+  },
+  {
+   "id": "0620-95",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which functional group is present in all carboxylic acids?",
+   "options": [
+    "–COOH",
+    "–OH",
+    "C=C",
+    "–COO– between two carbon chains"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Carboxylic acids contain –COOH. –OH alone is the alcohol group; –COO– linking chains is an ester."
+  },
+  {
+   "id": "0620-96",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "Describe two problems caused by the disposal of non-biodegradable plastics. [2]",
+   "marks": 2,
+   "points": [
+    "Do not break down so they fill landfill sites",
+    "Harm marine life in oceans (animals eat them / become trapped)",
+    "Burning produces toxic gases"
+   ],
+   "keywords": [
+    [
+     "landfill",
+     "do not break down",
+     "non-biodegradable"
+    ],
+    [
+     "ocean",
+     "sea",
+     "marine",
+     "animals",
+     "trapped"
+    ],
+    [
+     "toxic",
+     "burn"
+    ]
+   ],
+   "model": "Non-biodegradable plastics do not break down, so they take up space in landfill sites for a very long time. In oceans they harm marine animals, which can swallow them or become trapped in them. Burning them releases toxic gases."
+  },
+  {
+   "id": "0620-97",
+   "t": "12",
+   "ext": true,
+   "type": "num",
+   "q": "In a chromatogram, the solvent front moved 8.0 cm from the baseline and a dye spot moved 3.6 cm. Calculate the Rf value of the dye.",
+   "answer": 0.45,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 1,
+   "explain": "Rf = distance moved by substance ÷ distance moved by solvent = 3.6 ÷ 8.0 = 0.45."
+  },
+  {
+   "id": "0620-98",
+   "t": "12",
+   "ext": false,
+   "type": "text",
+   "q": "In paper chromatography, explain why the baseline is drawn in pencil and must be above the level of the solvent. [2]",
+   "marks": 2,
+   "points": [
+    "Pencil (graphite) is insoluble / does not dissolve or run with the solvent (ink would)",
+    "If below the solvent, the samples would dissolve into the solvent in the beaker instead of moving up the paper"
+   ],
+   "keywords": [
+    [
+     "pencil",
+     "insoluble",
+     "does not dissolve",
+     "ink"
+    ],
+    [
+     "dissolve into",
+     "wash",
+     "into the solvent",
+     "beaker"
+    ]
+   ],
+   "model": "Pencil is used because graphite does not dissolve in the solvent, so the line does not run and mix with the spots (ink would). The baseline must be above the solvent so the samples do not dissolve into the solvent in the container instead of travelling up the paper."
+  },
+  {
+   "id": "0620-99",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "A compound gives a lilac flame in a flame test. Which metal ion is present?",
+   "options": [
+    "Sodium",
+    "Calcium",
+    "Potassium",
+    "Copper(II)"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Lilac = potassium; yellow = sodium; orange-red = calcium; blue-green = copper(II)."
+  },
+  {
+   "id": "0620-100",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which test result shows the presence of sulfate ions?",
+   "options": [
+    "Add dilute nitric acid then aqueous silver nitrate: white precipitate",
+    "Add dilute nitric acid then aqueous barium nitrate: white precipitate",
+    "Add dilute acid: bubbles that turn limewater milky",
+    "Add aqueous sodium hydroxide and aluminium foil, warm: gas turns damp red litmus blue"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Sulfate + acidified barium nitrate gives a white precipitate of barium sulfate. The other tests are for chloride, carbonate and nitrate."
+  },
+  {
+   "id": "0620-101",
+   "t": "12",
+   "ext": false,
+   "type": "text",
+   "q": "Aqueous sodium hydroxide is added to two solutions, one containing iron(II) ions and one containing iron(III) ions. State the result for each. [2]",
+   "marks": 2,
+   "points": [
+    "Iron(II): green precipitate",
+    "Iron(III): red-brown precipitate"
+   ],
+   "keywords": [
+    [
+     "green"
+    ],
+    [
+     "red-brown",
+     "red brown",
+     "rust",
+     "brown"
+    ]
+   ],
+   "model": "Iron(II) ions give a green precipitate; iron(III) ions give a red-brown precipitate (both insoluble in excess)."
+  },
+  {
+   "id": "0620-102",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which method is used to separate ethanol (boiling point 78 °C) from water?",
+   "options": [
+    "Filtration",
+    "Fractional distillation",
+    "Crystallisation",
+    "Chromatography"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "They are miscible liquids with different boiling points, so fractional distillation is used."
+  },
+  {
+   "id": "0620-103",
+   "t": "12",
+   "ext": false,
+   "type": "text",
+   "q": "Describe a test for ammonium ions in a solid sample. [3]",
+   "marks": 3,
+   "points": [
+    "Add aqueous sodium hydroxide",
+    "Warm the mixture",
+    "Ammonia gas given off turns damp red litmus paper blue"
+   ],
+   "keywords": [
+    [
+     "sodium hydroxide",
+     "naoh"
+    ],
+    [
+     "warm",
+     "heat"
+    ],
+    [
+     "red litmus",
+     "blue",
+     "ammonia"
+    ]
+   ],
+   "model": "Add aqueous sodium hydroxide to the sample and warm gently. If ammonium ions are present, ammonia gas is given off, which turns damp red litmus paper blue."
+  },
+  {
+   "id": "0620-104",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which piece of apparatus should be used to measure exactly 25.0 cm³ of a solution to put into a conical flask for a titration?",
+   "options": [
+    "Measuring cylinder",
+    "Beaker",
+    "Volumetric pipette",
+    "Gas syringe"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "A volumetric pipette delivers a fixed, accurate volume such as 25.0 cm³."
+  },
+  {
+   "id": "0620-105",
+   "t": "12",
+   "ext": false,
+   "type": "text",
+   "q": "A sample of aspirin melts over the range 128–133 °C. Pure aspirin melts sharply at 136 °C. What does this tell you about the sample? Explain. [2]",
+   "marks": 2,
+   "points": [
+    "The sample is impure",
+    "Impurities lower the melting point and make it melt over a range (not sharp)"
+   ],
+   "keywords": [
+    [
+     "impure",
+     "not pure",
+     "contains impurit"
+    ],
+    [
+     "lower",
+     "range",
+     "not sharp"
+    ]
+   ],
+   "model": "The sample is impure: a pure substance melts sharply at a fixed temperature, whereas impurities lower the melting point and cause melting over a range of temperatures."
+  },
+  {
+   "id": "0620-106",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "Dilute nitric acid and aqueous silver nitrate are added to a solution. A cream precipitate forms. Which ion is present?",
+   "options": [
+    "Chloride",
+    "Bromide",
+    "Iodide",
+    "Sulfate"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Chloride gives a white precipitate, bromide cream, iodide yellow."
+  },
+  {
+   "id": "0620-107",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which reagent distinguishes between solutions of zinc ions and aluminium ions?",
+   "options": [
+    "Aqueous sodium hydroxide",
+    "Aqueous ammonia",
+    "Dilute hydrochloric acid",
+    "Aqueous silver nitrate"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "With excess aqueous ammonia, the white Zn(OH)₂ precipitate dissolves but Al(OH)₃ does not. With NaOH both white precipitates dissolve in excess."
+  }
+ ]
+}

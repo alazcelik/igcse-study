@@ -1,0 +1,1191 @@
+{
+ "code": "0475",
+ "questions": [
+  {
+   "id": "0475-1",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "How long is Paper 1 (Poetry and Prose), and how many questions do you answer?",
+   "options": [
+    "1h 30m, one poetry question and one prose question",
+    "45 minutes, one question",
+    "2 hours, three questions",
+    "1h 15m, one unseen commentary"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Paper 1: 1h 30m, 50 marks: one question on a poetry set text and one on a prose set text, 25 marks each."
+  },
+  {
+   "id": "0475-2",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "What may you take into Paper 3 Drama (Open Text)?",
+   "options": [
+    "Your annotated school copy",
+    "A study guide",
+    "A clean copy of the play with no notes, highlighting or underlining",
+    "Nothing at all"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Paper 3 is open text, but the copy must be clean and unannotated."
+  },
+  {
+   "id": "0475-3",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "In Paper 4 Unseen, what must you write about?",
+   "options": [
+    "Both an unseen poem and an unseen prose passage",
+    "Two plays",
+    "A set text chosen by your teacher",
+    "Either an unseen poem or an unseen prose passage"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "You choose one: a poem (or extract) or a passage of literary prose; 1h 15m, 25 marks."
+  },
+  {
+   "id": "0475-4",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "How much is each 0475 Paper 2 Drama answer worth?",
+   "options": [
+    "10 marks",
+    "25 marks",
+    "40 marks",
+    "50 marks"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Paper 2 has two answers (one passage-based, one essay) on two different plays, each 25 marks."
+  },
+  {
+   "id": "0475-5",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which assessment objective rewards explaining how language, structure and form create meaning?",
+   "options": [
+    "AO1 Knowledge",
+    "AO2 Understanding",
+    "AO4 Personal response",
+    "AO3 Writer's methods"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "AO3 focuses on the writer's methods and their effects."
+  },
+  {
+   "id": "0475-6",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "How are the four assessment objectives weighted in each paper?",
+   "options": [
+    "Equally (25% each)",
+    "AO1 counts most",
+    "AO3 and AO4 only are used in Paper 4",
+    "AO4 is only used in coursework"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "All four AOs are equally weighted, so plot retelling alone cannot score well."
+  },
+  {
+   "id": "0475-7",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why an answer that mostly retells the plot cannot reach the top levels, and what it should do instead. [4]",
+   "marks": 4,
+   "points": [
+    "Retelling shows only basic knowledge (AO1)",
+    "It neglects deeper understanding of meanings, themes and context (AO2)",
+    "It ignores the writer's methods - language, structure, form (AO3)",
+    "It lacks an informed personal response / argument focused on the question (AO4)",
+    "Instead: build an argument answering the question with integrated short quotations and analysis"
+   ],
+   "keywords": [
+    [
+     "knowledge",
+     "ao1",
+     "basic"
+    ],
+    [
+     "understanding",
+     "theme",
+     "ao2"
+    ],
+    [
+     "method",
+     "language",
+     "structure",
+     "ao3"
+    ],
+    [
+     "personal",
+     "response",
+     "ao4"
+    ],
+    [
+     "argument",
+     "quotation",
+     "question"
+    ]
+   ],
+   "model": "Because the four AOs are equally weighted, retelling shows knowledge (AO1) but little understanding of themes and meanings (AO2), no analysis of how the writer uses language, structure and form (AO3), and no informed personal response (AO4). Instead, the answer should build a focused argument that answers the question, using short, integrated quotations and explaining their effects."
+  },
+  {
+   "id": "0475-8",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Read the poem.\n\nWinter Allotment (original poem written for practice)\n\nMy father's spade still leans against the shed,\nits handle polished by a thousand springs.\nThe bean-poles stand like ribs. The beds are dead,\nand frost has silvered all his ordered things.\nI came to clear it, sign the forms, and go;\nthe council keeps a list of who comes next.\nBut here's his row of leeks beneath the snow,\nstill upright, stubborn, somehow unperplexed\nby absence. Here's the knot he always tied,\nthe double hitch I never learned to make.\nI kneel. I try. The twine slips to one side.\nI try again, and cannot tell which ache -\nthe cold, or something older in my hands -\nis why I stay, and work, and understand.\n\nExplain the speaker's situation and how their feelings change during the poem. [4]",
+   "marks": 4,
+   "points": [
+    "Situation: the speaker has come to clear their dead (or absent) father's allotment for the council",
+    "At first practical/detached: intends to 'clear it, sign the forms, and go'",
+    "Turn at 'But here's...': the father's surviving leeks and knot draw the speaker in emotionally",
+    "Ending: grief and connection - tries to learn the knot, stays and 'understand(s)' / accepts the father's legacy",
+    "The ache is ambiguous: physical cold and older grief / inherited love"
+   ],
+   "keywords": [
+    [
+     "allotment",
+     "father",
+     "clear",
+     "council"
+    ],
+    [
+     "sign",
+     "go",
+     "practical",
+     "detach"
+    ],
+    [
+     "but",
+     "leek",
+     "knot",
+     "turn"
+    ],
+    [
+     "stay",
+     "understand",
+     "connect",
+     "legacy",
+     "grief"
+    ],
+    [
+     "ache",
+     "cold",
+     "older"
+    ]
+   ],
+   "model": "The speaker has come to clear their late father's allotment before the council hands it to someone else. At first they are brisk and detached, planning only to 'clear it, sign the forms, and go'. The turn comes with 'But here's his row of leeks': the stubborn plants and his familiar knot draw them into memory. By the end the speaker kneels and keeps trying to tie the knot, unsure whether the 'ache' is cold or 'something older' - grief and inherited love - and chooses to 'stay, and work, and understand', suggesting acceptance and connection with the father."
+  },
+  {
+   "id": "0475-9",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Read the poem.\n\nWinter Allotment (original poem written for practice)\n\nMy father's spade still leans against the shed,\nits handle polished by a thousand springs.\nThe bean-poles stand like ribs. The beds are dead,\nand frost has silvered all his ordered things.\nI came to clear it, sign the forms, and go;\nthe council keeps a list of who comes next.\nBut here's his row of leeks beneath the snow,\nstill upright, stubborn, somehow unperplexed\nby absence. Here's the knot he always tied,\nthe double hitch I never learned to make.\nI kneel. I try. The twine slips to one side.\nI try again, and cannot tell which ache -\nthe cold, or something older in my hands -\nis why I stay, and work, and understand.\n\nHow does the poet use imagery to present the father's absence? [4]",
+   "marks": 4,
+   "points": [
+    "'bean-poles stand like ribs': skeletal simile, death/emptiness, the garden as a body",
+    "'frost has silvered all his ordered things': beauty and stillness; frost freezing the order he created; silver suggests age",
+    "'handle polished by a thousand springs': hyperbole shows years of labour; worn object holds his presence",
+    "'leeks ... still upright, stubborn': personified plants echo the father's character, his presence continuing",
+    "'the double hitch': the knot symbolises skills/bond not passed on"
+   ],
+   "keywords": [
+    [
+     "ribs",
+     "skelet",
+     "simile"
+    ],
+    [
+     "frost",
+     "silver"
+    ],
+    [
+     "handle",
+     "polish",
+     "thousand"
+    ],
+    [
+     "leek",
+     "stubborn",
+     "upright"
+    ],
+    [
+     "knot",
+     "hitch"
+    ]
+   ],
+   "model": "The simile 'the bean-poles stand like ribs' makes the bare garden look like a skeleton, linking it to death and emptiness. Frost has 'silvered all his ordered things': the father's careful order is frozen and still, beautiful but lifeless. Yet objects keep his presence: the spade's handle is 'polished by a thousand springs', and the personified leeks stand 'upright, stubborn', as if continuing his character. The knot he 'always tied' becomes a symbol of the bond and knowledge the speaker never received."
+  },
+  {
+   "id": "0475-10",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the poem.\n\nWinter Allotment (original poem written for practice)\n\nMy father's spade still leans against the shed,\nits handle polished by a thousand springs.\nThe bean-poles stand like ribs. The beds are dead,\nand frost has silvered all his ordered things.\nI came to clear it, sign the forms, and go;\nthe council keeps a list of who comes next.\nBut here's his row of leeks beneath the snow,\nstill upright, stubborn, somehow unperplexed\nby absence. Here's the knot he always tied,\nthe double hitch I never learned to make.\nI kneel. I try. The twine slips to one side.\nI try again, and cannot tell which ache -\nthe cold, or something older in my hands -\nis why I stay, and work, and understand.\n\nWhat is the form of the poem?",
+   "options": [
+    "Free verse with no rhyme",
+    "A sonnet: fourteen rhymed lines ending in a couplet",
+    "A ballad in quatrains with a refrain",
+    "A villanelle"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Fourteen lines, rhyming ABAB CDCD EFEF GG, with a turn - a sonnet."
+  },
+  {
+   "id": "0475-11",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Read the poem.\n\nWinter Allotment (original poem written for practice)\n\nMy father's spade still leans against the shed,\nits handle polished by a thousand springs.\nThe bean-poles stand like ribs. The beds are dead,\nand frost has silvered all his ordered things.\nI came to clear it, sign the forms, and go;\nthe council keeps a list of who comes next.\nBut here's his row of leeks beneath the snow,\nstill upright, stubborn, somehow unperplexed\nby absence. Here's the knot he always tied,\nthe double hitch I never learned to make.\nI kneel. I try. The twine slips to one side.\nI try again, and cannot tell which ache -\nthe cold, or something older in my hands -\nis why I stay, and work, and understand.\n\nComment on the effect of the line 'I kneel. I try. The twine slips to one side.' [3]",
+   "marks": 3,
+   "points": [
+    "Caesurae / short sentences slow the pace and create hesitation",
+    "Monosyllabic, simple verbs show effortful, careful action",
+    "Kneeling suggests humility/reverence (like prayer)",
+    "Failure ('slips') shows inexperience and the gap between speaker and father; emotion held back"
+   ],
+   "keywords": [
+    [
+     "caesura",
+     "short sentence",
+     "pause",
+     "pace"
+    ],
+    [
+     "monosyllab",
+     "simple",
+     "verb"
+    ],
+    [
+     "kneel",
+     "pray",
+     "humil",
+     "rever"
+    ],
+    [
+     "slip",
+     "fail",
+     "gap",
+     "never learned"
+    ]
+   ],
+   "model": "The full stops create caesurae, so the line moves in short, halting steps that mirror the speaker's careful, uncertain effort. 'I kneel' suggests humility, almost prayer, as if honouring the father. The twine 'slips', showing the speaker's inexperience and the painful gap between them and their father's skill."
+  },
+  {
+   "id": "0475-12",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the poem.\n\nWinter Allotment (original poem written for practice)\n\nMy father's spade still leans against the shed,\nits handle polished by a thousand springs.\nThe bean-poles stand like ribs. The beds are dead,\nand frost has silvered all his ordered things.\nI came to clear it, sign the forms, and go;\nthe council keeps a list of who comes next.\nBut here's his row of leeks beneath the snow,\nstill upright, stubborn, somehow unperplexed\nby absence. Here's the knot he always tied,\nthe double hitch I never learned to make.\nI kneel. I try. The twine slips to one side.\nI try again, and cannot tell which ache -\nthe cold, or something older in my hands -\nis why I stay, and work, and understand.\n\nThe sentence 'still upright, stubborn, somehow unperplexed / by absence' runs over the line break. This technique is called:",
+   "options": [
+    "Caesura",
+    "Assonance",
+    "Enjambment",
+    "Refrain"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Enjambment: the sentence continues across the line break, delaying and emphasising 'by absence'."
+  },
+  {
+   "id": "0475-13",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Read the extract.\n\nProse extract (original, written for practice)\n\nI want to make it clear that I did not take the money. I was near the drawer, yes, because I was looking for a pencil, and anyone would have done the same. Mr Hale kept me waiting outside his office for forty minutes, which I think says more about him than about me. The corridor smelled of floor polish and boiled cabbage. On the wall opposite hung a photograph of an old football team, thirteen boys squinting into the sun, and I counted their teeth to pass the time. When the door finally opened, I stood up too quickly, and the coins in my pocket chimed like a small, treacherous bell.\n\nHow does the writer suggest that the narrator may be unreliable? [4]",
+   "marks": 4,
+   "points": [
+    "Defensive opening denial before any accusation is explained ('I want to make it clear')",
+    "Over-explaining/excuses ('looking for a pencil', 'anyone would have done the same')",
+    "Shifts blame onto Mr Hale ('says more about him than about me')",
+    "Coins 'chimed like a small, treacherous bell' - final detail undermines the denial",
+    "Distracted, restless behaviour (counting teeth, standing too quickly) suggests nerves/guilt"
+   ],
+   "keywords": [
+    [
+     "clear",
+     "deny",
+     "denial",
+     "defensive"
+    ],
+    [
+     "pencil",
+     "excuse",
+     "anyone"
+    ],
+    [
+     "blame",
+     "hale",
+     "about him"
+    ],
+    [
+     "coin",
+     "treacherous",
+     "bell"
+    ],
+    [
+     "teeth",
+     "quickly",
+     "nerv",
+     "guilt"
+    ]
+   ],
+   "model": "The narrator begins with an unprompted denial, 'I want to make it clear that I did not take the money', which sounds defensive. He then over-explains with excuses ('looking for a pencil') and tries to shift blame to Mr Hale, claiming the wait 'says more about him than about me'. His restlessness - counting teeth, standing 'too quickly' - suggests nerves. Finally, the coins in his pocket 'chimed like a small, treacherous bell': 'treacherous' implies his own pocket betrays him, quietly contradicting his claim of innocence."
+  },
+  {
+   "id": "0475-14",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the extract.\n\nProse extract (original, written for practice)\n\nI want to make it clear that I did not take the money. I was near the drawer, yes, because I was looking for a pencil, and anyone would have done the same. Mr Hale kept me waiting outside his office for forty minutes, which I think says more about him than about me. The corridor smelled of floor polish and boiled cabbage. On the wall opposite hung a photograph of an old football team, thirteen boys squinting into the sun, and I counted their teeth to pass the time. When the door finally opened, I stood up too quickly, and the coins in my pocket chimed like a small, treacherous bell.\n\nWhy is the final simile ironic?",
+   "options": [
+    "The narrator claims innocence, but the coins seem to announce his guilt",
+    "The bell signals the start of a lesson",
+    "Mr Hale is deaf",
+    "The narrator is proud of his money"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Dramatic/situational irony: the reader sees evidence that contradicts what the narrator insists."
+  },
+  {
+   "id": "0475-15",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the extract.\n\nProse extract (original, written for practice)\n\nI want to make it clear that I did not take the money. I was near the drawer, yes, because I was looking for a pencil, and anyone would have done the same. Mr Hale kept me waiting outside his office for forty minutes, which I think says more about him than about me. The corridor smelled of floor polish and boiled cabbage. On the wall opposite hung a photograph of an old football team, thirteen boys squinting into the sun, and I counted their teeth to pass the time. When the door finally opened, I stood up too quickly, and the coins in my pocket chimed like a small, treacherous bell.\n\nWhat kind of narrative voice is used?",
+   "options": [
+    "Third-person omniscient",
+    "Second-person",
+    "First-person, possibly unreliable",
+    "Third-person limited to Mr Hale"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The 'I' narrator tells his own version, and details cast doubt on it."
+  },
+  {
+   "id": "0475-16",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Read the extract.\n\nProse extract (original, written for practice)\n\nThe house had been empty since March, and it showed. Dust lay on the piano in a soft grey fur; the clock in the hall had stopped at twenty past four, as if it too had given up waiting. Esther walked from room to room with the estate agent's keys clenched in her fist until their teeth bit into her palm. In the kitchen a single cup sat upside down on the draining board, exactly where her mother had left it. Esther lifted it, turned it over, and set it down again the right way up, ready to be filled. Outside, a blackbird began to sing, absurdly loud, from the bare branches of the pear tree.\n\nHow does the writer use the setting to reflect Esther's feelings? [4]",
+   "marks": 4,
+   "points": [
+    "Dust 'in a soft grey fur': neglect/time passing; house mourns; grey mood",
+    "Stopped clock 'given up waiting': personification, time frozen at the moment of loss; Esther's grief/stillness",
+    "Single upside-down cup: loneliness / absence of the mother",
+    "Bare branches of pear tree: winter emptiness mirrors loss",
+    "Blackbird 'absurdly loud': life continuing contrasts with her grief / jars with her mood"
+   ],
+   "keywords": [
+    [
+     "dust",
+     "fur",
+     "grey"
+    ],
+    [
+     "clock",
+     "stopped",
+     "waiting"
+    ],
+    [
+     "cup",
+     "single",
+     "alone"
+    ],
+    [
+     "bare",
+     "branch",
+     "pear"
+    ],
+    [
+     "blackbird",
+     "loud",
+     "absurd"
+    ]
+   ],
+   "model": "The house is presented as sharing Esther's grief. Dust lies 'in a soft grey fur', suggesting neglect and a dull, grey mood. The clock has 'given up waiting', personification that freezes time at the moment of loss, mirroring her own stuck feelings. The single cup underlines loneliness, and the 'bare branches' suggest emptiness. Then a blackbird sings 'absurdly loud': its life and noise feel out of place against her sorrow, yet may hint that life goes on."
+  },
+  {
+   "id": "0475-17",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Read the extract.\n\nProse extract (original, written for practice)\n\nThe house had been empty since March, and it showed. Dust lay on the piano in a soft grey fur; the clock in the hall had stopped at twenty past four, as if it too had given up waiting. Esther walked from room to room with the estate agent's keys clenched in her fist until their teeth bit into her palm. In the kitchen a single cup sat upside down on the draining board, exactly where her mother had left it. Esther lifted it, turned it over, and set it down again the right way up, ready to be filled. Outside, a blackbird began to sing, absurdly loud, from the bare branches of the pear tree.\n\nWhat might Esther's action of turning the cup 'the right way up, ready to be filled' suggest? [3]",
+   "marks": 3,
+   "points": [
+    "A symbolic gesture of moving on / accepting the loss",
+    "Hope or renewal: readiness for new life/new occupants/future",
+    "A tender, final act of care for her mother's things / tidying her mother's life",
+    "Ambiguity: possibly denial, preparing for someone who will not return"
+   ],
+   "keywords": [
+    [
+     "moving on",
+     "accept"
+    ],
+    [
+     "hope",
+     "renew",
+     "future",
+     "new"
+    ],
+    [
+     "care",
+     "tender",
+     "mother"
+    ],
+    [
+     "denial",
+     "ambigu",
+     "not return"
+    ]
+   ],
+   "model": "The gesture is symbolic. Turning the cup 'the right way up' may suggest Esther is beginning to accept her mother's death and move on, making the house ready for a new life. It is also a tender act of care for her mother's last trace. More poignantly, it could hint at denial - preparing a cup for someone who will never return."
+  },
+  {
+   "id": "0475-18",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the extract.\n\nProse extract (original, written for practice)\n\nThe house had been empty since March, and it showed. Dust lay on the piano in a soft grey fur; the clock in the hall had stopped at twenty past four, as if it too had given up waiting. Esther walked from room to room with the estate agent's keys clenched in her fist until their teeth bit into her palm. In the kitchen a single cup sat upside down on the draining board, exactly where her mother had left it. Esther lifted it, turned it over, and set it down again the right way up, ready to be filled. Outside, a blackbird began to sing, absurdly loud, from the bare branches of the pear tree.\n\n'Esther walked ... with the estate agent's keys clenched in her fist until their teeth bit into her palm.' What does this mainly reveal?",
+   "options": [
+    "She is cheerful about selling",
+    "She is angry with the estate agent",
+    "She has lost the keys",
+    "She is holding in tension or pain"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "The physical pain hints at suppressed emotion: characterisation through action rather than direct statement."
+  },
+  {
+   "id": "0475-19",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Read the extract.\n\nDrama extract (original, written for practice)\n\nA kitchen at night. RUTH, sixties, is ironing. Her son DEV, thirty, enters carrying a suitcase, which he hides behind the door before she turns round.\n\nRUTH: You're late. Your dinner's dried up in the oven.\nDEV: I wasn't hungry. Mum -\nRUTH: (not looking up) Your father always said a man who skips dinner is a man with something to hide.\nDEV: (aside) Forty years he talked, and never once asked what I wanted.\nRUTH: What was that?\nDEV: Nothing. I said the shirts look nice.\n(RUTH holds a white shirt up to the light, examining it. A long pause.)\nRUTH: Interview shirts. For Monday. I've done three, so you can choose.\n(DEV looks at the door. He does not move.)\n\nExplain how dramatic irony is created in this extract. [3]",
+   "marks": 3,
+   "points": [
+    "The audience sees Dev hide the suitcase; Ruth does not know",
+    "Audience suspects Dev is leaving while Ruth prepares interview shirts for a future she expects",
+    "Ruth's line about a man 'with something to hide' is unintentionally apt - tension/discomfort",
+    "The aside lets the audience hear Dev's resentment, which Ruth misses"
+   ],
+   "keywords": [
+    [
+     "suitcase",
+     "hide",
+     "hidden"
+    ],
+    [
+     "leav",
+     "interview",
+     "shirt",
+     "monday"
+    ],
+    [
+     "something to hide"
+    ],
+    [
+     "aside",
+     "resent"
+    ]
+   ],
+   "model": "The audience watches Dev hide a suitcase before Ruth turns, so we suspect he is leaving while she knows nothing. Her remark that a man who skips dinner has 'something to hide' is unintentionally accurate, which creates tension. And while she irons 'interview shirts' for a Monday she assumes he will be there, we hear in his aside the resentment she does not."
+  },
+  {
+   "id": "0475-20",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the extract.\n\nDrama extract (original, written for practice)\n\nA kitchen at night. RUTH, sixties, is ironing. Her son DEV, thirty, enters carrying a suitcase, which he hides behind the door before she turns round.\n\nRUTH: You're late. Your dinner's dried up in the oven.\nDEV: I wasn't hungry. Mum -\nRUTH: (not looking up) Your father always said a man who skips dinner is a man with something to hide.\nDEV: (aside) Forty years he talked, and never once asked what I wanted.\nRUTH: What was that?\nDEV: Nothing. I said the shirts look nice.\n(RUTH holds a white shirt up to the light, examining it. A long pause.)\nRUTH: Interview shirts. For Monday. I've done three, so you can choose.\n(DEV looks at the door. He does not move.)\n\nDev's line 'Forty years he talked, and never once asked what I wanted' is marked as an aside. What does this mean?",
+   "options": [
+    "It is spoken to Ruth directly",
+    "It is heard by the audience but not by the other character",
+    "It is sung",
+    "It is a stage direction"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "An aside is heard by the audience but not by other characters; here it reveals Dev's hidden feelings."
+  },
+  {
+   "id": "0475-21",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Read the extract.\n\nDrama extract (original, written for practice)\n\nA kitchen at night. RUTH, sixties, is ironing. Her son DEV, thirty, enters carrying a suitcase, which he hides behind the door before she turns round.\n\nRUTH: You're late. Your dinner's dried up in the oven.\nDEV: I wasn't hungry. Mum -\nRUTH: (not looking up) Your father always said a man who skips dinner is a man with something to hide.\nDEV: (aside) Forty years he talked, and never once asked what I wanted.\nRUTH: What was that?\nDEV: Nothing. I said the shirts look nice.\n(RUTH holds a white shirt up to the light, examining it. A long pause.)\nRUTH: Interview shirts. For Monday. I've done three, so you can choose.\n(DEV looks at the door. He does not move.)\n\nHow does the playwright create tension in the extract? Refer to dialogue and stage directions. [5]",
+   "marks": 5,
+   "points": [
+    "Hidden suitcase stage direction - visual secret on stage throughout",
+    "Ruth 'not looking up': distance / lack of communication",
+    "Dev's interrupted 'Mum -': unfinished confession; he cannot speak",
+    "Aside vs his lie ('I said the shirts look nice'): gap between thought and speech",
+    "Long pause and Ruth examining the shirt: silence makes the audience wait / suspect she knows",
+    "Ending: Dev looks at the door, 'does not move' - unresolved decision, cliffhanger"
+   ],
+   "keywords": [
+    [
+     "suitcase",
+     "hide"
+    ],
+    [
+     "not looking up",
+     "distance"
+    ],
+    [
+     "mum -",
+     "interrupt",
+     "unfinished"
+    ],
+    [
+     "aside",
+     "lie",
+     "shirts look nice"
+    ],
+    [
+     "pause",
+     "silence",
+     "light"
+    ],
+    [
+     "door",
+     "does not move",
+     "unresolved"
+    ]
+   ],
+   "model": "Tension starts with a visual secret: Dev hides the suitcase, which stays on stage for the whole scene. Ruth irons 'not looking up', suggesting distance, and when Dev begins 'Mum -' she cuts across him, so his confession is left unfinished. The aside reveals his bitterness, but aloud he lies ('I said the shirts look nice'), widening the gap between what he feels and says. The 'long pause' as Ruth holds a shirt to the light makes the audience wonder whether she suspects. Finally, Dev 'looks at the door' but 'does not move', leaving his decision unresolved."
+  },
+  {
+   "id": "0475-22",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "When writing about the effect of a play, which word should you normally use?",
+   "options": [
+    "the reader",
+    "the listener of the poem",
+    "the narrator",
+    "the audience"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Plays are written to be performed; refer to the audience."
+  },
+  {
+   "id": "0475-23",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "In a Paper 2 essay (not passage-based) question, what is the best approach?",
+   "options": [
+    "Select 3-5 key moments from across the play and build an argument",
+    "Retell the play from beginning to end",
+    "Write only about the opening scene",
+    "Discuss the playwright's biography"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Essay questions need an argued response drawing on key moments across the whole play."
+  },
+  {
+   "id": "0475-24",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "How long is Paper 3 Drama (Open Text)?",
+   "options": [
+    "1h 15m",
+    "45 minutes",
+    "1h 30m",
+    "2 hours"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "One 25-mark essay from a choice of two, in 45 minutes."
+  },
+  {
+   "id": "0475-25",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Because you have the text in Paper 3, examiners expect:",
+   "options": [
+    "Long copied passages",
+    "No quotations at all",
+    "Accurate, well-chosen quotations and precise references",
+    "Plot summary"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Having the book means quotations should be accurate and precisely chosen, then analysed."
+  },
+  {
+   "id": "0475-26",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Give a sensible time plan for Paper 3 and two ways to use your clean copy efficiently. [4]",
+   "marks": 4,
+   "points": [
+    "About 5 minutes planning",
+    "About 35 minutes writing",
+    "About 5 minutes checking",
+    "Know where key scenes are so you don't waste time searching",
+    "Quote short phrases and analyse them rather than copying long sections",
+    "Return to the question's key words throughout"
+   ],
+   "keywords": [
+    [
+     "5 minutes",
+     "plan"
+    ],
+    [
+     "35"
+    ],
+    [
+     "check"
+    ],
+    [
+     "know where",
+     "key scene",
+     "search"
+    ],
+    [
+     "short",
+     "analys",
+     "copy"
+    ],
+    [
+     "key word",
+     "question"
+    ]
+   ],
+   "model": "Plan for about 5 minutes, write for about 35, and check for the final 5. Before the exam, learn where the key scenes are so you can find them instantly, and in the essay quote short phrases and analyse their language instead of copying long sections."
+  },
+  {
+   "id": "0475-27",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Read the poem.\n\nCommuter (original poem written for practice)\n\nSeven-forty. The platform\nfills like a held breath.\nNobody speaks. A pigeon\nwalks the yellow line\nas if it has a ticket.\nSomewhere a phone\nplays half a song and stops.\nThen the train - a long grey sigh -\nand we are folded in,\npressed into the shape\nof somebody else's morning.\n\nPaper 4-style: How does the poet convey the experience of commuting? Note four developed points for your commentary. [6]",
+   "marks": 6,
+   "points": [
+    "Precise time 'Seven-forty.' as a minor sentence: routine, clock-driven life",
+    "Simile 'fills like a held breath': tense, suppressed atmosphere; collective anxiety",
+    "'Nobody speaks': isolation in a crowd",
+    "Pigeon 'as if it has a ticket': humour/irony - bird seems more at ease than people / mirrors their routine",
+    "Phone 'plays half a song and stops': incompleteness, interrupted lives",
+    "Train as 'a long grey sigh': personification, weariness and dullness",
+    "'folded in, / pressed into the shape / of somebody else's morning': loss of individuality, people as objects; enjambment enacts compression",
+    "Free verse, short lines: fragmented, observational snapshot; shift from stillness to movement"
+   ],
+   "keywords": [
+    [
+     "seven-forty",
+     "time",
+     "routine"
+    ],
+    [
+     "held breath",
+     "simile",
+     "tense"
+    ],
+    [
+     "nobody speaks",
+     "isolat",
+     "silen"
+    ],
+    [
+     "pigeon",
+     "ticket"
+    ],
+    [
+     "phone",
+     "half a song"
+    ],
+    [
+     "sigh",
+     "grey",
+     "weary"
+    ],
+    [
+     "folded",
+     "pressed",
+     "somebody else"
+    ],
+    [
+     "free verse",
+     "short line",
+     "enjamb"
+    ]
+   ],
+   "model": "1. The minor sentence 'Seven-forty.' sets a routine ruled by the clock.\n2. The platform 'fills like a held breath': a simile suggesting tension and suppressed feeling, and 'Nobody speaks' shows isolation in a crowd.\n3. The pigeon walks 'as if it has a ticket' - a gently comic image that makes the bird seem as programmed as the people, perhaps more relaxed.\n4. The phone 'plays half a song and stops', an image of interrupted, incomplete lives.\n5. The train arrives as 'a long grey sigh', personified as weary and dull.\n6. The ending, 'folded in, / pressed into the shape / of somebody else's morning', presents commuters as objects losing their individuality; enjambment presses the lines together as the bodies are pressed. Overall the short free-verse lines give a fragmented snapshot of quiet, shared weariness."
+  },
+  {
+   "id": "0475-28",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the poem.\n\nCommuter (original poem written for practice)\n\nSeven-forty. The platform\nfills like a held breath.\nNobody speaks. A pigeon\nwalks the yellow line\nas if it has a ticket.\nSomewhere a phone\nplays half a song and stops.\nThen the train - a long grey sigh -\nand we are folded in,\npressed into the shape\nof somebody else's morning.\n\nWhich word best describes the overall tone of the poem?",
+   "options": [
+    "Wry and weary",
+    "Joyful and celebratory",
+    "Furious and accusing",
+    "Romantic and longing"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Gentle humour (the pigeon) combines with tiredness (the 'grey sigh', loss of self)."
+  },
+  {
+   "id": "0475-29",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why is tentative language ('this could suggest', 'perhaps') useful in Paper 4?",
+   "options": [
+    "It avoids having to analyse",
+    "Examiners require it in every sentence",
+    "Meaning in an unseen text can be open, and exploring possibilities shows sensitive response",
+    "It makes answers shorter"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Where meaning is open, exploring alternatives shows sensitive, personal engagement."
+  },
+  {
+   "id": "0475-30",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "How much of the 1h 15m in Paper 4 is suggested for reading both options, choosing and planning?",
+   "options": [
+    "About 5 minutes",
+    "None - start writing at once",
+    "About 45 minutes",
+    "About 20 minutes"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "About 20 minutes for reading, choosing and planning is recommended."
+  },
+  {
+   "id": "0475-31",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which sentence best embeds a quotation?",
+   "options": [
+    "The poet says this. 'still upright, stubborn'. This is good.",
+    "The leeks are 'still upright, stubborn', as if they share the father's refusal to give in.",
+    "Quote: still upright stubborn.",
+    "There is a quotation in line eight that shows things."
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Short, embedded quotations followed by analysis are most effective."
+  },
+  {
+   "id": "0475-32",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Read the extract.\n\nProse extract (original, written for practice)\n\nThe house had been empty since March, and it showed. Dust lay on the piano in a soft grey fur; the clock in the hall had stopped at twenty past four, as if it too had given up waiting. Esther walked from room to room with the estate agent's keys clenched in her fist until their teeth bit into her palm. In the kitchen a single cup sat upside down on the draining board, exactly where her mother had left it. Esther lifted it, turned it over, and set it down again the right way up, ready to be filled. Outside, a blackbird began to sing, absurdly loud, from the bare branches of the pear tree.\n\nWrite one analytical paragraph (point, evidence, analysis, link) answering: How does the writer make this moment sad? [4]",
+   "marks": 4,
+   "points": [
+    "Point clearly answering the question (sadness/grief/absence)",
+    "Short, embedded quotation or precise reference",
+    "Analysis of specific words/methods and their effect",
+    "Link back to the question / to sadness"
+   ],
+   "keywords": [
+    [
+     "sad",
+     "grief",
+     "loss",
+     "absen"
+    ],
+    [
+     "'",
+     "quot",
+     "clock",
+     "cup",
+     "dust"
+    ],
+    [
+     "suggest",
+     "word",
+     "personif",
+     "effect"
+    ],
+    [
+     "sad",
+     "question",
+     "moving"
+    ]
+   ],
+   "model": "The writer makes the moment sad by showing how Esther's mother is still present in small objects. The clock has 'given up waiting', and this personification suggests the whole house has been holding its breath for someone who will never come back; the choice of 'given up' implies hopelessness. Similarly, the cup sits 'exactly where her mother had left it', so the reader feels how recent and personal the loss is, which makes Esther's quiet grief deeply moving."
+  },
+  {
+   "id": "0475-33",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "What should a strong conclusion do?",
+   "options": [
+    "Introduce a new main point",
+    "Repeat each paragraph word for word",
+    "Retell the ending of the text",
+    "Sum up the argument and give a final personal judgement"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Conclude by drawing the argument together with a personal judgement, not by repeating."
+  },
+  {
+   "id": "0475-34",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "A storm breaks just as two characters begin to argue. This is an example of:",
+   "options": [
+    "Pathetic fallacy",
+    "Soliloquy",
+    "Volta",
+    "Caesura"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Pathetic fallacy: weather or setting reflecting human feelings."
+  },
+  {
+   "id": "0475-35",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "'A golden palace stood beside the tin-roofed shacks.' Placing contrasting things side by side is:",
+   "options": [
+    "Foreshadowing",
+    "Juxtaposition",
+    "Onomatopoeia",
+    "Enjambment"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Juxtaposition highlights differences by placing contrasts together."
+  },
+  {
+   "id": "0475-36",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "A turn in thought or argument within a poem, often in a sonnet, is called:",
+   "options": [
+    "A refrain",
+    "An aside",
+    "A volta",
+    "A stanza"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Volta = turn."
+  },
+  {
+   "id": "0475-37",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Early in a story, a character notices a crack in a bridge; later the bridge collapses. The early detail is:",
+   "options": [
+    "Foreshadowing",
+    "Irony",
+    "Hyperbole",
+    "Pathos"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Foreshadowing hints at later events, building anticipation."
+  },
+  {
+   "id": "0475-38",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "A character alone on stage speaks their thoughts aloud. This is a:",
+   "options": [
+    "Monologue to another character",
+    "Dialogue",
+    "Soliloquy",
+    "Stage direction"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "A soliloquy reveals inner thoughts to the audience."
+  },
+  {
+   "id": "0475-39",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "'The silent sea slid softly to the shore' mainly uses:",
+   "options": [
+    "Oxymoron",
+    "Plosive alliteration",
+    "Rhyming couplet",
+    "Sibilance"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Repeated 's' sounds (sibilance) create a soft, hushed effect."
+  },
+  {
+   "id": "0475-40",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the difference between a simile and a metaphor, and write an original example of each describing fog. [4]",
+   "marks": 4,
+   "points": [
+    "Simile compares using 'like' or 'as'",
+    "Valid original simile about fog",
+    "Metaphor states one thing IS another (no like/as)",
+    "Valid original metaphor about fog"
+   ],
+   "keywords": [
+    [
+     "like",
+     "as"
+    ],
+    [
+     "fog",
+     "simile"
+    ],
+    [
+     "is",
+     "metaphor",
+     "without"
+    ],
+    [
+     "fog",
+     "metaphor"
+    ]
+   ],
+   "model": "A simile compares two things using 'like' or 'as': 'The fog crept along the street like a slow grey cat.' A metaphor says one thing is another, without 'like' or 'as': 'The fog was a damp blanket smothering the town.'"
+  },
+  {
+   "id": "0475-41",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "How long should each 0475 coursework assignment be?",
+   "options": [
+    "300-500 words",
+    "600-1200 words",
+    "1500-2000 words",
+    "No limit"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Each of the two assignments is 600-1200 words (quotations included)."
+  },
+  {
+   "id": "0475-42",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which statement about Component 5 coursework is correct?",
+   "options": [
+    "Both assignments may be on the same text",
+    "Only poetry may be used",
+    "Teachers may correct errors in drafts",
+    "The two assignments must be on two different complete texts"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Two different texts; teachers may give only general feedback on drafts."
+  },
+  {
+   "id": "0475-43",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "One coursework assignment may be an empathic response. What makes an empathic response successful? [3]",
+   "marks": 3,
+   "points": [
+    "Written in the voice of a character at a specific moment",
+    "Voice convincing and consistent with the character as presented in the text",
+    "Details/events fit the text accurately (shows knowledge)",
+    "Shows understanding of the character's feelings, relationships and context (AOs addressed implicitly)"
+   ],
+   "keywords": [
+    [
+     "voice",
+     "character",
+     "moment"
+    ],
+    [
+     "convinc",
+     "consistent"
+    ],
+    [
+     "detail",
+     "fit",
+     "accurate",
+     "text"
+    ],
+    [
+     "feeling",
+     "relationship",
+     "understand",
+     "context"
+    ]
+   ],
+   "model": "It is written in a character's voice at a clearly chosen moment, and the voice is convincing and consistent with how the writer presents them. Details must fit the text accurately, and the piece should reveal understanding of the character's feelings and relationships, implicitly showing knowledge of the whole text."
+  },
+  {
+   "id": "0475-44",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "If a coursework assignment is on poems or short stories, it must cover:",
+   "options": [
+    "At least two poems or stories",
+    "Exactly one poem or story",
+    "At least five",
+    "A whole anthology"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Poetry or short-story assignments must cover at least two poems or stories."
+  },
+  {
+   "id": "0475-45",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "Read the extract.\n\nDrama extract (original, written for practice)\n\nA kitchen at night. RUTH, sixties, is ironing. Her son DEV, thirty, enters carrying a suitcase, which he hides behind the door before she turns round.\n\nRUTH: You're late. Your dinner's dried up in the oven.\nDEV: I wasn't hungry. Mum -\nRUTH: (not looking up) Your father always said a man who skips dinner is a man with something to hide.\nDEV: (aside) Forty years he talked, and never once asked what I wanted.\nRUTH: What was that?\nDEV: Nothing. I said the shirts look nice.\n(RUTH holds a white shirt up to the light, examining it. A long pause.)\nRUTH: Interview shirts. For Monday. I've done three, so you can choose.\n(DEV looks at the door. He does not move.)\n\nCompare how Ruth and Dev are presented in this extract. [4]",
+   "marks": 4,
+   "points": [
+    "Ruth: controlling/domineering - talks over Dev, sets expectations (dinner, interview shirts)",
+    "Ruth: caring in a practical way (ironing three shirts) / loyal to the father's views",
+    "Dev: frustrated and resentful, shown in the aside",
+    "Dev: hesitant/trapped - lies, hides suitcase, 'does not move'",
+    "Contrast: Ruth speaks, Dev is silenced; generational conflict over freedom/duty"
+   ],
+   "keywords": [
+    [
+     "control",
+     "domin",
+     "talk over",
+     "expect"
+    ],
+    [
+     "care",
+     "iron",
+     "shirt",
+     "father"
+    ],
+    [
+     "resent",
+     "frustrat",
+     "aside"
+    ],
+    [
+     "hesita",
+     "trap",
+     "lie",
+     "does not move"
+    ],
+    [
+     "contrast",
+     "generation",
+     "freedom",
+     "duty"
+    ]
+   ],
+   "model": "Ruth is presented as controlling: she cuts off Dev's 'Mum -', quotes her husband's rules, and has already ironed 'interview shirts' for a future she has planned for him. Yet this is also practical, loving care. Dev, by contrast, is frustrated and resentful, as his aside shows, but hesitant and trapped: he lies about the shirts, hides the suitcase and finally 'does not move'. The contrast between her confident speech and his silence suggests a generational conflict between duty and freedom."
+  },
+  {
+   "id": "0475-46",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "How should context be used in a literature essay?",
+   "options": [
+    "As a separate history lesson at the start",
+    "Only when it helps explain meaning, linked to the text",
+    "Never",
+    "Instead of quotations"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Context should illuminate the text's meanings, not replace analysis."
+  },
+  {
+   "id": "0475-47",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "Read the extract.\n\nProse extract (original, written for practice)\n\nThe house had been empty since March, and it showed. Dust lay on the piano in a soft grey fur; the clock in the hall had stopped at twenty past four, as if it too had given up waiting. Esther walked from room to room with the estate agent's keys clenched in her fist until their teeth bit into her palm. In the kitchen a single cup sat upside down on the draining board, exactly where her mother had left it. Esther lifted it, turned it over, and set it down again the right way up, ready to be filled. Outside, a blackbird began to sing, absurdly loud, from the bare branches of the pear tree.\n\nIdentify two themes explored in the extract and explain briefly how each is presented. [4]",
+   "marks": 4,
+   "points": [
+    "Theme: grief/loss",
+    "Presented through absence - mother's cup, empty house, Esther's clenched fist",
+    "Theme: time/memory",
+    "Presented through stopped clock, dust since March",
+    "Theme: renewal / life continuing",
+    "Presented through blackbird singing, cup 'ready to be filled'"
+   ],
+   "keywords": [
+    [
+     "grief",
+     "loss",
+     "death"
+    ],
+    [
+     "cup",
+     "empty",
+     "fist"
+    ],
+    [
+     "time",
+     "memory"
+    ],
+    [
+     "clock",
+     "dust",
+     "march"
+    ],
+    [
+     "renew",
+     "hope",
+     "life",
+     "continu"
+    ],
+    [
+     "blackbird",
+     "ready to be filled"
+    ]
+   ],
+   "model": "Grief and loss: the empty house and her mother's untouched cup show absence, and Esther's clenched fist shows pain she holds in. Renewal: by turning the cup 'ready to be filled' and through the 'absurdly loud' blackbird, the writer suggests that life continues despite loss."
+  }
+ ]
+}

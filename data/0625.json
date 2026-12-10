@@ -1,0 +1,667 @@
+{
+ "code": "0625",
+ "name": "Physics",
+ "tiers": [
+  "Core",
+  "Extended"
+ ],
+ "syllabusYears": "2026-2028",
+ "currentStructureFrom": 2016,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-physics-0625/",
+  "https://www.cambridgeinternational.org/Images/697209-2026-2028-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/748914-2026-2028-syllabus-update.pdf",
+  "https://www.cambridgeinternational.org/Images/595430-2023-2025-syllabus.pdf"
+ ],
+ "unverified": [
+  "currentStructureFrom = 2016 is from memory (the 2016 revision split multiple choice into separate Core and Extended papers). Official documents checked only confirm the six-paper structure is unchanged since at least 2022: the 2023-2025 syllabus states there were no assessment changes.",
+  "Weightings of 30% / 50% / 20% confirmed for 2026-2028; not re-checked against pre-2023 syllabus documents (believed identical)."
+ ],
+ "changes": [
+  "2026-2028 syllabus (version 2, Dec 2025): no significant changes vs 2023-2025 – papers, timings and content are the same. Past papers from 2023 onwards match exactly.",
+  "Paper structure (Papers 1-6, durations and marks) has not changed since the 2016 revision, so past papers from 2018-2022 have the right format.",
+  "Content changed from 2023: space physics (Earth, Solar System, stars, Universe, redshift, Hubble constant) was ADDED. Older papers (before 2023) have no space questions – use 2023+ papers to practise it.",
+  "Removed from 2023: digital electronics/logic gates, the separate 'gas laws' section (but pV = constant is still in Extended), thermal capacity, barometers/manometers, and thermometer design/measurement of temperature. Skip those questions in pre-2023 papers.",
+  "Added from 2023: kilowatt-hour cost calculations, the absolute (kelvin) scale, and EM-spectrum uses in communications (mobile phones, Wi-Fi, satellites, optical fibres).",
+  "Since 2023 g is taken as 9.8 N/kg (9.8 m/s²); some older mark schemes used 10 N/kg – check which value a paper tells you to use.",
+  "From 2029 a new syllabus applies – not relevant for 2027 candidates."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Multiple Choice (Core)",
+   "tier": "Core",
+   "duration": "45m",
+   "minutes": 45,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 2,
+   "name": "Multiple Choice (Extended)",
+   "tier": "Extended",
+   "duration": "45m",
+   "minutes": 45,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 3,
+   "name": "Theory (Core)",
+   "tier": "Core",
+   "duration": "1h 15m",
+   "minutes": 75,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 4,
+   "name": "Theory (Extended)",
+   "tier": "Extended",
+   "duration": "1h 15m",
+   "minutes": 75,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 5,
+   "name": "Practical Test",
+   "tier": "All",
+   "duration": "1h 15m",
+   "minutes": 75,
+   "marks": 40,
+   "weight": "20%",
+   "calculator": true,
+   "type": "practical"
+  },
+  {
+   "paper": 6,
+   "name": "Alternative to Practical",
+   "tier": "All",
+   "duration": "1h",
+   "minutes": 60,
+   "marks": 40,
+   "weight": "20%",
+   "calculator": true,
+   "type": "atp"
+  }
+ ],
+ "legacyComponents": [],
+ "topics": [
+  {
+   "id": "1",
+   "title": "Motion, forces and energy",
+   "ext": false,
+   "notes": [
+    "Measuring: use a ruler/measuring cylinder; time many oscillations or stack many thin sheets, then divide, to cut the error of one reading. Scalars have size only (speed, mass, energy); vectors also have direction (velocity, force, acceleration).",
+    "speed = distance ÷ time; average speed = total distance ÷ total time. On a distance–time graph the gradient is speed; on a speed–time graph the gradient is acceleration and the area underneath is distance travelled.",
+    "a = Δv ÷ Δt (m/s²). A falling object near Earth accelerates at about 9.8 m/s² if air resistance is negligible. [E] A falling object with drag reaches terminal velocity when drag equals weight.",
+    "Weight is the gravitational force on a mass: W = mg, with g = 9.8 N/kg. Mass (kg) does not change from place to place; weight does. Density ρ = m ÷ V; find an irregular solid's volume by displacement.",
+    "A resultant force changes speed and/or direction. [E] F = ma; for circular motion at constant speed the force acts towards the centre, and needs to be bigger for more mass, more speed or a smaller radius.",
+    "Springs: load–extension graph is a straight line through the origin up to the limit of proportionality. [E] Spring constant k = F ÷ x (N/m).",
+    "Moment = force × perpendicular distance from pivot. In equilibrium there is no resultant force and no resultant moment: clockwise moments = anticlockwise moments. A lower centre of gravity and wider base make an object more stable.",
+    "[E] Momentum p = mv; impulse = FΔt = Δ(mv); resultant force = rate of change of momentum. Total momentum is conserved in collisions and explosions if no external force acts.",
+    "Energy stores: kinetic, gravitational potential, chemical, elastic, nuclear, electrostatic, internal (thermal). Energy is conserved. Ek = ½mv²; ΔEp = mgΔh. Work done = F × d (J); power P = W ÷ t = ΔE ÷ t (W).",
+    "Efficiency = useful output ÷ total input (× 100%), using energy or power. Energy resources: fossil fuels, biofuels, wind, hydroelectric, tidal, waves, geothermal, solar, nuclear – judge each on renewability, reliability, cost and environmental impact. [E] Most of our energy comes ultimately from the Sun, where it is released by fusion.",
+    "Pressure p = F ÷ A (Pa = N/m²). In a liquid, pressure increases with depth and with density. [E] Δp = ρgΔh.",
+    "Exam traps: convert km/h to m/s (÷ 3.6), g to kg, cm³ to m³ (× 10⁻⁶); acceleration can be negative (deceleration); 'mass' and 'weight' are not interchangeable."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Thermal physics",
+   "ext": false,
+   "notes": [
+    "Particle model: solids – particles vibrate about fixed positions, close together, regular; liquids – close, irregular, move past each other; gases – far apart, random fast motion. Brownian motion (random jiggling of smoke particles) is evidence for moving air molecules.",
+    "Gas pressure comes from molecules hitting the container walls. At fixed volume, heating a gas raises its pressure (faster molecules hit harder and more often). [E] At constant temperature, pV = constant for a fixed mass of gas.",
+    "Absolute zero (−273 °C) is where particles have the least possible kinetic energy. Temperature in kelvin: T(K) = θ(°C) + 273.",
+    "Thermal expansion: solids < liquids < gases. Uses/consequences include thermometers, gaps in railway tracks, overhead cables sagging in summer. [E] Explain using particle separation increasing.",
+    "[E] Specific heat capacity c is the energy needed per kg to raise the temperature by 1 °C: ΔE = mcΔθ.",
+    "Melting/boiling happen at a fixed temperature – energy goes into separating particles, not raising temperature. Evaporation happens at any temperature from the surface and causes cooling because the most energetic particles escape. [E] Faster with higher temperature, larger surface area, moving air.",
+    "[E] Boiling occurs throughout the liquid at the boiling point; evaporation only at the surface and below boiling point. Specific latent heat: E = mL.",
+    "Conduction: good in metals (free electrons + lattice vibrations), poor in non-metals, liquids and gases. Convection: fluid expands when heated, becomes less dense and rises – the cause of convection currents.",
+    "Thermal radiation is infrared and needs no medium. Dull black surfaces are the best emitters and absorbers; shiny white/silver surfaces are the worst. [E] Hotter objects and larger surface areas emit at a greater rate; a body stays at constant temperature when it absorbs and emits at equal rates (Earth's temperature balance).",
+    "Applications: vacuum flasks, insulation, radiators, cooking pans, sea breezes. Exam trap: 'heat rises' is wrong – hot fluid rises because it is less dense."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Waves",
+   "ext": false,
+   "notes": [
+    "Waves transfer energy without transferring matter. Wave speed v = fλ. Frequency is waves per second (Hz); amplitude is maximum displacement from rest; wavefront is a line joining matching points.",
+    "Transverse: vibrations at right angles to travel (light, EM waves, water ripples, S-waves). Longitudinal: vibrations parallel to travel, with compressions and rarefactions (sound, P-waves).",
+    "Reflection: angle of incidence = angle of reflection (measured from the normal). A plane mirror image is virtual, upright, same size and as far behind the mirror as the object is in front.",
+    "Refraction: change of direction caused by change of speed entering a new medium; light bends towards the normal entering a denser medium. [E] Refractive index n = sin i ÷ sin r; critical angle: n = 1 ÷ sin c.",
+    "Total internal reflection happens when light in the denser medium hits the boundary at more than the critical angle – used in optical fibres (communications, endoscopes) and prisms.",
+    "Diffraction: spreading through a gap or round an edge; strongest when gap ≈ wavelength. [E] Narrower gap or longer wavelength → more spreading.",
+    "Converging lens: parallel rays meet at the principal focus; focal length is lens-to-focus distance. A real image forms when object is beyond F; a virtual, upright, magnified image (magnifying glass) when object is inside F. [E] Diverging lenses correct short sight; converging lenses correct long sight.",
+    "Dispersion: a prism splits white light into red, orange, yellow, green, blue, indigo, violet (red least deviated, lowest frequency). [E] Light of one frequency is monochromatic.",
+    "EM spectrum (increasing frequency): radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma. All travel at 3.0 × 10⁸ m/s in a vacuum. Know a use and a hazard of each (e.g. microwaves – satellite phones/heating; UV – skin cancer; X-rays/gamma – cell damage).",
+    "Sound: made by vibrations, needs a medium, longitudinal. Human hearing 20 Hz – 20 kHz; ultrasound is above 20 kHz (used for scanning, flaw detection, sonar). Speed in air about 330–350 m/s; louder = larger amplitude, higher pitch = higher frequency.",
+    "Echo method: speed = 2 × distance ÷ time (sound goes there and back). [E] Sound is generally fastest in solids, slower in liquids, slowest in gases."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Electricity and magnetism",
+   "ext": false,
+   "notes": [
+    "Magnets: like poles repel, unlike attract. Field lines go N → S; closer lines = stronger field. Soft iron makes temporary magnets (electromagnets, transformer cores); steel makes permanent magnets.",
+    "Charge: like charges repel, unlike attract; rubbing transfers electrons only. [E] Charge measured in coulombs; an electric field is a region where a charge feels a force (field direction = force on a positive charge).",
+    "Current is the rate of flow of charge: I = Q ÷ t (A). Conventional current flows + to −; electrons flow the other way. Ammeter in series, voltmeter in parallel.",
+    "Resistance R = V ÷ I (Ω). Ohmic resistor at constant temperature: straight-line I–V graph through origin. Filament lamp: curve (resistance rises as it heats). [E] Diode conducts one way only; R ∝ length and R ∝ 1/cross-sectional area.",
+    "Electrical power P = IV; energy E = IVt. Cost of electricity: energy in kW h × price per kW h (1 kW h = 3.6 MJ).",
+    "Series: same current everywhere; p.d.s add up; total R = R₁ + R₂. Parallel: same p.d. across each branch; currents add; combined resistance is less than the smallest branch. [E] 1/R = 1/R₁ + 1/R₂.",
+    "NTC thermistor: resistance falls as temperature rises. LDR: resistance falls as light increases. [E] Used in potential dividers; V_out share is in proportion to resistance: V₁/V₂ = R₁/R₂.",
+    "Safety: fuse/circuit breaker in live wire melts/trips if current is too high; earth wire protects metal-cased appliances; double insulation removes need for earth. Hazards: damaged insulation, overloaded sockets, damp conditions.",
+    "Electromagnetic induction: moving a wire/magnet relative to each other (or changing field) induces an e.m.f. Larger with faster motion, stronger magnet, more turns. [E] Induced current opposes the change causing it (Lenz); use Fleming's right-hand rule for generators.",
+    "Motor effect: current-carrying wire in a field feels a force (Fleming's left-hand rule); force increases with current and field strength. D.c. motor uses a split-ring commutator to reverse current every half turn.",
+    "Transformers: Vp/Vs = Np/Ns; step-up for transmission because a lower current means less I²R heating loss in cables. [E] For 100% efficiency IpVp = IsVs; power loss P = I²R.",
+    "Exam trap: an a.c. generator uses slip rings; a d.c. motor uses a split ring. Transformers only work with a.c."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Nuclear physics",
+   "ext": false,
+   "notes": [
+    "Atom: small dense positive nucleus (protons + neutrons) surrounded by electrons. Rutherford's alpha-scattering: most alphas pass straight through (atom mostly empty), a few deflected strongly (small, positive, massive nucleus).",
+    "Notation: proton number Z (top-left lower), nucleon number A. Isotopes have the same Z but different numbers of neutrons.",
+    "[E] Fission: a large nucleus (e.g. uranium-235) absorbs a neutron and splits into two smaller nuclei plus neutrons, releasing energy. Fusion: light nuclei join (hydrogen → helium in stars), releasing energy.",
+    "Background radiation sources: radon gas, rocks/buildings, food and drink, cosmic rays, medical and nuclear sources. Subtract background count from readings.",
+    "Alpha (α): helium nucleus, highly ionising, stopped by paper/few cm air. Beta (β): fast electron, moderately ionising, stopped by a few mm aluminium. Gamma (γ): EM wave, weakly ionising, reduced by thick lead/concrete.",
+    "Decay is random and spontaneous. Alpha decay: A drops by 4, Z by 2. Beta decay: a neutron becomes a proton + electron, so Z rises by 1, A unchanged. Gamma: no change in A or Z.",
+    "Half-life: time for half the nuclei in a sample to decay (or activity to halve). After n half-lives, fraction left = (½)ⁿ. Use a graph by reading time for activity to halve, after removing background.",
+    "Uses: alpha – smoke alarms; beta – thickness control of paper; gamma – sterilising, tracers (short half-life), cancer treatment. Choose the type by penetration and half-life.",
+    "Safety: reduce exposure time, increase distance, use shielding, handle with tongs, store in lead boxes. Ionising radiation can damage cells and DNA, causing cancer.",
+    "[E] Deflection in fields: alpha and beta are deflected in opposite directions (beta more, as lighter); gamma is not deflected."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Space physics",
+   "ext": false,
+   "notes": [
+    "Earth spins on its tilted axis once in about 24 h → day and night and the Sun's apparent movement across the sky. Earth orbits the Sun in about 365 days; the axis tilt causes seasons. The Moon orbits Earth in about one month, giving its phases.",
+    "Solar System: the Sun; eight planets in order Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune; dwarf planets (e.g. Pluto); asteroids; moons; comets.",
+    "Inner four planets are small and rocky; outer four are large gas giants. Accretion model: a rotating cloud of gas and dust collapsed under gravity into a disc; heavier materials condensed close to the hot young Sun.",
+    "Gravitational field strength at a planet's surface depends on its mass; it weakens with distance. The Sun has most of the Solar System's mass, so its gravity keeps planets in orbit.",
+    "Light travel time = distance ÷ (3.0 × 10⁸ m/s) – e.g. sunlight takes about 8 minutes to reach Earth.",
+    "[E] Orbital speed v = 2πr ÷ T. Planets further from the Sun have slower orbital speeds. In an elliptical orbit an object moves fastest when nearest the Sun (GPE converts to KE).",
+    "The Sun is a medium-sized star of mainly hydrogen and helium, radiating mostly infrared, visible and ultraviolet. [E] Stable stars are powered by fusion of hydrogen into helium.",
+    "Galaxies contain billions of stars; the Sun is in the Milky Way (about 100 000 light-years across). A light-year is the distance light travels in a year. [E] 1 light-year ≈ 9.5 × 10¹⁵ m.",
+    "[E] Star life cycle: gas/dust cloud → protostar → stable (main sequence) star when gravity balances outward pressure → red giant → planetary nebula + white dwarf (Sun-sized); or massive: red supergiant → supernova → neutron star or black hole. Supernova nebulae can form new stars and planets.",
+    "Redshift: light from distant galaxies has longer observed wavelengths, showing they are moving away – evidence for an expanding Universe and the Big Bang.",
+    "[E] CMBR: microwave radiation from all directions, produced shortly after the Big Bang and stretched as the Universe expanded. Hubble constant H₀ = v ÷ d ≈ 2.2 × 10⁻¹⁸ s⁻¹; age of Universe ≈ 1 ÷ H₀ (= d ÷ v)."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "A car travels 150 m in 12 s. What is its average speed?",
+   "a": "speed = distance ÷ time = 150 ÷ 12 = 12.5 m/s.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What does the area under a speed–time graph represent?",
+   "a": "The distance travelled.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What does the gradient of a distance–time graph give?",
+   "a": "The speed. A horizontal line means the object is stationary.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "A cyclist goes from 2 m/s to 10 m/s in 4 s. Acceleration?",
+   "a": "a = Δv ÷ Δt = (10 − 2) ÷ 4 = 2 m/s².",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Difference between mass and weight?",
+   "a": "Mass is the amount of matter (kg) and is the same everywhere. Weight is the gravitational force on that mass (N): W = mg.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Find the weight of a 60 kg student (g = 9.8 N/kg).",
+   "a": "W = mg = 60 × 9.8 = 588 N.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "How do you find the density of an irregular stone?",
+   "a": "Measure mass on a balance. Lower it into a measuring cylinder of water; volume = rise in water level. Density = mass ÷ volume.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "State the principle of moments.",
+   "a": "For an object in equilibrium, the sum of clockwise moments about a pivot equals the sum of anticlockwise moments about that pivot.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "A 20 N force acts 0.3 m from a pivot. Moment?",
+   "a": "Moment = F × perpendicular distance = 20 × 0.3 = 6 N m.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Why does a skydiver reach terminal velocity?",
+   "a": "As speed rises, air resistance rises until it equals weight. The resultant force is then zero so acceleration is zero and speed stays constant.",
+   "ext": true
+  },
+  {
+   "t": "1",
+   "q": "Resultant force of 12 N acts on a 3 kg mass. Acceleration?",
+   "a": "F = ma → a = 12 ÷ 3 = 4 m/s².",
+   "ext": true
+  },
+  {
+   "t": "1",
+   "q": "Define the spring constant.",
+   "a": "Force per unit extension: k = F ÷ x, measured in N/m.",
+   "ext": true
+  },
+  {
+   "t": "1",
+   "q": "Define impulse and give its equation.",
+   "a": "Impulse = force × time the force acts = FΔt. It equals the change in momentum, Δ(mv). Unit N s.",
+   "ext": true
+  },
+  {
+   "t": "1",
+   "q": "A 2 kg trolley at 3 m/s hits and sticks to a stationary 1 kg trolley. Final speed?",
+   "a": "Momentum before = 2 × 3 = 6 kg m/s. After: 6 = 3 × v → v = 2 m/s.",
+   "ext": true
+  },
+  {
+   "t": "1",
+   "q": "Kinetic energy of a 0.5 kg ball at 4 m/s?",
+   "a": "Ek = ½mv² = 0.5 × 0.5 × 16 = 4 J.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "A 50 kg person climbs 3 m in 6 s. Power developed?",
+   "a": "ΔEp = mgΔh = 50 × 9.8 × 3 = 1470 J. P = 1470 ÷ 6 = 245 W.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "A motor uses 500 J and lifts a load giving it 350 J of GPE. Efficiency?",
+   "a": "350 ÷ 500 × 100% = 70%.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Give one advantage and one disadvantage of wind power.",
+   "a": "Advantage: renewable, no CO₂ while running. Disadvantage: unreliable (depends on wind), noisy/visual impact, low output per turbine.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Pressure exerted by a 600 N box on an area of 0.2 m²?",
+   "a": "p = F ÷ A = 600 ÷ 0.2 = 3000 Pa.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Pressure increase 5 m below the surface of water (ρ = 1000 kg/m³)?",
+   "a": "Δp = ρgΔh = 1000 × 9.8 × 5 = 49 000 Pa.",
+   "ext": true
+  },
+  {
+   "t": "1",
+   "q": "Why time 20 swings of a pendulum rather than one?",
+   "a": "Reaction-time error is spread over many swings, so (total ÷ 20) gives a more accurate period.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Convert 27 °C to kelvin.",
+   "a": "T = θ + 273 = 300 K.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What does Brownian motion show?",
+   "a": "Smoke particles jiggle randomly because they are hit unevenly by fast, invisible, randomly moving air molecules – evidence for the kinetic particle model.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Gas at 100 kPa in 3.0 m³ is squeezed to 1.5 m³ at constant temperature. New pressure?",
+   "a": "pV = constant: 100 × 3.0 = p × 1.5 → p = 200 kPa.",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "Energy to heat 2 kg of water by 10 °C (c = 4200 J/kg °C)?",
+   "a": "ΔE = mcΔθ = 2 × 4200 × 10 = 84 000 J.",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "Why does evaporation cool a liquid?",
+   "a": "The most energetic particles escape from the surface, so the average kinetic energy of those left falls – the temperature drops.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "State two differences between boiling and evaporation.",
+   "a": "Boiling happens at one temperature (boiling point) and throughout the liquid (bubbles). Evaporation happens at any temperature and only at the surface.",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "Why are metals good thermal conductors?",
+   "a": "They have free (delocalised) electrons that move quickly and carry energy, as well as lattice vibrations passed between atoms.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Explain how a convection current forms in a heated room.",
+   "a": "Air near the heater warms, expands and becomes less dense, so it rises. Cooler, denser air sinks to replace it, setting up a circulating current.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Which surfaces are the best emitters and absorbers of infrared?",
+   "a": "Dull (matt) black surfaces. Shiny silver/white surfaces are the worst emitters and absorbers (best reflectors).",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why is the temperature constant while ice melts?",
+   "a": "The energy supplied breaks the forces holding particles in the solid structure rather than increasing their kinetic energy.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "A wave has frequency 50 Hz and wavelength 0.4 m. Speed?",
+   "a": "v = fλ = 50 × 0.4 = 20 m/s.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Transverse vs longitudinal waves?",
+   "a": "Transverse: vibrations perpendicular to the direction of energy travel (light). Longitudinal: vibrations parallel to travel, with compressions and rarefactions (sound).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Describe the image in a plane mirror.",
+   "a": "Virtual, upright, same size, laterally inverted, as far behind the mirror as the object is in front.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Light enters glass at i = 40° and refracts at r = 25°. Refractive index?",
+   "a": "n = sin 40° ÷ sin 25° = 0.643 ÷ 0.423 ≈ 1.52.",
+   "ext": true
+  },
+  {
+   "t": "3",
+   "q": "Critical angle of glass with n = 1.5?",
+   "a": "sin c = 1 ÷ n = 0.667 → c ≈ 42°.",
+   "ext": true
+  },
+  {
+   "t": "3",
+   "q": "Two conditions for total internal reflection.",
+   "a": "Light must travel from a denser to a less dense medium, and the angle of incidence must exceed the critical angle.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "When is diffraction most noticeable?",
+   "a": "When the gap width is about the same as the wavelength.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What image does a converging lens give when the object is closer than F?",
+   "a": "Virtual, upright and magnified, on the same side as the object – a magnifying glass.",
+   "ext": true
+  },
+  {
+   "t": "3",
+   "q": "List the EM spectrum from lowest to highest frequency.",
+   "a": "Radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma rays.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Give a use and a danger of ultraviolet.",
+   "a": "Use: detecting forged bank notes / sterilising water. Danger: damages skin cells, causes sunburn and skin cancer, eye damage.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "An echo returns 0.6 s after a clap; sound speed 340 m/s. Distance to wall?",
+   "a": "Sound travels 340 × 0.6 = 204 m there and back, so the wall is 102 m away.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What is ultrasound and one use?",
+   "a": "Sound above 20 kHz (beyond human hearing). Uses: prenatal scanning, detecting cracks in metal, sonar depth finding.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why is sound faster in solids than gases?",
+   "a": "Particles are much closer together, so vibrations pass between them more quickly.",
+   "ext": true
+  },
+  {
+   "t": "4",
+   "q": "Define electric current with its equation.",
+   "a": "Current is the charge passing a point per unit time: I = Q ÷ t. 1 A = 1 C/s.",
+   "ext": true
+  },
+  {
+   "t": "4",
+   "q": "A 12 V supply drives 0.5 A through a resistor. Resistance?",
+   "a": "R = V ÷ I = 12 ÷ 0.5 = 24 Ω.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Sketch-description: I–V graph for a filament lamp.",
+   "a": "An S-shaped curve through the origin that flattens at higher p.d. – resistance increases as the filament gets hotter.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Combined resistance of 6 Ω and 3 Ω in parallel?",
+   "a": "1/R = 1/6 + 1/3 = 1/2 → R = 2 Ω (less than the smallest).",
+   "ext": true
+  },
+  {
+   "t": "4",
+   "q": "A 2 kW heater is used for 3 hours at 15 cents per kW h. Cost?",
+   "a": "Energy = 2 × 3 = 6 kW h. Cost = 6 × 15 = 90 cents.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What happens to an NTC thermistor's resistance when heated?",
+   "a": "It decreases.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Why is the fuse placed in the live wire?",
+   "a": "So that when it melts, the appliance is disconnected from the high voltage and is safe to touch.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "How does the earth wire protect a user?",
+   "a": "If the live wire touches a metal case, a large current flows to earth through the low-resistance earth wire, blowing the fuse and cutting the supply.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "State three ways to increase the induced e.m.f. in a generator.",
+   "a": "Rotate faster, use a stronger magnet, use more turns on the coil (or a larger coil area).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Purpose of the split-ring commutator in a d.c. motor?",
+   "a": "It reverses the current in the coil every half turn so the coil keeps turning in the same direction.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Transformer: 200 primary turns, 4000 secondary turns, 230 V input. Output?",
+   "a": "Vs = Vp × Ns ÷ Np = 230 × 4000 ÷ 200 = 4600 V (step-up).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Why transmit electricity at high voltage?",
+   "a": "For the same power the current is smaller, so less energy is wasted as heat in the cables (P = I²R).",
+   "ext": true
+  },
+  {
+   "t": "4",
+   "q": "Fleming's left-hand rule – what do the fingers represent?",
+   "a": "First finger: field (N→S). Second finger: current (+ to −). Thumb: motion/force.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "How do you charge a polythene rod by friction?",
+   "a": "Rub it with a cloth: electrons are transferred from the cloth to the rod, so the rod becomes negative and the cloth positive. Only electrons move.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What did the alpha-particle scattering experiment show?",
+   "a": "Most alphas passed straight through, so atoms are mostly empty space; a few bounced back, so there is a tiny, dense, positively charged nucleus.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What are isotopes?",
+   "a": "Atoms of the same element (same proton number) with different numbers of neutrons (different nucleon number).",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Rank α, β, γ by ionising ability and by penetration.",
+   "a": "Ionising: α > β > γ. Penetration: γ > β > α (α stopped by paper, β by a few mm aluminium, γ reduced by thick lead).",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Radium-226 (Z = 88) emits an alpha particle. Product?",
+   "a": "A falls by 4, Z falls by 2 → A = 222, Z = 86 (radon-222).",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What happens in the nucleus during beta decay?",
+   "a": "A neutron changes into a proton and a fast electron (the beta particle) is emitted. Z goes up by 1; A stays the same.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "A sample has activity 800 Bq; half-life 2 days. Activity after 6 days?",
+   "a": "6 days = 3 half-lives: 800 → 400 → 200 → 100 Bq.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Which radiation is used to monitor paper thickness and why?",
+   "a": "Beta – it partly passes through paper, so changes in thickness noticeably change the count. Alpha would be fully absorbed; gamma would pass almost unchanged.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Fission vs fusion?",
+   "a": "Fission: a heavy nucleus splits into smaller ones after absorbing a neutron. Fusion: light nuclei join to form a heavier one. Both release energy.",
+   "ext": true
+  },
+  {
+   "t": "5",
+   "q": "Name three sources of background radiation.",
+   "a": "Radon gas from the ground, rocks and building materials, cosmic rays, food and drink, medical X-rays.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What causes the seasons?",
+   "a": "Earth's axis is tilted, so as Earth orbits the Sun each hemisphere in turn tilts towards the Sun (summer: longer days, more direct sunlight).",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Why are the inner planets rocky and the outer ones gaseous?",
+   "a": "In the accretion disc, only rocky/metallic materials could condense close to the hot young Sun; further out, cooler conditions let gases and ices gather into giant planets.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Light takes how long to cross 1.5 × 10¹¹ m (Sun to Earth)?",
+   "a": "t = d ÷ v = 1.5 × 10¹¹ ÷ 3.0 × 10⁸ = 500 s (about 8.3 min).",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Earth orbits at r = 1.5 × 10¹¹ m with T = 3.16 × 10⁷ s. Orbital speed?",
+   "a": "v = 2πr ÷ T = 2π × 1.5 × 10¹¹ ÷ 3.16 × 10⁷ ≈ 3.0 × 10⁴ m/s.",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "What is redshift and what does it show?",
+   "a": "An increase in observed wavelength of light from receding galaxies. More distant galaxies show more redshift → the Universe is expanding (supports Big Bang).",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Life cycle of a star much more massive than the Sun.",
+   "a": "Nebula → protostar → stable star → red supergiant → supernova → neutron star or black hole (plus a nebula that may form new stars).",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "What is the CMBR and why is it microwave?",
+   "a": "Cosmic microwave background radiation, coming from all directions. It was emitted soon after the Big Bang and its wavelength has been stretched into the microwave region as the Universe expanded.",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "Estimate the age of the Universe from H₀ = 2.2 × 10⁻¹⁸ s⁻¹.",
+   "a": "Age ≈ 1 ÷ H₀ = 4.5 × 10¹⁷ s ≈ 14 billion years.",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "Why does a comet speed up as it approaches the Sun?",
+   "a": "Its gravitational potential energy decreases and is converted to kinetic energy (energy is conserved).",
+   "ext": true
+  }
+ ]
+}

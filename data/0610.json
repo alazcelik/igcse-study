@@ -1,0 +1,972 @@
+{
+ "code": "0610",
+ "name": "Biology",
+ "tiers": [
+  "Core",
+  "Extended"
+ ],
+ "syllabusYears": "2026-2028",
+ "currentStructureFrom": 2016,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/595426-2023-2025-syllabus.pdf",
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-biology-0610/"
+ ],
+ "unverified": [
+  "currentStructureFrom = 2016: the six-paper structure (separate Core and Extended multiple-choice papers, no coursework) is reported to have started with the 2016-2018 syllabus; confirmed for Chemistry 0620 via search results and assumed identical for Biology. Paper timings/marks/weights for 2018-2025 were confirmed only in the 2023-2025 syllabus; 2018-2022 assumed identical.",
+  "The 2026-2028 syllabus (version 3, August 2026) says the Assessment Overview on page 9 'has been updated' without saying what changed; the values recorded here are taken from that latest version and match the 2023-2025 syllabus.",
+  "Whether a given school offers Paper 5 (practical) or Paper 6 (alternative to practical) is a school choice; not checked."
+ ],
+ "changes": [
+  "The 2026-2028 syllabus has no significant changes that affect teaching compared with 2023-2025: same papers, timings, marks and content. Past papers from 2023 onwards match the current content best.",
+  "The content was restructured for first exams in 2023. If you use 2018-2022 past papers: misused drugs (heroin, alcohol, smoking effects as a drug topic) and methods of birth control were removed, so skip those questions; topic numbering also differs.",
+  "Paper structure has been the same since 2016: Paper 1 (Core) or Paper 2 (Extended) multiple choice, Paper 3 (Core) or Paper 4 (Extended) theory, plus Paper 5 practical OR Paper 6 alternative to practical. So timings in older papers still match.",
+  "Since 2023 a list of command words replaces the old glossary; mark schemes from 2023 follow these command words (e.g. 'Explain' needs reasons, 'Describe' needs the features/pattern).",
+  "Core candidates are graded C to G; Extended candidates can achieve A* to G."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Multiple Choice (Core)",
+   "tier": "Core",
+   "duration": "45m",
+   "minutes": 45,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 3,
+   "name": "Theory (Core)",
+   "tier": "Core",
+   "duration": "1h 15m",
+   "minutes": 75,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Multiple Choice (Extended)",
+   "tier": "Extended",
+   "duration": "45m",
+   "minutes": 45,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 4,
+   "name": "Theory (Extended)",
+   "tier": "Extended",
+   "duration": "1h 15m",
+   "minutes": 75,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 5,
+   "name": "Practical Test",
+   "tier": "All",
+   "duration": "1h 15m",
+   "minutes": 75,
+   "marks": 40,
+   "weight": "20%",
+   "calculator": true,
+   "type": "practical"
+  },
+  {
+   "paper": 6,
+   "name": "Alternative to Practical",
+   "tier": "All",
+   "duration": "1h",
+   "minutes": 60,
+   "marks": 40,
+   "weight": "20%",
+   "calculator": true,
+   "type": "atp"
+  }
+ ],
+ "legacyComponents": [],
+ "topics": [
+  {
+   "id": "1",
+   "title": "Characteristics and classification of living organisms",
+   "ext": false,
+   "notes": [
+    "Seven life processes: movement, respiration, sensitivity, growth, reproduction, excretion, nutrition (memory aid: MRS GREN).",
+    "A species is a group of organisms that can breed together to produce fertile offspring.",
+    "Binomial naming: genus (capital letter) then species (lower case), e.g. Homo sapiens.",
+    "Dichotomous keys split organisms into two groups at each step using visible features; use one feature per question.",
+    "Vertebrate classes: mammals (fur, external ears), birds (feathers, beak), reptiles (dry scales), amphibians (moist skin), fish (wet scales, gills, fins).",
+    "Arthropods have jointed legs and an exoskeleton: insects (6 legs, 3 body parts), arachnids (8 legs, 2 parts), crustaceans (10+ legs, 2 antennae pairs), myriapods (many segments with legs).",
+    "[E] Five kingdoms: animals, plants, fungi, prokaryotes, protoctists.",
+    "[E] Plants: ferns (leaves called fronds, reproduce by spores) and flowering plants — monocots (parallel veins, petals in threes) and dicots (branching veins, petals in fours/fives).",
+    "[E] Viruses are not cells: just a protein coat around genetic material.",
+    "[E] Modern classification uses DNA base sequences; more similar sequences mean a more recent common ancestor."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Organisation of the organism",
+   "ext": false,
+   "notes": [
+    "Animal and plant cells both have cell membrane, cytoplasm, nucleus, ribosomes and mitochondria.",
+    "Plant cells also have a cellulose cell wall, chloroplasts and a large permanent vacuole.",
+    "Bacterial cells have a cell wall, membrane, cytoplasm, ribosomes, a circular DNA loop and plasmids, but no nucleus.",
+    "Specialised cells: ciliated cells move mucus; root hair cells absorb water and ions; palisade cells photosynthesise; neurones carry impulses; red blood cells carry oxygen; sperm and egg are gametes.",
+    "Levels of organisation: cell → tissue → organ → organ system → organism.",
+    "Magnification = image size ÷ actual size. Rearrange to find the actual size.",
+    "[E] Convert units: 1 mm = 1000 µm. Always convert both measurements to the same unit before dividing.",
+    "Common mistake: saying the cell wall controls what enters — that's the cell membrane; the wall is fully permeable."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Movement into and out of cells",
+   "ext": false,
+   "notes": [
+    "Diffusion: net movement of particles from a higher to a lower concentration, down a gradient, as a result of random movement. Energy comes from the particles' kinetic energy.",
+    "Diffusion rate increases with larger surface area, higher temperature, steeper concentration gradient and shorter distance.",
+    "Water moves by osmosis through a partially permeable membrane.",
+    "Animal cells in pure water may burst; in strong salt or sugar solution they shrink.",
+    "[E] Osmosis is the net movement of water from a region of higher water potential (dilute solution) to lower water potential (concentrated solution) through a partially permeable membrane.",
+    "[E] Plant cells in water become turgid; turgor pressure pushes the membrane against the wall and supports the plant. In concentrated solution they become flaccid, then plasmolysed (membrane pulls away from wall).",
+    "Active transport moves particles from a lower to a higher concentration (against the gradient) using energy from respiration.",
+    "[E] Active transport uses carrier proteins in the membrane; examples: ion uptake by root hair cells, glucose uptake in the gut.",
+    "Practical: potato or visking (dialysis) tubing experiments measure mass/length change to show osmosis."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Biological molecules",
+   "ext": false,
+   "notes": [
+    "Carbohydrates and fats contain C, H and O; proteins also contain N (and sometimes S).",
+    "Starch, glycogen and cellulose are made from glucose; proteins from amino acids; fats and oils from fatty acids and glycerol.",
+    "Starch test: iodine turns blue-black (from orange-brown).",
+    "Reducing sugar test: Benedict's solution, heat in a water bath — blue to green, yellow, orange or brick red.",
+    "Protein test: biuret solution turns purple (from blue).",
+    "Fats and oils: ethanol emulsion test — cloudy white emulsion when added to water.",
+    "Vitamin C test: DCPIP decolourises (blue to colourless).",
+    "Water is an important solvent: for digestion, excretion and transport of dissolved substances.",
+    "[E] DNA is two strands coiled into a double helix; bases pair A with T and C with G, held by bonds between bases."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Enzymes",
+   "ext": false,
+   "notes": [
+    "A catalyst speeds up a reaction without being changed. Enzymes are proteins that act as biological catalysts.",
+    "Enzymes are needed to keep reactions fast enough to sustain life.",
+    "Each enzyme works best at an optimum temperature and optimum pH.",
+    "Above the optimum, rate falls sharply as the enzyme is denatured.",
+    "[E] The active site has a shape complementary to its substrate, forming an enzyme-substrate complex; this explains specificity.",
+    "[E] Increasing temperature up to the optimum increases kinetic energy and frequency of successful collisions.",
+    "[E] Denaturation: high temperature or wrong pH changes the shape of the active site so the substrate no longer fits. It is irreversible.",
+    "Common mistake: saying enzymes are 'killed' — they are molecules, not alive; say 'denatured'."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Plant nutrition",
+   "ext": false,
+   "notes": [
+    "Photosynthesis: plants make carbohydrates from raw materials using energy from light.",
+    "Word equation: carbon dioxide + water → glucose + oxygen (with light and chlorophyll).",
+    "[E] Balanced equation: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.",
+    "Chlorophyll is a green pigment in chloroplasts that transfers light energy into chemical energy.",
+    "Glucose uses: starch store, cellulose for walls, respiration, sucrose for transport in phloem, nectar, and amino acids/proteins (with nitrate).",
+    "Nitrate ions are needed to make amino acids; magnesium ions to make chlorophyll. Deficiencies cause poor growth and yellow leaves.",
+    "Leaf adaptations: large surface area, thin, palisade layer packed with chloroplasts, air spaces, stomata, veins (xylem and phloem).",
+    "Experiments: destarch a plant first, then test leaves for starch with iodine; pondweed bubbles show the rate of photosynthesis.",
+    "[E] Limiting factors: light intensity, CO₂ concentration and temperature; the factor in shortest supply limits the rate.",
+    "Use hydrogencarbonate indicator to show gas exchange: purple = less CO₂ (photosynthesis), yellow = more CO₂ (respiration)."
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Human nutrition",
+   "ext": false,
+   "notes": [
+    "A balanced diet contains carbohydrates, fats, proteins, vitamins (C and D), minerals (calcium, iron), fibre and water.",
+    "Deficiencies: vitamin C → scurvy; vitamin D (or calcium) → rickets.",
+    "Alimentary canal: mouth → oesophagus → stomach → small intestine (duodenum, ileum) → large intestine (colon, rectum) → anus. Accessory organs: salivary glands, pancreas, liver, gall bladder.",
+    "Physical digestion breaks food into smaller pieces (teeth, stomach churning), increasing surface area for enzymes.",
+    "Chemical digestion: amylase (starch → simple reducing sugars), protease (protein → amino acids), lipase (fats → fatty acids and glycerol).",
+    "[E] Amylase gives maltose; maltase on the epithelium turns maltose into glucose. Pepsin works in the stomach; trypsin in the small intestine.",
+    "[E] Hydrochloric acid in the stomach kills microbes and gives the low pH for pepsin. Bile (from liver, stored in gall bladder) is alkaline, neutralises acid and emulsifies fats to increase surface area for lipase.",
+    "Absorption of digested food and most water happens in the small intestine; villi increase surface area.",
+    "[E] Villi have microvilli, a thin epithelium, capillaries (absorb glucose and amino acids) and a lacteal (absorbs fats).",
+    "[E] Cholera bacteria release a toxin causing chloride ions to be secreted into the gut; water follows by osmosis, causing diarrhoea and dehydration. Treated with oral rehydration therapy."
+   ]
+  },
+  {
+   "id": "8",
+   "title": "Transport in plants",
+   "ext": false,
+   "notes": [
+    "Xylem carries water and mineral ions upwards and supports the plant; phloem carries sucrose and amino acids.",
+    "In roots, xylem is in the centre; in stems, vascular bundles are in a ring.",
+    "Root hair cells increase surface area for water and ion uptake.",
+    "Water path: root hair → root cortex cells → xylem → mesophyll cells → evaporates into air spaces → out through stomata.",
+    "Transpiration is loss of water vapour from leaves, mostly through stomata.",
+    "Transpiration increases with higher temperature, lower humidity, more wind and higher light intensity (stomata open).",
+    "[E] Xylem vessels: dead, hollow, no cross walls, lignified walls — a continuous strong tube.",
+    "[E] Water moves up as a transpiration pull: evaporation creates tension, and water molecules stick together (cohesion).",
+    "[E] Wilting: when water loss exceeds uptake, cells lose turgor and the plant droops.",
+    "[E] Translocation: movement of sucrose and amino acids in phloem from sources (e.g. leaves) to sinks (e.g. roots, fruits); some parts can be source or sink at different times."
+   ]
+  },
+  {
+   "id": "9",
+   "title": "Transport in animals",
+   "ext": false,
+   "notes": [
+    "The circulatory system is a system of blood vessels with a pump (heart) and valves to keep flow one way.",
+    "[E] Fish have a single circulation; mammals have a double circulation (blood passes through the heart twice per circuit), giving higher pressure to the body.",
+    "Heart: right side pumps deoxygenated blood to the lungs; left side pumps oxygenated blood to the body. Left ventricle wall is thickest.",
+    "Heart activity can be monitored by ECG, pulse rate and listening to valve sounds. Exercise increases heart rate.",
+    "Coronary heart disease: coronary arteries blocked by fatty deposits. Risks: poor diet, smoking, stress, inactivity, age, genes, being male.",
+    "Arteries: thick, elastic, muscular walls for high pressure. Veins: thinner walls, wide lumen, valves. Capillaries: one cell thick for exchange.",
+    "Blood: red cells carry oxygen using haemoglobin; white cells — phagocytes engulf pathogens, lymphocytes make antibodies; platelets help clotting; plasma carries dissolved substances.",
+    "[E] Clotting: fibrinogen is converted to fibrin, forming a mesh that traps cells and seals wounds.",
+    "[E] Lymphatic system returns tissue fluid to the blood; lymph nodes contain lymphocytes.",
+    "[E] Exercise raises heart rate to supply more oxygen and glucose to muscles and remove more carbon dioxide."
+   ]
+  },
+  {
+   "id": "10",
+   "title": "Diseases and immunity",
+   "ext": false,
+   "notes": [
+    "A pathogen is a disease-causing organism; a transmissible disease is one passed from host to host.",
+    "Transmission: direct contact (blood, body fluids) or indirect (contaminated surfaces, food, animals, air).",
+    "Body defences: skin, nose hairs, mucus, stomach acid, and white blood cells (phagocytosis, antibodies).",
+    "Disease spread is reduced by clean water, hygienic food preparation, personal hygiene, waste disposal and sewage treatment.",
+    "[E] Antigens are molecules on pathogens; each pathogen has its own antigen shape. Antibodies are proteins with a complementary shape that bind to antigens.",
+    "[E] Antibodies mark pathogens for destruction by phagocytes or directly neutralise them.",
+    "[E] Active immunity: the body makes its own antibodies after infection or vaccination; memory cells give long-term protection.",
+    "[E] Vaccines contain weakened pathogens or antigens, triggering an immune response and memory cells without causing disease.",
+    "[E] Passive immunity: antibodies received from another source (e.g. across the placenta or in breast milk); short-term, no memory cells."
+   ]
+  },
+  {
+   "id": "11",
+   "title": "Gas exchange in humans",
+   "ext": false,
+   "notes": [
+    "Gas exchange surfaces: large surface area, thin, good blood supply, good ventilation.",
+    "Structures: larynx, trachea, bronchi, bronchioles, alveoli, ribs, intercostal muscles, diaphragm.",
+    "Expired air has less oxygen, more carbon dioxide and more water vapour than inspired air. Limewater turns milky with CO₂.",
+    "During exercise breathing rate and depth increase.",
+    "[E] Breathing in: external intercostal muscles contract, ribs move up and out, diaphragm contracts and flattens, chest volume increases, pressure falls, air flows in.",
+    "[E] Breathing out (at rest): these muscles relax; in forced exhalation internal intercostals contract.",
+    "[E] Cartilage keeps the trachea open.",
+    "[E] Goblet cells make mucus to trap particles and pathogens; ciliated cells sweep the mucus up and away from the lungs.",
+    "[E] Exercise increases carbon dioxide in the blood, detected by the brain, which increases breathing rate."
+   ]
+  },
+  {
+   "id": "12",
+   "title": "Respiration",
+   "ext": false,
+   "notes": [
+    "Respiration is the chemical reactions in cells that break down nutrient molecules and release energy.",
+    "Energy is used for muscle contraction, protein synthesis, cell division, active transport, growth, nerve impulses and keeping body temperature.",
+    "Aerobic respiration word equation: glucose + oxygen → carbon dioxide + water.",
+    "[E] Balanced: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O.",
+    "Anaerobic respiration releases much less energy per glucose than aerobic.",
+    "In yeast: glucose → alcohol (ethanol) + carbon dioxide. In muscles: glucose → lactic acid.",
+    "[E] Yeast balanced: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.",
+    "[E] Lactic acid builds up during vigorous exercise, causing an oxygen debt; afterwards fast heart rate and deep breathing carry lactic acid to the liver, where it is respired aerobically.",
+    "Practical: yeast respiration rate (bubbles or CO₂) changes with temperature."
+   ]
+  },
+  {
+   "id": "13",
+   "title": "Excretion in humans",
+   "ext": false,
+   "notes": [
+    "Excretion is removal of metabolic waste: carbon dioxide (lungs) and urea, excess water and ions (kidneys).",
+    "Urinary system: kidneys, ureters, bladder and urethra.",
+    "[E] Kidney regions: cortex and medulla.",
+    "[E] Nephron: the glomerulus filters water, glucose, urea and ions out of the blood.",
+    "[E] All glucose, some ions and most water are reabsorbed back into the blood; the rest forms urine.",
+    "[E] The liver converts amino acids into proteins (assimilation); excess amino acids undergo deamination — the nitrogen-containing part is removed and made into urea.",
+    "[E] Urea is toxic, so it must be excreted.",
+    "Don't confuse excretion (metabolic waste) with egestion (removing undigested food as faeces)."
+   ]
+  },
+  {
+   "id": "14",
+   "title": "Coordination and response",
+   "ext": false,
+   "notes": [
+    "Nervous system: CNS (brain and spinal cord) and PNS (nerves). Neurones carry electrical impulses.",
+    "Reflex arc: receptor → sensory neurone → relay neurone → motor neurone → effector (muscle or gland). Reflexes are fast and automatic.",
+    "A synapse is a junction between neurones. [E] Neurotransmitter is released from vesicles, diffuses across the gap, binds to receptors and triggers an impulse; synapses make impulses one-way.",
+    "Eye parts: cornea refracts light; iris controls the pupil size; lens focuses light on the retina; retina has light receptors; optic nerve carries impulses to the brain.",
+    "Pupil reflex: bright light → smaller pupil; dim light → wider pupil. [E] Circular and radial muscles of the iris act antagonistically.",
+    "[E] Accommodation: near object — ciliary muscles contract, suspensory ligaments slacken, lens fatter, more refraction. Distant object — the reverse.",
+    "[E] Rods work in dim light (night vision); three types of cone give colour vision and are concentrated in the fovea.",
+    "Hormones are chemicals made by glands, carried by blood, that change target organs. Adrenaline (adrenal glands), insulin (pancreas), testosterone, oestrogen.",
+    "Homeostasis keeps the internal environment within set limits. Insulin lowers blood glucose. [E] Glucagon raises it; this is negative feedback.",
+    "[E] Temperature control: vasodilation, sweating (hot); vasoconstriction, shivering (cold).",
+    "Tropisms: gravitropism (growth towards/away from gravity) and phototropism (towards/away from light). [E] Auxin moves to the shaded side of the shoot and stimulates cell elongation there, so the shoot bends towards light."
+   ]
+  },
+  {
+   "id": "15",
+   "title": "Drugs",
+   "ext": false,
+   "notes": [
+    "A drug is any substance taken into the body that changes or affects chemical reactions in the body.",
+    "Antibiotics treat bacterial infections by killing bacteria or stopping their growth.",
+    "Antibiotics do not work on viruses, because viruses lack the structures antibiotics target.",
+    "[E] Some bacteria are resistant to antibiotics (e.g. MRSA). Resistance develops by natural selection.",
+    "[E] Reduce resistance by only using antibiotics when essential and completing the course.",
+    "Note: drug misuse (heroin, alcohol, smoking as drugs) was removed from the syllabus in 2023 — skip such questions in older papers."
+   ]
+  },
+  {
+   "id": "16",
+   "title": "Reproduction",
+   "ext": false,
+   "notes": [
+    "Asexual reproduction: one parent, genetically identical offspring. Sexual reproduction: fusion of two gametes forming a zygote, offspring genetically different.",
+    "[E] Gametes are haploid; the zygote is diploid. Sexual reproduction gives variation that helps survival when the environment changes.",
+    "Flower parts: sepals, petals, anthers and filaments (stamens), stigma, style, ovary (carpel), ovules.",
+    "Insect-pollinated flowers: large bright petals, scent, nectar, sticky stigma inside the flower. Wind-pollinated: small dull petals, feathery stigma, anthers hanging outside, light smooth pollen.",
+    "[E] Self-pollination reduces variation; cross-pollination increases it but needs pollinators. After pollination a pollen tube grows to the ovule for fertilisation.",
+    "Seed germination needs water, oxygen and a suitable temperature.",
+    "Human reproduction: testes make sperm; ovaries release eggs; fertilisation in the oviduct; implantation in the uterus lining.",
+    "Sperm: flagellum, many mitochondria, enzymes in the acrosome. Eggs: energy stores and a jelly coat that changes after fertilisation. [E] Compare gametes: sperm are much smaller, far more numerous and mobile.",
+    "[E] The placenta lets oxygen and nutrients into the fetus and removes wastes; it is a barrier to some toxins and pathogens, but some still cross.",
+    "[E] Menstrual cycle hormones: FSH and LH (pituitary), oestrogen and progesterone (ovaries).",
+    "Sexually transmitted infections, e.g. HIV, spread through body fluids; HIV infection can lead to AIDS. [E] HIV attacks lymphocytes, weakening the immune system."
+   ]
+  },
+  {
+   "id": "17",
+   "title": "Inheritance",
+   "ext": false,
+   "notes": [
+    "Chromosomes are made of DNA, which contains genes. A gene codes for a protein; alleles are different versions of a gene.",
+    "Sex determination: XX female, XY male; there is a 50% chance of each.",
+    "[E] Protein synthesis: DNA in the nucleus is copied into mRNA, which goes to ribosomes; the base sequence determines the amino acid sequence.",
+    "[E] Haploid nucleus = one set of chromosomes (23 in humans); diploid = two sets (46).",
+    "Mitosis produces genetically identical cells for growth, repair and asexual reproduction. Stem cells are unspecialised cells that divide by mitosis.",
+    "Meiosis is a reduction division producing haploid gametes that are genetically different.",
+    "Genotype = alleles present; phenotype = observable features. Homozygous = two identical alleles; heterozygous = two different alleles.",
+    "Dominant alleles are expressed if present; recessive only in the homozygous state. Use Punnett squares to predict ratios (e.g. Aa × Aa gives 3 : 1).",
+    "[E] Test cross: cross the unknown with a homozygous recessive; any recessive offspring show the unknown was heterozygous.",
+    "[E] Codominance: both alleles are expressed, e.g. ABO blood groups (Iᴬ and Iᴮ codominant, Iᴼ recessive).",
+    "[E] Sex-linked: a gene on the X chromosome, e.g. red-green colour blindness, so males are more often affected."
+   ]
+  },
+  {
+   "id": "18",
+   "title": "Variation and selection",
+   "ext": false,
+   "notes": [
+    "Continuous variation: a range of values (height, mass) — genes and environment. Discontinuous: distinct groups (blood group) — genes only.",
+    "Mutation is a genetic change; radiation and some chemicals increase the rate. Mutations are a source of new alleles.",
+    "[E] A gene mutation is a random change in the base sequence of DNA.",
+    "Adaptive features help organisms survive in their environment.",
+    "[E] Xerophytes (e.g. cactus) reduce water loss: thick wax, spines, few or sunken stomata, deep roots. Hydrophytes (e.g. water lily) have air spaces and stomata on the upper leaf surface.",
+    "Natural selection: variation exists, more offspring than resources, competition, best-adapted survive and reproduce, passing on alleles.",
+    "[E] Antibiotic resistance in bacteria is an example of natural selection.",
+    "Selective breeding: humans choose parents with desirable traits, breed them, and repeat over many generations.",
+    "[E] Selective breeding is driven by humans for useful traits; natural selection by the environment for survival."
+   ]
+  },
+  {
+   "id": "19",
+   "title": "Organisms and their environment",
+   "ext": false,
+   "notes": [
+    "Energy flows from the Sun into producers by photosynthesis, then along food chains.",
+    "Food chains show energy transfer; food webs are interconnected food chains. Trophic levels: producer, primary, secondary, tertiary consumer.",
+    "Removing one species from a food web affects others (e.g. fewer predators → more prey).",
+    "Pyramids of numbers and biomass; biomass pyramids are usually a true pyramid shape.",
+    "[E] Only a small fraction (often roughly 10%) of energy passes to the next trophic level; energy is lost as heat from respiration, movement, uneaten parts and egestion. So food chains are short, and eating plants is more efficient than eating animals.",
+    "[E] Pyramids of energy are always pyramid-shaped and show energy transfer over time.",
+    "Carbon cycle: photosynthesis removes CO₂; respiration, decomposition and combustion return it; fossil fuel formation stores carbon.",
+    "[E] Nitrogen cycle: decomposition, deamination, nitrifying bacteria (ammonium → nitrate), nitrogen-fixing bacteria (N₂ → compounds, in soil and root nodules), denitrifying bacteria (nitrate → N₂), lightning.",
+    "Population = one species in an area; community = all populations; ecosystem = community plus environment.",
+    "Sigmoid population curve phases: lag, exponential (log), stationary, death. [E] Explain these using food, predation and disease as limiting factors."
+   ]
+  },
+  {
+   "id": "20",
+   "title": "Human influences on ecosystems",
+   "ext": false,
+   "notes": [
+    "Food production has increased through machinery, fertilisers, pesticides, herbicides and selective breeding.",
+    "Monocultures and intensive livestock farming reduce biodiversity, increase pest/disease spread and pollution.",
+    "Habitat destruction: building, farming, extraction of resources and pollution of water.",
+    "Deforestation causes loss of habitats and species, soil erosion, flooding and more CO₂ in the air.",
+    "Pollution: untreated sewage and fertilisers in water, non-biodegradable plastics harm wildlife, methane and CO₂ add to the greenhouse effect and climate change.",
+    "[E] Eutrophication: fertiliser → more nitrate → algae grow → light blocked → plants die → decomposers increase and use oxygen in respiration → fish and other aerobic organisms die.",
+    "Sustainable resources: forests (replanting, education, quotas) and fish stocks (quotas, net size, closed seasons, monitoring).",
+    "Conserving species: monitoring, protecting habitats, education, captive breeding and seed banks.",
+    "[E] Small populations risk extinction due to reduced genetic variation; conservation also protects ecosystem functions such as nutrient cycling.",
+    "[E] Artificial insemination and IVF can be used in captive breeding programmes."
+   ]
+  },
+  {
+   "id": "21",
+   "title": "Biotechnology and genetic modification",
+   "ext": false,
+   "notes": [
+    "Bacteria are useful because they reproduce quickly and contain plasmids; there are few ethical concerns.",
+    "Yeast is used to make biofuel (ethanol by anaerobic respiration) and bread (CO₂ makes dough rise).",
+    "Pectinase is used to extract more fruit juice by breaking down cell walls.",
+    "Biological washing powders contain enzymes that digest stains at lower temperatures. [E] Lactase is used to make lactose-free milk.",
+    "[E] Fermenters make insulin, penicillin and mycoprotein; control temperature, pH, oxygen, nutrient supply and waste.",
+    "Genetic modification: changing an organism's genetic material by removing, changing or inserting genes.",
+    "GM examples: bacteria making human insulin, herbicide-resistant and insect-resistant crops, crops with extra vitamins.",
+    "[E] Process: cut the human gene and plasmid with the same restriction enzyme giving complementary sticky ends; join with DNA ligase to form recombinant plasmid; insert into bacteria; bacteria multiply and express the gene.",
+    "[E] GM crop pros: higher yields, less pesticide, better nutrition. Cons: high seed cost, reduced biodiversity, possible spread of genes to wild plants."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "List the seven characteristics of living things.",
+   "a": "Movement, respiration, sensitivity, growth, reproduction, excretion, nutrition (MRS GREN).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Define a species.",
+   "a": "A group of organisms that can reproduce to produce fertile offspring.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "How do you write a binomial name correctly?",
+   "a": "Genus with a capital, species lower case, e.g. Panthera leo (italic or underlined).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Distinguish insects from arachnids.",
+   "a": "Insects: 6 legs, 3 body parts, often wings, 1 pair antennae. Arachnids: 8 legs, 2 body parts, no antennae.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Name the five kingdoms.",
+   "a": "Animals, plants, fungi, prokaryotes, protoctists.",
+   "ext": true
+  },
+  {
+   "t": "1",
+   "q": "Why aren't viruses placed in the five kingdoms?",
+   "a": "They are not cells — only a protein coat and genetic material — and can only reproduce inside host cells.",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "Three structures in plant cells but not animal cells.",
+   "a": "Cellulose cell wall, chloroplasts, large permanent vacuole.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Where is DNA in a bacterial cell?",
+   "a": "In a circular DNA loop in the cytoplasm and in plasmids (no nucleus).",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Image is 30 mm; magnification ×600. Actual size in µm?",
+   "a": "30 ÷ 600 = 0.05 mm = 50 µm",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "Order the levels of organisation.",
+   "a": "Cell → tissue → organ → organ system → organism.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Define diffusion.",
+   "a": "Net movement of particles from a region of higher concentration to lower concentration, down a concentration gradient, due to random movement.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Define osmosis (Extended wording).",
+   "a": "Net movement of water molecules from a region of higher water potential to lower water potential through a partially permeable membrane.",
+   "ext": true
+  },
+  {
+   "t": "3",
+   "q": "What happens to a plant cell in concentrated salt solution?",
+   "a": "Water leaves by osmosis; the cell becomes flaccid then plasmolysed (membrane pulls away from wall).",
+   "ext": true
+  },
+  {
+   "t": "3",
+   "q": "How is active transport different from diffusion?",
+   "a": "It moves particles against the concentration gradient and needs energy from respiration (via carrier proteins).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Name 4 factors that increase the rate of diffusion.",
+   "a": "Larger surface area, higher temperature, steeper concentration gradient, shorter diffusion distance.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Benedict's test: method and positive result.",
+   "a": "Add Benedict's, heat in a hot water bath; blue → brick red (reducing sugar).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Test for protein?",
+   "a": "Biuret: blue → purple.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Test for fat?",
+   "a": "Mix with ethanol, then add to water: cloudy white emulsion.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Which bases pair in DNA?",
+   "a": "A with T, C with G.",
+   "ext": true
+  },
+  {
+   "t": "4",
+   "q": "What is starch made from?",
+   "a": "Many glucose molecules joined together.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Define enzyme.",
+   "a": "A protein that acts as a biological catalyst, speeding up reactions without being changed.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Why does enzyme activity fall above the optimum temperature?",
+   "a": "The active site changes shape (denatured), so the substrate no longer fits; fewer enzyme-substrate complexes form.",
+   "ext": true
+  },
+  {
+   "t": "5",
+   "q": "Why is each enzyme specific?",
+   "a": "Its active site is complementary in shape to only one substrate.",
+   "ext": true
+  },
+  {
+   "t": "5",
+   "q": "Trap: 'the enzyme is killed by heat'.",
+   "a": "Enzymes are not alive. Say 'denatured'.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Word equation for photosynthesis.",
+   "a": "Carbon dioxide + water → glucose + oxygen (light energy, chlorophyll).",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Balanced equation for photosynthesis.",
+   "a": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "Why is a plant destarched before a photosynthesis experiment?",
+   "a": "So any starch found later must have been made during the experiment.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Magnesium deficiency symptom and reason.",
+   "a": "Yellow leaves — magnesium is needed to make chlorophyll.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What is a limiting factor?",
+   "a": "Something in shortest supply that restricts the rate, e.g. light intensity, CO₂, temperature.",
+   "ext": true
+  },
+  {
+   "t": "7",
+   "q": "Deficiency of vitamin C causes…? Vitamin D…?",
+   "a": "Vitamin C: scurvy. Vitamin D: rickets.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Two roles of bile.",
+   "a": "Neutralises stomach acid (alkaline) and emulsifies fats to increase surface area for lipase.",
+   "ext": true
+  },
+  {
+   "t": "7",
+   "q": "Where is protein digested and by what?",
+   "a": "Stomach (pepsin) and small intestine (trypsin) — proteases giving amino acids.",
+   "ext": true
+  },
+  {
+   "t": "7",
+   "q": "How are villi adapted for absorption?",
+   "a": "Large surface area (plus microvilli), thin walls, rich capillary network, lacteals.",
+   "ext": true
+  },
+  {
+   "t": "7",
+   "q": "How does cholera cause diarrhoea?",
+   "a": "Toxin causes chloride ions to be secreted into the small intestine; water follows by osmosis.",
+   "ext": true
+  },
+  {
+   "t": "8",
+   "q": "Function of xylem and phloem.",
+   "a": "Xylem: water and mineral ions, and support. Phloem: sucrose and amino acids.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Four conditions that increase transpiration.",
+   "a": "Higher temperature, lower humidity, more wind, more light (stomata open).",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Explain how water moves up the xylem.",
+   "a": "Evaporation from leaves creates a transpiration pull; water molecules are cohesive, forming a continuous column under tension.",
+   "ext": true
+  },
+  {
+   "t": "8",
+   "q": "Define translocation.",
+   "a": "Movement of sucrose and amino acids in phloem from sources to sinks.",
+   "ext": true
+  },
+  {
+   "t": "9",
+   "q": "Why does the left ventricle have a thicker wall?",
+   "a": "It pumps blood at high pressure all around the body; the right pumps only to the lungs.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Advantage of a double circulation?",
+   "a": "Blood returns to the heart after the lungs so it can be pumped to the body at high pressure.",
+   "ext": true
+  },
+  {
+   "t": "9",
+   "q": "Three structural differences between arteries and veins.",
+   "a": "Arteries: thick muscular elastic walls, narrow lumen, no valves. Veins: thin walls, wide lumen, valves.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Role of fibrin.",
+   "a": "Fibrinogen converts to insoluble fibrin, forming a mesh that traps red cells to form a clot.",
+   "ext": true
+  },
+  {
+   "t": "9",
+   "q": "Risk factors for coronary heart disease.",
+   "a": "Diet high in saturated fat, smoking, stress, lack of exercise, age, genetics, being male.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Define pathogen.",
+   "a": "A disease-causing organism.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "How do vaccines give immunity?",
+   "a": "They contain weakened pathogens or antigens, triggering lymphocytes to make antibodies and memory cells.",
+   "ext": true
+  },
+  {
+   "t": "10",
+   "q": "Active vs passive immunity.",
+   "a": "Active: own antibodies made, memory cells, long-lasting. Passive: antibodies given (placenta, breast milk), short-term, no memory.",
+   "ext": true
+  },
+  {
+   "t": "10",
+   "q": "Name four body defences.",
+   "a": "Skin, nose hairs, mucus, stomach acid (plus white blood cells).",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Differences between inspired and expired air.",
+   "a": "Expired: less O₂, more CO₂, more water vapour, warmer.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Muscle action during inhalation.",
+   "a": "External intercostals contract (ribs up and out), diaphragm contracts and flattens; volume up, pressure down.",
+   "ext": true
+  },
+  {
+   "t": "11",
+   "q": "Role of goblet cells and cilia.",
+   "a": "Goblet cells secrete mucus that traps dust and pathogens; cilia beat to move it up to the throat.",
+   "ext": true
+  },
+  {
+   "t": "12",
+   "q": "Word equation for aerobic respiration.",
+   "a": "Glucose + oxygen → carbon dioxide + water",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "Anaerobic respiration in yeast (balanced).",
+   "a": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
+   "ext": true
+  },
+  {
+   "t": "12",
+   "q": "What is oxygen debt?",
+   "a": "Oxygen needed after exercise to break down lactic acid built up during anaerobic respiration.",
+   "ext": true
+  },
+  {
+   "t": "12",
+   "q": "Trap: 'respiration produces energy'.",
+   "a": "Energy is not produced — it is released (or transferred).",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "Define excretion.",
+   "a": "Removal of waste products of metabolism and substances in excess, e.g. CO₂, urea.",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "What is deamination?",
+   "a": "Removal of the nitrogen-containing part of amino acids in the liver, forming urea.",
+   "ext": true
+  },
+  {
+   "t": "13",
+   "q": "What is filtered at the glomerulus?",
+   "a": "Water, glucose, urea and ions (not cells or proteins).",
+   "ext": true
+  },
+  {
+   "t": "14",
+   "q": "Order of a reflex arc.",
+   "a": "Stimulus → receptor → sensory neurone → relay neurone → motor neurone → effector → response.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Pupil in bright light?",
+   "a": "Pupil gets smaller. [E] Circular muscles contract, radial muscles relax.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Accommodation for a near object.",
+   "a": "Ciliary muscles contract, suspensory ligaments slacken, lens becomes fatter, light refracted more.",
+   "ext": true
+  },
+  {
+   "t": "14",
+   "q": "Hormone vs nervous control.",
+   "a": "Hormones: chemical, via blood, slower, longer-lasting. Nerves: electrical, fast, short-lived, precise.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Blood glucose too high: what happens?",
+   "a": "Pancreas secretes insulin; liver converts glucose to glycogen; glucose falls (negative feedback).",
+   "ext": true
+  },
+  {
+   "t": "14",
+   "q": "Why does a shoot bend towards light?",
+   "a": "Auxin collects on the shaded side and causes more cell elongation there.",
+   "ext": true
+  },
+  {
+   "t": "15",
+   "q": "Why don't antibiotics cure flu?",
+   "a": "Flu is caused by a virus; antibiotics only affect bacteria.",
+   "ext": false
+  },
+  {
+   "t": "15",
+   "q": "How does antibiotic resistance spread?",
+   "a": "Random mutation gives resistance; antibiotic kills non-resistant bacteria; resistant ones survive and reproduce (natural selection).",
+   "ext": true
+  },
+  {
+   "t": "16",
+   "q": "Features of wind-pollinated flowers.",
+   "a": "Small dull petals, no scent/nectar, anthers and feathery stigmas outside the flower, lots of light smooth pollen.",
+   "ext": false
+  },
+  {
+   "t": "16",
+   "q": "Three conditions for germination.",
+   "a": "Water, oxygen, suitable temperature.",
+   "ext": false
+  },
+  {
+   "t": "16",
+   "q": "Functions of the placenta.",
+   "a": "Exchanges O₂, glucose, nutrients into fetal blood and removes CO₂ and urea; acts as a barrier to some toxins and pathogens.",
+   "ext": true
+  },
+  {
+   "t": "16",
+   "q": "Where does fertilisation happen in humans?",
+   "a": "In the oviduct.",
+   "ext": false
+  },
+  {
+   "t": "17",
+   "q": "Define allele.",
+   "a": "An alternative form of a gene.",
+   "ext": false
+  },
+  {
+   "t": "17",
+   "q": "Mitosis vs meiosis.",
+   "a": "Mitosis: identical diploid cells for growth/repair. Meiosis: reduction division giving genetically different haploid gametes.",
+   "ext": false
+  },
+  {
+   "t": "17",
+   "q": "Cross Bb × bb. Phenotype ratio?",
+   "a": "Bb : bb = 1 : 1, so 1 dominant : 1 recessive.",
+   "ext": false
+  },
+  {
+   "t": "17",
+   "q": "Parents with blood groups A (IᴬIᴼ) and B (IᴮIᴼ). Possible children?",
+   "a": "AB, A, B and O in equal ratio (1 : 1 : 1 : 1).",
+   "ext": true
+  },
+  {
+   "t": "17",
+   "q": "Why are more men colour blind?",
+   "a": "It is sex-linked on the X chromosome; males have only one X, so one recessive allele is enough.",
+   "ext": true
+  },
+  {
+   "t": "18",
+   "q": "Continuous vs discontinuous variation examples.",
+   "a": "Continuous: height, mass (genes + environment). Discontinuous: ABO blood group (genes only).",
+   "ext": false
+  },
+  {
+   "t": "18",
+   "q": "Adaptations of xerophytes.",
+   "a": "Thick waxy cuticle, few/sunken stomata, rolled leaves or spines, deep or wide roots, water storage tissue.",
+   "ext": true
+  },
+  {
+   "t": "18",
+   "q": "Outline natural selection.",
+   "a": "Variation; overproduction; competition; best adapted survive and reproduce; pass on alleles; frequency of those alleles increases.",
+   "ext": false
+  },
+  {
+   "t": "19",
+   "q": "Why are food chains rarely longer than five levels?",
+   "a": "Energy is lost at each level (respiration heat, movement, egestion), so too little is left.",
+   "ext": true
+  },
+  {
+   "t": "19",
+   "q": "Role of decomposers.",
+   "a": "Break down dead organisms and waste, releasing CO₂ and mineral ions back to the environment.",
+   "ext": false
+  },
+  {
+   "t": "19",
+   "q": "Role of nitrifying bacteria.",
+   "a": "Convert ammonium ions to nitrates.",
+   "ext": true
+  },
+  {
+   "t": "19",
+   "q": "Name the four phases of a population growth curve.",
+   "a": "Lag, exponential (log), stationary, death.",
+   "ext": false
+  },
+  {
+   "t": "20",
+   "q": "Describe eutrophication.",
+   "a": "Fertiliser runoff → algal bloom → light blocked → plants die → decomposers multiply and use O₂ → fish suffocate.",
+   "ext": true
+  },
+  {
+   "t": "20",
+   "q": "Three ways to conserve fish stocks.",
+   "a": "Quotas, minimum net mesh size, closed seasons/protected areas (also monitoring and education).",
+   "ext": false
+  },
+  {
+   "t": "20",
+   "q": "Effects of deforestation.",
+   "a": "Loss of habitats/biodiversity, soil erosion, flooding, more CO₂ in the atmosphere.",
+   "ext": false
+  },
+  {
+   "t": "21",
+   "q": "Why are bacteria used in biotechnology?",
+   "a": "Fast reproduction, have plasmids, can make complex molecules, few ethical concerns.",
+   "ext": false
+  },
+  {
+   "t": "21",
+   "q": "Why is pectinase used in juice making?",
+   "a": "Breaks down pectin in cell walls, releasing more juice and making it clearer.",
+   "ext": false
+  },
+  {
+   "t": "21",
+   "q": "Role of restriction enzymes and ligase in GM.",
+   "a": "Restriction enzymes cut DNA leaving sticky ends; ligase joins the human gene into the plasmid.",
+   "ext": true
+  },
+  {
+   "t": "21",
+   "q": "Conditions controlled in a fermenter.",
+   "a": "Temperature, pH, oxygen, nutrients, waste removal (sterile conditions).",
+   "ext": true
+  }
+ ]
+}

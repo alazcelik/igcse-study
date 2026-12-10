@@ -1,0 +1,773 @@
+{
+ "code": "0620",
+ "name": "Chemistry",
+ "tiers": [
+  "Core",
+  "Extended"
+ ],
+ "syllabusYears": "2026-2028",
+ "currentStructureFrom": 2016,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/Images/697205-2026-2028-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/595428-2023-2025-syllabus.pdf",
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-chemistry-0620/"
+ ],
+ "unverified": [
+  "That a Periodic Table is printed in every question paper is based on past papers; the syllabus prints the table but the extracted text did not state this explicitly.",
+  "currentStructureFrom = 2016 is based on search results describing the 2016-2018 syllabus (new Extended multiple-choice Paper 2, coursework withdrawn); the 2016 syllabus PDF itself was not opened. Timings/marks for 2018-2022 papers assumed identical to the 2023-2025 syllabus (which was checked).",
+  "The 2026-2028 syllabus (version 2, August 2026) says the Assessment Overview on page 9 'has been updated' without describing the change; the values recorded here come from that latest version and match 2023-2025."
+ ],
+ "changes": [
+  "2026-2028 has no substantial changes from 2023-2025: same papers, timings, marks and content. Past papers from 2023 onwards match the current content best.",
+  "Content was revised for first exams in 2023. If you use 2018-2022 papers, these were REMOVED (skip them): Brownian motion, carbon cycle, carbohydrates, hydrolysis of carbohydrates/proteins, radioactive isotopes as energy sources, soil acidity, sulfur sources and uses of SO₂, silver salts in photography, extraction of zinc, electricity from simple cells.",
+  "ADDED in 2023 (older papers have little practice): chemistry of the environment (water, fertilisers, air quality/climate), cooling curves, hydrogen-oxygen fuel cells, oxidation numbers, plastics, and thymolphthalein as an indicator.",
+  "Paper structure unchanged since 2016: Paper 1 (Core) or 2 (Extended) multiple choice, Paper 3 (Core) or 4 (Extended) theory, plus Paper 5 practical OR Paper 6 alternative to practical. Older papers have the same timings.",
+  "Qualitative analysis notes (ion, gas and flame tests) are provided only in Papers 5 and 6, so learn the tests for Papers 1-4. A Periodic Table is printed at the back of the question papers.",
+  "Core candidates are graded C to G; Extended candidates can achieve A* to G."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Multiple Choice (Core)",
+   "tier": "Core",
+   "duration": "45m",
+   "minutes": 45,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 3,
+   "name": "Theory (Core)",
+   "tier": "Core",
+   "duration": "1h 15m",
+   "minutes": 75,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Multiple Choice (Extended)",
+   "tier": "Extended",
+   "duration": "45m",
+   "minutes": 45,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 4,
+   "name": "Theory (Extended)",
+   "tier": "Extended",
+   "duration": "1h 15m",
+   "minutes": 75,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 5,
+   "name": "Practical Test",
+   "tier": "All",
+   "duration": "1h 15m",
+   "minutes": 75,
+   "marks": 40,
+   "weight": "20%",
+   "calculator": true,
+   "type": "practical"
+  },
+  {
+   "paper": 6,
+   "name": "Alternative to Practical",
+   "tier": "All",
+   "duration": "1h",
+   "minutes": 60,
+   "marks": 40,
+   "weight": "20%",
+   "calculator": true,
+   "type": "atp"
+  }
+ ],
+ "legacyComponents": [],
+ "topics": [
+  {
+   "id": "1",
+   "title": "States of matter",
+   "ext": false,
+   "notes": [
+    "Solids: fixed shape and volume, particles closely packed in a regular pattern, vibrating in place.",
+    "Liquids: fixed volume, take the container's shape; particles close together but randomly arranged and sliding past each other.",
+    "Gases: no fixed shape or volume; particles far apart, random, fast movement.",
+    "Changes of state: melting, boiling/evaporating, freezing, condensing. Evaporation happens at the surface below the boiling point.",
+    "Raising temperature increases gas volume (at fixed pressure); raising pressure decreases gas volume (at fixed temperature).",
+    "Diffusion: random movement of particles causes net spreading from high to low concentration.",
+    "[E] Heating/cooling curves: flat sections show a change of state, where energy goes into breaking (or is released by forming) forces between particles, so temperature stays constant.",
+    "[E] Lighter gas particles (lower Mr) diffuse faster, e.g. NH₃ (Mr 17) faster than HCl (Mr 36.5) — the white ring forms nearer the HCl end.",
+    "[E] Gas pressure comes from particles colliding with container walls; higher temperature means faster particles and more frequent, harder collisions."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Atoms, elements and compounds",
+   "ext": false,
+   "notes": [
+    "Element: one type of atom. Compound: two or more elements chemically bonded. Mixture: substances not chemically joined, separable physically.",
+    "Atom: nucleus of protons (charge +1, mass 1) and neutrons (0, mass 1), electrons (−1, mass 1/1840) in shells.",
+    "Proton (atomic) number = number of protons. Mass (nucleon) number = protons + neutrons.",
+    "Electron configuration (first 20 elements): shells hold 2, 8, 8 … Outer electrons = group number; number of shells = period.",
+    "Isotopes: same element, same protons, different numbers of neutrons. [E] They have identical chemical properties because they have the same electron configuration.",
+    "Ionic bonding (metal + non-metal): electrons transferred; strong electrostatic attraction between oppositely charged ions. High melting points; conduct when molten or aqueous, not solid.",
+    "[E] Ionic compounds form a giant lattice of alternating positive and negative ions.",
+    "Covalent bonding (non-metals): shared pairs of electrons. Simple molecules (H₂, Cl₂, H₂O, CH₄, NH₃, HCl) have low melting points and don't conduct. [E] Low melting point because of weak intermolecular forces (not because covalent bonds are weak).",
+    "Giant covalent: diamond (4 bonds per C, very hard — cutting tools); graphite (layers, delocalised electrons — conducts, lubricant, electrodes). [E] Silicon(IV) oxide is like diamond: hard, high melting point.",
+    "[E] Metallic bonding: attraction between positive metal ions in a lattice and a sea of delocalised electrons; explains conductivity and malleability (layers slide)."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Stoichiometry",
+   "ext": false,
+   "notes": [
+    "Molecular formula shows the actual number of each atom in a molecule. [E] Empirical formula is the simplest whole-number ratio.",
+    "Relative atomic mass Ar compares the average mass of an element's isotopes with 1/12 of a carbon-12 atom. Mr = sum of Ar values.",
+    "Balance equations by changing coefficients, never subscripts. State symbols: (s), (l), (g), (aq).",
+    "Concentration can be in g/dm³ or mol/dm³. 1 dm³ = 1000 cm³.",
+    "[E] One mole contains 6.02 × 10²³ particles (Avogadro constant). Moles = mass ÷ Mr.",
+    "[E] Molar gas volume = 24 dm³ at r.t.p., so moles of gas = volume (dm³) ÷ 24.",
+    "[E] Moles in solution = concentration (mol/dm³) × volume (dm³).",
+    "[E] Reacting masses: mass → moles → use the equation's ratio → moles → mass. Limiting reactant is the one used up first.",
+    "[E] Percentage yield = actual ÷ theoretical × 100; percentage purity = mass of pure substance ÷ mass of sample × 100.",
+    "[E] Titration calculations: find moles of the known solution, use the mole ratio, then find the unknown concentration."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Electrochemistry",
+   "ext": false,
+   "notes": [
+    "Electrolysis: breaking down an ionic compound, molten or in solution, using electricity.",
+    "Anode = positive electrode; cathode = negative electrode (memory: PANIC — positive anode, negative is cathode).",
+    "Metals or hydrogen form at the cathode; non-metals (other than hydrogen) at the anode.",
+    "Molten lead(II) bromide: lead at cathode, red-brown bromine at anode.",
+    "Concentrated aqueous sodium chloride: hydrogen at cathode, chlorine at anode (sodium hydroxide left in solution). Dilute sulfuric acid: hydrogen at cathode, oxygen at anode.",
+    "Electroplating: object to be plated is the cathode, the plating metal is the anode, electrolyte contains ions of the plating metal. Improves appearance and corrosion resistance.",
+    "[E] Electrons move through the external circuit; ions move through the electrolyte; electrons are gained at the cathode (reduction) and lost at the anode (oxidation).",
+    "[E] Half-equations: cathode Cu²⁺ + 2e⁻ → Cu; anode 2Cl⁻ → Cl₂ + 2e⁻; 4OH⁻ → O₂ + 2H₂O + 4e⁻.",
+    "[E] Aqueous copper(II) sulfate: with carbon electrodes, copper at cathode and oxygen at anode (blue colour fades); with copper electrodes, the anode dissolves and the cathode gains copper (colour stays).",
+    "[E] Dilute aqueous halide solutions give oxygen at the anode; concentrated ones give the halogen.",
+    "Hydrogen-oxygen fuel cell: produces electricity with water as the only product. [E] Pros vs petrol: no CO₂ at point of use, efficient. Cons: hydrogen hard to store, often made from fossil fuels, few refuelling stations."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Chemical energetics",
+   "ext": false,
+   "notes": [
+    "Exothermic reactions transfer thermal energy to the surroundings — temperature rises (e.g. combustion, neutralisation).",
+    "Endothermic reactions take in thermal energy — temperature falls (e.g. thermal decomposition, dissolving ammonium nitrate).",
+    "Reaction pathway diagrams: products lower than reactants = exothermic; higher = endothermic.",
+    "[E] Enthalpy change ΔH: negative for exothermic, positive for endothermic.",
+    "[E] Activation energy Ea: the minimum energy colliding particles need to react. Shown as the 'hump' from reactants to the peak.",
+    "[E] Bond breaking is endothermic; bond making is exothermic.",
+    "[E] ΔH = energy to break bonds − energy released making bonds. Negative result = exothermic.",
+    "Common mistake: drawing the ΔH arrow from the peak; it goes from reactants to products."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Chemical reactions",
+   "ext": false,
+   "notes": [
+    "Physical changes (e.g. melting, dissolving) make no new substance and are easily reversed; chemical changes make new substances.",
+    "Rate increases with higher concentration, higher gas pressure, larger surface area (smaller pieces), higher temperature, and a catalyst.",
+    "A catalyst speeds up a reaction and is unchanged at the end. Enzymes are biological catalysts.",
+    "Measuring rate: loss of mass (gas escaping) or volume of gas collected in a gas syringe over time.",
+    "[E] Collision theory: more particles per unit volume → more frequent collisions; higher temperature → more energy, so more collisions exceed Ea. A catalyst lowers Ea.",
+    "Reversible reactions use ⇌. Heating hydrated copper(II) sulfate (blue) gives anhydrous (white); adding water reverses it. Cobalt(II) chloride: blue anhydrous, pink hydrated.",
+    "[E] Equilibrium (closed system): forward and reverse rates are equal; concentrations stay constant.",
+    "[E] Position of equilibrium shifts to oppose a change: raising temperature favours the endothermic direction; raising pressure favours fewer gas molecules; a catalyst does not shift it.",
+    "[E] Haber process: N₂ + 3H₂ ⇌ 2NH₃; 450 °C, 200 atm, iron catalyst. N₂ from air, H₂ from methane.",
+    "[E] Contact process: 2SO₂ + O₂ ⇌ 2SO₃; 450 °C, 2 atm, vanadium(V) oxide catalyst. Conditions are a compromise between rate, yield, cost and safety.",
+    "Redox: oxidation is gain of oxygen, reduction is loss of oxygen. [E] Also: oxidation is loss of electrons/increase in oxidation number (OIL RIG).",
+    "[E] Oxidising agent is itself reduced; reducing agent is itself oxidised. Acidified KMnO₄ goes purple → colourless when it oxidises something; KI goes colourless → brown when oxidised."
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Acids, bases and salts",
+   "ext": false,
+   "notes": [
+    "Acids contain H⁺(aq); alkalis contain OH⁻(aq). Neutralisation: H⁺ + OH⁻ → H₂O.",
+    "Acid reactions: acid + metal → salt + hydrogen; acid + base → salt + water; acid + carbonate → salt + water + carbon dioxide.",
+    "Indicators: litmus red in acid, blue in alkali; methyl orange red in acid, yellow in alkali; thymolphthalein colourless in acid, blue in alkali.",
+    "pH scale: below 7 acidic, 7 neutral, above 7 alkaline. Use universal indicator to compare.",
+    "Bases are metal oxides or hydroxides; alkalis are soluble bases. Alkalis + ammonium salts release ammonia.",
+    "Oxides: non-metal oxides (CO₂, SO₂) are acidic; metal oxides (CuO, CaO) are basic. [E] Al₂O₃ and ZnO are amphoteric — react with both acids and bases.",
+    "[E] Acids are proton donors; bases are proton acceptors. Strong acid (HCl) fully dissociates; weak acid (ethanoic) partially dissociates.",
+    "Soluble salts: add excess insoluble base/metal/carbonate to acid, filter off excess, evaporate filtrate partially and crystallise. For alkali + acid use titration.",
+    "Solubility rules: all Na, K, NH₄⁺ salts and nitrates soluble; chlorides soluble except Ag and Pb; sulfates soluble except Ba, Ca, Pb; carbonates insoluble except Na, K, NH₄⁺.",
+    "[E] Insoluble salts by precipitation: mix two solutions, filter, wash, dry.",
+    "[E] Water of crystallisation: water in hydrated crystals, e.g. CuSO₄·5H₂O, CoCl₂·6H₂O."
+   ]
+  },
+  {
+   "id": "8",
+   "title": "The Periodic Table",
+   "ext": false,
+   "notes": [
+    "Elements are arranged in order of increasing proton number in periods (rows) and groups (columns).",
+    "Across a period, elements change from metallic to non-metallic.",
+    "Elements in a group have the same number of outer electrons, so similar chemical properties. Group number links to ion charge (Group I → +1, Group VII → −1).",
+    "Group I (Li, Na, K): soft metals; down the group melting point decreases, density increases, reactivity increases. React with water to give hydroxide + hydrogen.",
+    "Group VII (Cl, Br, I): diatomic non-metals; down the group density increases, reactivity decreases. Chlorine pale yellow-green gas, bromine red-brown liquid, iodine grey-black solid.",
+    "A more reactive halogen displaces a less reactive halide from solution, e.g. Cl₂ + 2KBr → 2KCl + Br₂ (orange solution).",
+    "Transition elements: high density, high melting points, coloured compounds, catalysts. [E] Variable oxidation numbers, e.g. iron(II) and iron(III).",
+    "Noble gases (Group VIII): unreactive, monatomic, because they have full outer shells.",
+    "Use trends to predict properties of unfamiliar elements (e.g. rubidium more reactive than potassium; astatine darker and less reactive than iodine)."
+   ]
+  },
+  {
+   "id": "9",
+   "title": "Metals",
+   "ext": false,
+   "notes": [
+    "Metals: good conductors of heat and electricity, malleable and ductile, usually high melting points. Non-metals: generally the opposite.",
+    "Uses: aluminium for aircraft (low density) and cables (low density, conducts) and food containers (resists corrosion); copper for wiring (conducts, ductile).",
+    "Alloys are mixtures of a metal with other elements: brass (copper + zinc), stainless steel (iron with chromium, nickel, carbon). Alloys are harder and stronger. [E] Different-sized atoms stop layers sliding.",
+    "Reactivity series: K, Na, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au.",
+    "K, Na, Ca react with cold water; Mg reacts with steam; metals above hydrogen react with dilute acid to make hydrogen; Cu, Ag, Au do not.",
+    "[E] A more reactive metal displaces a less reactive metal from its aqueous ions. Aluminium seems unreactive because of a protective oxide layer.",
+    "Rusting needs both water and oxygen, forming hydrated iron(III) oxide. Barrier methods: paint, grease, plastic coating.",
+    "[E] Galvanising coats iron with zinc; zinc is more reactive and corrodes first (sacrificial protection) by losing electrons instead of iron.",
+    "Blast furnace: coke burns to CO₂ (heat); CO₂ + C → 2CO; CO reduces iron(III) oxide to iron; limestone decomposes to CaO, which removes silica as slag. [E] Fe₂O₃ + 3CO → 2Fe + 3CO₂; CaO + SiO₂ → CaSiO₃.",
+    "Aluminium (ore bauxite) is extracted by electrolysis. [E] Aluminium oxide dissolved in molten cryolite lowers the operating temperature; carbon anodes burn away in oxygen and must be replaced; Al³⁺ + 3e⁻ → Al."
+   ]
+  },
+  {
+   "id": "10",
+   "title": "Chemistry of the environment",
+   "ext": false,
+   "notes": [
+    "Test for water: anhydrous copper(II) sulfate turns white → blue; anhydrous cobalt(II) chloride turns blue → pink. Pure water boils at 100 °C and freezes at 0 °C.",
+    "Distilled water is used in practicals because it contains fewer impurities than tap water.",
+    "Natural water may contain dissolved oxygen (good for aquatic life), metal compounds (some useful minerals, some toxic), plastics, sewage (microbes), nitrates and phosphates (cause deoxygenation).",
+    "Water treatment: sedimentation and filtration remove solids; carbon removes tastes and smells; chlorination kills microbes.",
+    "Fertilisers: ammonium salts and nitrates; NPK fertilisers provide nitrogen, phosphorus and potassium.",
+    "Clean dry air: about 78% nitrogen, 21% oxygen, the rest noble gases and carbon dioxide.",
+    "Pollutant sources: CO₂ (complete combustion), CO and particulates (incomplete combustion), methane (decomposition, livestock), oxides of nitrogen (car engines), SO₂ (burning fuels containing sulfur).",
+    "Effects: CO₂ and methane → global warming and climate change; CO is toxic; particulates → respiratory problems and cancer; NOx → acid rain and smog; SO₂ → acid rain.",
+    "Reduce climate change: plant trees, less livestock, fewer fossil fuels, more hydrogen and renewables. Reduce acid rain: catalytic converters, low-sulfur fuels, flue gas desulfurisation with calcium oxide.",
+    "[E] Greenhouse effect: Earth emits thermal (infrared) energy; CO₂ and methane absorb and re-emit it, reducing energy lost to space.",
+    "[E] NOx forms when N₂ and O₂ react at high temperature in engines; catalytic converters remove it, e.g. 2CO + 2NO → 2CO₂ + N₂.",
+    "Photosynthesis: carbon dioxide + water → glucose + oxygen (light, chlorophyll). [E] 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
+   ]
+  },
+  {
+   "id": "11",
+   "title": "Organic chemistry",
+   "ext": false,
+   "notes": [
+    "Homologous series: same functional group and general formula, similar chemical properties, trend in physical properties. Alkanes CₙH₂ₙ₊₂, alkenes CₙH₂ₙ.",
+    "Names: meth-, eth-, prop-, but- = 1, 2, 3, 4 carbons; endings -ane, -ene, -ol, -oic acid. [E] Structural isomers have the same molecular formula but different structures; esters are named alcohol part + acid part, e.g. ethyl ethanoate.",
+    "Fossil fuels: coal, natural gas (mainly methane), petroleum. Fractional distillation separates petroleum; up the column chains get shorter, more volatile, lower boiling point and less viscous.",
+    "Fractions and uses: refinery gas (heating/cooking), petrol (cars), naphtha (chemical feedstock), kerosene (jet fuel), diesel, fuel oil (ships/home heating), lubricating oil, bitumen (roads).",
+    "Alkanes are saturated (single C–C bonds) and fairly unreactive apart from combustion and substitution with chlorine. [E] Substitution with Cl₂ needs UV light (photochemical).",
+    "Cracking breaks long alkanes into shorter alkanes and alkenes (plus hydrogen) using high temperature and a catalyst; meets demand for petrol and makes alkenes for polymers.",
+    "Alkenes are unsaturated (C=C). Test: aqueous bromine turns orange → colourless. [E] Addition reactions with bromine, hydrogen (nickel catalyst) and steam (acid catalyst).",
+    "Ethanol made by fermentation (glucose, yeast, 25-35 °C, no oxygen) or by adding steam to ethene (300 °C, 60 atm, acid catalyst). Used as a solvent and fuel. [E] Fermentation: renewable but slow and impure; hydration: fast and pure but uses non-renewable ethene.",
+    "Ethanoic acid reacts like other acids with metals, bases and carbonates (salts are ethanoates). [E] Made by oxidising ethanol (acidified KMnO₄ or bacteria); carboxylic acid + alcohol → ester + water with an acid catalyst.",
+    "Polymers are large molecules made from monomers. Poly(ethene) is an addition polymer. Plastics cause problems in landfill, in oceans and give toxic gases when burned.",
+    "[E] Condensation polymers release a small molecule (water) as they form: nylon (polyamide, from dicarboxylic acid + diamine), PET (polyester, from dicarboxylic acid + diol). PET can be broken back into monomers and re-polymerised.",
+    "[E] Proteins are natural polyamides made from amino acids."
+   ]
+  },
+  {
+   "id": "12",
+   "title": "Experimental techniques and chemical analysis",
+   "ext": false,
+   "notes": [
+    "Apparatus: stop-watch (time), thermometer (temperature), balance (mass), burette, volumetric pipette, measuring cylinder, gas syringe (volume).",
+    "Key terms: solvent, solute, solution, saturated solution, residue (left after filtering/evaporating), filtrate (passes through the filter).",
+    "Titration: volumetric pipette for a fixed volume of one solution, burette for adding the other, indicator to show the end-point.",
+    "Chromatography: spot on a pencil baseline above the solvent level; a pure substance gives one spot. [E] Rf = distance moved by substance ÷ distance moved by solvent; colourless substances need a locating agent.",
+    "Separation: filtration (insoluble solid from liquid), crystallisation (soluble salt from solution), simple distillation (solvent from solution), fractional distillation (miscible liquids with different boiling points).",
+    "Purity: pure substances have sharp, fixed melting and boiling points; impurities lower the melting point and raise the boiling point, and spread the range.",
+    "Anion tests: carbonate — add acid, gas turns limewater milky; halides — nitric acid + silver nitrate: chloride white, bromide cream, iodide yellow ppt; sulfate — nitric acid + barium nitrate: white ppt; nitrate — NaOH + aluminium foil, warm: ammonia given off; sulfite — decolourises acidified KMnO₄.",
+    "Cation tests with NaOH(aq): Cu²⁺ light blue ppt; Fe²⁺ green ppt; Fe³⁺ red-brown ppt; Ca²⁺ white ppt (insoluble in excess); Al³⁺ and Zn²⁺ white ppt soluble in excess; Cr³⁺ green ppt soluble in excess; NH₄⁺ gives ammonia on warming.",
+    "With NH₃(aq): Zn²⁺ white ppt dissolves in excess; Al³⁺ white ppt does not; Cu²⁺ light blue ppt dissolves to give a dark blue solution; Ca²⁺ no or very slight ppt.",
+    "Gas tests: NH₃ turns damp red litmus blue; CO₂ turns limewater milky; Cl₂ bleaches damp litmus; H₂ 'pops' with a lighted splint; O₂ relights a glowing splint; SO₂ turns acidified KMnO₄ colourless.",
+    "Flame tests: Li red, Na yellow, K lilac, Ca orange-red, Ba light green, Cu blue-green."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "Describe particle arrangement and motion in a liquid.",
+   "a": "Close together, randomly arranged, moving around and sliding past each other.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Why does temperature stay constant while a solid melts?",
+   "a": "Energy is used to overcome forces between particles rather than raise kinetic energy.",
+   "ext": true
+  },
+  {
+   "t": "1",
+   "q": "Which diffuses faster, NH₃ or HCl? Why?",
+   "a": "NH₃: lower Mr (17 vs 36.5), so particles move faster.",
+   "ext": true
+  },
+  {
+   "t": "1",
+   "q": "Effect of increasing temperature on gas volume at constant pressure?",
+   "a": "Volume increases — particles move faster and spread out.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Relative charge and mass of proton, neutron, electron.",
+   "a": "Proton +1, 1; neutron 0, 1; electron −1, about 1/1840.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Electron configuration of Mg²⁺.",
+   "a": "2,8 (magnesium 2,8,2 loses 2 electrons).",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Define isotopes.",
+   "a": "Atoms of the same element with the same number of protons but different numbers of neutrons.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Cl has isotopes ³⁵Cl (75%) and ³⁷Cl (25%). Calculate Ar.",
+   "a": "(35 × 75 + 37 × 25) ÷ 100 = 35.5",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "Why do ionic compounds conduct when molten but not solid?",
+   "a": "When molten, ions are free to move and carry charge; in the solid they are fixed in a lattice.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why does graphite conduct electricity?",
+   "a": "Each C bonds to 3 others, leaving delocalised electrons that move between layers.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why do simple molecular substances have low melting points?",
+   "a": "Weak intermolecular forces need little energy to overcome (covalent bonds are not broken).",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "Describe metallic bonding.",
+   "a": "Electrostatic attraction between a lattice of positive metal ions and a sea of delocalised electrons.",
+   "ext": true
+  },
+  {
+   "t": "3",
+   "q": "Mr of CaCO₃ (Ca 40, C 12, O 16).",
+   "a": "40 + 12 + 48 = 100",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Moles in 8.8 g of CO₂.",
+   "a": "8.8 ÷ 44 = 0.2 mol",
+   "ext": true
+  },
+  {
+   "t": "3",
+   "q": "Volume of 0.5 mol of a gas at r.t.p.",
+   "a": "0.5 × 24 = 12 dm³",
+   "ext": true
+  },
+  {
+   "t": "3",
+   "q": "Moles in 25.0 cm³ of 0.100 mol/dm³ NaOH.",
+   "a": "0.0250 × 0.100 = 0.00250 mol",
+   "ext": true
+  },
+  {
+   "t": "3",
+   "q": "Empirical formula: 2.4 g C and 0.6 g H.",
+   "a": "C 0.2 mol, H 0.6 mol → ratio 1 : 3 → CH₃",
+   "ext": true
+  },
+  {
+   "t": "3",
+   "q": "Theoretical yield 20 g, actual 15 g. Percentage yield?",
+   "a": "15 ÷ 20 × 100 = 75%",
+   "ext": true
+  },
+  {
+   "t": "3",
+   "q": "Trap: balancing H₂ + O₂ → H₂O by writing H₂O₂.",
+   "a": "Never change formulas; change coefficients: 2H₂ + O₂ → 2H₂O.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Products of electrolysis of molten lead(II) bromide.",
+   "a": "Lead at the cathode; bromine (red-brown) at the anode.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Products from concentrated aqueous NaCl (inert electrodes).",
+   "a": "Hydrogen at cathode, chlorine at anode; sodium hydroxide solution remains.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "How do you electroplate a key with copper?",
+   "a": "Key = cathode, copper = anode, copper(II) sulfate electrolyte, pass current.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Half-equation at the cathode in copper sulfate electrolysis.",
+   "a": "Cu²⁺ + 2e⁻ → Cu (reduction)",
+   "ext": true
+  },
+  {
+   "t": "4",
+   "q": "Electrolysis of CuSO₄ with copper electrodes: what happens?",
+   "a": "Anode loses mass (Cu → Cu²⁺ + 2e⁻), cathode gains copper; solution stays blue.",
+   "ext": true
+  },
+  {
+   "t": "4",
+   "q": "Only product of a hydrogen-oxygen fuel cell?",
+   "a": "Water.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Exothermic vs endothermic: temperature change of surroundings?",
+   "a": "Exothermic: temperature rises. Endothermic: temperature falls.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Define activation energy.",
+   "a": "The minimum energy colliding particles must have to react.",
+   "ext": true
+  },
+  {
+   "t": "5",
+   "q": "Bonds broken need 1000 kJ; bonds made release 1200 kJ. ΔH?",
+   "a": "1000 − 1200 = −200 kJ/mol (exothermic)",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "Five ways to increase rate.",
+   "a": "Higher concentration, higher gas pressure, larger surface area, higher temperature, add a catalyst.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Explain why higher temperature increases rate.",
+   "a": "Particles have more kinetic energy, collide more often, and more collisions have energy ≥ Ea.",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "How does a catalyst work?",
+   "a": "Provides a pathway with lower activation energy; it is not used up.",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "Haber process equation and conditions.",
+   "a": "N₂ + 3H₂ ⇌ 2NH₃; 450 °C, 200 atm, iron catalyst.",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "Contact process conditions.",
+   "a": "2SO₂ + O₂ ⇌ 2SO₃; 450 °C, 2 atm, vanadium(V) oxide catalyst.",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "Pressure increased for N₂ + 3H₂ ⇌ 2NH₃: effect on equilibrium?",
+   "a": "Shifts right (fewer gas moles: 4 → 2), more ammonia.",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "Hydrated copper(II) sulfate is heated. Observation?",
+   "a": "Blue crystals turn white (anhydrous); adding water turns it blue again.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Define oxidation in terms of electrons.",
+   "a": "Loss of electrons (OIL RIG), or an increase in oxidation number.",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "In CuO + H₂ → Cu + H₂O, which is reduced?",
+   "a": "Copper(II) oxide is reduced (loses oxygen); hydrogen is oxidised.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Acid + carbonate products?",
+   "a": "Salt + water + carbon dioxide.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Colour of thymolphthalein in alkali? In acid?",
+   "a": "Blue in alkali; colourless in acid.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Strong vs weak acid.",
+   "a": "Strong acid fully dissociates in water (HCl); weak acid partially dissociates (ethanoic acid).",
+   "ext": true
+  },
+  {
+   "t": "7",
+   "q": "What is an amphoteric oxide? Give two.",
+   "a": "Reacts with both acids and bases to give salt + water: Al₂O₃, ZnO.",
+   "ext": true
+  },
+  {
+   "t": "7",
+   "q": "How do you make pure copper(II) sulfate crystals from CuO?",
+   "a": "Add excess CuO to warm dilute H₂SO₄, filter off excess, heat filtrate to saturation, cool to crystallise, dry crystals.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Is lead(II) chloride soluble? Barium sulfate?",
+   "a": "Both insoluble (chlorides except Ag/Pb; sulfates except Ba/Ca/Pb).",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Trend in reactivity down Group I and down Group VII.",
+   "a": "Group I: increases. Group VII: decreases.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Chlorine added to potassium iodide solution. Observation and why?",
+   "a": "Solution turns brown (iodine forms); chlorine is more reactive and displaces iodide.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Why are noble gases unreactive?",
+   "a": "They have full outer electron shells.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Four properties of transition elements.",
+   "a": "High density, high melting point, coloured compounds, act as catalysts. [E] Variable oxidation numbers.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Why is aluminium used for overhead cables?",
+   "a": "Low density and good electrical conductivity.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Why are alloys harder than pure metals?",
+   "a": "Different-sized atoms disrupt the layers so they can't slide over each other.",
+   "ext": true
+  },
+  {
+   "t": "9",
+   "q": "Conditions needed for rusting.",
+   "a": "Water and oxygen.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "How does galvanising protect iron even when scratched?",
+   "a": "Zinc is more reactive, so it loses electrons and corrodes instead of iron (sacrificial protection).",
+   "ext": true
+  },
+  {
+   "t": "9",
+   "q": "Role of limestone in the blast furnace.",
+   "a": "Decomposes to calcium oxide, which reacts with silica impurities to form slag.",
+   "ext": true
+  },
+  {
+   "t": "9",
+   "q": "Why is cryolite used in aluminium extraction?",
+   "a": "It dissolves aluminium oxide and lowers the melting point, saving energy.",
+   "ext": true
+  },
+  {
+   "t": "9",
+   "q": "Why does aluminium seem less reactive than expected?",
+   "a": "A thin protective oxide layer stops further reaction.",
+   "ext": true
+  },
+  {
+   "t": "10",
+   "q": "Chemical test for water.",
+   "a": "Anhydrous copper(II) sulfate white → blue, or cobalt(II) chloride blue → pink.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Three stages of water treatment.",
+   "a": "Sedimentation/filtration (solids), carbon (taste and odour), chlorination (kill microbes).",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Source and effect of carbon monoxide.",
+   "a": "Incomplete combustion of carbon fuels; toxic.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "How do greenhouse gases cause global warming?",
+   "a": "They absorb thermal energy emitted by Earth and re-emit it, reducing heat lost to space.",
+   "ext": true
+  },
+  {
+   "t": "10",
+   "q": "How do catalytic converters reduce pollution?",
+   "a": "Convert NO and CO to N₂ and CO₂, e.g. 2CO + 2NO → 2CO₂ + N₂.",
+   "ext": true
+  },
+  {
+   "t": "10",
+   "q": "Percentage of nitrogen and oxygen in clean air.",
+   "a": "About 78% nitrogen and 21% oxygen.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "General formula of alkanes and alkenes.",
+   "a": "Alkanes CₙH₂ₙ₊₂; alkenes CₙH₂ₙ.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Test for an alkene.",
+   "a": "Aqueous bromine turns from orange to colourless.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Why is cracking carried out?",
+   "a": "To make more useful short-chain fuels like petrol (higher demand) and alkenes for polymers.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Conditions for fermentation.",
+   "a": "Aqueous glucose, yeast, 25-35 °C, absence of oxygen.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Ethene + steam: conditions and product.",
+   "a": "300 °C, 60 atm (6000 kPa), acid catalyst; ethanol.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Name the ester from ethanol and propanoic acid.",
+   "a": "Ethyl propanoate.",
+   "ext": true
+  },
+  {
+   "t": "11",
+   "q": "Addition vs condensation polymerisation.",
+   "a": "Addition: one product only, monomers have C=C. Condensation: a small molecule (e.g. water) is also produced; monomers have two functional groups.",
+   "ext": true
+  },
+  {
+   "t": "11",
+   "q": "How does an alkane react with chlorine?",
+   "a": "Substitution in UV light: e.g. CH₄ + Cl₂ → CH₃Cl + HCl.",
+   "ext": true
+  },
+  {
+   "t": "12",
+   "q": "Calculate Rf: spot 3.0 cm, solvent front 7.5 cm.",
+   "a": "3.0 ÷ 7.5 = 0.40",
+   "ext": true
+  },
+  {
+   "t": "12",
+   "q": "Why is the chromatography baseline drawn in pencil?",
+   "a": "Ink would dissolve in the solvent and run; pencil doesn't.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "Test for sulfate ions.",
+   "a": "Acidify with dilute nitric acid, add aqueous barium nitrate: white precipitate.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "Halide tests with silver nitrate: colours.",
+   "a": "Chloride white, bromide cream, iodide yellow precipitate.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "NaOH(aq) added to Fe³⁺ and Fe²⁺ solutions.",
+   "a": "Fe³⁺: red-brown precipitate. Fe²⁺: green precipitate.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "How do you tell Al³⁺ from Zn²⁺?",
+   "a": "Both white ppt soluble in excess NaOH; with aqueous ammonia, Zn²⁺ ppt dissolves in excess but Al³⁺ ppt does not.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "Test for hydrogen and for oxygen.",
+   "a": "Hydrogen: lighted splint gives a squeaky pop. Oxygen: relights a glowing splint.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "Flame colours of Na⁺, K⁺, Li⁺, Cu²⁺.",
+   "a": "Na⁺ yellow, K⁺ lilac, Li⁺ red, Cu²⁺ blue-green.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "How can you tell if a substance is pure?",
+   "a": "It melts/boils at a sharp fixed temperature matching data; one spot in chromatography.",
+   "ext": false
+  }
+ ]
+}

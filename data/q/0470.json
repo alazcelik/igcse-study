@@ -1,0 +1,2027 @@
+{
+ "code": "0470",
+ "questions": [
+  {
+   "id": "0470-1",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "In Paper 1, how many questions do you answer?",
+   "options": [
+    "Two from Section A (core) and one from Section B (depth study)",
+    "Three from Section A only",
+    "One from each of four sections",
+    "Four from Section B"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Paper 1 (2h, 60 marks): two core questions plus one depth-study question, 20 marks each."
+  },
+  {
+   "id": "0470-2",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "How many marks is part (c) 'How far do you agree?' worth in a Paper 1 question?",
+   "options": [
+    "4",
+    "6",
+    "10",
+    "15"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Parts are (a) 4 marks describe, (b) 6 marks explain why, (c) 10 marks evaluation."
+  },
+  {
+   "id": "0470-3",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Paper 4 (Alternative to Coursework) part (b) asks you to:",
+   "options": [
+    "Describe a source",
+    "Complete a timeline",
+    "Write an account worth 4 marks",
+    "Discuss the importance or impact of something, for 25 marks"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Paper 4: (a) 'Write an account of...' 15 marks, (b) 'Discuss the importance/impact of...' 25 marks."
+  },
+  {
+   "id": "0470-4",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how to structure a high-scoring answer to a 10-mark 'How far do you agree?' question. [4]",
+   "marks": 4,
+   "points": [
+    "Explain the side that agrees, with specific evidence",
+    "Explain the opposing side / other factors, with specific evidence",
+    "Each point explained and linked to the question, not just described",
+    "Reach a supported judgement on 'how far', weighing the factors",
+    "Spend the most time on part (c) (about half the 40 minutes)"
+   ],
+   "keywords": [
+    [
+     "agree",
+     "one side",
+     "support"
+    ],
+    [
+     "other side",
+     "disagree",
+     "other factor",
+     "however"
+    ],
+    [
+     "explain",
+     "link",
+     "analys"
+    ],
+    [
+     "judgement",
+     "conclusion",
+     "how far",
+     "weigh"
+    ],
+    [
+     "time",
+     "minutes"
+    ]
+   ],
+   "model": "First explain, with specific evidence, why the statement can be supported. Then explain other factors or the opposing view, again with precise detail, making sure each paragraph explains how the evidence links to the question rather than just describing events. Finally reach a judgement on 'how far', weighing which side or factor was more important and why."
+  },
+  {
+   "id": "0470-5",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "What are the June 2027 Paper 2 prescribed topics?",
+   "options": [
+    "Option A: unification of Germany; Option B: the League of Nations",
+    "Option A: overseas empires in the 19th century; Option B: USSR control over Eastern Europe, 1948-c.1989",
+    "Option A: the US Civil War; Option B: the Cuban Missile Crisis",
+    "Option A: 1848 revolutions; Option B: the Treaty of Versailles"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "For June 2027: Option A overseas empires; Option B USSR control over Eastern Europe 1948-c.1989."
+  },
+  {
+   "id": "0470-6",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which statement about the usefulness of a biased source is most accurate?",
+   "options": [
+    "A biased source is always useless",
+    "Usefulness depends only on the date",
+    "Only photographs are useful",
+    "A biased source can be useful because it reveals the attitudes or purpose of its creator"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Usefulness is about what the source can tell a historian; even one-sided sources reveal attitudes and purposes."
+  },
+  {
+   "id": "0470-7",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Source A (invented for practice): from a letter by a missionary working in the Congo, 1903, sent to a newspaper in Britain.\n'In the villages along the river, men are forced to collect rubber for the state. If the quota is not met, soldiers burn huts and take hostages. I have seen children who have lost their parents to this system. The world must know what is being done here in the name of trade.'\n\nSource B (invented for practice): from a statement issued by officials of the Congo Free State, 1904.\n'The government of the Congo has brought roads, order and the end of the slave raids that once troubled this land. Isolated cases of harsh conduct by agents have been punished. Stories spread by foreign critics are exaggerated by those who envy the success of our enterprise.'\n\nHow far do Sources A and B agree about conditions in the Congo? Explain your answer. [6]",
+   "marks": 6,
+   "points": [
+    "Disagreement: A says abuse is systematic ('this system'); B says only 'isolated cases'",
+    "Disagreement: A describes forced labour, burning huts, hostages; B claims the state brought order and roads",
+    "Disagreement: A wants publicity ('the world must know'); B dismisses critics as exaggerating/envious",
+    "Agreement: both admit some harsh conduct by state agents/soldiers takes place",
+    "Agreement: both link events to economic enterprise/trade (rubber, 'our enterprise')",
+    "Judgement: they mostly disagree on scale and responsibility, explained by provenance (missionary critic vs officials defending the state)"
+   ],
+   "keywords": [
+    [
+     "system",
+     "isolated"
+    ],
+    [
+     "hut",
+     "hostage",
+     "forced",
+     "order",
+     "road"
+    ],
+    [
+     "world must know",
+     "exaggerat",
+     "envy",
+     "critic"
+    ],
+    [
+     "both",
+     "harsh",
+     "admit"
+    ],
+    [
+     "trade",
+     "enterprise",
+     "rubber",
+     "econom"
+    ],
+    [
+     "mostly disagree",
+     "judgement",
+     "provenance",
+     "missionary",
+     "official"
+    ]
+   ],
+   "model": "The sources mostly disagree. Source A claims abuse is built into 'this system', describing forced rubber collection, burned huts and hostages, whereas Source B insists there were only 'isolated cases' and that the state brought roads and order. Source A demands that 'the world must know', but Source B dismisses such reports as exaggerated by envious foreigners. However, there is some agreement: B admits 'harsh conduct by agents', which partly supports A, and both link events in the Congo to trade and economic enterprise. Overall they disagree about the scale and responsibility for abuse, which is unsurprising since A was written by a critical missionary and B by officials defending the regime."
+  },
+  {
+   "id": "0470-8",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Source B (invented for practice): from a statement issued by officials of the Congo Free State, 1904.\n'The government of the Congo has brought roads, order and the end of the slave raids that once troubled this land. Isolated cases of harsh conduct by agents have been punished. Stories spread by foreign critics are exaggerated by those who envy the success of our enterprise.'\n\nWhy do you think this source was issued in 1904? Use the source and your knowledge. [5]",
+   "marks": 5,
+   "points": [
+    "Purpose: to defend the Congo Free State's reputation / deny systematic abuse",
+    "Context: growing international criticism and reports of atrocities and forced labour in Leopold II's Congo",
+    "Audience: foreign governments and public opinion, to prevent intervention or loss of control",
+    "Method: stresses benefits (roads, ending slave raids) to justify rule with 'civilising' claims",
+    "Method: blames 'foreign critics' and envy to discredit opponents",
+    "Link to outcome: pressure eventually led Belgium to take over the Congo in 1908"
+   ],
+   "keywords": [
+    [
+     "defend",
+     "reputation",
+     "deny"
+    ],
+    [
+     "criticism",
+     "atrocit",
+     "reports",
+     "forced labour"
+    ],
+    [
+     "audience",
+     "foreign",
+     "public opinion",
+     "intervention"
+    ],
+    [
+     "road",
+     "slave raid",
+     "civilis",
+     "benefit"
+    ],
+    [
+     "critic",
+     "envy",
+     "discredit"
+    ],
+    [
+     "1908",
+     "belgium"
+    ]
+   ],
+   "model": "The statement was issued to defend the Congo Free State against mounting international criticism of forced labour and atrocities under Leopold II. It aimed to reassure foreign governments and the public, presenting the regime as civilising by stressing roads, order and the end of slave raids, while admitting only 'isolated cases' that had been punished. By claiming critics were envious and exaggerating, it tried to discredit opponents such as missionaries and prevent outside intervention. The pressure continued, however, and Belgium took control of the Congo in 1908."
+  },
+  {
+   "id": "0470-9",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "What did Article 231 of the Treaty of Versailles state?",
+   "options": [
+    "Germany accepted blame for causing the war",
+    "Germany must reduce its army to 100,000 men",
+    "Germany must join the League of Nations",
+    "Austria and Germany must unite"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The war guilt clause justified reparations."
+  },
+  {
+   "id": "0470-10",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "At what figure were German reparations set in 1921?",
+   "options": [
+    "13 billion gold marks",
+    "132 billion gold marks",
+    "6.6 billion gold marks",
+    "100 billion pounds"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "132 billion gold marks, about 6.6 billion pounds."
+  },
+  {
+   "id": "0470-11",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which leader most wanted a weak Germany to guarantee his country's security?",
+   "options": [
+    "Wilson",
+    "Lloyd George",
+    "Clemenceau",
+    "Orlando"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Clemenceau (France) wanted security after the devastation of northern France."
+  },
+  {
+   "id": "0470-12",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the military terms of the Treaty of Versailles. [4]",
+   "marks": 4,
+   "points": [
+    "Army limited to 100,000 men",
+    "No conscription",
+    "No tanks, no air force, no submarines",
+    "Navy limited to six battleships",
+    "Rhineland demilitarised"
+   ],
+   "keywords": [
+    [
+     "100,000",
+     "100 000"
+    ],
+    [
+     "conscription"
+    ],
+    [
+     "tank",
+     "air force",
+     "submarine"
+    ],
+    [
+     "six battleship",
+     "battleship"
+    ],
+    [
+     "rhineland",
+     "demilitar"
+    ]
+   ],
+   "model": "Germany's army was limited to 100,000 men and conscription was banned. It could have no tanks, no air force and no submarines, and its navy was restricted to six battleships. The Rhineland was demilitarised, so no German troops could be stationed there."
+  },
+  {
+   "id": "0470-13",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why many Germans resented the Treaty of Versailles. [6]",
+   "marks": 6,
+   "points": [
+    "It was a 'Diktat': Germany was not invited to negotiate, so it felt imposed",
+    "War guilt clause was humiliating, blaming Germany alone",
+    "Reparations of 132 billion gold marks were seen as crippling / linked to later economic crisis (Ruhr, hyperinflation 1923)",
+    "Territorial losses: Alsace-Lorraine, Polish Corridor, colonies; about 13% of land and 10% of population",
+    "Military restrictions left Germany feeling defenceless / national pride hurt",
+    "Self-determination seemed applied unfairly, e.g. Anschluss banned and Germans placed under foreign rule",
+    "Many did not believe Germany had been defeated militarily (army not beaten in the field), so the terms seemed unjust"
+   ],
+   "keywords": [
+    [
+     "diktat",
+     "negotiat",
+     "not invited"
+    ],
+    [
+     "guilt",
+     "231",
+     "blame"
+    ],
+    [
+     "reparation",
+     "132",
+     "hyperinflation",
+     "ruhr"
+    ],
+    [
+     "territor",
+     "alsace",
+     "corridor",
+     "colon",
+     "13%"
+    ],
+    [
+     "army",
+     "military",
+     "defenceless",
+     "pride"
+    ],
+    [
+     "self-determination",
+     "anschluss"
+    ],
+    [
+     "not defeated",
+     "stab",
+     "shock"
+    ]
+   ],
+   "model": "Germans resented the treaty partly because it was a 'Diktat': Germany had no say in the terms, so it seemed imposed rather than agreed. The war guilt clause, Article 231, was humiliating because it blamed Germany alone for a war many Germans saw as defensive, and it justified reparations of 132 billion gold marks, which seemed designed to cripple the economy and were linked to the Ruhr occupation and hyperinflation of 1923. Germany also lost about 13% of its European land, including Alsace-Lorraine and the Polish Corridor, and all its colonies. Finally, the military limits, such as a 100,000-man army, left Germans feeling defenceless and wounded national pride, especially since Wilson's principle of self-determination was not applied to Germans who wished to unite with Austria."
+  },
+  {
+   "id": "0470-14",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which event showed that a great power could bully the League in the 1920s?",
+   "options": [
+    "Corfu (1923)",
+    "Aaland Islands (1921)",
+    "Bulgaria (1925)",
+    "The work of the ILO"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Mussolini occupied Corfu; Greece was made to pay compensation through the Conference of Ambassadors."
+  },
+  {
+   "id": "0470-15",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "What was the Lytton Report (1932)?",
+   "options": [
+    "A plan for disarmament",
+    "A treaty ending the Abyssinian crisis",
+    "The League's investigation which condemned Japan's actions in Manchuria",
+    "The founding document of the League"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "It condemned Japan; Japan left the League in 1933 and no effective action followed."
+  },
+  {
+   "id": "0470-16",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the structure of the League of Nations. [4]",
+   "marks": 4,
+   "points": [
+    "Assembly: all members, met annually, one vote each",
+    "Council: smaller body with permanent members Britain, France, Italy, Japan",
+    "Secretariat: civil service/administration",
+    "Permanent Court of International Justice: legal disputes",
+    "Agencies/commissions such as the International Labour Organisation",
+    "Headquarters in Geneva; decisions needed unanimity"
+   ],
+   "keywords": [
+    [
+     "assembly"
+    ],
+    [
+     "council",
+     "permanent"
+    ],
+    [
+     "secretariat"
+    ],
+    [
+     "court",
+     "justice"
+    ],
+    [
+     "ilo",
+     "labour",
+     "agenc",
+     "commission"
+    ],
+    [
+     "geneva",
+     "unanim"
+    ]
+   ],
+   "model": "The League, based in Geneva, had an Assembly in which every member state had a vote, and a smaller Council with permanent members Britain, France, Italy and Japan that dealt with crises. The Secretariat carried out administration, the Permanent Court of International Justice settled legal disputes, and agencies such as the International Labour Organisation worked on social issues. Most decisions required unanimity."
+  },
+  {
+   "id": "0470-17",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why the League failed to stop Italy's invasion of Abyssinia (1935-36). [6]",
+   "marks": 6,
+   "points": [
+    "Sanctions excluded oil, the resource Italy most needed for its war",
+    "Britain kept the Suez Canal open, so Italian supplies kept flowing",
+    "Britain and France wanted Mussolini as an ally against Hitler, so acted half-heartedly",
+    "The secret Hoare-Laval Pact to give Italy much of Abyssinia destroyed trust",
+    "The League had no army of its own / USA not a member, so sanctions had limited bite",
+    "The Depression made states reluctant to impose economic sanctions that hurt their own trade",
+    "Decisions were slow; Italy completed its conquest before action took effect"
+   ],
+   "keywords": [
+    [
+     "oil"
+    ],
+    [
+     "suez"
+    ],
+    [
+     "ally",
+     "hitler",
+     "mussolini"
+    ],
+    [
+     "hoare",
+     "laval"
+    ],
+    [
+     "no army",
+     "usa",
+     "america"
+    ],
+    [
+     "depression",
+     "trade"
+    ],
+    [
+     "slow",
+     "conquest",
+     "complete"
+    ]
+   ],
+   "model": "The League failed partly because its sanctions were weak: they did not include oil, which Italy needed to fuel its army, and Britain left the Suez Canal open so Italian troops and supplies continued to reach Africa. This was because Britain and France were more concerned with keeping Mussolini as an ally against Hitler than defending Abyssinia. Their secret Hoare-Laval Pact, which proposed handing much of Abyssinia to Italy, became public and destroyed trust in the League. Without an army or US membership, and with members reluctant to hurt their own trade during the Depression, the League could not force Italy to stop, and Italy completed its conquest in 1936."
+  },
+  {
+   "id": "0470-18",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "When did Germany remilitarise the Rhineland?",
+   "options": [
+    "January 1935",
+    "September 1938",
+    "March 1938",
+    "March 1936"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "March 1936, breaking Versailles and Locarno; Britain and France did nothing."
+  },
+  {
+   "id": "0470-19",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "What did the Munich Agreement (September 1938) do?",
+   "options": [
+    "United Germany and Austria",
+    "Gave the Sudetenland to Germany without Czechoslovakia being consulted",
+    "Divided Poland between Germany and the USSR",
+    "Returned the Saar to Germany"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The Sudetenland was handed to Germany; Czechoslovakia was not consulted."
+  },
+  {
+   "id": "0470-20",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why was the Nazi-Soviet Pact (23 August 1939) important for Hitler?",
+   "options": [
+    "It brought Britain onto his side",
+    "It allowed Anschluss",
+    "It ended the Spanish Civil War",
+    "It meant he did not fear a two-front war when invading Poland"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Non-aggression plus a secret plan to divide Poland freed Hitler from the threat of war with the USSR."
+  },
+  {
+   "id": "0470-21",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why Britain followed a policy of appeasement in the 1930s. [6]",
+   "marks": 6,
+   "points": [
+    "Memories of the horrors of the First World War / public desire to avoid another war",
+    "Belief that the Treaty of Versailles had been too harsh, so some German demands seemed fair",
+    "Fear of communism - a strong Germany seen as a barrier to the USSR",
+    "Britain was unprepared militarily and needed time to rearm",
+    "Economic problems of the Depression made war unaffordable",
+    "Empire/Dominions unwilling to support war; USA isolationist; France unreliable ally"
+   ],
+   "keywords": [
+    [
+     "first world war",
+     "memor",
+     "avoid war",
+     "horror"
+    ],
+    [
+     "versailles",
+     "harsh",
+     "fair"
+    ],
+    [
+     "communis",
+     "ussr",
+     "soviet"
+    ],
+    [
+     "unprepared",
+     "rearm",
+     "time"
+    ],
+    [
+     "depression",
+     "econom",
+     "afford"
+    ],
+    [
+     "empire",
+     "dominion",
+     "usa",
+     "isolation",
+     "france"
+    ]
+   ],
+   "model": "Britain appeased Hitler first because memories of the First World War's huge casualties made the public and politicians desperate to avoid another war. Many also believed Versailles had been too harsh, so German demands such as the Rhineland or the Sudetenland, home to German speakers, seemed reasonable. Some saw a strong Germany as a barrier against communism. Finally, Britain was not ready militarily and was still recovering from the Depression, so appeasement bought time to rearm, as Chamberlain's government expanded the RAF after 1938."
+  },
+  {
+   "id": "0470-22",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Source C (invented for practice): a description of a cartoon published in a British newspaper in October 1938. A smiling Chamberlain hands a slice of cake labelled 'Sudetenland' to a hungry-looking Hitler, while a small figure labelled 'Czechoslovakia' watches from outside the window. Behind Hitler, a plate labelled 'Next?' is empty.\n\nWhat is the message of the cartoon? Use details and your knowledge. [4]",
+   "marks": 4,
+   "points": [
+    "Message: appeasement will not satisfy Hitler; he will want more ('Next?' empty plate)",
+    "Critical of Chamberlain - giving away land that was not Britain's to give",
+    "Czechoslovakia excluded from the decision (outside window) - not consulted at Munich",
+    "Context: Munich Agreement Sept 1938; Hitler later took the rest of Czechoslovakia (March 1939)"
+   ],
+   "keywords": [
+    [
+     "next",
+     "more",
+     "satisf",
+     "not stop"
+    ],
+    [
+     "critic",
+     "chamberlain",
+     "give away"
+    ],
+    [
+     "window",
+     "excluded",
+     "not consulted"
+    ],
+    [
+     "munich",
+     "1938",
+     "march 1939",
+     "rest of czechoslovakia"
+    ]
+   ],
+   "model": "The cartoonist is critical of appeasement: by handing Hitler the 'Sudetenland' slice, Chamberlain is feeding an appetite that will not be satisfied, as the empty plate marked 'Next?' suggests. Czechoslovakia stands outside the window because it was not consulted at the Munich conference in September 1938, even though its own territory was being given away. The cartoon proved accurate, as Hitler occupied the rest of Czechoslovakia in March 1939."
+  },
+  {
+   "id": "0470-23",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "What was the Truman Doctrine (March 1947)?",
+   "options": [
+    "A US promise to support free peoples resisting communism - the start of containment",
+    "US economic aid to rebuild Europe",
+    "An agreement to divide Germany",
+    "The founding of NATO"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Marshall Aid was the economic side; the Truman Doctrine was the political commitment."
+  },
+  {
+   "id": "0470-24",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "How did the Western Allies respond to the Berlin Blockade (1948-49)?",
+   "options": [
+    "They invaded East Germany",
+    "They supplied West Berlin by air",
+    "They abandoned West Berlin",
+    "They built the Berlin Wall"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The Berlin Airlift; Stalin lifted the blockade in May 1949."
+  },
+  {
+   "id": "0470-25",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the Berlin Blockade. [4]",
+   "marks": 4,
+   "points": [
+    "June 1948 Stalin cut road, rail and canal routes to West Berlin",
+    "Triggered by Western plans to unite their zones / introduce a new currency (Deutschmark)",
+    "Berlin Airlift: Western Allies flew in food, fuel and supplies",
+    "Stalin lifted the blockade in May 1949",
+    "Results: Germany split into FRG and GDR (1949); NATO formed April 1949"
+   ],
+   "keywords": [
+    [
+     "june 1948",
+     "cut",
+     "road",
+     "rail"
+    ],
+    [
+     "currency",
+     "deutschmark",
+     "zone"
+    ],
+    [
+     "airlift",
+     "air",
+     "fly",
+     "flew"
+    ],
+    [
+     "may 1949",
+     "lifted",
+     "backed down"
+    ],
+    [
+     "nato",
+     "frg",
+     "gdr",
+     "split"
+    ]
+   ],
+   "model": "In June 1948, after the Western powers merged their zones and introduced a new currency, Stalin cut all road, rail and canal links to West Berlin, hoping to force them out of the city. The USA and Britain responded with the Berlin Airlift, flying in food, fuel and other supplies for nearly a year. Stalin lifted the blockade in May 1949. Soon after, NATO was formed and Germany was split into the FRG and GDR."
+  },
+  {
+   "id": "0470-26",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why relations between the USA and the USSR worsened between 1945 and 1949. [6]",
+   "marks": 6,
+   "points": [
+    "Ideological differences: capitalism/democracy vs communism/one-party rule",
+    "Disputes at Potsdam over Poland and reparations; new leader Truman tougher than Roosevelt",
+    "US atomic bomb (1945) increased Soviet mistrust",
+    "Soviet expansion in Eastern Europe via 'salami tactics' (e.g. Czechoslovakia coup 1948) broke Yalta promise of free elections",
+    "Truman Doctrine and Marshall Plan seen by USSR as dollar imperialism; Cominform/Comecon response",
+    "Berlin Blockade (1948-49) and formation of NATO (1949) hardened division"
+   ],
+   "keywords": [
+    [
+     "ideolog",
+     "capitalis",
+     "communis"
+    ],
+    [
+     "potsdam",
+     "truman",
+     "poland",
+     "reparation"
+    ],
+    [
+     "atomic",
+     "bomb"
+    ],
+    [
+     "salami",
+     "eastern europe",
+     "free election",
+     "czechoslovakia"
+    ],
+    [
+     "marshall",
+     "truman doctrine",
+     "cominform",
+     "comecon"
+    ],
+    [
+     "berlin",
+     "blockade",
+     "nato"
+    ]
+   ],
+   "model": "Relations worsened because of deep ideological differences between American capitalism and democracy and Soviet communism. At Potsdam in 1945 the new president, Truman, took a tougher line over Poland and reparations, and the US atomic bomb increased Soviet suspicion. Stalin then broke the Yalta promise of free elections, using 'salami tactics' to install communist governments, culminating in the Czechoslovak coup of 1948. The USA responded with the Truman Doctrine and Marshall Plan, which Stalin saw as American economic imperialism and countered with Cominform and Comecon. The Berlin Blockade and the creation of NATO in 1949 then made the division of Europe permanent."
+  },
+  {
+   "id": "0470-27",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why was the UN able to approve military action in Korea in 1950?",
+   "options": [
+    "The USSR voted in favour",
+    "China had joined the UN",
+    "The USSR was boycotting the Security Council",
+    "Korea was a League mandate"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The Soviet boycott meant there was no veto."
+  },
+  {
+   "id": "0470-28",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "How was the Cuban Missile Crisis resolved in October 1962?",
+   "options": [
+    "Khrushchev removed the missiles; the USA promised not to invade Cuba and secretly agreed to remove missiles from Turkey",
+    "The USA invaded Cuba",
+    "Castro was overthrown",
+    "The UN took control of Cuba"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The public and secret deals ended the crisis; a hotline followed in 1963."
+  },
+  {
+   "id": "0470-29",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which event in 1968 undermined US public support for the Vietnam War?",
+   "options": [
+    "The Gulf of Tonkin incident",
+    "The fall of Saigon",
+    "The Tet Offensive",
+    "The Bay of Pigs"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The Tet Offensive showed the war was far from won."
+  },
+  {
+   "id": "0470-30",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the events of the Cuban Missile Crisis, October 1962. [4]",
+   "marks": 4,
+   "points": [
+    "US U-2 spy planes photographed Soviet missile sites on Cuba",
+    "Kennedy imposed a naval blockade/'quarantine' of Cuba",
+    "Tension peaked as Soviet ships approached; a U-2 was shot down",
+    "Khrushchev agreed to remove missiles in return for a US promise not to invade Cuba",
+    "Secret agreement to remove US Jupiter missiles from Turkey"
+   ],
+   "keywords": [
+    [
+     "spy",
+     "u-2",
+     "photograph"
+    ],
+    [
+     "quarantine",
+     "blockade"
+    ],
+    [
+     "ship",
+     "shot down",
+     "tension"
+    ],
+    [
+     "remove",
+     "not to invade",
+     "promise"
+    ],
+    [
+     "turkey"
+    ]
+   ],
+   "model": "In October 1962 American U-2 spy planes photographed Soviet nuclear missile sites being built on Cuba. Kennedy rejected an immediate invasion and announced a naval 'quarantine' to stop further Soviet weapons arriving. After days of tension, Khrushchev agreed to dismantle the missiles in return for a public US promise not to invade Cuba and a secret agreement to remove US missiles from Turkey."
+  },
+  {
+   "id": "0470-31",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why the USA failed to contain communism in Vietnam. [6]",
+   "marks": 6,
+   "points": [
+    "Viet Cong guerrilla tactics (tunnels, ambushes, blending with civilians) neutralised US firepower",
+    "Support for the Viet Cong from North Vietnam, the USSR and China (Ho Chi Minh Trail)",
+    "US tactics (bombing, Agent Orange, search and destroy) alienated the peasants",
+    "Weak, unpopular South Vietnamese government (e.g. Diem)",
+    "Tet Offensive (1968) and media coverage turned US public opinion against the war",
+    "Nixon's Vietnamisation and Paris Peace Accords (1973) ended US involvement; Saigon fell in 1975"
+   ],
+   "keywords": [
+    [
+     "guerrilla",
+     "tunnel",
+     "ambush"
+    ],
+    [
+     "ho chi minh",
+     "china",
+     "ussr",
+     "support"
+    ],
+    [
+     "bomb",
+     "agent orange",
+     "search and destroy",
+     "alienat"
+    ],
+    [
+     "diem",
+     "south vietnam",
+     "corrupt",
+     "unpopular"
+    ],
+    [
+     "tet",
+     "media",
+     "public opinion"
+    ],
+    [
+     "vietnamisation",
+     "paris",
+     "1973",
+     "saigon"
+    ]
+   ],
+   "model": "The USA failed partly because the Viet Cong used guerrilla tactics - tunnels, booby traps and hiding among villagers - that made America's huge firepower ineffective. They were supplied by North Vietnam, China and the USSR along the Ho Chi Minh Trail. US methods such as bombing and chemical defoliants killed civilians and turned peasants towards the communists, while the South Vietnamese government was corrupt and unpopular. After the Tet Offensive of 1968, television coverage turned US public opinion against the war, so Nixon withdrew troops through 'Vietnamisation' and the Paris Peace Accords (1973). Without US support, Saigon fell in 1975."
+  },
+  {
+   "id": "0470-32",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Who led Hungary in 1956 and announced that it would leave the Warsaw Pact?",
+   "options": [
+    "Janos Kadar",
+    "Lech Walesa",
+    "Alexander Dubcek",
+    "Imre Nagy"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Nagy; Soviet tanks crushed the rising in November 1956 and Kadar replaced him."
+  },
+  {
+   "id": "0470-33",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "What did the Brezhnev Doctrine (1968) state?",
+   "options": [
+    "Eastern European states could leave the Warsaw Pact",
+    "The USSR had the right to intervene if socialism was threatened in any Eastern bloc country",
+    "Germany should be reunited",
+    "The USSR would stop funding Comecon"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "It justified the Warsaw Pact invasion of Czechoslovakia."
+  },
+  {
+   "id": "0470-34",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Where did the Solidarity trade union begin in 1980?",
+   "options": [
+    "East Berlin",
+    "Budapest, Hungary",
+    "Prague, Czechoslovakia",
+    "The Gdansk shipyard, Poland"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Led by Lech Walesa; banned under martial law in 1981, it won partly free elections in 1989."
+  },
+  {
+   "id": "0470-35",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why was the Berlin Wall built in August 1961?",
+   "options": [
+    "To stop large numbers of skilled East Germans escaping to the West",
+    "To keep Western armies out of East Germany",
+    "To mark the end of the Berlin Blockade",
+    "To separate Soviet and Polish troops"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The loss of skilled workers was damaging the GDR and embarrassing communism."
+  },
+  {
+   "id": "0470-36",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Compare the Hungarian Rising (1956) and the Prague Spring (1968). How were they similar and different? [6]",
+   "marks": 6,
+   "points": [
+    "Similar: both reform movements against hardline communist rule/Soviet control",
+    "Similar: both crushed by military force (Soviet tanks 1956; Warsaw Pact forces 1968)",
+    "Similar: leaders removed (Nagy executed later; Dubcek replaced)",
+    "Different: Hungary (Nagy) announced leaving the Warsaw Pact; Dubcek promised to stay in the Pact",
+    "Different: Hungarians fought back - heavy fighting; Czech resistance mostly non-violent",
+    "Different: Prague Spring aimed at 'socialism with a human face' (less censorship) within communism; 1968 led to Brezhnev Doctrine"
+   ],
+   "keywords": [
+    [
+     "both",
+     "reform"
+    ],
+    [
+     "tank",
+     "force",
+     "invad",
+     "crush"
+    ],
+    [
+     "nagy",
+     "execut",
+     "dubcek",
+     "replac"
+    ],
+    [
+     "warsaw pact",
+     "leave",
+     "stay"
+    ],
+    [
+     "fought",
+     "violent",
+     "non-violent"
+    ],
+    [
+     "human face",
+     "censorship",
+     "brezhnev"
+    ]
+   ],
+   "model": "Both movements tried to reform hardline communist rule, and both were crushed by force: Soviet tanks entered Budapest in November 1956, and Warsaw Pact troops invaded Czechoslovakia in August 1968. In both cases the reforming leader lost power - Nagy was replaced by Kadar and later executed, and Dubcek was removed. However, they differed in important ways. Nagy announced that Hungary would leave the Warsaw Pact, a direct threat to Soviet security, whereas Dubcek promised to stay loyal to the Pact and wanted only 'socialism with a human face', such as less censorship. Hungarians fought back, leading to heavy casualties, while Czech resistance was mostly non-violent. The invasion of 1968 was followed by the Brezhnev Doctrine, formally justifying intervention."
+  },
+  {
+   "id": "0470-37",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Source D (invented for practice): from a radio appeal broadcast from Budapest, 4 November 1956.\n'Soviet tanks are attacking the city. Our people are defending themselves with whatever they have. We appeal to the free nations of the world: do not abandon us. Every hour we hold out, we wait for your help.'\n\nSource E (invented for practice): from a Soviet newspaper report, November 1956.\n'At the request of the Hungarian workers' government, Soviet forces have helped restore order in Budapest after counter-revolutionary gangs, encouraged by Western agents, attacked public buildings and loyal citizens.'\n\nHow useful are these sources to a historian studying the events in Hungary in 1956? [6]",
+   "marks": 6,
+   "points": [
+    "D useful for showing the experience/desperation of Hungarians and armed resistance",
+    "D useful for revealing hopes of Western help (which never came)",
+    "D limitations: emotional appeal designed to win sympathy; may exaggerate",
+    "E useful as evidence of Soviet propaganda / how the USSR justified intervention",
+    "E limitations: unreliable on facts - calls protesters 'counter-revolutionary gangs', claims Western agents; controlled press",
+    "Own knowledge: Nagy had announced leaving Warsaw Pact; Kadar installed; West did not intervene (Suez crisis) - checks accuracy",
+    "Judgement: both useful together for contrasting viewpoints, despite bias"
+   ],
+   "keywords": [
+    [
+     "desperat",
+     "resist",
+     "defending",
+     "experience"
+    ],
+    [
+     "help",
+     "west",
+     "abandon"
+    ],
+    [
+     "emotional",
+     "sympathy",
+     "exaggerat"
+    ],
+    [
+     "propaganda",
+     "justif"
+    ],
+    [
+     "unreliable",
+     "counter-revolution",
+     "gangs",
+     "western agents",
+     "controlled"
+    ],
+    [
+     "nagy",
+     "warsaw pact",
+     "kadar",
+     "suez"
+    ],
+    [
+     "both",
+     "together",
+     "contrast",
+     "judgement"
+    ]
+   ],
+   "model": "Source D is useful because it shows the desperation of Hungarians as Soviet tanks attacked and reveals their hope that the West would help - help that never came, as the USA would not risk war and Britain and France were distracted by Suez. However, it is an emotional appeal aimed at winning sympathy, so its claims may be exaggerated. Source E is unreliable about what happened: it calls protesters 'counter-revolutionary gangs' and blames Western agents, which ignores the popular demands for reform and Nagy's announcement of leaving the Warsaw Pact. Yet it is very useful as evidence of how the USSR justified intervention to its own people. Used together, the sources are valuable because they show the conflicting viewpoints of the crisis."
+  },
+  {
+   "id": "0470-38",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why communist control of Eastern Europe collapsed in 1989. [6]",
+   "marks": 6,
+   "points": [
+    "Gorbachev's reforms - glasnost (openness) encouraged criticism",
+    "Perestroika and Soviet economic weakness: USSR could no longer afford to prop up Eastern Europe",
+    "Gorbachev abandoned the Brezhnev Doctrine - no Soviet tanks would intervene",
+    "Long-term economic failure and shortages in Eastern bloc states",
+    "Popular movements e.g. Solidarity in Poland winning elections in 1989",
+    "Hungary opened border with Austria, allowing East Germans to flee; Berlin Wall fell 9 November 1989",
+    "Nationalism and the example of one country encouraged others (domino effect)"
+   ],
+   "keywords": [
+    [
+     "glasnost"
+    ],
+    [
+     "perestroika",
+     "afford",
+     "econom"
+    ],
+    [
+     "brezhnev",
+     "abandon"
+    ],
+    [
+     "shortage",
+     "economic failure",
+     "long-term"
+    ],
+    [
+     "solidarity",
+     "poland",
+     "walesa"
+    ],
+    [
+     "hungary",
+     "austria",
+     "berlin wall",
+     "november"
+    ],
+    [
+     "nationalism",
+     "domino",
+     "example"
+    ]
+   ],
+   "model": "Communism collapsed because Gorbachev, leader from 1985, introduced glasnost, which allowed open criticism, and perestroika, admitting that the Soviet economy was failing and could no longer afford to support Eastern Europe. Crucially, he abandoned the Brezhnev Doctrine, so people knew Soviet tanks would not crush protests as in 1956 and 1968. Long-term economic failure had already made communist governments unpopular, and movements like Solidarity in Poland, which won partly free elections in 1989, showed change was possible. When Hungary opened its border with Austria, East Germans fled west, and the Berlin Wall fell on 9 November 1989, encouraging other countries to follow."
+  },
+  {
+   "id": "0470-39",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "What was agreed at Plombieres (1858)?",
+   "options": [
+    "Prussia and Austria would unite Germany",
+    "Napoleon III agreed to help Piedmont against Austria",
+    "Garibaldi would hand Naples to the Pope",
+    "Rome would become Italy's capital immediately"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Cavour secured French support; war followed in 1859."
+  },
+  {
+   "id": "0470-40",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which event did Bismarck use to provoke France into war in 1870?",
+   "options": [
+    "The Schleswig-Holstein dispute",
+    "The Battle of Koniggratz",
+    "The Ems Telegram",
+    "The Frankfurt Parliament"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Bismarck edited the Ems Telegram to make it insulting; France declared war and was defeated at Sedan."
+  },
+  {
+   "id": "0470-41",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why did the Frankfurt Parliament (1848-49) fail to unite Germany?",
+   "options": [
+    "Frederick William IV of Prussia refused the crown it offered",
+    "Bismarck dissolved it",
+    "France invaded Frankfurt",
+    "It united Germany too quickly"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Without Prussian support and its own army, the Parliament collapsed."
+  },
+  {
+   "id": "0470-42",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why most of the 1848 revolutions failed. [6]",
+   "marks": 6,
+   "points": [
+    "Divisions between middle-class liberals and workers / radicals (different aims)",
+    "Rulers kept control of loyal armies which crushed revolts",
+    "Clashing nationalisms (e.g. within the Austrian Empire) divided revolutionaries",
+    "Outside intervention, e.g. Russia helped crush Hungary (1849); French troops crushed Roman Republic",
+    "Revolutionaries lacked strong leadership/organisation and military power (e.g. Frankfurt Parliament)",
+    "Economic recovery reduced popular discontent / conservatives regained confidence"
+   ],
+   "keywords": [
+    [
+     "middle-class",
+     "liberal",
+     "worker",
+     "divid"
+    ],
+    [
+     "army",
+     "loyal"
+    ],
+    [
+     "nationalis",
+     "clash"
+    ],
+    [
+     "russia",
+     "hungary",
+     "french troops",
+     "roman"
+    ],
+    [
+     "leadership",
+     "organis",
+     "frankfurt"
+    ],
+    [
+     "recover",
+     "harvest",
+     "conservative"
+    ]
+   ],
+   "model": "Most revolutions failed because revolutionaries were divided: middle-class liberals wanted constitutions, while workers wanted social change, and once workers became radical, many liberals sided with the old rulers. Monarchs also kept the loyalty of their armies, which they used to crush revolts. Nationalities within the Austrian Empire competed with one another, weakening opposition. Outside powers intervened, as Russia helped Austria crush Kossuth's Hungarian revolt in 1849 and French troops destroyed the Roman Republic. Finally, bodies like the Frankfurt Parliament had no army and could not enforce their decisions."
+  },
+  {
+   "id": "0470-43",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how Bismarck used war to unify Germany between 1864 and 1871. [4]",
+   "marks": 4,
+   "points": [
+    "1864: war with Denmark over Schleswig-Holstein (with Austria)",
+    "1866: Austro-Prussian (Seven Weeks') War; Austria defeated at Koniggratz/Sadowa; Austria excluded from Germany",
+    "1867: North German Confederation under Prussia",
+    "1870: Ems Telegram provoked France; Franco-Prussian War, victory at Sedan",
+    "18 January 1871: German Empire proclaimed at Versailles; Alsace-Lorraine taken"
+   ],
+   "keywords": [
+    [
+     "denmark",
+     "schleswig",
+     "1864"
+    ],
+    [
+     "austria",
+     "koniggratz",
+     "1866",
+     "sadowa"
+    ],
+    [
+     "north german confederation",
+     "1867"
+    ],
+    [
+     "ems",
+     "sedan",
+     "france",
+     "1870"
+    ],
+    [
+     "1871",
+     "versailles",
+     "empire",
+     "alsace"
+    ]
+   ],
+   "model": "In 1864 Prussia and Austria defeated Denmark over Schleswig-Holstein. Bismarck then used disputes over the duchies to fight Austria in 1866, winning at Koniggratz and excluding Austria from German affairs; the North German Confederation under Prussia followed in 1867. In 1870 he edited the Ems Telegram to provoke France into war; after victory at Sedan, the southern states joined and the German Empire was proclaimed at Versailles on 18 January 1871."
+  },
+  {
+   "id": "0470-44",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Where did the US Civil War begin in April 1861?",
+   "options": [
+    "Gettysburg",
+    "Appomattox",
+    "Fort Sumter",
+    "Harpers Ferry"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Confederate forces fired on Fort Sumter after southern states seceded following Lincoln's election."
+  },
+  {
+   "id": "0470-45",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "What did the 13th Amendment (1865) do?",
+   "options": [
+    "Gave women the vote",
+    "Ended Reconstruction",
+    "Created the Confederacy",
+    "Abolished slavery"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "The 14th and 15th Amendments dealt with citizenship and voting rights."
+  },
+  {
+   "id": "0470-46",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "What happened in India after the 1857 rising?",
+   "options": [
+    "India became independent",
+    "The East India Company lost power and the British Crown ruled India directly",
+    "France took control of India",
+    "The Mughal Empire was restored"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Direct Crown rule from 1858 (the Raj)."
+  },
+  {
+   "id": "0470-47",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which pair of alliances faced each other by 1907?",
+   "options": [
+    "NATO and the Warsaw Pact",
+    "Germany and Britain against France and Russia",
+    "The League of Nations and the Axis",
+    "Triple Alliance (Germany, Austria-Hungary, Italy) and Triple Entente (Britain, France, Russia)"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Triple Alliance 1882; France-Russia 1894; Entente Cordiale 1904; Anglo-Russian Entente 1907."
+  },
+  {
+   "id": "0470-48",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why the North won the US Civil War. [6]",
+   "marks": 6,
+   "points": [
+    "Larger population - more soldiers",
+    "Greater industry - weapons, supplies",
+    "Railways - moving troops and supplies",
+    "Naval blockade (Anaconda Plan) strangled Southern trade/cotton exports",
+    "Lincoln's leadership (and Emancipation Proclamation weakening the South / adding Black soldiers)",
+    "Military turning points: Gettysburg (1863) / Vicksburg; Grant and Sherman; Lee surrendered at Appomattox 1865"
+   ],
+   "keywords": [
+    [
+     "population",
+     "manpower",
+     "soldier"
+    ],
+    [
+     "industr",
+     "factor",
+     "weapon"
+    ],
+    [
+     "railway",
+     "railroad"
+    ],
+    [
+     "blockade",
+     "navy",
+     "naval"
+    ],
+    [
+     "lincoln",
+     "emancipation",
+     "leadership"
+    ],
+    [
+     "gettysburg",
+     "vicksburg",
+     "grant",
+     "appomattox"
+    ]
+   ],
+   "model": "The North had far more people, so it could raise and replace larger armies, and its factories produced most of the country's weapons and supplies, which its extensive railway network moved quickly to the front. Its navy blockaded southern ports, cutting off cotton exports and imports, so the Confederacy ran short of money and goods. Lincoln's determined leadership kept the Union together, and the Emancipation Proclamation weakened the South while adding Black soldiers to Union armies. After the turning point at Gettysburg in 1863, Union generals wore the South down until Lee surrendered at Appomattox in April 1865."
+  },
+  {
+   "id": "0470-49",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the events of the July Crisis of 1914 that led to war. [4]",
+   "marks": 4,
+   "points": [
+    "28 June 1914: Archduke Franz Ferdinand assassinated in Sarajevo (by Gavrilo Princip, Bosnian Serb)",
+    "Germany gave Austria-Hungary support ('blank cheque')",
+    "Austria-Hungary sent Serbia a harsh ultimatum, then declared war",
+    "Russia mobilised to support Serbia; Germany declared war on Russia and France",
+    "Schlieffen Plan: German invasion of Belgium",
+    "Britain declared war on Germany on 4 August 1914"
+   ],
+   "keywords": [
+    [
+     "franz ferdinand",
+     "sarajevo",
+     "28 june"
+    ],
+    [
+     "blank cheque",
+     "germany support"
+    ],
+    [
+     "ultimatum",
+     "serbia"
+    ],
+    [
+     "russia",
+     "mobilis"
+    ],
+    [
+     "belgium",
+     "schlieffen"
+    ],
+    [
+     "4 august",
+     "britain"
+    ]
+   ],
+   "model": "On 28 June 1914 Archduke Franz Ferdinand was assassinated in Sarajevo by a Bosnian Serb. With German backing, Austria-Hungary sent Serbia a harsh ultimatum and then declared war. Russia mobilised to support Serbia, so Germany declared war on Russia and France and put the Schlieffen Plan into action by invading Belgium. Because Britain had guaranteed Belgian neutrality, it declared war on Germany on 4 August."
+  },
+  {
+   "id": "0470-50",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "What did Article 48 of the Weimar Constitution allow?",
+   "options": [
+    "The president to rule by decree in an emergency",
+    "The Kaiser to return",
+    "The army to choose the chancellor",
+    "Proportional representation to be abolished"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Article 48 was later used to bypass the Reichstag."
+  },
+  {
+   "id": "0470-51",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which measure ended hyperinflation in 1923?",
+   "options": [
+    "The Young Plan",
+    "The Rentenmark",
+    "The Enabling Act",
+    "The Dawes Plan alone"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Stresemann introduced the Rentenmark in late 1923; the Dawes Plan followed in 1924."
+  },
+  {
+   "id": "0470-52",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "When did Hitler become Chancellor?",
+   "options": [
+    "9 November 1923",
+    "27 February 1933",
+    "30 January 1933",
+    "2 August 1934"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "He was appointed by Hindenburg on 30 January 1933."
+  },
+  {
+   "id": "0470-53",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "What was the Night of the Long Knives (June 1934)?",
+   "options": [
+    "A purge of the SA leadership, including Rohm",
+    "An attack on Jewish property",
+    "The Reichstag Fire",
+    "A failed bomb plot against Hitler"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Hitler removed SA rivals to win army support; Kristallnacht was in 1938."
+  },
+  {
+   "id": "0470-54",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why Hitler was able to become Chancellor in January 1933. [6]",
+   "marks": 6,
+   "points": [
+    "The Depression (after 1929) caused mass unemployment and despair",
+    "Weakness of Weimar: coalitions collapsed; rule by Article 48 decrees",
+    "Nazi propaganda (Goebbels), rallies, simple promises (work and bread) won votes: 230 seats July 1932",
+    "Fear of communism won support from middle classes, industrialists and farmers",
+    "SA violence intimidated opponents and showed 'strength'",
+    "Backroom deals: von Papen and others persuaded Hindenburg, believing they could control Hitler"
+   ],
+   "keywords": [
+    [
+     "depression",
+     "unemploy"
+    ],
+    [
+     "coalition",
+     "article 48",
+     "weak"
+    ],
+    [
+     "propaganda",
+     "goebbels",
+     "230",
+     "votes"
+    ],
+    [
+     "communis",
+     "industrialist",
+     "middle class"
+    ],
+    [
+     "sa",
+     "violence"
+    ],
+    [
+     "papen",
+     "hindenburg",
+     "deal",
+     "control"
+    ]
+   ],
+   "model": "The Depression after 1929 caused mass unemployment, and many Germans lost faith in Weimar governments, which could not agree and increasingly governed by Article 48 decrees. The Nazis exploited this despair with Goebbels' propaganda and simple promises of work and national revival, so their seats rose from 12 in 1928 to 230 in July 1932. Fear of a communist revolution pushed the middle classes and wealthy industrialists towards Hitler, while the SA's street violence made the Nazis seem strong. Finally, conservative politicians such as von Papen persuaded Hindenburg to appoint Hitler in January 1933, believing they could control him."
+  },
+  {
+   "id": "0470-55",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how Hitler consolidated his power between February 1933 and August 1934. [4]",
+   "marks": 4,
+   "points": [
+    "Reichstag Fire (Feb 1933) blamed on communists; emergency decree used to arrest them",
+    "Enabling Act (March 1933) let Hitler make laws without the Reichstag",
+    "Trade unions banned (May 1933) and other parties banned (July 1933)",
+    "Night of the Long Knives (June 1934) purged the SA / Rohm",
+    "Hindenburg died (Aug 1934); Hitler became Fuhrer and the army swore an oath to him"
+   ],
+   "keywords": [
+    [
+     "reichstag fire",
+     "fire"
+    ],
+    [
+     "enabling act"
+    ],
+    [
+     "trade union",
+     "parties banned",
+     "one-party"
+    ],
+    [
+     "long knives",
+     "rohm",
+     "sa"
+    ],
+    [
+     "hindenburg",
+     "fuhrer",
+     "oath"
+    ]
+   ],
+   "model": "After the Reichstag Fire in February 1933, Hitler blamed the communists and used an emergency decree to arrest them. The Enabling Act of March 1933 allowed him to pass laws without the Reichstag. Trade unions were then abolished and all other parties banned, making Germany a one-party state. In June 1934 the Night of the Long Knives removed Rohm and the SA leadership, and when Hindenburg died in August 1934 Hitler became Fuhrer, with the army swearing an oath of loyalty to him personally."
+  },
+  {
+   "id": "0470-56",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which policy replaced War Communism in 1921?",
+   "options": [
+    "The First Five-Year Plan",
+    "Collectivisation",
+    "The New Economic Policy",
+    "Perestroika"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "After the Kronstadt rising, Lenin introduced the NEP, allowing some private trade."
+  },
+  {
+   "id": "0470-57",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "What did the October Manifesto (1905) promise?",
+   "options": [
+    "The end of the monarchy",
+    "Russia leaving the war",
+    "Land for all peasants",
+    "A Duma (elected parliament)"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "It helped the Tsar survive the 1905 revolution."
+  },
+  {
+   "id": "0470-58",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "What was 'buying on the margin' in the 1920s USA?",
+   "options": [
+    "Paying in full for shares",
+    "Buying shares with a small deposit and borrowed money",
+    "Buying goods with coupons",
+    "A tax on imports"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Speculation on borrowed money helped cause the Wall Street Crash in October 1929."
+  },
+  {
+   "id": "0470-59",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which of these was a New Deal agency that built dams and power stations?",
+   "options": [
+    "SA",
+    "KKK",
+    "NEP",
+    "TVA"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "The Tennessee Valley Authority."
+  },
+  {
+   "id": "0470-60",
+   "t": "12",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why the Bolsheviks won the Russian Civil War (1918-21). [6]",
+   "marks": 6,
+   "points": [
+    "Trotsky's organisation of a disciplined Red Army (conscription, former Tsarist officers, commissars)",
+    "Bolsheviks controlled the central industrial heartland, Moscow/Petrograd and railways",
+    "Whites were divided - different aims and leaders, geographically spread out",
+    "War Communism ensured food/supplies went to the army",
+    "Propaganda and fear of Whites restoring landlords kept peasant support / Cheka terror suppressed opposition",
+    "Foreign intervention on White side was limited and allowed Bolsheviks to appear patriotic"
+   ],
+   "keywords": [
+    [
+     "trotsky",
+     "red army"
+    ],
+    [
+     "central",
+     "railway",
+     "moscow",
+     "industr"
+    ],
+    [
+     "whites",
+     "divided"
+    ],
+    [
+     "war communism",
+     "food",
+     "suppl"
+    ],
+    [
+     "propaganda",
+     "cheka",
+     "terror",
+     "landlord"
+    ],
+    [
+     "foreign",
+     "patriot"
+    ]
+   ],
+   "model": "The Bolsheviks won largely because Trotsky built a disciplined Red Army, using conscription, ex-Tsarist officers watched by commissars, and harsh discipline. They controlled the central heartland, including Moscow, Petrograd, most industry and the railway network, so they could move troops and supplies quickly. The Whites, by contrast, were divided in their aims and spread around the edges of Russia, unable to coordinate. War Communism ensured that food went to the army, while propaganda and the Cheka's terror kept control. Foreign support for the Whites was limited and allowed the Bolsheviks to pose as defenders of Russia."
+  },
+  {
+   "id": "0470-61",
+   "t": "12",
+   "ext": false,
+   "type": "text",
+   "q": "Describe Roosevelt's New Deal. [4]",
+   "marks": 4,
+   "points": [
+    "Hundred Days (1933): rapid emergency legislation, e.g. Emergency Banking Act",
+    "Alphabet agencies: CCC (jobs for young men), AAA (farmers), TVA (dams/power), NRA (industry codes)",
+    "Second New Deal: WPA public works jobs",
+    "Social Security Act (1935): pensions and unemployment insurance",
+    "Opposition: Republicans, business, Supreme Court, Huey Long; unemployment stayed high until rearmament"
+   ],
+   "keywords": [
+    [
+     "hundred days",
+     "bank"
+    ],
+    [
+     "ccc",
+     "aaa",
+     "tva",
+     "nra",
+     "alphabet"
+    ],
+    [
+     "wpa",
+     "second new deal"
+    ],
+    [
+     "social security",
+     "pension"
+    ],
+    [
+     "supreme court",
+     "opposition",
+     "huey long"
+    ]
+   ],
+   "model": "Roosevelt began with the Hundred Days in 1933, passing emergency laws such as the Emergency Banking Act to restore confidence. He created 'alphabet agencies', including the CCC, which gave young men conservation jobs, the AAA to help farmers, the TVA to build dams and power stations, and the NRA to regulate industry. The Second New Deal created the WPA for public works and the Social Security Act of 1935, which introduced pensions and unemployment insurance."
+  },
+  {
+   "id": "0470-62",
+   "t": "13",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which battle in September 1914 halted the German advance and ended the Schlieffen Plan's hopes?",
+   "options": [
+    "The Marne",
+    "Verdun",
+    "The Somme",
+    "Jutland"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The First Battle of the Marne; the 'race to the sea' and trench stalemate followed."
+  },
+  {
+   "id": "0470-63",
+   "t": "13",
+   "ext": false,
+   "type": "mcq",
+   "q": "What was the main aim of the Gallipoli campaign (1915-16)?",
+   "options": [
+    "To capture Berlin",
+    "To knock Turkey out of the war and open a supply route to Russia",
+    "To relieve Verdun",
+    "To defeat the German navy"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "It failed due to poor planning, strong Turkish defence and terrain; the Allies evacuated in January 1916."
+  },
+  {
+   "id": "0470-64",
+   "t": "13",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which factor helped bring the USA into the war in April 1917?",
+   "options": [
+    "The Battle of Jutland",
+    "The Treaty of Brest-Litovsk",
+    "Unrestricted U-boat warfare",
+    "The Ludendorff Offensive"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Germany's unrestricted submarine warfare sank American ships."
+  },
+  {
+   "id": "0470-65",
+   "t": "13",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why the Schlieffen Plan failed. [6]",
+   "marks": 6,
+   "points": [
+    "Belgian resistance slowed the German advance",
+    "The BEF (British Expeditionary Force) delayed Germans e.g. at Mons",
+    "Russia mobilised faster than expected, so German troops were moved east",
+    "Germans changed route, turning east of Paris rather than encircling it (von Moltke's changes)",
+    "Battle of the Marne (Sept 1914): French and British counter-attack halted the advance",
+    "Supply problems and exhausted troops"
+   ],
+   "keywords": [
+    [
+     "belgi"
+    ],
+    [
+     "bef",
+     "mons",
+     "british"
+    ],
+    [
+     "russia",
+     "mobilis"
+    ],
+    [
+     "moltke",
+     "paris",
+     "change"
+    ],
+    [
+     "marne"
+    ],
+    [
+     "supply",
+     "exhaust",
+     "tired"
+    ]
+   ],
+   "model": "The plan depended on defeating France within about six weeks, but Belgian resistance slowed the German advance, and Britain, entering the war to defend Belgium, sent the BEF, which delayed the Germans at Mons. Russia mobilised faster than expected, so troops were sent east, weakening the attack. German commanders changed the plan and swung east of Paris instead of around it, exposing their flank, and their exhausted, overstretched troops were halted by the French and British counter-attack at the Marne in September 1914. Both sides then dug trenches, leading to stalemate."
+  },
+  {
+   "id": "0470-66",
+   "t": "13",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why the war on the Western Front became a stalemate. [6]",
+   "marks": 6,
+   "points": [
+    "Defensive technology: machine guns made frontal attacks costly",
+    "Barbed wire and trench systems slowed attackers",
+    "Artillery bombardments churned up ground and warned the enemy of attacks",
+    "Both sides were evenly matched in strength",
+    "Reserves could be moved by rail to plug gaps faster than attackers could advance across devastated ground",
+    "Generals' tactics and new weapons (tanks, gas) were not yet decisive / 'race to the sea' created a continuous line"
+   ],
+   "keywords": [
+    [
+     "machine gun"
+    ],
+    [
+     "barbed wire",
+     "trench"
+    ],
+    [
+     "artillery",
+     "bombard",
+     "mud"
+    ],
+    [
+     "evenly",
+     "similar strength",
+     "balance"
+    ],
+    [
+     "reserve",
+     "rail"
+    ],
+    [
+     "tactic",
+     "tank",
+     "gas",
+     "race to the sea",
+     "continuous"
+    ]
+   ],
+   "model": "Stalemate developed because technology favoured defence. Machine guns could cut down attacking infantry, barbed wire slowed them in no man's land, and long artillery bombardments churned the ground into mud and warned the enemy that an attack was coming. After the 'race to the sea', a continuous trench line ran from the Channel to Switzerland, so there was no flank to go around. Both sides were evenly matched, and defenders could rush reserves by railway to plug any gap faster than attackers could advance across the devastated ground."
+  },
+  {
+   "id": "0470-67",
+   "t": "14",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why is the Battle of Midway (June 1942) considered a turning point?",
+   "options": [
+    "Japan lost four aircraft carriers and the USA gained the initiative in the Pacific",
+    "Japan captured Hawaii",
+    "It ended the war in Europe",
+    "The atomic bomb was first used"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "After Midway the USA moved towards Japan by 'island hopping'."
+  },
+  {
+   "id": "0470-68",
+   "t": "14",
+   "ext": false,
+   "type": "mcq",
+   "q": "What was Operation Barbarossa?",
+   "options": [
+    "The D-Day landings",
+    "The evacuation from Dunkirk",
+    "The German invasion of the USSR in June 1941",
+    "The Japanese attack on Pearl Harbor"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "It was halted near Moscow in winter 1941."
+  },
+  {
+   "id": "0470-69",
+   "t": "14",
+   "ext": false,
+   "type": "mcq",
+   "q": "What happened at Stalingrad in February 1943?",
+   "options": [
+    "Soviet forces surrendered",
+    "The USA landed troops",
+    "Hitler signed a peace treaty",
+    "The German Sixth Army surrendered"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A major turning point on the Eastern Front."
+  },
+  {
+   "id": "0470-70",
+   "t": "14",
+   "ext": false,
+   "type": "text",
+   "q": "Describe blitzkrieg tactics and their early successes. [4]",
+   "marks": 4,
+   "points": [
+    "'Lightning war': combined tanks, aircraft and fast-moving infantry",
+    "Dive-bombers/aircraft attacked defences and communications first",
+    "Tanks broke through and encircled enemy forces, infantry followed",
+    "Poland fell within weeks (September 1939)",
+    "Denmark, Norway, Low Countries and France defeated in 1940"
+   ],
+   "keywords": [
+    [
+     "lightning",
+     "combined",
+     "tank",
+     "aircraft"
+    ],
+    [
+     "dive-bomb",
+     "bomb",
+     "communication"
+    ],
+    [
+     "break through",
+     "encircl",
+     "infantry"
+    ],
+    [
+     "poland",
+     "1939"
+    ],
+    [
+     "france",
+     "1940",
+     "norway",
+     "low countries"
+    ]
+   ],
+   "model": "Blitzkrieg, or 'lightning war', combined aircraft, tanks and fast-moving infantry. Aircraft such as dive-bombers first attacked defences, roads and communications; tank columns then broke through and encircled enemy forces, with infantry following to hold the ground. Poland fell within weeks in September 1939, and in 1940 Denmark, Norway, the Low Countries and France were rapidly defeated."
+  },
+  {
+   "id": "0470-71",
+   "t": "14",
+   "ext": false,
+   "type": "text",
+   "q": "'US industrial power was the main reason the Allies won the Second World War.' Plan an answer: give two points for and two against, and state a judgement. [6]",
+   "marks": 6,
+   "points": [
+    "For: US production of aircraft, tanks, ships outstripped the Axis",
+    "For: Lend-Lease supplied Britain and the USSR / won the Battle of the Atlantic with shipping",
+    "Against: Soviet sacrifice on the Eastern Front - Stalingrad, most German losses in the East",
+    "Against: Hitler's strategic errors (invading USSR, declaring war on USA, fighting on several fronts)",
+    "Against: codebreaking, control of the Atlantic, D-Day/air superiority",
+    "Judgement weighing factors (e.g. industry enabled others; or Soviet manpower decisive in Europe)"
+   ],
+   "keywords": [
+    [
+     "production",
+     "industr",
+     "aircraft",
+     "tank"
+    ],
+    [
+     "lend-lease",
+     "atlantic",
+     "supply"
+    ],
+    [
+     "soviet",
+     "eastern front",
+     "stalingrad"
+    ],
+    [
+     "hitler",
+     "error",
+     "two-front",
+     "several fronts"
+    ],
+    [
+     "codebreak",
+     "enigma",
+     "d-day",
+     "air superiority"
+    ],
+    [
+     "judgement",
+     "most important",
+     "overall",
+     "conclude"
+    ]
+   ],
+   "model": "For: (1) The USA's factories produced far more aircraft, tanks and ships than the Axis, outmatching them in a long war. (2) Through Lend-Lease, American supplies kept Britain and the USSR fighting and helped win the Battle of the Atlantic.\nAgainst: (1) The USSR bore the brunt of the land war; most German losses came on the Eastern Front after Stalingrad. (2) Hitler made strategic errors, invading the USSR and declaring war on the USA, so Germany fought on several fronts; codebreaking and air superiority also mattered, e.g. for D-Day.\nJudgement: US industry was the most important factor overall because it supplied every Allied front, but Soviet manpower was decisive in actually defeating the German army in Europe."
+  }
+ ]
+}

@@ -1,0 +1,610 @@
+{
+ "code": "0475",
+ "name": "Literature in English",
+ "tiers": [
+  "All"
+ ],
+ "syllabusYears": "2027 (one-year set-text syllabus)",
+ "currentStructureFrom": 2020,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/Images/721333-2027-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/721965-2027-syllabus-update.pdf",
+  "https://www.cambridgeinternational.org/Images/414155-2020-2021-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/663781-syllabus-changes-international-.pdf"
+ ],
+ "unverified": [
+  "Structure before 2020: the 2020-2021 syllabus states that 0475 replaced Literature (English) 0486 (last exam November 2019) and that only the title and code changed. The 0486 syllabus itself was not read, so 2018-2019 0486 papers are assumed to have the same structure.",
+  "currentStructureFrom is given as 2020 (first exam under code 0475). The same paper structure is believed to date from earlier under 0486, but that start year was not verified.",
+  "Component 5 'minutes' is null (coursework, no timed exam).",
+  "Whether your school enters you for Paper 2, Paper 3 + Paper 4, or Paper 3 + Component 5 is a school choice; check with your teacher.",
+  "Grade thresholds for 2027 are not published until after the exams."
+ ],
+ "changes": [
+  "0475 is republished every year with new set texts, but the paper structure has not changed since the 0475 code began in 2020. Past papers from 2020 onwards (and older 0486 papers) match the 2027 format; only the texts differ.",
+  "The 2027 syllabus (version 2, October 2024) changed the set texts; version 2 added Chinonyerem Odimba's 'Princess & the Hustler' to the drama list. Always use the 2027 set-text list, not one from an older year.",
+  "Everyone takes Paper 1 Poetry and Prose (50%), plus ONE of: Paper 2 Drama (50%); or Paper 3 Drama Open Text (25%) + Paper 4 Unseen (25%); or Paper 3 + Component 5 Coursework (25%).",
+  "Paper 3 is open book: you may take a CLEAN copy of the play (no notes, highlighting or underlining). Papers 1 and 2 are closed book: passages are printed in the paper but you cannot bring the texts.",
+  "Looking ahead: a revised 0475 syllabus starts in 2028 (first exams March 2028). It does not affect the 2027 exams, but 2028 specimen papers will not match the 2027 format.",
+  "Before 2020 the course had the code 0486 (Literature (English)); papers labelled 0486 are still useful practice for the question styles."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Poetry and Prose (compulsory, closed book)",
+   "tier": "All",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 50,
+   "weight": "50%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Drama (closed book) - route 1",
+   "tier": "All",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 50,
+   "weight": "50%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 3,
+   "name": "Drama (Open Text) - routes 2 and 3",
+   "tier": "All",
+   "duration": "45m",
+   "minutes": 45,
+   "marks": 25,
+   "weight": "25%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 4,
+   "name": "Unseen - route 2",
+   "tier": "All",
+   "duration": "1h 15m",
+   "minutes": 75,
+   "marks": 25,
+   "weight": "25%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 5,
+   "name": "Coursework (two assignments, 600-1200 words each) - route 3",
+   "tier": "All",
+   "duration": null,
+   "minutes": null,
+   "marks": 25,
+   "weight": "25%",
+   "calculator": null,
+   "type": "coursework"
+  }
+ ],
+ "legacyComponents": [],
+ "topics": [
+  {
+   "id": "1",
+   "title": "Course structure and the 2027 set texts",
+   "ext": false,
+   "notes": [
+    "Paper 1 Poetry and Prose (1h 30m, 50 marks): one question on a poetry set text (Section A) and one on a prose set text (Section B), 25 marks each. There is a choice of two questions per text.",
+    "Paper 2 Drama (1h 30m, 50 marks): two different plays; one passage-based question and one essay question, 25 marks each.",
+    "Paper 3 Drama Open Text (45m, 25 marks): one question from a choice of two on one play; you may bring a clean, unannotated copy.",
+    "Paper 4 Unseen (1h 15m, 25 marks): a critical commentary on either an unseen poem or an unseen prose extract. About 20 minutes is suggested for reading and planning.",
+    "Component 5 Coursework (25 marks): two assignments of 600-1200 words on two different whole texts; one may be an empathic (in-character) response.",
+    "2027 Paper 1 poetry options: 15 poems from Songs of Ourselves Volume 1; 15 poems from Songs of Ourselves Volume 2 Part 3; or 15 poems by Kayo Chingonyi (from Kumukanda).",
+    "2027 Paper 1 prose options: Things Fall Apart (Achebe); What it Means When a Man Falls from the Sky (Arimah); Pride and Prejudice (Austen); Fire on the Mountain (Anita Desai); Hullabaloo in the Guava Orchard (Kiran Desai); I'm the King of the Castle (Hill); To Kill a Mockingbird (Lee); 10 stories from Stories of Ourselves Volume 2.",
+    "2027 Paper 2 and Paper 3 drama options: Blues for an Alabama Sky (Cleage); A Taste of Honey (Delaney); Princess & the Hustler (Odimba); A Midsummer Night's Dream and Antony and Cleopatra (Shakespeare).",
+    "Your school chooses which of these texts you study; you only need the ones you are taught.",
+    "Every question is marked on the same four assessment objectives, each worth 25% overall."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Assessment objectives: what examiners reward",
+   "ext": false,
+   "notes": [
+    "AO1 Knowledge: show detailed knowledge of the text, backed by well-chosen references and short quotations.",
+    "AO2 Understanding: grasp meanings, characters, relationships, situations, themes and context, going beyond the surface.",
+    "AO3 Writer's methods: explain how language, structure and form create meaning and effects.",
+    "AO4 Personal response: give a sensitive, informed and personal view, either because the question asks directly or by how you engage throughout.",
+    "The four AOs are equally weighted in every paper, so an answer that only retells the plot cannot score well.",
+    "Marking uses levels: answers are placed by best fit across all four AOs, so a sustained, focused argument matters more than isolated good points.",
+    "Top-level answers are critical and analytical, integrate references smoothly, and keep the question at the centre.",
+    "Relevance is key: everything you write should help answer the exact question set."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Analysing poetry",
+   "ext": false,
+   "notes": [
+    "Start with the overall situation: who is speaking, to whom, about what, and what changes from beginning to end.",
+    "Identify the poem's tone and how it shifts, for example from calm to anxious, or bitter to accepting.",
+    "Explore imagery: what is compared to what, and what feelings or ideas the comparison carries.",
+    "Look at sound: rhyme, rhythm, alliteration, assonance and sibilance, and link each to meaning rather than just spotting it.",
+    "Consider form and structure: stanza length, line breaks, enjambment, caesura, refrains, and the effect of the final lines.",
+    "Notice word choices with strong connotations and explain the associations they bring.",
+    "Avoid line-by-line paraphrase; organise your answer around ideas or effects that answer the question.",
+    "Use short quotations embedded in your sentences and comment closely on individual words.",
+    "Remember the poet is not always the speaker; say 'the speaker' or 'the voice' unless the poem is clearly autobiographical.",
+    "When the question gives two poems or asks 'how', cover the full poem, including its ending."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Analysing prose (novels and short stories)",
+   "ext": false,
+   "notes": [
+    "Passage-based prose questions print an extract; focus closely on it but connect it briefly to its place in the whole text.",
+    "Narrative voice matters: first-person narrators may be unreliable; third-person narrators may be all-knowing or limited.",
+    "Characterisation is built through description, dialogue, actions, other characters' reactions and the narrator's comments.",
+    "Setting often reflects mood or theme, for example a confined space mirroring a trapped character.",
+    "Look at pace and structure: short sentences, dialogue or time jumps can build tension or reveal change.",
+    "Discursive (essay) questions need a wider view of the whole text: select key moments across beginning, middle and end.",
+    "Learn a bank of short, flexible quotations for each major character and theme for closed-book papers.",
+    "Context (social, historical, cultural) should be used only when it helps explain meaning, not as a separate history lesson.",
+    "For short-story set texts, know each story's characters, ending and key techniques, since a question may be on any of them."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Drama: passage-based and essay questions",
+   "ext": false,
+   "notes": [
+    "Paper 2 requires one passage-based question and one essay question, on two different plays.",
+    "Drama is written to be performed: consider stage directions, entrances and exits, staging, and the audience's reactions.",
+    "Dramatic irony occurs when the audience knows something a character does not, creating tension or humour.",
+    "Look at dialogue patterns: who dominates, interruptions, short exchanges, long speeches, asides and soliloquies.",
+    "For passage-based questions, place the extract in context (what has just happened, what follows) and track how the scene develops.",
+    "Explore how the passage creates a mood or reveals character, and how it would affect an audience.",
+    "For essay questions, choose 3-5 key moments from across the play and build an argument rather than retelling the story.",
+    "In Shakespeare, notice shifts between verse and prose, imagery patterns and the role of comic or minor characters.",
+    "Refer to 'the audience' rather than 'the reader' when discussing effects in plays."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Paper 3 Drama (Open Text)",
+   "ext": false,
+   "notes": [
+    "45 minutes for one 25-mark essay chosen from two questions on your play; a relevant passage may be printed in the paper.",
+    "You may take a clean copy of the play: no notes, highlighting or underlining. Editions with extensive study notes are not allowed.",
+    "Because the book is available, examiners expect accurate, well-chosen quotations and precise references.",
+    "Do not waste time searching: know where key scenes are so that you can find them quickly.",
+    "Plan for about 5 minutes, write for about 35, and check for 5.",
+    "Address the question in your first paragraph and keep returning to its key words.",
+    "Analyse the language of short quotations rather than copying long sections of the text.",
+    "The same four assessment objectives apply as in other papers."
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Paper 4 Unseen commentary",
+   "ext": false,
+   "notes": [
+    "Choose one: a poem (or extract) or a passage of literary prose you have never seen before. 1h 15m, 25 marks.",
+    "Use about 20 minutes to read both options, pick one, re-read it carefully and plan.",
+    "Read the question's guidance: it usually points to what the writer conveys and how, and sometimes gives bullet prompts.",
+    "First establish the literal meaning (what happens, who, where), then the deeper ideas and feelings.",
+    "Build your answer around a line of argument about the overall effect, supported by close analysis of language, structure and form.",
+    "Cover the whole text, especially the ending, which often shifts or resolves meaning.",
+    "Use tentative language where meaning is open: 'this could suggest', 'perhaps'.",
+    "Avoid spotting devices without explaining what they contribute.",
+    "Conclude with a personal evaluation of how effective or moving the text is and why."
+   ]
+  },
+  {
+   "id": "8",
+   "title": "Essay structure and using quotations",
+   "ext": false,
+   "notes": [
+    "Introduction: answer the question directly in one or two sentences, giving your overall argument.",
+    "Body paragraphs: one main idea each, linked to the question, supported by evidence and close analysis.",
+    "A useful paragraph pattern: point, short quotation or reference, analysis of words and methods, link back to the question.",
+    "Embed short quotations in your own sentences instead of dropping in long, separate quotes.",
+    "A close reference (describing a precise moment) can replace a quotation when you cannot remember exact words.",
+    "Explore alternative interpretations where a word or moment is ambiguous; this shows a sensitive response.",
+    "Conclusion: sum up your argument and give a final personal judgement, without simply repeating earlier points.",
+    "Write about the writer's choices (the writer presents, Austen shows) to keep AO3 in focus.",
+    "Time: about 45 minutes per 25-mark question in Papers 1 and 2, including 5 minutes of planning."
+   ]
+  },
+  {
+   "id": "9",
+   "title": "Literary terms and devices",
+   "ext": false,
+   "notes": [
+    "Imagery: language that creates a picture or sense impression; includes simile, metaphor and personification.",
+    "Symbolism: an object, colour or place that represents a larger idea.",
+    "Juxtaposition: placing contrasting things side by side to highlight differences.",
+    "Irony: a gap between what is said or expected and what is meant or happens.",
+    "Enjambment: a sentence running over a line break; caesura: a pause within a line.",
+    "Foreshadowing: hints of later events that build anticipation or tension.",
+    "Pathetic fallacy: weather or setting reflecting human feelings.",
+    "Tone: the attitude conveyed by the writer or speaker, such as bitter, playful or nostalgic.",
+    "Volta: a turn in thought or argument within a poem, often in a sonnet.",
+    "Soliloquy: a character speaking their thoughts alone on stage; aside: a remark heard by the audience but not by other characters."
+   ]
+  },
+  {
+   "id": "10",
+   "title": "Coursework (Component 5)",
+   "ext": false,
+   "notes": [
+    "Two assignments, each 600-1200 words (quotations included; references and bibliography not), on two DIFFERENT complete texts.",
+    "Texts must have been written in English and be equivalent in demand to the set texts; one may be a set text from Papers 1-3.",
+    "Each title must allow all four assessment objectives to be shown.",
+    "One assignment may be an empathic response: writing in the voice of a character at a specific moment.",
+    "In an empathic task, the voice must be convincing and consistent with the character, and the details must fit the text.",
+    "If writing on poems or short stories, cover at least two poems or stories.",
+    "Teachers may only give general feedback on drafts and cannot edit or correct the work.",
+    "Marked out of 25 using eight levels, with the top band requiring sustained critical insight and well-integrated references."
+   ]
+  },
+  {
+   "id": "11",
+   "title": "Themes, characters and context",
+   "ext": false,
+   "notes": [
+    "A theme is a central idea the text explores, such as power, identity, love, injustice, ambition or change.",
+    "Track how a theme develops across the text: introduce, complicate, resolve or leave open.",
+    "Characters are constructs: discuss how the writer presents them and what purpose they serve.",
+    "Consider relationships and how they shift, as they often drive themes.",
+    "Context helps explain attitudes, such as social class, gender expectations, colonialism or religion, but link it to the text.",
+    "Compare characters to show contrast, for example a character who changes against one who stays fixed.",
+    "Prepare a one-page summary for each set text: plot outline, key characters, themes, key scenes and 10-15 short quotations.",
+    "Questions often ask 'How does the writer make X memorable / striking / moving?', so practise linking methods to effects."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "Which paper do all 0475 candidates take?",
+   "a": "Paper 1 Poetry and Prose: 1h 30m, 50 marks, 50% of the qualification.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What are the three routes for the other 50% of 0475?",
+   "a": "Paper 2 Drama (50%); or Paper 3 Drama Open Text (25%) plus Paper 4 Unseen (25%); or Paper 3 plus Component 5 Coursework (25%).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "How many questions do you answer in Paper 1 and from where?",
+   "a": "Two: one on a poetry set text (Section A) and one on a prose set text (Section B), each worth 25 marks.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What must your two Paper 2 answers include?",
+   "a": "One passage-based question and one essay question, on two different plays, each worth 25 marks.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Can you take your set texts into Papers 1 and 2?",
+   "a": "No. They are closed book, although the relevant passages or poems are printed on the question paper.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What can you take into Paper 3?",
+   "a": "A clean copy of the play with no notes, highlighting or underlining. Editions with extensive study notes are not permitted.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Which plays are set for 2027 Paper 2 and Paper 3?",
+   "a": "Blues for an Alabama Sky (Cleage), A Taste of Honey (Delaney), Princess & the Hustler (Odimba), A Midsummer Night's Dream and Antony and Cleopatra (Shakespeare).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What poetry choices are set for 2027 Paper 1?",
+   "a": "15 poems from Songs of Ourselves Vol. 1, 15 poems from Songs of Ourselves Vol. 2 Part 3, or 15 poems by Kayo Chingonyi from Kumukanda.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Why must you check the set-text list for your exam year?",
+   "a": "0475 set texts rotate and can change each year. Only texts listed for your exam year can be examined.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Do past papers from 2020-2026 match the 2027 format?",
+   "a": "Yes. The paper structure is unchanged; only the set texts differ, so question styles and timings still apply.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What does AO1 assess?",
+   "a": "Detailed knowledge of the text, shown through relevant references and quotations.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What does AO2 assess?",
+   "a": "Understanding of meanings, characters, relationships, situations, themes and contexts, beyond surface meaning.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What does AO3 assess?",
+   "a": "How writers use language, structure and form to create meanings and effects.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What does AO4 assess?",
+   "a": "An informed, sensitive personal response to the text.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "How are the AOs weighted?",
+   "a": "Equally: each is 25% of every paper and of the whole qualification.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why does retelling the plot score poorly?",
+   "a": "It shows some knowledge (AO1) but little analysis of methods, deeper meaning or personal response, which make up most of the marks.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What is enjambment and what effect can it have?",
+   "a": "A sentence continuing past a line break without pause. It can create flow, urgency, or emphasis on the first word of the next line.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What is a caesura?",
+   "a": "A pause in the middle of a line, often marked by punctuation, which can suggest hesitation, a shift in thought or emphasis.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why should you say 'the speaker' rather than the poet's name?",
+   "a": "The voice in a poem may be a persona, not the poet. 'The speaker' avoids wrongly assuming it is autobiographical.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What is the difference between assonance and alliteration?",
+   "a": "Alliteration repeats consonant sounds at the start of nearby words. Assonance repeats vowel sounds within nearby words.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why should poetry answers not go line by line?",
+   "a": "Line-by-line writing tends to paraphrase. Organising by ideas or effects builds an argument that answers the question.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What is a volta?",
+   "a": "A turn or shift in a poem's argument or mood, commonly found in sonnets.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "How might a regular rhyme scheme and rhythm affect meaning?",
+   "a": "They can create order, harmony or a song-like feel. A sudden break in the pattern can highlight disruption or strong emotion.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What is an unreliable narrator?",
+   "a": "A narrator whose account cannot be fully trusted because of bias, limited knowledge or self-deception, so readers must read between the lines.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Name four ways writers build character in prose.",
+   "a": "Description, dialogue, actions, and other characters' reactions. The narrator's comments also contribute.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "How should you answer a prose essay (non-passage) question?",
+   "a": "Select key moments from across the whole text, organise them into an argument that answers the question, and analyse short quotations.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "How should context be used in a literature essay?",
+   "a": "Briefly, and only where it explains a character's attitude, a theme or a writer's choice. Link it directly to the text.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What is the effect of first-person narration?",
+   "a": "It gives direct access to one character's thoughts, creating intimacy, but limits the view to their perspective, which may be biased.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is dramatic irony?",
+   "a": "When the audience knows something a character does not, creating tension, sympathy or comedy.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is the difference between a soliloquy and an aside?",
+   "a": "A soliloquy is a speech by a character alone on stage revealing thoughts. An aside is a short remark to the audience that other characters on stage do not hear.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Why mention 'the audience' in drama answers?",
+   "a": "Plays are written for performance. Discussing how an audience would react shows awareness of drama as a form.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "How do you open a passage-based drama answer?",
+   "a": "Briefly place the extract in context (what has happened and why it matters), then state your argument about how the passage answers the question.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Why might Shakespeare switch between verse and prose?",
+   "a": "Verse often marks high status, formality or intense feeling. Prose often marks lower status, comedy, madness or informal talk. A switch signals a change.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "How can stage directions be analysed?",
+   "a": "As deliberate choices about movement, sound, lighting or setting that shape mood, reveal character or guide audience reaction.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "How long is Paper 3 and how many questions do you answer?",
+   "a": "45 minutes; one question from a choice of two on your play, worth 25 marks.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What is the main danger in an open-book exam?",
+   "a": "Wasting time searching the text or copying long quotations. Know where key scenes are and use short, precise quotations.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What are the two options in Paper 4 Unseen?",
+   "a": "A poem (or extract from a poem) or a passage of literary prose. You choose one and write a critical commentary.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "How much time is suggested for reading and planning in Paper 4?",
+   "a": "About 20 minutes of the 1h 15m.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Why is the ending of an unseen text important?",
+   "a": "Endings often shift tone, resolve tension or reveal the main idea. Ignoring them can miss the point of the text.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What is tentative language and why use it in unseen analysis?",
+   "a": "Phrases like 'perhaps' or 'this might suggest'. They show you are weighing interpretations sensibly when meaning is open.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What should a literature introduction do?",
+   "a": "Answer the question directly, briefly stating your overall argument, without long background or plot summary.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What is embedding a quotation? Give an original example.",
+   "a": "Working a short quotation into your own sentence, for example: The narrator calls the house 'a sleeping giant', suggesting hidden power that could wake.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What is a close reference?",
+   "a": "A precise description of a specific moment or detail in the text, used as evidence when you cannot quote exact words.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "How long should you spend on each Paper 1 question?",
+   "a": "About 45 minutes each, including about 5 minutes of planning.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "How can you show a sensitive personal response?",
+   "a": "Offer your own judgement, consider more than one interpretation, and explain why a moment is moving, disturbing or powerful.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What is pathetic fallacy?",
+   "a": "Using weather or natural surroundings to reflect human emotions, such as a storm mirroring inner turmoil.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What is juxtaposition?",
+   "a": "Placing contrasting ideas, images or characters side by side to highlight their differences.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What is foreshadowing?",
+   "a": "Hints of events to come, which create anticipation, tension or a sense of inevitability.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What is symbolism?",
+   "a": "Using an object, colour, place or action to represent a larger abstract idea.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What is the difference between verbal and situational irony?",
+   "a": "Verbal irony: saying the opposite of what is meant. Situational irony: an outcome that contradicts what was expected.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What is a motif?",
+   "a": "A recurring image, idea or object that develops a theme across a text.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "How many coursework assignments are needed and how long?",
+   "a": "Two assignments, each 600-1200 words, on two different texts.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "What is an empathic response?",
+   "a": "An assignment written in the voice of a character at a particular moment, showing understanding of the text through a convincing voice.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "What is the minimum if coursework is on poems or short stories?",
+   "a": "At least two poems or two stories must be covered.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "What is a theme?",
+   "a": "A central idea or concern explored through a text, such as justice, belonging, ambition or loss.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Why describe characters as 'constructs'?",
+   "a": "It keeps the focus on the writer's choices: characters are created to serve purposes such as exploring themes, not real people.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "What should a one-page set-text revision sheet contain?",
+   "a": "A plot outline, main characters, key themes, key scenes, context points, and 10-15 short, flexible quotations.",
+   "ext": false
+  }
+ ]
+}

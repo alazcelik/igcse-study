@@ -1,0 +1,1656 @@
+{
+ "code": "0452",
+ "questions": [
+  {
+   "id": "0452-1",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the main difference between book-keeping and accounting?",
+   "options": [
+    "Book-keeping prepares financial statements; accounting records transactions",
+    "Book-keeping is only for companies; accounting is for sole traders",
+    "Book-keeping records transactions in detail; accounting summarises, analyses and interprets them",
+    "There is no difference"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Book-keeping is the detailed recording; accounting uses those records to summarise, analyse and interpret for decision-making."
+  },
+  {
+   "id": "0452-2",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "A business buys inventory on credit for $900. What is the effect on the accounting equation?",
+   "options": [
+    "Assets +$900, Liabilities +$900",
+    "Assets +$900, Capital +$900",
+    "Assets −$900, Liabilities −$900",
+    "Assets unchanged, Liabilities +$900"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Inventory (asset) rises and trade payables (liability) rise by the same amount."
+  },
+  {
+   "id": "0452-3",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which of the following is a liability of a business?",
+   "options": [
+    "Trade receivables",
+    "Inventory",
+    "Delivery van",
+    "Bank loan repayable in five years"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A loan is an amount owed to others. The others are assets."
+  },
+  {
+   "id": "0452-4",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which transaction reduces the owner's capital?",
+   "options": [
+    "The owner pays extra cash into the business",
+    "The owner takes goods for personal use",
+    "The business makes a profit",
+    "The business borrows money from a bank"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Drawings (cash or goods taken by the owner) reduce capital."
+  },
+  {
+   "id": "0452-5",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "At 31 December a trader's assets total $86,500 and liabilities total $23,750. Calculate the owner's capital.",
+   "answer": 62750,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 1,
+   "explain": "Capital = Assets − Liabilities = 86500 − 23750 = $62,750."
+  },
+  {
+   "id": "0452-6",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "Opening capital was $42,000. During the year the business made a profit of $15,600, the owner took drawings of $9,800 and introduced additional capital of $5,000. Calculate closing capital.",
+   "answer": 52800,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Closing capital = 42,000 + 15,600 − 9,800 + 5,000 = $52,800."
+  },
+  {
+   "id": "0452-7",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two reasons why a business owner needs to measure profit. [4]",
+   "marks": 4,
+   "points": [
+    "To judge the performance/success of the business",
+    "Explanation: compare with previous years or other businesses",
+    "To decide how much can be taken as drawings/dividends",
+    "Explanation: avoid taking out more than is earned",
+    "To plan/make decisions about the future, e.g. expansion",
+    "To calculate tax payable",
+    "To support a loan application"
+   ],
+   "keywords": [
+    [
+     "perform",
+     "success"
+    ],
+    [
+     "compar",
+     "previous",
+     "other business"
+    ],
+    [
+     "drawing",
+     "dividend"
+    ],
+    [
+     "more than",
+     "earned"
+    ],
+    [
+     "plan",
+     "decision",
+     "expan"
+    ],
+    [
+     "tax"
+    ],
+    [
+     "loan",
+     "bank"
+    ]
+   ],
+   "model": "First, profit is needed to judge how well the business has performed; the owner can compare this year's profit with last year's to see whether it is improving. Second, it helps the owner decide how much can safely be taken as drawings, so that they do not withdraw more than the business has earned and reduce its capital."
+  },
+  {
+   "id": "0452-8",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Goods are sold on credit to Lena. Which entries are made?",
+   "options": [
+    "Debit Sales, Credit Lena",
+    "Debit Cash, Credit Sales",
+    "Debit Lena, Credit Sales",
+    "Debit Lena, Credit Purchases"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Lena becomes a trade receivable (asset increases → debit); sales income increases → credit."
+  },
+  {
+   "id": "0452-9",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "The business pays rent by bank transfer. Which entries are made?",
+   "options": [
+    "Debit Rent, Credit Bank",
+    "Debit Bank, Credit Rent",
+    "Debit Rent, Credit Capital",
+    "Debit Capital, Credit Bank"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Rent is an expense (debit); money leaves the bank account (credit bank)."
+  },
+  {
+   "id": "0452-10",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "A trader returns faulty goods to a credit supplier, Patel Ltd. Which entries are made?",
+   "options": [
+    "Debit Purchases returns, Credit Patel Ltd",
+    "Debit Sales returns, Credit Patel Ltd",
+    "Debit Patel Ltd, Credit Sales returns",
+    "Debit Patel Ltd, Credit Purchases returns"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Amount owed to the supplier falls (debit Patel Ltd); purchases returns increase (credit)."
+  },
+  {
+   "id": "0452-11",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which document is sent by a seller to reduce the amount owed by a customer who returned goods?",
+   "options": [
+    "Invoice",
+    "Credit note",
+    "Debit note",
+    "Statement of account"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "A credit note reduces the amount the customer owes."
+  },
+  {
+   "id": "0452-12",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "In which book of prime entry would the purchase of a machine on credit first be recorded?",
+   "options": [
+    "Purchases journal",
+    "Cash book",
+    "General journal",
+    "Sales journal"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The purchases journal is only for credit purchases of goods for resale; non-routine items such as non-current assets on credit go in the general journal."
+  },
+  {
+   "id": "0452-13",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "How is trade discount recorded in the ledger?",
+   "options": [
+    "It is not recorded in the ledger",
+    "Credited to discount received",
+    "Debited to discount allowed",
+    "Debited to sales returns"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Trade discount is deducted on the invoice; only the net amount is recorded."
+  },
+  {
+   "id": "0452-14",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which of the following is an advantage of keeping accounting records digitally rather than manually?",
+   "options": [
+    "No need for data backups",
+    "Records cannot be hacked",
+    "No staff training is required",
+    "Calculations are automatic, reducing arithmetic errors"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Software performs totals and balances automatically. Digital records still need backups, training and security."
+  },
+  {
+   "id": "0452-15",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "A customer owes $1,200. They pay within the agreed period and are allowed a cash discount of 2.5%. Calculate the amount of cash received.",
+   "answer": 1170,
+   "tol": 0.01,
+   "unit": "$",
+   "marks": 1,
+   "explain": "Discount = 2.5% × 1,200 = $30. Cash received = 1,200 − 30 = $1,170."
+  },
+  {
+   "id": "0452-16",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "Goods with a list price of $2,400 are sold on credit with a 20% trade discount. What amount is entered in the sales journal?",
+   "answer": 1920,
+   "tol": 0.01,
+   "unit": "$",
+   "marks": 1,
+   "explain": "Trade discount = 20% × 2,400 = 480. Net invoice = $1,920; trade discount is not recorded."
+  },
+  {
+   "id": "0452-17",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "A petty cashier keeps an imprest float of $150. During the month payments of $23.40, $41.10, $18.75 and $9.00 are made. Calculate the amount needed to restore the float.",
+   "answer": 92.25,
+   "tol": 0.01,
+   "unit": "$",
+   "marks": 1,
+   "explain": "Under the imprest system the reimbursement equals the amount spent: 23.40+41.10+18.75+9.00 = $92.25."
+  },
+  {
+   "id": "0452-18",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "A trade receivable account shows: debit balance b/d $3,500, credit sales $1,240; cash received $860, bank receipt $2,150, sales returns $300. Calculate the balance c/d.",
+   "answer": 1430,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Debits = 3,500+1,240 = 4,740. Credits = 860+2,150+300 = 3,310. Balance c/d = $1,430 (debit balance)."
+  },
+  {
+   "id": "0452-19",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why the cash book is both a book of prime entry and part of the ledger. [3]",
+   "marks": 3,
+   "points": [
+    "Book of prime entry: transactions involving cash/bank are first recorded in it",
+    "Ledger: it contains the cash account and bank account",
+    "So it forms part of the double entry – no separate cash/bank account is kept / balances go straight to trial balance"
+   ],
+   "keywords": [
+    [
+     "first record",
+     "prime",
+     "original"
+    ],
+    [
+     "cash account",
+     "bank account",
+     "ledger"
+    ],
+    [
+     "double entry",
+     "trial balance",
+     "no separate"
+    ]
+   ],
+   "model": "All receipts and payments of cash and through the bank are first recorded in the cash book, so it is a book of prime entry. It also contains the cash and bank accounts themselves, so the entries in it form one half of the double entry and no separate ledger account is needed; its balances go straight into the trial balance."
+  },
+  {
+   "id": "0452-20",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "State two advantages and one disadvantage of using the imprest system for petty cash. [3]",
+   "marks": 3,
+   "points": [
+    "Advantage: reduces risk of theft/fraud – only a small float held",
+    "Advantage: chief cashier's time saved – small payments handled by petty cashier",
+    "Advantage: easy to check – cash plus vouchers equals float",
+    "Disadvantage: extra book to maintain/time and staff",
+    "Disadvantage: float may run out before period end"
+   ],
+   "keywords": [
+    [
+     "theft",
+     "fraud",
+     "small"
+    ],
+    [
+     "time",
+     "chief cashier"
+    ],
+    [
+     "check",
+     "voucher",
+     "float"
+    ],
+    [
+     "extra",
+     "time",
+     "staff"
+    ],
+    [
+     "run out",
+     "insufficient"
+    ]
+   ],
+   "model": "Advantages: only a small float is held, which limits theft, and it is easy to check because cash plus vouchers should always equal the float. Disadvantage: a separate petty cash book must be kept, taking staff time."
+  },
+  {
+   "id": "0452-21",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Payment of $250 for repairs was debited to the motor vehicles account. What type of error is this?",
+   "options": [
+    "Commission",
+    "Principle",
+    "Original entry",
+    "Complete reversal"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Revenue expenditure (an expense) was recorded in an asset account – an error of principle."
+  },
+  {
+   "id": "0452-22",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "A credit sale of $480 to J. Osei was debited to J. Oseni's account. What type of error is this?",
+   "options": [
+    "Omission",
+    "Principle",
+    "Commission",
+    "Compensating"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Correct type of account but the wrong person's account – an error of commission."
+  },
+  {
+   "id": "0452-23",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which error will cause the trial balance totals to disagree?",
+   "options": [
+    "Rent paid was debited to the rent account but not credited to the bank account",
+    "A purchase invoice was completely omitted from the books",
+    "Both entries for a sale were recorded as $56 instead of $65",
+    "Debit and credit entries were reversed"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A one-sided entry makes debits and credits unequal. The other errors leave totals equal."
+  },
+  {
+   "id": "0452-24",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which item would be entered on the credit side of a sales ledger control account?",
+   "options": [
+    "Credit sales",
+    "Dishonoured cheque",
+    "Interest charged on overdue accounts",
+    "Discounts allowed"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Discounts allowed reduce what customers owe, so they are credited. The others increase receivables (debit)."
+  },
+  {
+   "id": "0452-25",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "When preparing a bank reconciliation, which item is first entered in the cash book?",
+   "options": [
+    "Unpresented cheques",
+    "Bank charges shown only on the bank statement",
+    "Uncredited deposits",
+    "Errors made by the bank"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The cash book is first updated for items appearing only on the statement, such as bank charges and direct debits. Unpresented cheques and uncredited deposits go in the reconciliation statement."
+  },
+  {
+   "id": "0452-26",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "The business does not keep control accounts. The total of the sales journal, $3,640, was undercast by $100 when posted to the sales account; the individual customer accounts are correct. A suspense account was opened. Which entry corrects the error?",
+   "options": [
+    "Debit Sales ledger control $100, Credit Sales $100",
+    "Debit Sales $100, Credit Suspense $100",
+    "Debit Suspense $100, Credit Sales $100",
+    "Debit Sales $100, Credit Sales ledger control $100"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Sales were understated by $100 on the credit side only (individual debtor accounts were correct), so credit Sales and debit Suspense."
+  },
+  {
+   "id": "0452-27",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "The updated cash book shows a bank balance of $1,840 (debit). Unpresented cheques total $620 and deposits not yet credited total $410. Calculate the balance shown on the bank statement.",
+   "answer": 2050,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Statement balance = cash book + unpresented cheques − uncredited deposits = 1,840 + 620 − 410 = $2,050."
+  },
+  {
+   "id": "0452-28",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "A cash book shows a debit balance of $2,560. The bank statement reveals bank charges of $35, a direct debit for insurance of $180 and a credit transfer from a customer of $400. Calculate the updated cash book balance.",
+   "answer": 2745,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "2,560 − 35 − 180 + 400 = $2,745."
+  },
+  {
+   "id": "0452-29",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "From the following, calculate the closing balance of the sales ledger control account: opening balance $18,400; credit sales $96,500; receipts from customers $88,200; discounts allowed $1,650; sales returns $2,300; irrecoverable debts written off $750; dishonoured cheque $420.",
+   "answer": 22420,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 3,
+   "explain": "Debits: 18,400 + 96,500 + 420 = 115,320. Credits: 88,200 + 1,650 + 2,300 + 750 = 92,900. Balance = $22,420 (debit)."
+  },
+  {
+   "id": "0452-30",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "Calculate the closing balance of the purchases ledger control account: opening balance $12,300; credit purchases $64,800; payments to suppliers $59,100; discounts received $980; purchases returns $1,400; contra with sales ledger $600.",
+   "answer": 15020,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 3,
+   "explain": "Credits: 12,300 + 64,800 = 77,100. Debits: 59,100 + 980 + 1,400 + 600 = 62,080. Balance = $15,020 (credit)."
+  },
+  {
+   "id": "0452-31",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "State four errors that do not affect the agreement of a trial balance. Give an example of one. [5]",
+   "marks": 5,
+   "points": [
+    "Error of omission",
+    "Error of commission",
+    "Error of principle",
+    "Error of original entry",
+    "Complete reversal of entries",
+    "Compensating error",
+    "A correct example of one of the errors"
+   ],
+   "keywords": [
+    [
+     "omission"
+    ],
+    [
+     "commission"
+    ],
+    [
+     "principle"
+    ],
+    [
+     "original entry"
+    ],
+    [
+     "reversal"
+    ],
+    [
+     "compensat"
+    ],
+    [
+     "example",
+     "e.g",
+     "for example"
+    ]
+   ],
+   "model": "Errors of omission, commission, principle and original entry (also complete reversal and compensating errors). Example: an error of principle – the purchase of a computer for office use debited to the purchases account instead of office equipment."
+  },
+  {
+   "id": "0452-32",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two reasons why a business prepares a bank reconciliation statement. [4]",
+   "marks": 4,
+   "points": [
+    "To check the accuracy of the cash book / find errors",
+    "Explanation: errors in the cash book or by the bank are identified and corrected",
+    "To update the cash book for items not yet recorded e.g. bank charges, direct debits",
+    "To identify timing differences – unpresented cheques/uncredited deposits",
+    "To help detect fraud",
+    "To confirm the correct bank balance for the statement of financial position"
+   ],
+   "keywords": [
+    [
+     "accura",
+     "error"
+    ],
+    [
+     "correct",
+     "identif"
+    ],
+    [
+     "update",
+     "bank charge",
+     "direct debit",
+     "standing order"
+    ],
+    [
+     "unpresented",
+     "uncredited",
+     "timing"
+    ],
+    [
+     "fraud"
+    ],
+    [
+     "financial position",
+     "correct balance"
+    ]
+   ],
+   "model": "First, it checks the accuracy of the cash book: comparing it with the bank statement shows any errors made by the business or the bank so they can be corrected. Second, it brings the cash book up to date with items such as bank charges, direct debits and credit transfers that the business did not know about, so the correct bank balance appears in the statement of financial position."
+  },
+  {
+   "id": "0452-33",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how the increased use of card and online payments affects the preparation of a bank reconciliation. [3]",
+   "marks": 3,
+   "points": [
+    "More transactions appear on the bank statement immediately / fewer unpresented cheques",
+    "Fewer timing differences, so reconciliation is quicker",
+    "But more items (card fees, direct debits, online receipts) appear only on the statement and must be entered in the cash book",
+    "Electronic bank feeds can match transactions automatically"
+   ],
+   "keywords": [
+    [
+     "immediate",
+     "fewer unpresented",
+     "fewer cheques"
+    ],
+    [
+     "timing",
+     "quicker",
+     "faster"
+    ],
+    [
+     "card fee",
+     "charge",
+     "only on the statement",
+     "direct debit"
+    ],
+    [
+     "automatic",
+     "bank feed",
+     "software"
+    ]
+   ],
+   "model": "Card and online payments clear almost immediately, so there are fewer unpresented cheques and uncredited deposits and fewer timing differences, making reconciliation quicker. However, more items such as card processing fees and online receipts appear on the bank statement first and must be entered in the cash book, although accounting software can match many of them automatically."
+  },
+  {
+   "id": "0452-34",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is capital expenditure?",
+   "options": [
+    "Installation costs of a new machine",
+    "Insurance of delivery vans",
+    "Repainting the shop",
+    "Wages of the shop assistant"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Installation costs are part of the cost of getting a non-current asset ready for use."
+  },
+  {
+   "id": "0452-35",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "At the year end $300 of rent is owed. How is this shown in the financial statements?",
+   "options": [
+    "Rent expense reduced; current asset",
+    "Rent expense reduced; current liability",
+    "Rent expense increased; current asset",
+    "Rent expense increased; current liability"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "An accrued expense is added to the expense and shown as other payables (current liability)."
+  },
+  {
+   "id": "0452-36",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which entries record an irrecoverable debt written off?",
+   "options": [
+    "Debit Trade receivable, Credit Irrecoverable debts",
+    "Debit Irrecoverable debts, Credit Trade receivable",
+    "Debit Sales, Credit Trade receivable",
+    "Debit Bank, Credit Irrecoverable debts"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The expense is debited and the customer's account is credited to remove the debt."
+  },
+  {
+   "id": "0452-37",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "A reduction in the allowance for irrecoverable debts will:",
+   "options": [
+    "Reduce profit for the year",
+    "Have no effect on profit",
+    "Increase profit for the year",
+    "Increase trade receivables"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "A decrease in the allowance is added to income/gross profit, increasing profit."
+  },
+  {
+   "id": "0452-38",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Closing inventory has been overvalued. What is the effect?",
+   "options": [
+    "Gross profit is overstated and current assets are overstated",
+    "Gross profit and current assets are understated",
+    "Gross profit is understated and current assets are overstated",
+    "Only current assets are affected"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Higher closing inventory lowers cost of sales, overstating gross profit, profit and current assets."
+  },
+  {
+   "id": "0452-39",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "A machine cost $28,000, has an expected residual value of $4,000 and a useful life of 6 years. Calculate the annual depreciation using the straight-line method.",
+   "answer": 4000,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "(28,000 − 4,000) ÷ 6 = $4,000 per year."
+  },
+  {
+   "id": "0452-40",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "A van costing $20,000 is depreciated at 25% per annum using the reducing balance method. Calculate its carrying amount (net book value) at the end of year 3.",
+   "answer": 8437.5,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 3,
+   "explain": "Year 1: 20,000 × 0.75 = 15,000. Year 2: 11,250. Year 3: 11,250 × 0.75 = $8,437.50."
+  },
+  {
+   "id": "0452-41",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "Using the same van (cost $20,000, 25% reducing balance), calculate the depreciation charge for year 3.",
+   "answer": 2812.5,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Carrying amount at start of year 3 = 11,250. Depreciation = 25% × 11,250 = $2,812.50."
+  },
+  {
+   "id": "0452-42",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "Loose tools were valued at $1,800 at the start of the year. Tools costing $650 were bought during the year. At the year end they were valued at $1,950. Calculate depreciation using the revaluation method.",
+   "answer": 500,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "1,800 + 650 − 1,950 = $500."
+  },
+  {
+   "id": "0452-43",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "A delivery vehicle that cost $15,000 had accumulated depreciation of $9,600. It was sold for $4,200. Calculate the profit or loss on disposal (use a minus sign for a loss).",
+   "answer": -1200,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Carrying amount = 15,000 − 9,600 = 5,400. Proceeds 4,200 − 5,400 = −$1,200: a loss on disposal of $1,200."
+  },
+  {
+   "id": "0452-44",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "During the year a business paid insurance of $7,200. At the year end $900 of this had been paid in advance for the following year. Calculate the insurance expense for the statement of profit or loss.",
+   "answer": 6300,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Expense = 7,200 − 900 prepaid = $6,300; the $900 is a current asset (other receivable)."
+  },
+  {
+   "id": "0452-45",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "Trade receivables at the year end are $24,000. The allowance for irrecoverable debts is to be 5% of trade receivables. The existing allowance is $800. Calculate the change in the allowance charged to the statement of profit or loss.",
+   "answer": 400,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "New allowance = 5% × 24,000 = 1,200. Increase = 1,200 − 800 = $400, charged as an expense."
+  },
+  {
+   "id": "0452-46",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why depreciation is charged on non-current assets. Refer to two accounting concepts. [4]",
+   "marks": 4,
+   "points": [
+    "Non-current assets lose value through use/wear and tear/time/obsolescence",
+    "Matching/accruals: the cost of the asset is spread over the years it helps earn revenue",
+    "Prudence: assets are not overstated in the statement of financial position",
+    "So profit is not overstated / true and fair view"
+   ],
+   "keywords": [
+    [
+     "wear",
+     "use",
+     "obsolete",
+     "lose value"
+    ],
+    [
+     "matching",
+     "accrual"
+    ],
+    [
+     "prudence",
+     "overstat"
+    ],
+    [
+     "profit",
+     "true and fair"
+    ]
+   ],
+   "model": "Non-current assets such as vehicles lose value through use, wear and tear and obsolescence. Under the matching (accruals) concept, part of the cost is charged as an expense in each year the asset helps to earn revenue. Under prudence, the asset is shown at a realistic carrying amount so that neither assets nor profit are overstated."
+  },
+  {
+   "id": "0452-47",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the effect on profit and on the statement of financial position if capital expenditure of $5,000 is wrongly treated as revenue expenditure. [4]",
+   "marks": 4,
+   "points": [
+    "Expenses are overstated by $5,000",
+    "So profit for the year is understated",
+    "Non-current assets are understated",
+    "Capital/equity is understated (and depreciation not charged)"
+   ],
+   "keywords": [
+    [
+     "expense",
+     "overstat"
+    ],
+    [
+     "profit",
+     "understat"
+    ],
+    [
+     "non-current",
+     "asset",
+     "understat"
+    ],
+    [
+     "capital",
+     "equity",
+     "depreciation"
+    ]
+   ],
+   "model": "Treating the $5,000 as an expense overstates expenses, so profit for the year is understated by up to $5,000 (less any depreciation that should have been charged). The asset is missing from non-current assets, so they are understated, and because profit is too low the owner's capital is also understated."
+  },
+  {
+   "id": "0452-48",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Carriage inwards is shown in the statement of profit or loss as:",
+   "options": [
+    "An expense deducted from gross profit",
+    "A deduction from revenue",
+    "Other income",
+    "Part of cost of sales"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Carriage inwards is added to purchases in cost of sales; carriage outwards is an expense."
+  },
+  {
+   "id": "0452-49",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "In a partnership, interest on a partner's loan to the business is treated as:",
+   "options": [
+    "An appropriation of profit",
+    "An expense in the statement of profit or loss",
+    "A credit to the partner's capital account",
+    "A deduction from drawings"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Interest on a partner's loan is a business expense, not an appropriation."
+  },
+  {
+   "id": "0452-50",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Debentures issued by a limited company are shown as:",
+   "options": [
+    "Equity",
+    "Current liabilities",
+    "Non-current liabilities",
+    "Non-current assets"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Debentures are long-term loans – non-current liabilities."
+  },
+  {
+   "id": "0452-51",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "In a club's accounts, subscriptions received in advance at the year end are shown as:",
+   "options": [
+    "A current liability",
+    "A current asset",
+    "Part of the accumulated fund",
+    "Income for the current year"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "They relate to the next year and are owed to members – a current liability."
+  },
+  {
+   "id": "0452-52",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "In a manufacturing account, prime cost consists of:",
+   "options": [
+    "Factory overheads plus work in progress",
+    "Direct materials and factory overheads only",
+    "Total cost of production plus selling expenses",
+    "Direct materials, direct labour and direct expenses"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Prime cost = direct materials + direct labour + direct expenses."
+  },
+  {
+   "id": "0452-53",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "Calculate gross profit from: revenue $184,000; sales returns $3,200; opening inventory $14,500; purchases $102,600; carriage inwards $2,100; purchases returns $1,800; closing inventory $16,900.",
+   "answer": 80300,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 3,
+   "explain": "Net revenue = 184,000 − 3,200 = 180,800. Cost of sales = 14,500 + 102,600 + 2,100 − 1,800 − 16,900 = 100,500. Gross profit = $80,300."
+  },
+  {
+   "id": "0452-54",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "Asha and Ben are partners sharing profits 3:2. Profit for the year is $60,000. Interest on capital: Asha $3,000, Ben $2,000. Ben receives a salary of $8,000. Interest on drawings: Asha $400, Ben $300. Calculate Asha's share of the residual profit.",
+   "answer": 28620,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 3,
+   "explain": "Residual = 60,000 + 700 − 5,000 − 8,000 = 47,700. Asha's share = 3/5 × 47,700 = $28,620."
+  },
+  {
+   "id": "0452-55",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "Calculate the cost of production from: direct materials $48,000; direct labour $36,500; direct expenses $2,500; factory overheads $19,400; opening work in progress $5,600; closing work in progress $6,300.",
+   "answer": 105700,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Prime cost = 48,000 + 36,500 + 2,500 = 87,000. + overheads 19,400 + opening WIP 5,600 − closing WIP 6,300 = $105,700."
+  },
+  {
+   "id": "0452-56",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "A sole trader does not keep full records. Capital at the start of the year was $38,000 and at the end $45,500. Drawings were $12,400 and the owner introduced extra capital of $3,000. Calculate profit for the year.",
+   "answer": 16900,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Profit = closing capital − opening capital + drawings − capital introduced = 45,500 − 38,000 + 12,400 − 3,000 = $16,900."
+  },
+  {
+   "id": "0452-57",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "A trader's cost of sales is $72,000 and she adds a mark-up of 25%. Calculate revenue.",
+   "answer": 90000,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Gross profit = 25% × 72,000 = 18,000. Revenue = 72,000 + 18,000 = $90,000."
+  },
+  {
+   "id": "0452-58",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "A club received subscriptions of $5,600 during the year. At the start of the year subscriptions in arrears were $240 and in advance $180. At the end of the year arrears were $320 and in advance $150. Calculate subscriptions income for the income and expenditure account.",
+   "answer": 5710,
+   "tol": 0.5,
+   "unit": "$",
+   "marks": 3,
+   "explain": "Income = received 5,600 − opening arrears 240 + opening advance 180 + closing arrears 320 − closing advance 150 = $5,710."
+  },
+  {
+   "id": "0452-59",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the difference between a club's receipts and payments account and its income and expenditure account. [4]",
+   "marks": 4,
+   "points": [
+    "Receipts and payments account summarises cash and bank transactions",
+    "It shows the closing cash/bank balance",
+    "Income and expenditure account is prepared on the accruals basis / includes non-cash items such as depreciation, accruals and prepayments",
+    "It shows the surplus or deficit for the year (not the cash balance)",
+    "Capital items are excluded from income and expenditure"
+   ],
+   "keywords": [
+    [
+     "cash",
+     "bank"
+    ],
+    [
+     "balance"
+    ],
+    [
+     "accrual",
+     "depreciation",
+     "prepay"
+    ],
+    [
+     "surplus",
+     "deficit"
+    ],
+    [
+     "capital"
+    ]
+   ],
+   "model": "A receipts and payments account is a summary of the cash book: it lists all money received and paid, including capital items, and ends with the cash and bank balance. An income and expenditure account is like a statement of profit or loss: it is prepared on the accruals basis, adjusting for accruals, prepayments and depreciation, excludes capital items, and shows the surplus or deficit for the year."
+  },
+  {
+   "id": "0452-60",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the difference between issued, called-up and paid-up share capital. [3]",
+   "marks": 3,
+   "points": [
+    "Issued: the shares actually issued to shareholders",
+    "Called-up: the amount per share shareholders have been asked to pay so far",
+    "Paid-up: the amount actually received from shareholders"
+   ],
+   "keywords": [
+    [
+     "issued",
+     "actually issued"
+    ],
+    [
+     "called",
+     "asked"
+    ],
+    [
+     "paid",
+     "received"
+    ]
+   ],
+   "model": "Issued share capital is the value of shares actually issued to shareholders. Called-up capital is the part of that value the company has asked shareholders to pay so far. Paid-up capital is the amount that shareholders have actually paid in response to the calls."
+  },
+  {
+   "id": "0452-61",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "A sole trader took goods costing $350 for her own use. State the double entry and explain its effect on the financial statements. [4]",
+   "marks": 4,
+   "points": [
+    "Debit Drawings $350",
+    "Credit Purchases $350",
+    "Purchases/cost of sales reduced so gross profit is not understated (goods were not sold)",
+    "Drawings reduce capital in the statement of financial position"
+   ],
+   "keywords": [
+    [
+     "debit drawing"
+    ],
+    [
+     "credit purchase"
+    ],
+    [
+     "purchases",
+     "cost of sales",
+     "gross profit"
+    ],
+    [
+     "capital"
+    ]
+   ],
+   "model": "Debit Drawings $350 and credit Purchases $350. Reducing purchases lowers cost of sales, so gross profit is not understated by goods that were never sold. The drawings are deducted from capital in the statement of financial position."
+  },
+  {
+   "id": "0452-62",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which formula is used for return on capital employed (ROCE)?",
+   "options": [
+    "Profit for the year ÷ revenue × 100",
+    "Profit for the year before interest ÷ capital employed × 100",
+    "Gross profit ÷ capital employed × 100",
+    "Capital employed ÷ profit for the year × 100"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The 2027 syllabus uses profit for the year before interest ÷ capital employed × 100."
+  },
+  {
+   "id": "0452-63",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which action would improve a business's acid test ratio?",
+   "options": [
+    "Buying inventory on credit",
+    "Collecting cash from trade receivables to pay trade payables when the ratio is below 1",
+    "Taking out a long-term loan and depositing the cash in the bank",
+    "Paying a trade payable from the bank when the ratio is below 1"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "A long-term loan increases bank (current asset) without increasing current liabilities, so the ratio rises."
+  },
+  {
+   "id": "0452-64",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is a limitation of comparing the financial statements of two businesses?",
+   "options": [
+    "They may use different depreciation methods",
+    "Both use the accounting equation",
+    "Both prepare statements of profit or loss",
+    "Ratios are expressed as percentages"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Different accounting policies (e.g. depreciation) make comparison less reliable."
+  },
+  {
+   "id": "0452-65",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "A trade receivables turnover rising from 35 days to 52 days suggests that:",
+   "options": [
+    "Customers are paying more quickly",
+    "The business is paying suppliers more slowly",
+    "Inventory is selling faster",
+    "Credit control has worsened"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "It takes longer to collect money from customers – weaker credit control."
+  },
+  {
+   "id": "0452-66",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Revenue is $168,000 and gross profit is $58,800. Calculate the gross profit margin.",
+   "answer": 35,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "58,800 ÷ 168,000 × 100 = 35.0%."
+  },
+  {
+   "id": "0452-67",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Using the same figures (revenue $168,000, gross profit $58,800), calculate the mark-up.",
+   "answer": 53.85,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Cost of sales = 168,000 − 58,800 = 109,200. Mark-up = 58,800 ÷ 109,200 × 100 = 53.85%."
+  },
+  {
+   "id": "0452-68",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Current assets are $46,200 (including inventory of $19,800) and current liabilities are $24,000. Calculate the acid test (liquid) ratio, giving the first figure of the ratio x : 1.",
+   "answer": 1.1,
+   "tol": 0.01,
+   "unit": ": 1",
+   "marks": 2,
+   "explain": "(46,200 − 19,800) ÷ 24,000 = 1.10 : 1."
+  },
+  {
+   "id": "0452-69",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Using the same figures, calculate the current ratio (x : 1).",
+   "answer": 1.925,
+   "tol": 0.01,
+   "unit": ": 1",
+   "marks": 1,
+   "explain": "46,200 ÷ 24,000 = 1.925 : 1 (about 1.93 : 1)."
+  },
+  {
+   "id": "0452-70",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Opening inventory was $13,000, closing inventory $17,000 and cost of sales $150,000. Calculate the rate of inventory turnover in times.",
+   "answer": 10,
+   "tol": 0.05,
+   "unit": "times",
+   "marks": 2,
+   "explain": "Average inventory = (13,000 + 17,000) ÷ 2 = 15,000. 150,000 ÷ 15,000 = 10 times."
+  },
+  {
+   "id": "0452-71",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Using the same figures (average inventory $15,000; cost of sales $150,000), calculate inventory turnover in days (use 365 days).",
+   "answer": 36.5,
+   "tol": 0.1,
+   "unit": "days",
+   "marks": 2,
+   "explain": "15,000 ÷ 150,000 × 365 = 36.5 days."
+  },
+  {
+   "id": "0452-72",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Trade receivables are $9,450 and credit sales for the year are $86,000. Calculate trade receivables turnover in days (365 days). Round to the nearest day.",
+   "answer": 40,
+   "tol": 0.6,
+   "unit": "days",
+   "marks": 2,
+   "explain": "9,450 ÷ 86,000 × 365 = 40.1 → 40 days."
+  },
+  {
+   "id": "0452-73",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "A limited company has profit for the year before interest of $27,300. Issued ordinary shares $120,000; reserves $35,000; debentures $40,000. Calculate ROCE.",
+   "answer": 14,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Capital employed = 120,000 + 35,000 + 40,000 = 195,000. ROCE = 27,300 ÷ 195,000 × 100 = 14.0%."
+  },
+  {
+   "id": "0452-74",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "A trader's profit for the year was high but her bank balance fell. Explain three reasons why profit and cash can differ. [6]",
+   "marks": 6,
+   "points": [
+    "Credit sales: revenue counted in profit but cash not yet received",
+    "Increase in inventory uses cash but is not an expense",
+    "Purchase of non-current assets (capital expenditure) uses cash but only depreciation is charged",
+    "Depreciation is a non-cash expense",
+    "Drawings reduce cash but are not an expense",
+    "Loan repayments reduce cash but are not expenses",
+    "Paying off trade payables/prepayments"
+   ],
+   "keywords": [
+    [
+     "credit sale",
+     "receivable"
+    ],
+    [
+     "inventory"
+    ],
+    [
+     "non-current",
+     "capital expenditure",
+     "equipment"
+    ],
+    [
+     "depreciation",
+     "non-cash"
+    ],
+    [
+     "drawing"
+    ],
+    [
+     "loan",
+     "repay"
+    ],
+    [
+     "payable",
+     "prepay"
+    ]
+   ],
+   "model": "First, sales on credit are included in revenue when made, but the cash may not arrive until later, so profit rises without cash. Second, buying non-current assets such as a van uses a large amount of cash, but only the depreciation is charged against profit. Third, the owner's drawings reduce the bank balance but are not an expense, so they do not reduce profit."
+  },
+  {
+   "id": "0452-75",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Suggest and explain two ways a business could improve its gross profit margin. [4]",
+   "marks": 4,
+   "points": [
+    "Increase selling prices",
+    "Explanation: GP per sale rises if demand doesn't fall much",
+    "Find cheaper suppliers / negotiate bulk discounts",
+    "Explanation: lower cost of sales",
+    "Reduce waste/theft of inventory",
+    "Change sales mix towards higher-margin products"
+   ],
+   "keywords": [
+    [
+     "selling price",
+     "raise price",
+     "increase price"
+    ],
+    [
+     "demand",
+     "per sale",
+     "per unit"
+    ],
+    [
+     "cheaper supplier",
+     "bulk",
+     "discount"
+    ],
+    [
+     "cost of sales",
+     "cost"
+    ],
+    [
+     "waste",
+     "theft"
+    ],
+    [
+     "mix",
+     "higher margin"
+    ]
+   ],
+   "model": "The business could raise selling prices; if customers keep buying, each sale earns more gross profit relative to revenue. It could also find cheaper suppliers or negotiate bulk discounts, lowering cost of sales so that a larger proportion of each sale is gross profit."
+  },
+  {
+   "id": "0452-76",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Identify three users of a limited company's financial statements and explain why each is interested. [6]",
+   "marks": 6,
+   "points": [
+    "Shareholders/investors – to assess profitability/dividends/whether to buy or sell shares",
+    "Bank/lenders – to judge ability to repay loans and interest",
+    "Managers – to plan, control and make decisions",
+    "Employees – job security / pay claims",
+    "Suppliers – whether the company can pay for goods on credit",
+    "Government/tax authorities – to assess tax",
+    "Customers – continued supply / guarantees"
+   ],
+   "keywords": [
+    [
+     "shareholder",
+     "investor"
+    ],
+    [
+     "bank",
+     "lender"
+    ],
+    [
+     "manager"
+    ],
+    [
+     "employee"
+    ],
+    [
+     "supplier"
+    ],
+    [
+     "government",
+     "tax"
+    ],
+    [
+     "customer"
+    ]
+   ],
+   "model": "Shareholders want to know the profit and dividends to decide whether to keep their shares. Banks study liquidity and profit to judge whether the company can repay loans and interest. Suppliers check liquidity to decide whether to give credit and how much."
+  },
+  {
+   "id": "0452-77",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "A business records its premises at the price paid ten years ago rather than today's market value. Which concept is applied?",
+   "options": [
+    "Going concern",
+    "Historic cost",
+    "Realisation",
+    "Materiality"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Historic cost: assets are recorded at original cost."
+  },
+  {
+   "id": "0452-78",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "A stapler costing $8 that will last five years is treated as an expense in the year bought. Which concept allows this?",
+   "options": [
+    "Duality",
+    "Consistency",
+    "Materiality",
+    "Business entity"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Low-value items are not material, so they can be expensed rather than depreciated."
+  },
+  {
+   "id": "0452-79",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "An accountant refuses to change figures to make the business look more profitable to a bank. Which ethical principle is mainly shown?",
+   "options": [
+    "Integrity",
+    "Confidentiality",
+    "Professional competence",
+    "Money measurement"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Integrity means being honest and straightforward and not being associated with misleading information."
+  },
+  {
+   "id": "0452-80",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which concept states that revenue is recognised when goods pass to the customer, not when cash is received?",
+   "options": [
+    "Prudence",
+    "Consistency",
+    "Going concern",
+    "Realisation"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Realisation: revenue is recorded when ownership passes to the customer."
+  },
+  {
+   "id": "0452-81",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is a sustainable practice in keeping accounting records?",
+   "options": [
+    "Printing every invoice twice for safety",
+    "Storing records digitally with secure, energy-efficient backups",
+    "Keeping all records only on one office computer",
+    "Deleting old records to save space without regard to legal requirements"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Digital storage reduces paper use; secure backups protect data. The others are risky or wasteful."
+  },
+  {
+   "id": "0452-82",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two risks to a business of storing accounting data poorly, and how cloud storage might reduce one of them. [5]",
+   "marks": 5,
+   "points": [
+    "Loss of data (fire, hardware failure)",
+    "Theft/hacking of confidential data",
+    "Legal penalties for breaching data protection / failing to keep records",
+    "Loss of customer trust/reputation",
+    "Cloud storage gives automatic off-site backups so data can be recovered",
+    "Cloud provider offers encryption/security, but needs strong passwords/internet access"
+   ],
+   "keywords": [
+    [
+     "loss",
+     "fire",
+     "failure"
+    ],
+    [
+     "theft",
+     "hack",
+     "cyber"
+    ],
+    [
+     "legal",
+     "penalt",
+     "fine",
+     "law"
+    ],
+    [
+     "trust",
+     "reputation"
+    ],
+    [
+     "backup",
+     "off-site",
+     "recover"
+    ],
+    [
+     "encrypt",
+     "security",
+     "password"
+    ]
+   ],
+   "model": "One risk is loss of data: if records are kept only on one office computer, a fire or hard-drive failure could destroy them, so the business cannot prepare accounts or chase customers. Another is theft or hacking of confidential customer data, which could lead to legal penalties and loss of trust. Cloud storage reduces the risk of loss because data is backed up automatically to off-site servers and can be recovered, although the business still needs strong passwords and secure access."
+  },
+  {
+   "id": "0452-83",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the going concern concept and its effect on how non-current assets are valued. [3]",
+   "marks": 3,
+   "points": [
+    "Assumes the business will continue trading for the foreseeable future",
+    "So assets are valued at cost less depreciation (carrying amount)",
+    "Not at their break-up/forced sale value"
+   ],
+   "keywords": [
+    [
+     "continue",
+     "foreseeable"
+    ],
+    [
+     "cost less depreciation",
+     "carrying amount",
+     "net book value"
+    ],
+    [
+     "break-up",
+     "forced sale",
+     "sale value"
+    ]
+   ],
+   "model": "The going concern concept assumes the business will continue to operate in the foreseeable future. Non-current assets are therefore shown at cost less accumulated depreciation, rather than at the lower amount they would fetch if the business closed and had to sell them quickly."
+  },
+  {
+   "id": "0452-84",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why ethical behaviour by accountants is important to the stakeholders of a business. [4]",
+   "marks": 4,
+   "points": [
+    "Stakeholders rely on financial statements being true and fair",
+    "Integrity/objectivity means information is not biased or manipulated",
+    "Builds trust of investors, lenders, suppliers – easier to raise finance/credit",
+    "Confidentiality protects sensitive information",
+    "Reduces risk of fraud / legal penalties"
+   ],
+   "keywords": [
+    [
+     "true and fair",
+     "rely",
+     "accurate"
+    ],
+    [
+     "integrity",
+     "objectiv",
+     "bias"
+    ],
+    [
+     "trust",
+     "investor",
+     "lender"
+    ],
+    [
+     "confidential"
+    ],
+    [
+     "fraud",
+     "legal"
+    ]
+   ],
+   "model": "Investors, lenders and suppliers rely on the financial statements to make decisions, so they must be true and fair. If accountants act with integrity and objectivity, figures are not manipulated, which builds trust and makes it easier for the business to obtain loans and credit. Confidentiality protects sensitive information, and ethical behaviour reduces the risk of fraud and legal penalties."
+  },
+  {
+   "id": "0452-85",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the business entity and money measurement concepts, giving an example of each. [4]",
+   "marks": 4,
+   "points": [
+    "Business entity: business is treated as separate from its owner",
+    "Example: owner's private expenses paid by the business are drawings",
+    "Money measurement: only items that can be measured in money are recorded",
+    "Example: staff skill/morale or a good location is not recorded"
+   ],
+   "keywords": [
+    [
+     "separate"
+    ],
+    [
+     "drawing",
+     "private"
+    ],
+    [
+     "money",
+     "measur"
+    ],
+    [
+     "morale",
+     "skill",
+     "location",
+     "loyalty"
+    ]
+   ],
+   "model": "Business entity means the business is treated as separate from its owner, so if the business pays the owner's home electricity bill it is recorded as drawings, not an expense. Money measurement means only items that can be expressed in money are recorded, so the skill and morale of the staff do not appear in the accounts."
+  }
+ ]
+}

@@ -1,0 +1,1441 @@
+{
+ "code": "0500",
+ "questions": [
+  {
+   "id": "0500-1",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "How long is 0500 Paper 1 (Reading), and how many marks is it worth?",
+   "options": [
+    "2 hours, 80 marks",
+    "1h 45m, 60 marks",
+    "2 hours, 60 marks",
+    "1h 30m, 50 marks"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Paper 1 is 2 hours and 80 marks: four compulsory 20-mark questions on Texts A, B and C."
+  },
+  {
+   "id": "0500-2",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "A candidate takes Paper 1. Which combination completes the 0500 qualification?",
+   "options": [
+    "Paper 1 plus Component 4 Speaking and Listening",
+    "Paper 1 only",
+    "Paper 1 plus either Paper 2 or Component 3 Coursework Portfolio",
+    "Paper 1 plus both Paper 2 and Component 3"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Everyone takes Paper 1 plus EITHER Paper 2 OR the Coursework Portfolio (50% + 50%). Component 4 is optional and separately endorsed."
+  },
+  {
+   "id": "0500-3",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "How is the optional Speaking and Listening component reported?",
+   "options": [
+    "It adds up to 10% to the overall grade",
+    "It replaces the summary question",
+    "It is graded A* to G and averaged with Paper 1",
+    "It is reported separately on a scale from 1 (high) to 5 (low)"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Component 4 is separately endorsed 1-5 and does not change the A*-G grade."
+  },
+  {
+   "id": "0500-4",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "You have 2 hours for Paper 1, with four 20-mark questions on three texts. Outline a sensible time plan for the paper. [3]",
+   "marks": 3,
+   "points": [
+    "Spend about 15 minutes reading all three texts first",
+    "Allow roughly 25 minutes for each 20-mark question",
+    "Keep about 5 minutes at the end to check spelling, missing words and that every part is answered",
+    "Use mark allocations to judge how much to write for each sub-question"
+   ],
+   "keywords": [
+    [
+     "15 minutes",
+     "read"
+    ],
+    [
+     "25 minutes",
+     "each question",
+     "per question"
+    ],
+    [
+     "5 minutes",
+     "check",
+     "proofread"
+    ],
+    [
+     "mark",
+     "allocation"
+    ]
+   ],
+   "model": "I would spend about 15 minutes reading Texts A, B and C carefully before writing anything. Then I would give each of the four 20-mark questions roughly 25 minutes, using the marks in brackets to decide how much to write for each part. I would keep the final 5 minutes to check spelling and punctuation and make sure no part has been missed."
+  },
+  {
+   "id": "0500-5",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Read the passage (written for practice).\n\nMira had never seen the harbour so empty. The last ferry of the evening rocked against the quay, its paint peeling in long grey strips, and the ticket officer waved them aboard without looking up from his newspaper. Her grandmother climbed the gangway slowly, gripping the rail with both hands, refusing Mira's offered arm with a small, sharp shake of her head.\n\nInside, the cabin smelled of diesel and stale coffee. Mira chose seats by the window, though there was nothing to see but black water and the occasional wink of a buoy. Her grandmother unwrapped two boiled sweets and handed her one without a word, exactly as she had done on this crossing forty years ago with Mira's mother.\n\n'You'll like the island,' she said at last. 'Nobody hurries there.' Mira thought of her phone, its battery already at nine per cent, and said nothing. Somewhere below, the engine coughed, caught, and began its steady, patient grumble.\n\nGive two details from the first paragraph which suggest the ferry is old or poorly looked after. [2]",
+   "marks": 2,
+   "points": [
+    "Its paint is peeling in long grey strips",
+    "It rocks against the quay / it is the last ferry and the harbour is empty (accept only if linked to neglect)",
+    "The ticket officer does not bother to look up (careless staff)"
+   ],
+   "keywords": [
+    [
+     "paint",
+     "peel"
+    ],
+    [
+     "rock",
+     "quay"
+    ],
+    [
+     "officer",
+     "look up",
+     "newspaper"
+    ]
+   ],
+   "model": "(1) Its paint is peeling off in long grey strips. (2) The ticket officer waves people aboard without even looking up from his newspaper, suggesting nobody takes much care of it."
+  },
+  {
+   "id": "0500-6",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Read the passage (written for practice).\n\nMira had never seen the harbour so empty. The last ferry of the evening rocked against the quay, its paint peeling in long grey strips, and the ticket officer waved them aboard without looking up from his newspaper. Her grandmother climbed the gangway slowly, gripping the rail with both hands, refusing Mira's offered arm with a small, sharp shake of her head.\n\nInside, the cabin smelled of diesel and stale coffee. Mira chose seats by the window, though there was nothing to see but black water and the occasional wink of a buoy. Her grandmother unwrapped two boiled sweets and handed her one without a word, exactly as she had done on this crossing forty years ago with Mira's mother.\n\n'You'll like the island,' she said at last. 'Nobody hurries there.' Mira thought of her phone, its battery already at nine per cent, and said nothing. Somewhere below, the engine coughed, caught, and began its steady, patient grumble.\n\nExplain what the grandmother's refusal of Mira's arm suggests about her. [2]",
+   "marks": 2,
+   "points": [
+    "She is proud / does not want to appear weak or old",
+    "She is independent / determined to manage alone",
+    "She may be stubborn or a little irritated at being helped (the 'sharp shake')"
+   ],
+   "keywords": [
+    [
+     "proud",
+     "pride",
+     "weak",
+     "old"
+    ],
+    [
+     "independen",
+     "determin",
+     "alone",
+     "herself"
+    ],
+    [
+     "stubborn",
+     "irritat",
+     "sharp",
+     "annoy"
+    ]
+   ],
+   "model": "It suggests she is proud and fiercely independent: although she is clearly finding the climb difficult, she wants to show that she can still manage by herself and does not want to be treated as old or weak."
+  },
+  {
+   "id": "0500-7",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Read the passage (written for practice).\n\nMira had never seen the harbour so empty. The last ferry of the evening rocked against the quay, its paint peeling in long grey strips, and the ticket officer waved them aboard without looking up from his newspaper. Her grandmother climbed the gangway slowly, gripping the rail with both hands, refusing Mira's offered arm with a small, sharp shake of her head.\n\nInside, the cabin smelled of diesel and stale coffee. Mira chose seats by the window, though there was nothing to see but black water and the occasional wink of a buoy. Her grandmother unwrapped two boiled sweets and handed her one without a word, exactly as she had done on this crossing forty years ago with Mira's mother.\n\n'You'll like the island,' she said at last. 'Nobody hurries there.' Mira thought of her phone, its battery already at nine per cent, and said nothing. Somewhere below, the engine coughed, caught, and began its steady, patient grumble.\n\nThe grandmother hands Mira a sweet 'exactly as she had done on this crossing forty years ago with Mira's mother'. What does this suggest about the grandmother's thoughts and feelings on the journey? [3]",
+   "marks": 3,
+   "points": [
+    "She is remembering the past / feeling nostalgic",
+    "The journey is a family tradition or ritual for her",
+    "She feels a link between Mira and her own daughter (Mira's mother)",
+    "Her silence suggests strong emotion she does not put into words / affection shown through actions"
+   ],
+   "keywords": [
+    [
+     "remember",
+     "memor",
+     "nostalg",
+     "past"
+    ],
+    [
+     "tradition",
+     "ritual",
+     "habit"
+    ],
+    [
+     "mother",
+     "daughter",
+     "generation"
+    ],
+    [
+     "silen",
+     "without a word",
+     "affection",
+     "emotion"
+    ]
+   ],
+   "model": "The detail suggests she is quietly remembering the past and feeling nostalgic. Repeating the same small action turns the crossing into a family ritual, linking Mira to her mother at the same age. Because she does it 'without a word', it suggests deep affection and emotion that she expresses through actions rather than speech."
+  },
+  {
+   "id": "0500-8",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Read the passage (written for practice).\n\nMira had never seen the harbour so empty. The last ferry of the evening rocked against the quay, its paint peeling in long grey strips, and the ticket officer waved them aboard without looking up from his newspaper. Her grandmother climbed the gangway slowly, gripping the rail with both hands, refusing Mira's offered arm with a small, sharp shake of her head.\n\nInside, the cabin smelled of diesel and stale coffee. Mira chose seats by the window, though there was nothing to see but black water and the occasional wink of a buoy. Her grandmother unwrapped two boiled sweets and handed her one without a word, exactly as she had done on this crossing forty years ago with Mira's mother.\n\n'You'll like the island,' she said at last. 'Nobody hurries there.' Mira thought of her phone, its battery already at nine per cent, and said nothing. Somewhere below, the engine coughed, caught, and began its steady, patient grumble.\n\nUsing your own words, explain how Mira feels about the trip to the island. Refer to the passage. [3]",
+   "marks": 3,
+   "points": [
+    "She is unenthusiastic / reluctant: she says nothing when told she will like the island",
+    "She is anxious about being cut off from her usual life: she thinks about her phone battery being low",
+    "She finds it dull / there is nothing to see but black water",
+    "She may feel uncomfortable or out of place compared with the slow island life ('nobody hurries')"
+   ],
+   "keywords": [
+    [
+     "reluctant",
+     "unenthusiast",
+     "says nothing",
+     "said nothing",
+     "doubt"
+    ],
+    [
+     "phone",
+     "battery",
+     "cut off",
+     "connect"
+    ],
+    [
+     "bor",
+     "dull",
+     "nothing to see"
+    ],
+    [
+     "hurr",
+     "slow",
+     "out of place"
+    ]
+   ],
+   "model": "Mira seems reluctant and unconvinced: when her grandmother promises she will like the island, she does not reply. She is uneasy about being cut off from her normal life, which is why she immediately thinks about her phone battery running out. The view of only black water also suggests she finds the journey dull."
+  },
+  {
+   "id": "0500-9",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "In a Paper 1 Question 1 task, a question says 'Using your own words, explain...'. What should you do?",
+   "options": [
+    "Copy the key phrase from the text in quotation marks",
+    "Rephrase the relevant ideas with accurate synonyms rather than lifting the text's key words",
+    "Write a long paragraph analysing language devices",
+    "Give your personal opinion of the passage"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "'Own words' questions reward understanding shown through accurate rephrasing; lifted key words earn little."
+  },
+  {
+   "id": "0500-10",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Read the passage (written for practice).\n\nRepair cafes began as a single experiment in a community hall and now appear in town centres across many countries. The idea is simple: once a month, volunteers with practical skills set up tables, and residents bring broken toasters, torn jackets, wobbly chairs and silent radios. Instead of paying a professional, visitors sit beside the volunteer and watch, and often help, as the item is mended.\n\nSupporters point first to the savings. A kettle that would have been replaced at full price is often fixed with a part costing very little. Less obviously, fewer goods end up in landfill, and the energy and materials needed to manufacture replacements are saved.\n\nOrganisers say the social benefits surprised them most. Elderly residents who live alone come for the company as much as the repairs, and teenagers who have never held a screwdriver leave confident enough to try simple fixes at home. Some volunteers, retired engineers and tailors, describe feeling useful again.\n\nThere are problems, of course. Some modern products are glued shut or need special tools, and manufacturers rarely supply spare parts. Insurance can be costly, and a few cafes have closed when key volunteers moved away.\n\nAccording to the passage, what are the benefits of repair cafes? Note down the points you would use in a summary. [6]",
+   "marks": 6,
+   "points": [
+    "People save money (fixing costs far less than replacing)",
+    "Less waste goes to landfill",
+    "Energy and materials for making new goods are saved",
+    "Lonely/elderly people get company",
+    "Young people gain practical skills and confidence to repair things at home",
+    "Volunteers (retired skilled people) feel useful again",
+    "Visitors learn by watching or helping with the repair"
+   ],
+   "keywords": [
+    [
+     "sav",
+     "money",
+     "cheap",
+     "cost"
+    ],
+    [
+     "landfill",
+     "waste"
+    ],
+    [
+     "energy",
+     "material",
+     "manufactur"
+    ],
+    [
+     "company",
+     "lonel",
+     "elderly",
+     "alone"
+    ],
+    [
+     "teen",
+     "young",
+     "skill",
+     "confiden"
+    ],
+    [
+     "volunteer",
+     "useful",
+     "retired"
+    ],
+    [
+     "watch",
+     "learn",
+     "help"
+    ]
+   ],
+   "model": "1. Repairs are much cheaper than buying replacements.\n2. Fewer items are thrown into landfill.\n3. The energy and raw materials needed to make new products are saved.\n4. Elderly people who live alone find company.\n5. Teenagers learn practical skills and gain confidence to mend things themselves.\n6. Retired volunteers with skills feel valued again.\n7. Visitors learn by watching or joining in the repair."
+  },
+  {
+   "id": "0500-11",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Read the passage (written for practice).\n\nRepair cafes began as a single experiment in a community hall and now appear in town centres across many countries. The idea is simple: once a month, volunteers with practical skills set up tables, and residents bring broken toasters, torn jackets, wobbly chairs and silent radios. Instead of paying a professional, visitors sit beside the volunteer and watch, and often help, as the item is mended.\n\nSupporters point first to the savings. A kettle that would have been replaced at full price is often fixed with a part costing very little. Less obviously, fewer goods end up in landfill, and the energy and materials needed to manufacture replacements are saved.\n\nOrganisers say the social benefits surprised them most. Elderly residents who live alone come for the company as much as the repairs, and teenagers who have never held a screwdriver leave confident enough to try simple fixes at home. Some volunteers, retired engineers and tailors, describe feeling useful again.\n\nThere are problems, of course. Some modern products are glued shut or need special tools, and manufacturers rarely supply spare parts. Insurance can be costly, and a few cafes have closed when key volunteers moved away.\n\nWrite a summary of the difficulties faced by repair cafes. Use continuous prose and your own words. [4]",
+   "marks": 4,
+   "points": [
+    "Many modern goods are sealed/glued and cannot be opened easily",
+    "Some repairs need specialist tools",
+    "Manufacturers seldom provide spare parts",
+    "Insurance is expensive",
+    "Cafes depend on a few key volunteers and close if they leave"
+   ],
+   "keywords": [
+    [
+     "glue",
+     "sealed",
+     "open"
+    ],
+    [
+     "tool",
+     "specialist",
+     "special"
+    ],
+    [
+     "spare",
+     "part",
+     "manufactur"
+    ],
+    [
+     "insur"
+    ],
+    [
+     "volunteer",
+     "leave",
+     "moved",
+     "close"
+    ]
+   ],
+   "model": "Repair cafes face several obstacles. Many modern products are sealed with glue or require specialist tools, and makers rarely provide replacement parts. Insurance is also expensive, and some cafes have had to shut because they relied on a handful of essential volunteers who then moved away."
+  },
+  {
+   "id": "0500-12",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which of these would gain NO credit in a selective summary of the benefits of repair cafes?",
+   "options": [
+    "Repairs reduce the amount sent to landfill",
+    "Repairs cost much less than replacement",
+    "Elderly people living alone find company",
+    "Some volunteers are retired tailors"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "That volunteers are tailors is a detail, not a benefit. The benefit is that they feel useful again. A selective summary includes only points that answer the focus."
+  },
+  {
+   "id": "0500-13",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the maximum length of the Paper 1 Question 2(a) summary?",
+   "options": [
+    "120 words",
+    "80 words",
+    "150 words",
+    "250 words"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The selective summary must be no more than 120 words; material beyond the limit is unlikely to be credited."
+  },
+  {
+   "id": "0500-14",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Read the passage (written for practice).\n\nRepair cafes began as a single experiment in a community hall and now appear in town centres across many countries. The idea is simple: once a month, volunteers with practical skills set up tables, and residents bring broken toasters, torn jackets, wobbly chairs and silent radios. Instead of paying a professional, visitors sit beside the volunteer and watch, and often help, as the item is mended.\n\nSupporters point first to the savings. A kettle that would have been replaced at full price is often fixed with a part costing very little. Less obviously, fewer goods end up in landfill, and the energy and materials needed to manufacture replacements are saved.\n\nOrganisers say the social benefits surprised them most. Elderly residents who live alone come for the company as much as the repairs, and teenagers who have never held a screwdriver leave confident enough to try simple fixes at home. Some volunteers, retired engineers and tailors, describe feeling useful again.\n\nThere are problems, of course. Some modern products are glued shut or need special tools, and manufacturers rarely supply spare parts. Insurance can be costly, and a few cafes have closed when key volunteers moved away.\n\nQuestion 2(b)-style: What is the writer's attitude towards repair cafes? Support your answer with evidence. [3]",
+   "marks": 3,
+   "points": [
+    "Generally positive / approving: presents the idea as 'simple' and lists many benefits",
+    "Shows the social benefits as especially valuable ('surprised them most', company, confidence)",
+    "Balanced / realistic: admits there are 'problems, of course'",
+    "Evidence must be linked to the attitude identified"
+   ],
+   "keywords": [
+    [
+     "positive",
+     "approv",
+     "support",
+     "favour"
+    ],
+    [
+     "social",
+     "surpris",
+     "company"
+    ],
+    [
+     "balanc",
+     "realist",
+     "problems",
+     "fair"
+    ],
+    [
+     "evidence",
+     "quot",
+     "because",
+     "shows"
+    ]
+   ],
+   "model": "The writer is mainly positive about repair cafes, calling the idea 'simple' and setting out savings, environmental gains and social benefits in detail. The social side is presented as especially valuable, since organisers were 'surprised' most by it. However, the writer is balanced rather than uncritical, admitting 'there are problems, of course' and listing them in the final paragraph."
+  },
+  {
+   "id": "0500-15",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Read the passage (written for practice).\n\nBy noon the sky over Kessel Bay had bruised to the colour of a plum. The fishermen, who had laughed at the forecast that morning, now hauled their boats up the shingle in silence, their shoulders hunched against a wind that seemed to have teeth. Gulls no longer wheeled; they huddled on the harbour wall like a row of anxious clerks.\n\nThen the rain arrived, not falling so much as attacking, flung sideways in fistfuls that rattled the shutters of every cottage. The sea, which had glittered so obligingly for the summer visitors, reared up grey and muscular and hurled itself against the breakwater. Spray burst over the lighthouse steps. In the cafe on the front, Mrs Adebayo stacked the chairs, glanced at the black window, and quietly lit the candles before the power could fail.\n\nExplain the meaning of the words in bold as they are used in the passage:\n(a) hauled\n(b) obligingly\n[4]",
+   "marks": 4,
+   "points": [
+    "hauled: pulled/dragged with great effort",
+    "(hauled) heavy work / effort shown (strenuous)",
+    "obligingly: in a helpful, willing way",
+    "(obligingly) as if eager to please / accommodating the visitors"
+   ],
+   "keywords": [
+    [
+     "pull",
+     "drag"
+    ],
+    [
+     "effort",
+     "heav",
+     "strain",
+     "force"
+    ],
+    [
+     "helpful",
+     "willing"
+    ],
+    [
+     "please",
+     "accommodat",
+     "obedient"
+    ]
+   ],
+   "model": "(a) hauled: pulled or dragged with great effort, because the boats were heavy.\n(b) obligingly: in a willing, helpful way, as if the sea was eager to please the summer visitors."
+  },
+  {
+   "id": "0500-16",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the passage (written for practice).\n\nBy noon the sky over Kessel Bay had bruised to the colour of a plum. The fishermen, who had laughed at the forecast that morning, now hauled their boats up the shingle in silence, their shoulders hunched against a wind that seemed to have teeth. Gulls no longer wheeled; they huddled on the harbour wall like a row of anxious clerks.\n\nThen the rain arrived, not falling so much as attacking, flung sideways in fistfuls that rattled the shutters of every cottage. The sea, which had glittered so obligingly for the summer visitors, reared up grey and muscular and hurled itself against the breakwater. Spray burst over the lighthouse steps. In the cafe on the front, Mrs Adebayo stacked the chairs, glanced at the black window, and quietly lit the candles before the power could fail.\n\nWhich is the best meaning of 'huddled' as used in the passage?",
+   "options": [
+    "Flew in circles",
+    "Crowded closely together for protection",
+    "Called out noisily",
+    "Rested comfortably"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The gulls 'no longer wheeled' but gathered tightly on the wall: huddled means pressed together, here for shelter from the storm."
+  },
+  {
+   "id": "0500-17",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "A question asks for the meaning of 'gloom' in a passage. Why would the answer 'gloominess' gain no credit?",
+   "options": [
+    "It is too long",
+    "It is spelled wrongly",
+    "It repeats a form of the word instead of explaining it",
+    "It is too informal"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Repeating the word or a form of it does not show understanding. Give a precise synonym that fits the context, such as 'darkness'."
+  },
+  {
+   "id": "0500-18",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Read the passage (written for practice).\n\nBy noon the sky over Kessel Bay had bruised to the colour of a plum. The fishermen, who had laughed at the forecast that morning, now hauled their boats up the shingle in silence, their shoulders hunched against a wind that seemed to have teeth. Gulls no longer wheeled; they huddled on the harbour wall like a row of anxious clerks.\n\nThen the rain arrived, not falling so much as attacking, flung sideways in fistfuls that rattled the shutters of every cottage. The sea, which had glittered so obligingly for the summer visitors, reared up grey and muscular and hurled itself against the breakwater. Spray burst over the lighthouse steps. In the cafe on the front, Mrs Adebayo stacked the chairs, glanced at the black window, and quietly lit the candles before the power could fail.\n\nWhat does the description of the fishermen suggest had changed since the morning? [2]",
+   "marks": 2,
+   "points": [
+    "In the morning they were relaxed/confident and dismissive of the warning ('laughed at the forecast')",
+    "Now they are worried/serious/fearful ('in silence', 'hunched') - they realise the danger"
+   ],
+   "keywords": [
+    [
+     "laugh",
+     "confiden",
+     "dismiss",
+     "relax",
+     "careless"
+    ],
+    [
+     "silen",
+     "worr",
+     "serious",
+     "fear",
+     "hunch",
+     "danger"
+    ]
+   ],
+   "model": "In the morning the fishermen were confident and dismissive, laughing at the forecast. By noon they work in silence with hunched shoulders, suggesting they now take the storm seriously and are anxious about the danger."
+  },
+  {
+   "id": "0500-19",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Read the passage (written for practice).\n\nBy noon the sky over Kessel Bay had bruised to the colour of a plum. The fishermen, who had laughed at the forecast that morning, now hauled their boats up the shingle in silence, their shoulders hunched against a wind that seemed to have teeth. Gulls no longer wheeled; they huddled on the harbour wall like a row of anxious clerks.\n\nThen the rain arrived, not falling so much as attacking, flung sideways in fistfuls that rattled the shutters of every cottage. The sea, which had glittered so obligingly for the summer visitors, reared up grey and muscular and hurled itself against the breakwater. Spray burst over the lighthouse steps. In the cafe on the front, Mrs Adebayo stacked the chairs, glanced at the black window, and quietly lit the candles before the power could fail.\n\n'a wind that seemed to have teeth' is mainly an example of which technique?",
+   "options": [
+    "Personification / metaphor making the wind seem like a biting animal",
+    "Alliteration",
+    "Onomatopoeia",
+    "Hyperbole about temperature only"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The wind is given 'teeth', presenting it as a living, savage creature that bites, suggesting cold, pain and threat."
+  },
+  {
+   "id": "0500-20",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Read the passage (written for practice).\n\nBy noon the sky over Kessel Bay had bruised to the colour of a plum. The fishermen, who had laughed at the forecast that morning, now hauled their boats up the shingle in silence, their shoulders hunched against a wind that seemed to have teeth. Gulls no longer wheeled; they huddled on the harbour wall like a row of anxious clerks.\n\nThen the rain arrived, not falling so much as attacking, flung sideways in fistfuls that rattled the shutters of every cottage. The sea, which had glittered so obligingly for the summer visitors, reared up grey and muscular and hurled itself against the breakwater. Spray burst over the lighthouse steps. In the cafe on the front, Mrs Adebayo stacked the chairs, glanced at the black window, and quietly lit the candles before the power could fail.\n\nExplain how the writer uses language in the FIRST paragraph to create a sense of threat. Choose three words or phrases. [6]",
+   "marks": 6,
+   "points": [
+    "'bruised to the colour of a plum': sky is like an injury, dark purple, suggests violence/pain already done",
+    "'wind that seemed to have teeth': wind as a predator that bites, savage and painful",
+    "'hauled ... in silence': effort and wordless fear, contrast with earlier laughter",
+    "'shoulders hunched': defensive posture, people bracing against attack",
+    "'huddled ... like a row of anxious clerks': even birds afraid; simile humanises gulls as nervous, powerless",
+    "'no longer wheeled': loss of normal freedom/movement shows nature itself is subdued"
+   ],
+   "keywords": [
+    [
+     "bruis",
+     "plum",
+     "injur"
+    ],
+    [
+     "teeth",
+     "bite",
+     "predator",
+     "animal"
+    ],
+    [
+     "haul",
+     "silen"
+    ],
+    [
+     "hunch",
+     "brac",
+     "defen"
+    ],
+    [
+     "huddl",
+     "clerk",
+     "anxious"
+    ],
+    [
+     "wheel",
+     "normal"
+    ]
+   ],
+   "model": "The sky has 'bruised to the colour of a plum', which makes it sound injured, as if violence has already been done to it; the dark purple suggests heavy, swollen storm clouds. The wind 'seemed to have teeth', turning it into a savage predator that bites, so the reader feels both the cold and the danger. Even the gulls 'huddled on the harbour wall like a row of anxious clerks': the simile makes the birds seem nervous and powerless, implying that if nature's own creatures are afraid, the coming storm must be severe."
+  },
+  {
+   "id": "0500-21",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Read the passage (written for practice).\n\nBy noon the sky over Kessel Bay had bruised to the colour of a plum. The fishermen, who had laughed at the forecast that morning, now hauled their boats up the shingle in silence, their shoulders hunched against a wind that seemed to have teeth. Gulls no longer wheeled; they huddled on the harbour wall like a row of anxious clerks.\n\nThen the rain arrived, not falling so much as attacking, flung sideways in fistfuls that rattled the shutters of every cottage. The sea, which had glittered so obligingly for the summer visitors, reared up grey and muscular and hurled itself against the breakwater. Spray burst over the lighthouse steps. In the cafe on the front, Mrs Adebayo stacked the chairs, glanced at the black window, and quietly lit the candles before the power could fail.\n\nExplain how the writer uses language in the SECOND paragraph to convey the power of the storm. [6]",
+   "marks": 6,
+   "points": [
+    "'not falling so much as attacking': rain as an aggressor; deliberate violence",
+    "'flung sideways in fistfuls': like punches/thrown handfuls; force and randomness",
+    "'rattled the shutters': sound and impact on homes; nowhere is safe",
+    "'reared up grey and muscular': sea as a huge animal/wrestler, physical strength",
+    "'hurled itself against the breakwater': violent, deliberate verb, relentless attack",
+    "contrast with 'glittered so obligingly': once tame/pleasing, now hostile; shows change",
+    "Mrs Adebayo 'quietly lit the candles': calm contrast heightens sense of danger/expected power cut"
+   ],
+   "keywords": [
+    [
+     "attack"
+    ],
+    [
+     "flung",
+     "fist"
+    ],
+    [
+     "rattl",
+     "shutter"
+    ],
+    [
+     "rear",
+     "muscular"
+    ],
+    [
+     "hurl"
+    ],
+    [
+     "glitter",
+     "obliging",
+     "contrast"
+    ],
+    [
+     "candle",
+     "quiet",
+     "power"
+    ]
+   ],
+   "model": "The rain is 'not falling so much as attacking', so it seems a deliberate enemy rather than weather, and it is 'flung sideways in fistfuls', which suggests punches thrown with force. The sea 'reared up grey and muscular', like a huge animal or fighter rising to strike, and then 'hurled itself' at the breakwater, a violent verb that conveys reckless strength. This is sharpened by the contrast with how it had 'glittered so obligingly' for visitors: the tame, pretty sea has become a hostile force. Finally Mrs Adebayo 'quietly lit the candles before the power could fail', a calm, practised action showing that the storm is expected to overwhelm even the town's electricity."
+  },
+  {
+   "id": "0500-22",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "In the Paper 1 language task, which comment would earn the most credit?",
+   "options": [
+    "'The writer uses a simile, which makes it interesting.'",
+    "'This creates a picture in the reader's mind.'",
+    "'The verb \"hurled\" suggests deliberate, reckless violence, as if the sea is throwing its whole weight at the town.'",
+    "'There are lots of adjectives in this paragraph.'"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Marks come from explaining the specific effect and connotations of a chosen word in context, not from naming devices or general comments."
+  },
+  {
+   "id": "0500-23",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Read the passage (written for practice).\n\nBy noon the sky over Kessel Bay had bruised to the colour of a plum. The fishermen, who had laughed at the forecast that morning, now hauled their boats up the shingle in silence, their shoulders hunched against a wind that seemed to have teeth. Gulls no longer wheeled; they huddled on the harbour wall like a row of anxious clerks.\n\nThen the rain arrived, not falling so much as attacking, flung sideways in fistfuls that rattled the shutters of every cottage. The sea, which had glittered so obligingly for the summer visitors, reared up grey and muscular and hurled itself against the breakwater. Spray burst over the lighthouse steps. In the cafe on the front, Mrs Adebayo stacked the chairs, glanced at the black window, and quietly lit the candles before the power could fail.\n\nQuestion 4-style planning: Imagine you are Mrs Adebayo. That night you write a journal entry describing: what you noticed as the storm approached; how the town reacted; your thoughts and feelings as you prepared the cafe. Note five ideas, developed from the passage, that you would include. [5]",
+   "marks": 5,
+   "points": [
+    "The sky turned dark purple/bruised by noon - unusual for summer",
+    "The fishermen had laughed at the forecast but grew silent and worried as they dragged boats up",
+    "Even the gulls stopped flying and crowded together - a sign of how bad it would be",
+    "Rain and spray battered shutters and the lighthouse steps; the sea she knows had become violent",
+    "She stacked chairs and lit candles calmly because experience told her the power would fail",
+    "Feelings: concern for the fishermen/visitors, mixed with calm/practical resolve; worry about the cafe's business"
+   ],
+   "keywords": [
+    [
+     "sky",
+     "purple",
+     "plum",
+     "dark"
+    ],
+    [
+     "fisherm",
+     "laugh",
+     "forecast"
+    ],
+    [
+     "gull",
+     "bird"
+    ],
+    [
+     "rain",
+     "spray",
+     "shutter",
+     "sea"
+    ],
+    [
+     "candle",
+     "chair",
+     "power",
+     "experience"
+    ],
+    [
+     "feel",
+     "worr",
+     "calm",
+     "concern"
+    ]
+   ],
+   "model": "1. By noon the sky had turned a heavy purple, which I had not seen in summer for years.\n2. The fishermen, who laughed at the forecast over breakfast in my cafe, were silent as they dragged their boats up the beach.\n3. Even the gulls stopped circling and crouched on the wall - I knew then it would be bad.\n4. The rain hammered my shutters and spray reached the lighthouse steps; the gentle sea the visitors love seemed to have turned on us.\n5. I stacked the chairs and lit the candles before the power went, as I have learned to do - calm on the outside, but worried about the boats and my takings."
+  },
+  {
+   "id": "0500-24",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "In Paper 1 Question 4, how are the 20 marks divided?",
+   "options": [
+    "15 reading + 5 writing",
+    "5 reading + 15 writing",
+    "20 writing",
+    "10 reading + 10 writing"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Question 4 (about 250-300 words in a set form) is marked 10 for reading and 10 for writing."
+  },
+  {
+   "id": "0500-25",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Read the passage (written for practice).\n\nMira had never seen the harbour so empty. The last ferry of the evening rocked against the quay, its paint peeling in long grey strips, and the ticket officer waved them aboard without looking up from his newspaper. Her grandmother climbed the gangway slowly, gripping the rail with both hands, refusing Mira's offered arm with a small, sharp shake of her head.\n\nInside, the cabin smelled of diesel and stale coffee. Mira chose seats by the window, though there was nothing to see but black water and the occasional wink of a buoy. Her grandmother unwrapped two boiled sweets and handed her one without a word, exactly as she had done on this crossing forty years ago with Mira's mother.\n\n'You'll like the island,' she said at last. 'Nobody hurries there.' Mira thought of her phone, its battery already at nine per cent, and said nothing. Somewhere below, the engine coughed, caught, and began its steady, patient grumble.\n\nQuestion 4-style: You are Mira. Write the opening paragraph (about 80 words) of a letter to a friend about the start of your journey. Then state two features that make it suitable for the task. [4]",
+   "marks": 4,
+   "points": [
+    "Stays in role as Mira, using first person and her viewpoint",
+    "Uses ideas from the text: empty harbour, old ferry, grandmother's refusal of help, the sweet, low phone battery",
+    "Develops ideas through inference (e.g. Mira's reluctance, her growing awareness of family history)",
+    "Informal but controlled register suitable for a friend, with letter conventions (greeting)"
+   ],
+   "keywords": [
+    [
+     "role",
+     "first person",
+     "mira",
+     "i "
+    ],
+    [
+     "harbour",
+     "ferry",
+     "sweet",
+     "battery",
+     "phone"
+    ],
+    [
+     "infer",
+     "develop",
+     "reluctan",
+     "mother"
+    ],
+    [
+     "informal",
+     "friend",
+     "greeting",
+     "dear",
+     "register"
+    ]
+   ],
+   "model": "Dear Leah,\nI'm writing this on the worst ferry in the world - the paint is literally peeling off in strips - and my phone is on nine per cent, so this might be my last message from civilisation. Gran wouldn't even let me help her up the gangway. Then she handed me a boiled sweet without saying anything, and I suddenly realised she must have done the same for Mum on this exact boat.\n\nFeatures: it stays in role as Mira using informal first person suitable for a friend; it uses details from the text (peeling paint, battery, the sweet) and develops them by inferring Mira's reluctance and her realisation about family history."
+  },
+  {
+   "id": "0500-26",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Read the letter.\n\nLetter to the Westford Gazette (written for practice)\n\nThe council wants to turn the Market Street car park into a 'green square' with trees, benches and a play area. I run a shoe shop fifty metres away, and I am worried. Half my customers are elderly or come from outlying villages where buses run twice a day. If they cannot park, they will simply drive to the out-of-town retail park, and our high street, already dotted with empty units, will lose another reason to exist.\n\nI am not against trees. Of course a pleasant square might attract families on a sunny Saturday. But who will pay to maintain it, when the council has just cut library opening hours? Pretty drawings are cheap; upkeep is not.\n\nBefore a single space is removed, the council should count how many people actually use the car park and ask the shopkeepers who depend on it.\n\nQuestion 1(a)-style: Identify the writer's main views and explain how she tries to persuade readers. [5]",
+   "marks": 5,
+   "points": [
+    "View: removing parking will drive customers (elderly/village) to the out-of-town retail park",
+    "View: this would further damage an already struggling high street",
+    "View: the council cannot afford upkeep given recent cuts",
+    "View: the council should gather evidence/consult shopkeepers first",
+    "Method: personal authority/experience as a local shopkeeper",
+    "Method: concession then counter-argument ('I am not against trees... But...')",
+    "Method: rhetorical question and short contrasting sentence ('Pretty drawings are cheap; upkeep is not')"
+   ],
+   "keywords": [
+    [
+     "retail park",
+     "customer",
+     "elderly",
+     "village"
+    ],
+    [
+     "high street",
+     "empty",
+     "struggl"
+    ],
+    [
+     "maintain",
+     "upkeep",
+     "cost",
+     "library"
+    ],
+    [
+     "count",
+     "consult",
+     "ask",
+     "shopkeeper"
+    ],
+    [
+     "shop",
+     "experience",
+     "personal"
+    ],
+    [
+     "concession",
+     "counter",
+     "not against"
+    ],
+    [
+     "rhetorical",
+     "question",
+     "cheap"
+    ]
+   ],
+   "model": "The writer argues that losing the car park will push elderly and village customers, who rely on cars, to the out-of-town retail park, further weakening a high street that already has empty shops. She also doubts the council can afford to maintain a square after cutting library hours, and wants it to count car-park users and consult shopkeepers first. She persuades by speaking from personal experience as a nearby shopkeeper, by conceding that trees and a square have some appeal before rejecting the plan, and by using a rhetorical question and the balanced sentence 'Pretty drawings are cheap; upkeep is not' to make the cost issue memorable."
+  },
+  {
+   "id": "0500-27",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Read the letter.\n\nLetter to the Westford Gazette (written for practice)\n\nThe council wants to turn the Market Street car park into a 'green square' with trees, benches and a play area. I run a shoe shop fifty metres away, and I am worried. Half my customers are elderly or come from outlying villages where buses run twice a day. If they cannot park, they will simply drive to the out-of-town retail park, and our high street, already dotted with empty units, will lose another reason to exist.\n\nI am not against trees. Of course a pleasant square might attract families on a sunny Saturday. But who will pay to maintain it, when the council has just cut library opening hours? Pretty drawings are cheap; upkeep is not.\n\nBefore a single space is removed, the council should count how many people actually use the car park and ask the shopkeepers who depend on it.\n\nYou are a student who supports the green square. Plan a letter to the newspaper replying to the shopkeeper. List four points you would make, each evaluating one of her ideas. [4]",
+   "marks": 4,
+   "points": [
+    "Accept concern for elderly/village shoppers but propose solutions (disabled bays kept, better buses, drop-off zone)",
+    "Challenge the claim that shoppers will leave: an attractive square may increase footfall/families staying longer",
+    "Address upkeep cost: volunteers, sponsorship by local businesses, lower costs than repairing a car park",
+    "Agree with her call for evidence: support a survey, but argue it should include non-drivers and young people",
+    "Wider benefits she ignores: health, cleaner air, safe play space, community events"
+   ],
+   "keywords": [
+    [
+     "elderly",
+     "disabled",
+     "bus",
+     "drop-off"
+    ],
+    [
+     "footfall",
+     "famil",
+     "attract",
+     "visitor"
+    ],
+    [
+     "upkeep",
+     "volunteer",
+     "sponsor",
+     "cost"
+    ],
+    [
+     "survey",
+     "evidence",
+     "count",
+     "consult"
+    ],
+    [
+     "health",
+     "air",
+     "play",
+     "communit"
+    ]
+   ],
+   "model": "1. I understand her worry for elderly and village shoppers, but some disabled bays and a drop-off point could be kept at the edge of the square.\n2. She assumes shoppers will leave, yet an attractive square could bring more families into town and keep them there longer.\n3. Upkeep need not be a burden: local businesses, including hers, could sponsor benches and volunteers could care for planting.\n4. I agree the council should gather evidence, but a survey must also ask non-drivers and young people.\n5. She ignores health benefits: cleaner air and a safe place for children to play."
+  },
+  {
+   "id": "0500-28",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which register is most suitable for a letter to the head of the town council?",
+   "options": [
+    "Chatty and slangy, to sound friendly",
+    "Formal and polite, with clear, reasoned paragraphs",
+    "Highly emotional, with exclamation marks in every sentence",
+    "Text-message abbreviations to save words"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Match register to audience: an official reader needs a formal, courteous and well-organised style."
+  },
+  {
+   "id": "0500-29",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "'Some say the plan is too costly; others that it is overdue. Both have a point, but...' This opening is typical of which purpose?",
+   "options": [
+    "Narrative",
+    "Descriptive",
+    "Instructional",
+    "Discursive (balanced discussion)"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Discursive writing weighs different views before reaching a judgement."
+  },
+  {
+   "id": "0500-30",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which sentence best shows the persuasive technique of counter-argument and rebuttal?",
+   "options": [
+    "Critics claim the scheme is too expensive; however, it would pay for itself within five years through lower repair bills.",
+    "Act now before it is too late!",
+    "Firstly, secondly and finally, the plan is good.",
+    "Imagine a square filled with birdsong."
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "It presents an opposing view and then answers it with a reason."
+  },
+  {
+   "id": "0500-31",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is the main danger in a Paper 2 descriptive composition?",
+   "options": [
+    "Using the present tense",
+    "Turning it into a story with a plot and events",
+    "Including sounds and smells",
+    "Varying sentence length"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Description should build a picture and atmosphere; it should not become a narrative with a plot."
+  },
+  {
+   "id": "0500-32",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "You choose the descriptive title 'A market as it opens for the day'. Plan a structure and give three different sensory details you would include. [4]",
+   "marks": 4,
+   "points": [
+    "A clear structural method, e.g. time movement from pre-dawn quiet to full bustle",
+    "Or spatial movement/zoom from the whole square to a single stall",
+    "Sound detail (e.g. shutters clanging, traders calling)",
+    "Smell or taste detail (e.g. warm bread, diesel, crushed oranges)",
+    "Touch detail (e.g. cold metal of a cart, damp crates)",
+    "A mood shift / circular ending echoing the opening"
+   ],
+   "keywords": [
+    [
+     "time",
+     "dawn",
+     "move through"
+    ],
+    [
+     "zoom",
+     "wide",
+     "close"
+    ],
+    [
+     "sound",
+     "clang",
+     "call",
+     "hear"
+    ],
+    [
+     "smell",
+     "taste",
+     "bread",
+     "scent"
+    ],
+    [
+     "touch",
+     "cold",
+     "damp",
+     "feel"
+    ],
+    [
+     "mood",
+     "ending",
+     "echo",
+     "circular"
+    ]
+   ],
+   "model": "Structure: move through time, from the grey, silent square before dawn to the noisy crowd at full light, ending with a close-up on one old trader that echoes the opening silence.\nSenses: the clang of metal shutters rolling up; the smell of warm flatbreads mixed with diesel from delivery vans; the chill of a wet crate against a trader's hands."
+  },
+  {
+   "id": "0500-33",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Improve this descriptive sentence by replacing the clichés and weak words, then explain two changes you made. 'The sun was a big ball of fire and the old house was very scary and spooky.' [4]",
+   "marks": 4,
+   "points": [
+    "Replace the cliche 'big ball of fire' with a fresh, precise image",
+    "Replace vague intensifier 'very' and stacked adjectives with precise nouns/verbs",
+    "Explanation: fresh image creates a more original/specific picture",
+    "Explanation: showing details (e.g. broken shutters) creates atmosphere rather than telling the reader to be scared"
+   ],
+   "keywords": [
+    [
+     "cliche",
+     "ball of fire",
+     "fresh",
+     "original"
+    ],
+    [
+     "very",
+     "adjective",
+     "precise",
+     "verb"
+    ],
+    [
+     "image",
+     "specific",
+     "picture"
+    ],
+    [
+     "show",
+     "detail",
+     "atmosphere",
+     "instead of telling"
+    ]
+   ],
+   "model": "Rewrite: 'The low sun smeared copper across the windows of the old house, where one shutter hung by a single hinge and knocked in the wind.'\nChange 1: I replaced the cliche 'big ball of fire' with the verb 'smeared copper', a fresher, more precise image of evening light.\nChange 2: instead of telling the reader the house is 'very scary and spooky', I show a broken shutter knocking, which creates an uneasy atmosphere through detail."
+  },
+  {
+   "id": "0500-34",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Read this description (written for practice):\n\n'The library at closing time breathes out slowly. Lamps click off one by one, each leaving a pool of shadow. A radiator ticks as it cools. Somewhere in the stacks a book slides back into place, soft as a sigh.'\n\nExplain two ways the writer creates a calm atmosphere. [4]",
+   "marks": 4,
+   "points": [
+    "Personification 'breathes out slowly': building seems to relax / settle like a sleeper",
+    "Quiet, small sounds (click, ticks, slides) emphasise stillness",
+    "Simile 'soft as a sigh' - gentle, restful, soft sibilant sounds",
+    "Gradual pace: 'one by one', short calm sentences, slowing down / fading light"
+   ],
+   "keywords": [
+    [
+     "breath",
+     "personif",
+     "relax"
+    ],
+    [
+     "click",
+     "tick",
+     "sound",
+     "quiet"
+    ],
+    [
+     "sigh",
+     "soft",
+     "simile",
+     "sibil"
+    ],
+    [
+     "one by one",
+     "slow",
+     "pace",
+     "short sentence"
+    ]
+   ],
+   "model": "First, the personification 'breathes out slowly' presents the library as a living thing relaxing at the end of the day, which makes the reader feel the tension draining away. Second, the writer focuses on tiny, quiet sounds - lamps that 'click', a radiator that 'ticks', a book that slides 'soft as a sigh' - and because these small noises are noticeable, the overall stillness is emphasised; the soft 's' sounds of the simile add to the hush."
+  },
+  {
+   "id": "0500-35",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which ending would most likely weaken a Paper 2 narrative?",
+   "options": [
+    "A circular ending that returns to an object from the opening",
+    "A quiet ending showing how the character has changed",
+    "'Then I woke up and it had all been a dream.'",
+    "A twist that was hinted at earlier"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The 'it was all a dream' ending is unconvincing and cancels the story; endings should be credible and prepared for."
+  },
+  {
+   "id": "0500-36",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is correctly punctuated dialogue?",
+   "options": [
+    "'Wait,' she whispered, 'someone's coming.'",
+    "'Wait, she whispered, someone's coming.'",
+    "'Wait' she whispered 'someone's coming'.",
+    "Wait, she whispered, 'someone's coming'"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Speech marks enclose only the spoken words, with the comma inside the closing mark before the reporting clause."
+  },
+  {
+   "id": "0500-37",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "Plan a 350-450 word story titled 'The Locked Gate'. Give the five stages of your plot and one way you will build tension. [6]",
+   "marks": 6,
+   "points": [
+    "Opening: engaging start (in action, dialogue or intriguing detail) introducing character and the gate",
+    "Development: why the gate matters / what the character wants",
+    "Complication: an obstacle or discovery",
+    "Climax: moment of highest tension / decision",
+    "Resolution: credible ending (possibly a prepared twist or circular link)",
+    "Tension technique: delay information, short sentences, focus on small details",
+    "Scope: few characters, short time span, one main event"
+   ],
+   "keywords": [
+    [
+     "open",
+     "start"
+    ],
+    [
+     "develop",
+     "want",
+     "why"
+    ],
+    [
+     "complicat",
+     "obstacle",
+     "problem"
+    ],
+    [
+     "climax",
+     "tension",
+     "decision"
+    ],
+    [
+     "resolution",
+     "ending",
+     "end"
+    ],
+    [
+     "short sentence",
+     "delay",
+     "detail"
+    ],
+    [
+     "few character",
+     "short time",
+     "one event"
+    ]
+   ],
+   "model": "Opening: Tomas rattles the rusted gate of his late grandfather's allotment at dusk - it has been padlocked by the council.\nDevelopment: he needs to retrieve a tin his grandfather buried there before the site is cleared tomorrow.\nComplication: climbing over, he tears his jacket and hears a dog and a torch approaching.\nClimax: the torch belongs to the caretaker, who asks what he is doing; Tomas must decide whether to lie.\nResolution: he tells the truth; the caretaker, who knew his grandfather, unlocks the gate and helps him dig - the tin holds seeds, linking to a final image of planting.\nTension: delay what is in the tin, and use short sentences and close detail (the click of the torch, the dog's breathing) at the climax."
+  },
+  {
+   "id": "0500-38",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "Read this story opening (written for practice):\n\n'The phone rang at 3.07 a.m. Nobody calls at 3.07 a.m. with good news. Ana let it ring four times, five, then picked it up and heard only breathing.'\n\nExplain how the writer creates tension. [3]",
+   "marks": 3,
+   "points": [
+    "Precise time / unusual hour creates unease",
+    "Short declarative sentence / generalisation ('Nobody calls...') foreshadows bad news",
+    "Delay: counting the rings slows pace and builds suspense",
+    "Withheld information: only breathing, the caller is unknown"
+   ],
+   "keywords": [
+    [
+     "3.07",
+     "time",
+     "night",
+     "hour"
+    ],
+    [
+     "nobody",
+     "short sentence",
+     "foreshadow",
+     "bad news"
+    ],
+    [
+     "four",
+     "five",
+     "delay",
+     "slow",
+     "ring"
+    ],
+    [
+     "breath",
+     "unknown",
+     "withheld",
+     "mystery"
+    ]
+   ],
+   "model": "The precise, strange time '3.07 a.m.' unsettles the reader immediately, and the short sentence 'Nobody calls at 3.07 a.m. with good news' foreshadows something bad. Counting the rings 'four times, five' slows the pace and makes us wait, and the ending withholds information: there is only breathing, so we do not know who is calling or why."
+  },
+  {
+   "id": "0500-39",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which sentence contains a comma splice?",
+   "options": [
+    "The bus was late, so we walked.",
+    "The bus was late; we walked.",
+    "The bus was late, we walked.",
+    "Because the bus was late, we walked."
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Two complete sentences joined only by a comma form a comma splice. Use a full stop, semicolon or conjunction."
+  },
+  {
+   "id": "0500-40",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Choose the correct sentence.",
+   "options": [
+    "The team lost it's best player, which affected their morale.",
+    "The team lost it's best player, which effected their morale.",
+    "The team lost its best player, which effected there morale.",
+    "The team lost its best player, which affected their morale."
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "'its' = belonging to it; 'affected' is the verb (to influence); 'their' = belonging to them."
+  },
+  {
+   "id": "0500-41",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Rewrite this passage correcting the four errors, then name each error type.\n\n'Their going to the coast tomorrow, the forecast says it will be sunny. My brothers bike has a flat tyre so he cant come.' [4]",
+   "marks": 4,
+   "points": [
+    "'Their' should be 'They're' (homophone error)",
+    "Comma splice after 'tomorrow' - use a full stop or semicolon",
+    "'brothers' needs an apostrophe: brother's (possession)",
+    "'cant' needs an apostrophe: can't (contraction)"
+   ],
+   "keywords": [
+    [
+     "they're",
+     "homophone"
+    ],
+    [
+     "splice",
+     "full stop",
+     "semicolon",
+     "tomorrow"
+    ],
+    [
+     "brother's",
+     "possess"
+    ],
+    [
+     "can't",
+     "contraction"
+    ]
+   ],
+   "model": "They're going to the coast tomorrow; the forecast says it will be sunny. My brother's bike has a flat tyre, so he can't come.\nErrors: 'Their' -> 'They're' (homophone); comma splice after 'tomorrow' (semicolon or full stop); 'brothers' -> 'brother's' (possessive apostrophe); 'cant' -> 'can't' (contraction apostrophe)."
+  },
+  {
+   "id": "0500-42",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which sentence uses a colon correctly?",
+   "options": [
+    "I need: three things for the trip.",
+    "She packed the essentials: a torch, a map and water.",
+    "The: rain stopped at noon.",
+    "He was tired: and hungry."
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "A colon introduces a list or explanation after a complete clause."
+  },
+  {
+   "id": "0500-43",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "How many assignments are in the Component 3 Coursework Portfolio, and roughly how long is each?",
+   "options": [
+    "Two assignments of 1000-1500 words",
+    "One assignment of 2000 words",
+    "Four assignments of 300 words",
+    "Three assignments of about 500-800 words"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Three assignments (argue/discuss/persuade; descriptive; narrative), each about 500-800 words, 80 marks in total."
+  },
+  {
+   "id": "0500-44",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which coursework assignment also assesses reading?",
+   "options": [
+    "Assignment 1 (discuss, argue and/or persuade in response to a text)",
+    "Assignment 3 (narrative)",
+    "Assignment 2 (descriptive)",
+    "None of them"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Assignment 1 is worth 30 marks, 15 of which are for reading the text(s) it responds to."
+  },
+  {
+   "id": "0500-45",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "In Component 4 Part 1 (the individual talk), what may you use?",
+   "options": [
+    "A full written script",
+    "One small cue card with brief key points only",
+    "A slideshow with full sentences",
+    "No support of any kind, and no choice of topic"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "You may use one small cue card of key points (not sentences) during the 3-4 minute talk."
+  },
+  {
+   "id": "0500-46",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "In the Component 4 conversation, the teacher asks: 'Why did you choose this topic, and do you think it matters to people your age?' Give three strategies for a high-scoring reply. [3]",
+   "marks": 3,
+   "points": [
+    "Extend the answer with reasons and examples, not one-line replies",
+    "Respond directly to what the teacher actually asked (both parts)",
+    "Develop the topic into wider issues (society, young people generally)",
+    "Use organised speech with discourse markers and a range of vocabulary"
+   ],
+   "keywords": [
+    [
+     "reason",
+     "example",
+     "extend"
+    ],
+    [
+     "respond",
+     "listen",
+     "both parts",
+     "actually"
+    ],
+    [
+     "wider",
+     "society",
+     "issue"
+    ],
+    [
+     "discourse",
+     "organis",
+     "vocabulary"
+    ]
+   ],
+   "model": "I would answer both parts of the question rather than only the first, extending each with a reason and a concrete example. I would then widen the topic, linking it to how young people in general are affected, and organise my reply with markers such as 'partly because' and 'on the other hand', showing I am listening and developing the discussion."
+  },
+  {
+   "id": "0500-47",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "A question says 'Identify two reasons...'. What is expected?",
+   "options": [
+    "A long evaluation of each reason",
+    "Analyse the language used for each reason",
+    "Pick out or state the reasons from the text briefly",
+    "Give your own opinion of the reasons"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "'Identify / Give' means pick out or state an answer without long explanation."
+  },
+  {
+   "id": "0500-48",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which command word asks you to judge how important, convincing or effective something is?",
+   "options": [
+    "Evaluate",
+    "Outline",
+    "Describe",
+    "Identify"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Evaluate means making a judgement about value, strength or effectiveness."
+  },
+  {
+   "id": "0500-49",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "'Suggest why the writer ends the article with a question.' What does 'suggest' allow?",
+   "options": [
+    "Only one answer is correct and must be quoted",
+    "You must summarise the whole article",
+    "You may put forward reasonable ideas where more than one answer could be valid",
+    "You must define the word 'question'"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "'Suggest' means proposing reasonable ideas; several valid answers may be credited."
+  },
+  {
+   "id": "0500-50",
+   "t": "12",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the difference between 'describe' and 'explain' in a reading question, with an example of each about a character who is nervous. [4]",
+   "marks": 4,
+   "points": [
+    "Describe = give the main features / what something is like",
+    "Example of describing (e.g. she twists her ring and stammers)",
+    "Explain = give reasons, show how or why, with evidence",
+    "Example of explaining (e.g. she is nervous because she fears being found out, shown by...)"
+   ],
+   "keywords": [
+    [
+     "describe",
+     "features",
+     "what"
+    ],
+    [
+     "twist",
+     "stammer",
+     "fidget",
+     "e.g"
+    ],
+    [
+     "explain",
+     "reason",
+     "why",
+     "how"
+    ],
+    [
+     "because",
+     "fear",
+     "shown"
+    ]
+   ],
+   "model": "'Describe' asks for the main features: 'She twists her ring and stammers when she speaks.' 'Explain' asks why or how, backed with evidence: 'She is nervous because she fears her lie will be discovered; this is shown when she avoids her father's eyes.'"
+  }
+ ]
+}

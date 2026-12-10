@@ -1,0 +1,1437 @@
+{
+ "code": "0654",
+ "name": "Co-ordinated Sciences (Double Award)",
+ "tiers": [
+  "Core",
+  "Extended"
+ ],
+ "syllabusYears": "2025-2027",
+ "currentStructureFrom": 2019,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/Images/664572-2025-2027-syllabus.pdf",
+  "https://www.cienotes.com/wp-content/uploads/2018/10/329758-2019-2021-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/762860-co-ordinated-sciences-double-award-0654-june-2026-grade-threshold-table.pdf",
+  "https://www.cambridgeinternational.org/Images/758475-science-co-ordinated-double-0654-march-2026-grade-threshold-table.pdf"
+ ],
+ "unverified": [
+  "The 0654 programme page on cambridgeinternational.org returned a server error, so a separate 2027 'syllabus update' notice (if any) could not be checked. The 2025-2027 syllabus PDF (version 1) is used.",
+  "2018 (legacy) component details: only the 2019 change list was available. It shows Paper 5 marks were raised to 60 and Paper 6 duration changed to 1 h 30 in 2019, but does not give the earlier Paper 5 marks or Paper 6 duration (set to null). Papers 1-4 in 2018 are assumed identical to 2019 onward (not confirmed).",
+  "Grading: Double Award grades are reported as pairs (A*A* to GG) – confirmed in the syllabus; exact percentage weightings per science area are not specified."
+ ],
+ "changes": [
+  "The 2025-2027 syllabus is the one for June 2027. Its paper structure (Papers 1-6, timings, marks) is the same as 2019-2024, so past papers from 2019 onward have the right format.",
+  "Content changed from 2025. Topics ADDED: bacterial cells, active transport, diseases and immunity, drugs (antibiotics), conservation, hydrogen–oxygen fuel cells, acid–base titrations, dispersion of light, space physics. Practise these with 2025+ papers or specimen papers.",
+  "Topics REMOVED from 2025: teeth and villi, smoking, anaerobic respiration in yeast, pregnancy and placenta, sense organs (as detailed eye structure), tropic responses, evolution, nitrogen and fertilisers, sulfur, carbonates, measurement of temperature. Skip these questions in pre-2025 papers.",
+  "From 2025 g = 9.8 N/kg (stated on the front of Papers 1-4); older papers often used 10 N/kg.",
+  "The qualitative analysis notes are now provided in both Paper 5 and Paper 6.",
+  "In 2019: Paper 5 (Practical) marks rose to 60 and Paper 6 (Alternative to Practical) became 1 h 30 min; one question on each practical paper assesses planning (from any of the three sciences).",
+  "Core candidates (Papers 1, 3) can achieve at most CC; Extended (Papers 2, 4) can achieve A*A*–GG."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Multiple Choice (Core)",
+   "tier": "Core",
+   "duration": "45m",
+   "minutes": 45,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 2,
+   "name": "Multiple Choice (Extended)",
+   "tier": "Extended",
+   "duration": "45m",
+   "minutes": 45,
+   "marks": 40,
+   "weight": "30%",
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 3,
+   "name": "Theory (Core)",
+   "tier": "Core",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 120,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 4,
+   "name": "Theory (Extended)",
+   "tier": "Extended",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 120,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 5,
+   "name": "Practical Test",
+   "tier": "All",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 60,
+   "weight": "20%",
+   "calculator": true,
+   "type": "practical"
+  },
+  {
+   "paper": 6,
+   "name": "Alternative to Practical",
+   "tier": "All",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 60,
+   "weight": "20%",
+   "calculator": true,
+   "type": "atp"
+  }
+ ],
+ "legacyComponents": [
+  {
+   "paper": 1,
+   "name": "Multiple Choice (Core)",
+   "tier": "Core",
+   "minutes": 45,
+   "marks": 40,
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 2,
+   "name": "Multiple Choice (Extended)",
+   "tier": "Extended",
+   "minutes": 45,
+   "marks": 40,
+   "calculator": true,
+   "type": "mcq"
+  },
+  {
+   "paper": 3,
+   "name": "Theory (Core)",
+   "tier": "Core",
+   "minutes": 120,
+   "marks": 120,
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 4,
+   "name": "Theory (Extended)",
+   "tier": "Extended",
+   "minutes": 120,
+   "marks": 120,
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 5,
+   "name": "Practical Test",
+   "tier": "All",
+   "minutes": 120,
+   "marks": null,
+   "calculator": true,
+   "type": "practical"
+  },
+  {
+   "paper": 6,
+   "name": "Alternative to Practical",
+   "tier": "All",
+   "minutes": null,
+   "marks": 60,
+   "calculator": true,
+   "type": "atp"
+  }
+ ],
+ "topics": [
+  {
+   "id": "B1",
+   "title": "Characteristics of living organisms",
+   "ext": false,
+   "notes": [
+    "Seven life processes (MRS GREN): movement, respiration, sensitivity, growth, reproduction, excretion, nutrition.",
+    "Movement: an action causing a change of position or place (plants move parts too, e.g. leaves towards light).",
+    "Respiration: chemical reactions in cells that break down nutrient molecules to release energy for metabolism.",
+    "Sensitivity: detecting and responding to changes in the internal or external environment.",
+    "Growth is a permanent increase in size and dry mass; reproduction makes more of the same kind of organism.",
+    "Excretion removes toxic waste products of metabolism and excess substances (e.g. CO₂, urea). Do not confuse with egestion (removing undigested food).",
+    "Nutrition: taking in materials for energy, growth and development (plants make their own using light; animals eat organic food)."
+   ]
+  },
+  {
+   "id": "B2",
+   "title": "Cells",
+   "ext": false,
+   "notes": [
+    "Animal and plant cells both have: cell membrane (controls entry/exit), cytoplasm (reactions happen), nucleus (genetic material), mitochondria (aerobic respiration), ribosomes (protein synthesis).",
+    "Plant cells also have: cellulose cell wall (support, prevents bursting), chloroplasts (photosynthesis), large permanent vacuole containing cell sap.",
+    "Bacterial cells: cell wall, membrane, cytoplasm, ribosomes, circular DNA and plasmids – no nucleus.",
+    "Specialised cells: ciliated cells (move mucus), root hair cells (large surface area for absorption), palisade mesophyll (many chloroplasts), neurones (conduct impulses), red blood cells (carry oxygen, no nucleus), sperm and egg cells (reproduction).",
+    "Levels of organisation: cell → tissue (similar cells, same function) → organ (several tissues) → organ system → organism.",
+    "Magnification = image size ÷ actual size. Use the same units for both. [E] 1 mm = 1000 µm – convert before calculating.",
+    "Exam trap: magnification has no units; always rearrange carefully: actual size = image size ÷ magnification."
+   ]
+  },
+  {
+   "id": "B3",
+   "title": "Movement into and out of cells",
+   "ext": false,
+   "notes": [
+    "Diffusion: net movement of particles from higher to lower concentration (down a concentration gradient) due to random motion; no energy from respiration needed. Examples: O₂ and CO₂ in gas exchange.",
+    "[E] Rate of diffusion increases with larger surface area, higher temperature, steeper concentration gradient and shorter distance.",
+    "Osmosis: net movement of water across a partially permeable membrane from a dilute solution to a more concentrated solution. [E] In terms of water potential: from higher to lower water potential.",
+    "Plant tissue in pure water gains mass (cells turgid); in concentrated sugar solution it loses mass. Animal cells in water may burst; in concentrated solution they shrink.",
+    "[E] Turgid plant cells press against the wall (turgor pressure) giving support; plasmolysis = membrane pulls away from the wall when water is lost; flaccid = soft cells that have lost turgor.",
+    "Active transport: movement of particles against a concentration gradient (low → high) using energy from respiration and carrier proteins in the membrane.",
+    "[E] Example: root hair cells take up mineral ions (e.g. nitrate) from soil where they are less concentrated than in the cell.",
+    "Practical: potato cylinders in a range of sugar solutions – calculate % change in mass; the concentration with zero change matches the cell contents."
+   ]
+  },
+  {
+   "id": "B4",
+   "title": "Biological molecules",
+   "ext": false,
+   "notes": [
+    "Carbohydrates contain C, H and O; proteins contain C, H, O and N; fats/oils contain C, H, O.",
+    "Large molecules are built from smaller ones: starch, glycogen and cellulose from glucose; proteins from amino acids; fats and oils from fatty acids and glycerol.",
+    "Starch test: iodine solution turns from orange-brown to blue-black.",
+    "Reducing sugar test: Benedict's solution, heat in a water bath – blue → green/yellow/orange/brick-red depending on amount.",
+    "Protein test: biuret reagent turns from blue to purple/violet.",
+    "Fat test: ethanol emulsion test – shake with ethanol, then add water; a cloudy white emulsion shows fat.",
+    "Vitamin C test (DCPIP) – blue DCPIP is decolourised by vitamin C.",
+    "Exam trap: Benedict's needs heating; the other food tests do not."
+   ]
+  },
+  {
+   "id": "B5",
+   "title": "Enzymes",
+   "ext": false,
+   "notes": [
+    "Catalyst: a substance that increases the rate of a reaction and is not changed by it. Enzymes are proteins that act as biological catalysts.",
+    "Enzymes are needed to keep reactions in cells fast enough to sustain life.",
+    "[E] The substrate fits into the active site, which has a complementary shape, forming an enzyme–substrate complex; products are then released. Each enzyme is specific to one substrate.",
+    "Activity rises with temperature up to an optimum (about 37 °C in humans), then falls quickly as the enzyme is denatured.",
+    "[E] Higher temperature → more kinetic energy → more frequent effective collisions. Above the optimum the active site changes shape so the substrate no longer fits (denaturation – permanent).",
+    "Each enzyme has an optimum pH; extremes of pH denature it. [E] pH changes alter the shape of the active site.",
+    "Exam trap: enzymes are not 'killed' (they are not alive) – say 'denatured'. Low temperature only slows them down."
+   ]
+  },
+  {
+   "id": "B6",
+   "title": "Plant nutrition",
+   "ext": false,
+   "notes": [
+    "Photosynthesis: plants make carbohydrates from raw materials using light energy. Word equation: carbon dioxide + water → glucose + oxygen (light, chlorophyll).",
+    "[E] Balanced equation: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Chlorophyll transfers light energy into chemical energy in carbohydrates.",
+    "[E] Glucose is used for respiration, converted to starch (store), cellulose (cell walls), sucrose (transport in phloem) and nectar; nitrate ions are needed for amino acids and magnesium for chlorophyll.",
+    "Test a leaf for starch: boil in water (stop reactions), boil in ethanol (remove chlorophyll – heat with a water bath, no flame), rinse, add iodine.",
+    "Destarch plants by leaving in the dark for 48 h; variegated leaves show chlorophyll is needed; foil covering shows light is needed.",
+    "[E] Limiting factors: light intensity, CO₂ concentration and temperature – increasing the one in shortest supply raises the rate until another factor limits it.",
+    "[E] Hydrogencarbonate indicator: in light, aquatic plants remove CO₂ (indicator goes purple); in the dark they only respire, adding CO₂ (goes yellow).",
+    "Leaf structure: waxy cuticle, upper epidermis, palisade mesophyll (most photosynthesis), spongy mesophyll with air spaces, vascular bundle (xylem and phloem), lower epidermis with stomata and guard cells."
+   ]
+  },
+  {
+   "id": "B7",
+   "title": "Human nutrition",
+   "ext": false,
+   "notes": [
+    "Balanced diet: carbohydrates (energy), fats/oils (energy, insulation), proteins (growth, repair), vitamins C and D, minerals calcium and iron, fibre (roughage – peristalsis), water.",
+    "Deficiencies: lack of vitamin C causes scurvy; lack of vitamin D (or calcium) causes rickets. Iron is needed to make haemoglobin in red blood cells.",
+    "Digestive system: mouth, salivary glands, oesophagus, stomach, small intestine (duodenum and ileum), pancreas, liver, gall bladder, large intestine (colon, rectum), anus.",
+    "Mechanical digestion breaks food into smaller pieces (teeth, churning) increasing surface area; chemical digestion breaks large insoluble molecules into small soluble ones by enzymes.",
+    "Absorption: small soluble molecules move into the blood, mainly in the small intestine; water is absorbed in the small intestine and colon.",
+    "[E] Amylase: starch → simple reducing sugars (mouth, from salivary glands; small intestine, from pancreas). Protease: protein → amino acids (stomach and small intestine). Lipase: fats → fatty acids + glycerol (small intestine, from pancreas).",
+    "[E] Hydrochloric acid in the stomach kills microbes and gives the low pH for stomach protease. Bile (alkaline, made in liver, stored in gall bladder) neutralises acid and emulsifies fats to increase surface area for lipase."
+   ]
+  },
+  {
+   "id": "B8",
+   "title": "Transport in plants",
+   "ext": false,
+   "notes": [
+    "Xylem carries water and mineral ions from roots upwards and supports the plant; phloem carries sucrose and amino acids.",
+    "Root hair cells give a large surface area for water and ion uptake. Water path: root hair → root cortex → xylem → leaf mesophyll.",
+    "Transpiration: loss of water vapour from leaves – water evaporates from mesophyll cell surfaces into air spaces and diffuses out through stomata.",
+    "Transpiration pulls water up the xylem (transpiration stream) and helps cool the leaf.",
+    "[E] Rate increases with higher temperature and wind speed, and decreases with higher humidity. Wilting happens when water loss exceeds uptake – cells lose turgor.",
+    "[E] Translocation: movement of sucrose and amino acids in phloem from sources (where made/released, e.g. leaves) to sinks (where used/stored, e.g. roots, fruits).",
+    "Investigate transpiration with a potometer (measure water uptake by bubble movement)."
+   ]
+  },
+  {
+   "id": "B9",
+   "title": "Transport in animals",
+   "ext": false,
+   "notes": [
+    "Circulatory system: heart pumps blood through blood vessels; valves ensure one-way flow.",
+    "[E] Fish have a single circulation (blood passes through heart once per circuit); mammals have a double circulation – lungs and body – so blood returns to the heart to be pumped at high pressure to the body.",
+    "Heart: right side pumps deoxygenated blood to lungs; left side (thicker muscle wall) pumps oxygenated blood to the body. Atria receive blood; ventricles pump it out. Septum separates sides.",
+    "Coronary heart disease: blocked coronary arteries; risk factors include diet high in saturated fat, smoking, stress, lack of exercise, genetics, age, being male. Heart rate increases during exercise.",
+    "Arteries: thick muscular elastic walls, carry blood at high pressure away from heart. Veins: thinner walls, valves, low pressure, back to heart. Capillaries: one cell thick for exchange.",
+    "Blood: red blood cells (haemoglobin carries oxygen), white blood cells (defence), platelets (clotting), plasma (transports CO₂, nutrients, urea, hormones).",
+    "[E] Lymphocytes produce antibodies; phagocytes engulf pathogens. Clotting stops blood loss and entry of pathogens.",
+    "[E] Main vessels: vena cava (body → heart), pulmonary artery (heart → lungs), pulmonary vein (lungs → heart), aorta (heart → body)."
+   ]
+  },
+  {
+   "id": "B10",
+   "title": "Diseases and immunity",
+   "ext": false,
+   "notes": [
+    "A pathogen is a disease-causing organism (bacteria, viruses, fungi). A transmissible disease can pass from one host to another.",
+    "Transmission: direct contact (blood, body fluids) or indirect (contaminated surfaces, food, animals, air).",
+    "Body defences: skin, hairs in the nose, mucus, stomach acid, white blood cells.",
+    "Controlling spread: clean water supply, hygienic food preparation, good personal hygiene, waste disposal, sewage treatment.",
+    "[E] Viruses have a protein coat and genetic material only.",
+    "[E] Each pathogen has antigens with specific shapes; antibodies have complementary shapes, bind to antigens and destroy pathogens or mark them for phagocytes.",
+    "[E] Active immunity: the body makes its own antibodies after infection or vaccination. Vaccines contain weakened/harmless pathogens or antigens, triggering lymphocytes and memory cells, giving long-term protection and controlling spread."
+   ]
+  },
+  {
+   "id": "B11",
+   "title": "Gas exchange in humans",
+   "ext": false,
+   "notes": [
+    "Breathing system: nose, trachea (with cartilage rings), bronchi, bronchioles, alveoli, lungs, diaphragm, ribs, intercostal muscles.",
+    "[E] Good gas exchange surfaces have a large surface area, a thin surface, a good blood supply and good ventilation.",
+    "Inspired air has more oxygen and less CO₂ and water vapour than expired air. Test CO₂ with limewater (turns milky).",
+    "[E] Expired air has less O₂ (used in respiration) and more CO₂ (produced by respiration) and more water vapour.",
+    "Physical activity increases breathing rate and depth – investigate by counting breaths per minute.",
+    "[E] During exercise more CO₂ is made; the brain detects higher CO₂ in the blood and increases rate and depth of breathing.",
+    "Larynx, trachea, bronchi and bronchioles carry air to the alveoli, which are surrounded by capillaries; mucus and ciliated cells help keep the airways clean."
+   ]
+  },
+  {
+   "id": "B12",
+   "title": "Respiration",
+   "ext": false,
+   "notes": [
+    "Respiration releases energy in all living cells. Uses: muscle contraction, protein synthesis, cell division, active transport, growth, nerve impulses, keeping body temperature.",
+    "Aerobic respiration uses oxygen: glucose + oxygen → carbon dioxide + water. [E] C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O.",
+    "Investigate respiration with germinating seeds (temperature rise) or a respirometer; use boiled seeds as a control.",
+    "[E] Anaerobic respiration releases energy without oxygen and releases much less energy per glucose molecule.",
+    "[E] In muscles during vigorous exercise: glucose → lactic acid. Lactic acid builds up, causing an oxygen debt.",
+    "[E] Oxygen debt is repaid by continued fast heart rate (carrying lactic acid to the liver) and deep fast breathing (oxygen for aerobic respiration of the lactic acid in the liver).",
+    "Exam trap: respiration is not breathing – it is a chemical process in cells."
+   ]
+  },
+  {
+   "id": "B13",
+   "title": "Coordination and response",
+   "ext": false,
+   "notes": [
+    "Nervous system: CNS (brain and spinal cord) and PNS (nerves). Electrical impulses travel along neurones; it coordinates and regulates body functions.",
+    "Reflex arc: receptor → sensory neurone → relay neurone (in CNS) → motor neurone → effector (muscle or gland). Reflexes are automatic and rapid.",
+    "Sense organs are groups of receptor cells responding to specific stimuli: light, sound, touch, temperature, chemicals.",
+    "A hormone is a chemical made by a gland, carried by the blood, that changes the activity of target organs. Adrenal – adrenaline; pancreas – insulin; testes – testosterone; ovaries – oestrogen.",
+    "Adrenaline ('fight or flight') increases breathing rate, heart rate and pupil diameter.",
+    "[E] Homeostasis is keeping a constant internal environment, controlled by negative feedback around a set point. Pancreas secretes insulin (lowers glucose; liver stores glycogen) and glucagon (raises glucose).",
+    "[E] Temperature control: when hot – sweating, vasodilation of arterioles to skin capillaries (more heat lost); when cold – shivering, vasoconstriction, hair erection; brain monitors blood temperature.",
+    "Nervous vs hormonal: nerves are faster, short-lived, precise; hormones slower, longer-lasting, widespread."
+   ]
+  },
+  {
+   "id": "B14",
+   "title": "Drugs",
+   "ext": false,
+   "notes": [
+    "A drug is any substance taken into the body that modifies or affects chemical reactions in the body.",
+    "Antibiotics treat bacterial infections; they kill bacteria but do not affect viruses.",
+    "Some bacteria are resistant to antibiotics, making antibiotics less effective.",
+    "[E] Using antibiotics only when essential (and completing courses) limits the development of resistant strains such as MRSA.",
+    "Exam trap: antibiotics do not cure colds or flu (viral).",
+    "[E] Resistance arises by natural selection: resistant bacteria survive treatment and reproduce, passing on the resistance allele."
+   ]
+  },
+  {
+   "id": "B15",
+   "title": "Reproduction",
+   "ext": false,
+   "notes": [
+    "Asexual reproduction: one parent, offspring genetically identical (e.g. bacteria, runners, tubers). Sexual reproduction: fusion of two gametes (fertilisation) forming a zygote; offspring vary.",
+    "[E] Gametes are haploid; the zygote is diploid. Asexual is fast and needs no mate but gives no variation; sexual gives variation (helps survival in changing environments) but is slower.",
+    "Flower parts: sepals, petals, anthers and filaments (stamen), stigma, style and ovary (carpel). Pollination = transfer of pollen from anther to stigma. Insect-pollinated flowers have large bright petals and nectar; wind-pollinated have exposed feathery stigmas and anthers, light smooth pollen.",
+    "Self-pollination is within one flower/plant; cross-pollination between plants of the same species (more variation). Germination needs water, oxygen and a suitable temperature.",
+    "Human male: testes make sperm and testosterone; sperm duct, prostate gland, urethra, penis. Female: ovaries, oviducts (fertilisation), uterus, cervix, vagina.",
+    "[E] Sperm: flagellum to swim, many mitochondria, enzymes in the acrosome. Egg: energy store and a jelly coat that changes after fertilisation. Sperm are small, mobile and numerous; eggs large, few, not mobile.",
+    "Sexually transmitted infections (e.g. HIV) are spread via body fluids; control with condoms, limiting partners, testing and treatment."
+   ]
+  },
+  {
+   "id": "B16",
+   "title": "Inheritance",
+   "ext": false,
+   "notes": [
+    "Chromosomes are made of DNA containing genes. A gene is a length of DNA coding for a protein. An allele is an alternative form of a gene.",
+    "Sex inheritance: females XX, males XY – each child has a 50% chance of being male.",
+    "Genotype = alleles present (e.g. Bb); phenotype = observable features. Homozygous = two identical alleles (pure-breeding); heterozygous = two different alleles (not pure-breeding).",
+    "Dominant allele is expressed if present; recessive only shows with no dominant allele (bb).",
+    "Monohybrid crosses: Bb × Bb gives 3 : 1 phenotype ratio; Bb × bb gives 1 : 1. Use Punnett squares and pedigree diagrams.",
+    "[E] Haploid nucleus = one set of chromosomes; diploid = two sets; human diploid cells have 23 pairs.",
+    "[E] Mitosis: chromosomes copied, then separated, giving genetically identical cells – for growth, repair, replacement, asexual reproduction. Meiosis: reduction division halving chromosome number to make genetically different gametes."
+   ]
+  },
+  {
+   "id": "B17",
+   "title": "Variation and selection",
+   "ext": false,
+   "notes": [
+    "Variation: differences between individuals of the same species. Continuous variation gives a range (e.g. height, body length); discontinuous gives distinct categories (e.g. ABO blood group).",
+    "Mutation is a genetic change; it is the way new alleles arise.",
+    "Natural selection: variation in a population → many offspring → struggle for survival/competition → better-adapted individuals survive and reproduce → they pass on their alleles.",
+    "Selective breeding: humans choose individuals with desired features, breed them, select the best offspring and repeat over many generations (e.g. high-yield crops, docile cattle).",
+    "[E] Antibiotic-resistant bacteria are an example of natural selection in action.",
+    "Exam trap: organisms don't 'choose' to adapt; individuals don't change – the allele frequencies in a population change over generations."
+   ]
+  },
+  {
+   "id": "B18",
+   "title": "Organisms and their environment",
+   "ext": false,
+   "notes": [
+    "The Sun is the main energy source for ecosystems. Energy flows through food chains; it is not recycled.",
+    "Food chain: shows transfer of energy from one organism to the next, starting with a producer. Food web: interconnected food chains.",
+    "Producers make their own organic nutrients (plants); consumers get energy by eating other organisms; herbivores eat plants, carnivores eat animals; decomposers break down dead material.",
+    "Interpreting food webs: if one species is removed, its prey may increase and its predators may decrease or switch to other food.",
+    "[E] Trophic levels: producers, primary, secondary, tertiary, quaternary consumers. Energy transfer is inefficient (lost as heat in respiration, movement, excretion, uneaten parts), so chains rarely exceed five levels.",
+    "[E] It is more energy-efficient for humans to eat crops than livestock fed on crops (one fewer trophic level).",
+    "Carbon cycle: photosynthesis removes CO₂; respiration, combustion and decomposition return it; fossilisation stores carbon in fuels; feeding passes carbon along chains."
+   ]
+  },
+  {
+   "id": "B19",
+   "title": "Human influences on ecosystems",
+   "ext": false,
+   "notes": [
+    "Habitat destruction is caused by clearing land for farming and housing, extraction of natural resources, and marine pollution.",
+    "Deforestation reduces biodiversity and can cause extinction. [E] It also causes soil loss/erosion, flooding and increases atmospheric CO₂.",
+    "An ecosystem is the community of organisms and their environment interacting together. Biodiversity is the number of different species living in an area.",
+    "Conservation methods: monitoring and protecting species and their habitats, education, captive breeding programmes, seed banks.",
+    "Seed banks store seeds in cold, dry conditions so plant species can be regrown if wild populations are lost.",
+    "Species become endangered or extinct through climate change, habitat destruction, hunting, overharvesting, pollution and introduced species."
+   ]
+  },
+  {
+   "id": "C1",
+   "title": "States of matter",
+   "ext": false,
+   "notes": [
+    "Solids: fixed shape and volume; liquids: fixed volume, take container shape; gases: no fixed shape or volume.",
+    "Changes of state: melting, boiling, evaporating, freezing, condensing. Melting point and boiling point are fixed for pure substances.",
+    "Particle model: solid – close, regular, vibrate; liquid – close, irregular, move past each other; gas – far apart, random, fast.",
+    "[E] On a heating/cooling curve, flat sections show a change of state – energy overcomes (or forms) forces between particles, so temperature stays constant.",
+    "[E] Gas volume increases with higher temperature (particles move faster) and decreases with higher pressure (particles pushed closer).",
+    "Diffusion: particles spread out by random motion from high to low concentration. [E] Lighter molecules (lower Mr) diffuse faster – e.g. NH₃ travels further than HCl in the classic tube experiment."
+   ]
+  },
+  {
+   "id": "C2",
+   "title": "Atoms, elements and compounds",
+   "ext": false,
+   "notes": [
+    "Element: one type of atom; compound: two or more elements chemically combined in fixed proportions; mixture: substances not chemically combined.",
+    "Atomic structure: protons (+1, mass 1) and neutrons (0, mass 1) in the nucleus; electrons (−1, almost no mass) in shells. Proton number = atomic number; mass number = protons + neutrons.",
+    "Electronic configuration: 2, 8, 8 for the first 20 elements. Group number = outer electrons; period = number of shells.",
+    "Isotopes: same proton number, different numbers of neutrons. [E] They have identical chemical properties because they have the same electronic configuration.",
+    "Ions form when atoms lose (metals → positive) or gain (non-metals → negative) electrons. Ionic bond = electrostatic attraction between oppositely charged ions. [E] Ionic compounds: giant lattice, high melting points, conduct only when molten or dissolved.",
+    "Covalent bond: shared pair of electrons. Simple molecules (H₂, Cl₂, H₂O, CH₄, NH₃, HCl): low melting/boiling points, don't conduct. [E] Weak intermolecular forces explain low melting points.",
+    "Giant covalent: diamond (4 bonds per C, very hard – cutting tools) and graphite (layers, delocalised electrons – conducts, slippery – electrodes, lubricant).",
+    "[E] Metallic bonding: positive ions in a lattice attracted to a 'sea' of delocalised electrons – explains conductivity and malleability (layers slide)."
+   ]
+  },
+  {
+   "id": "C3",
+   "title": "Stoichiometry",
+   "ext": false,
+   "notes": [
+    "Write formulas and balanced equations with state symbols (s), (l), (g), (aq). [E] Write ionic equations and deduce ionic formulas from ion charges (e.g. Al³⁺ and O²⁻ → Al₂O₃).",
+    "Relative atomic mass Ar: average mass of an element's isotopes compared with 1/12 of the mass of a carbon-12 atom. Mr = sum of Ar values in a formula.",
+    "Concentration can be in g/dm³ (mass ÷ volume in dm³).",
+    "[E] The mole: amount containing 6.02 × 10²³ particles (Avogadro constant). moles = mass ÷ molar mass.",
+    "[E] Gas volume at r.t.p.: 1 mol occupies 24 dm³ (24 000 cm³).",
+    "[E] Reacting masses: convert mass → moles, use the equation ratio, convert back. The limiting reactant is fully used up and determines the amount of product.",
+    "Exam trap: 1 dm³ = 1000 cm³ – convert volumes before using 24 dm³ or concentration."
+   ]
+  },
+  {
+   "id": "C4",
+   "title": "Electrochemistry",
+   "ext": false,
+   "notes": [
+    "Electrolysis: decomposition of an ionic compound (molten or in solution) by an electric current. Anode = positive electrode; cathode = negative; electrolyte = the liquid being decomposed.",
+    "Molten lead(II) bromide: lead at cathode, brown bromine at anode.",
+    "Concentrated aqueous sodium chloride: hydrogen at cathode, chlorine at anode (bleaches damp litmus); sodium hydroxide left in solution.",
+    "Dilute sulfuric acid: hydrogen at cathode, oxygen at anode (2 : 1 volume).",
+    "[E] Metals or hydrogen form at the cathode; non-metals (other than hydrogen) at the anode. Electrons flow in the external circuit; ions carry charge in the electrolyte.",
+    "[E] Copper(II) sulfate with carbon electrodes: copper at cathode, oxygen at anode, blue colour fades. With copper electrodes: anode dissolves, copper deposits on cathode, colour stays.",
+    "[E] Cathode half-equations show gain of electrons (reduction), e.g. Cu²⁺ + 2e⁻ → Cu.",
+    "Hydrogen–oxygen fuel cells produce electricity with water as the only product. [E] Advantages vs petrol: no CO₂ at point of use, efficient. Disadvantages: hydrogen hard to store/transport, flammable, often made using fossil fuels, few refuelling stations."
+   ]
+  },
+  {
+   "id": "C5",
+   "title": "Chemical energetics",
+   "ext": false,
+   "notes": [
+    "Exothermic reactions transfer thermal energy to the surroundings (temperature rises), e.g. combustion, neutralisation.",
+    "Endothermic reactions take in thermal energy (temperature falls), e.g. thermal decomposition, dissolving ammonium nitrate.",
+    "[E] Enthalpy change ΔH: negative for exothermic, positive for endothermic.",
+    "[E] Activation energy Ea: the minimum energy colliding particles need to react.",
+    "[E] Reaction pathway diagrams show reactants, products, ΔH and Ea; exothermic products are lower than reactants.",
+    "[E] Bond breaking is endothermic; bond making is exothermic."
+   ]
+  },
+  {
+   "id": "C6",
+   "title": "Chemical reactions",
+   "ext": false,
+   "notes": [
+    "Physical changes are easily reversed and make no new substance (melting, dissolving); chemical changes make new substances and are hard to reverse.",
+    "Rate increases with higher concentration, higher gas pressure, larger surface area (smaller pieces), higher temperature, and a catalyst.",
+    "A catalyst speeds up a reaction and is unchanged at the end. [E] It lowers the activation energy.",
+    "Measure rate by loss of mass (gas escaping) or volume of gas collected in a gas syringe over time; steeper graph = faster rate.",
+    "[E] Collision theory: more particles per unit volume → more frequent collisions; higher temperature → more energetic particles, more collisions with energy ≥ Ea.",
+    "Redox: oxidation and reduction happen together. Oxidation = gain of oxygen; reduction = loss of oxygen. [E] Oxidation is loss of electrons (OIL RIG) and an increase in oxidation number; reduction is gain of electrons.",
+    "Roman numerals in names show oxidation number, e.g. iron(III) is Fe³⁺."
+   ]
+  },
+  {
+   "id": "C7",
+   "title": "Acids, bases and salts",
+   "ext": false,
+   "notes": [
+    "Acids have pH below 7, turn blue litmus red and methyl orange red; alkalis have pH above 7, turn red litmus blue and methyl orange yellow. Universal indicator shows how acidic or alkaline (pH 1–14).",
+    "Acid reactions: acid + metal → salt + hydrogen; acid + base → salt + water; acid + carbonate → salt + water + carbon dioxide.",
+    "Bases are metal oxides/hydroxides; alkalis are soluble bases. Neutralisation: H⁺ + OH⁻ → H₂O.",
+    "Metal oxides are generally basic; non-metal oxides acidic. [E] Amphoteric oxides (Al₂O₃, ZnO) react with both acids and bases.",
+    "Soluble salt preparation: add excess insoluble base/metal/carbonate to acid, filter off excess, evaporate filtrate to crystallisation point, cool, filter, dry. Titration method for acid + alkali.",
+    "[E] Insoluble salts are made by precipitation: mix two solutions, filter, wash, dry the precipitate.",
+    "Lime (calcium oxide/hydroxide) neutralises acidic soil."
+   ]
+  },
+  {
+   "id": "C8",
+   "title": "The Periodic Table",
+   "ext": false,
+   "notes": [
+    "Elements are arranged by increasing proton number; groups (columns) have the same number of outer electrons; periods (rows) the same number of shells. Metals on the left, non-metals on the right.",
+    "Group I (lithium, sodium, potassium): soft metals that react vigorously with water forming hydroxides and hydrogen; reactivity increases down the group; melting point decreases.",
+    "Group VII (chlorine – pale yellow-green gas, bromine – red-brown liquid, iodine – grey-black solid): reactivity decreases down the group; colour darkens.",
+    "[E] A more reactive halogen displaces a less reactive one from its halide solution, e.g. Cl₂ + 2KBr → 2KCl + Br₂.",
+    "Transition elements: high density, high melting points, coloured compounds, act as catalysts, variable oxidation numbers.",
+    "Noble gases (Group VIII/0) are unreactive monatomic gases because they have full outer shells.",
+    "[E] Predict properties of unfamiliar elements from trends in data."
+   ]
+  },
+  {
+   "id": "C9",
+   "title": "Metals",
+   "ext": false,
+   "notes": [
+    "Metals: good conductors of heat and electricity, malleable, ductile, high melting points (mostly). React with acids (some), oxygen and water.",
+    "Uses: aluminium – aircraft (light, strong) and food containers (resists corrosion); copper – wiring (conductor, ductile); iron/steel – construction.",
+    "Alloys are mixtures of a metal with other elements: brass (copper + zinc), stainless steel (iron + chromium/nickel/carbon). [E] Different-sized atoms stop layers sliding, so alloys are harder and stronger.",
+    "Reactivity series: K, Na, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au. More reactive metals displace less reactive ones from compounds. [E] Reactivity = tendency to form positive ions.",
+    "Rusting needs both water and oxygen. Barrier methods: paint, grease, plastic coating. [E] Galvanising coats steel with zinc, which also gives sacrificial protection: zinc is more reactive and loses electrons first.",
+    "Extraction: metals below carbon are extracted by reduction with carbon; above carbon by electrolysis.",
+    "[E] Blast furnace: C + O₂ → CO₂; C + CO₂ → 2CO; Fe₂O₃ + 3CO → 2Fe + 3CO₂; limestone decomposes (CaCO₃ → CaO + CO₂) and CaO + SiO₂ → CaSiO₃ (slag)."
+   ]
+  },
+  {
+   "id": "C10",
+   "title": "Chemistry of the environment",
+   "ext": false,
+   "notes": [
+    "Water test: anhydrous copper(II) sulfate turns white → blue; anhydrous cobalt(II) chloride turns blue → pink. Pure water boils at 100 °C and melts at 0 °C.",
+    "Distilled water is used in practical work as it contains fewer impurities than tap water.",
+    "Water treatment: sedimentation and filtration remove solids; carbon removes tastes and odours; chlorination kills microbes.",
+    "Clean dry air: about 78% nitrogen, 21% oxygen, rest noble gases and CO₂.",
+    "Pollutants: CO₂ (complete combustion – global warming), CO (incomplete combustion – toxic), particulates (respiratory problems, cancer), methane (decomposition, livestock – global warming), NOₓ (car engines – acid rain), SO₂ (burning sulfur-containing fuels – acid rain).",
+    "Reducing climate change: plant trees, less livestock farming, use fewer fossil fuels, more hydrogen and renewables. [E] Greenhouse gases absorb and re-emit thermal energy, reducing heat loss to space.",
+    "[E] Acid rain is reduced by low-sulfur fuels and flue gas desulfurisation using calcium oxide. Catalytic converters: 2CO + 2NO → 2CO₂ + N₂."
+   ]
+  },
+  {
+   "id": "C11",
+   "title": "Organic chemistry",
+   "ext": false,
+   "notes": [
+    "Displayed formula shows every atom and bond. Saturated: only C–C single bonds; unsaturated: at least one C=C double bond.",
+    "Name and draw methane, ethane, ethene and ethanol; -ane = alkane, -ene = alkene, -ol = alcohol. [E] A homologous series shares a general formula, similar chemical properties and a trend in physical properties.",
+    "Fossil fuels: coal, natural gas (mainly methane), petroleum (a mixture of hydrocarbons). Hydrocarbons contain hydrogen and carbon only.",
+    "Fractional distillation separates petroleum: refinery gas (heating/cooking), gasoline (car fuel), naphtha (chemical feedstock), diesel/gas oil (diesel engines), bitumen (roads). [E] Up the column chain length and boiling point decrease.",
+    "Alkanes are generally unreactive except for combustion. Alkenes decolourise bromine water (orange → colourless); alkanes don't.",
+    "[E] Cracking: large alkanes broken into smaller alkanes, alkenes and hydrogen using high temperature and a catalyst. Alkene addition reactions: with bromine, hydrogen (Ni catalyst) and steam (acid catalyst → alcohol).",
+    "Ethanol burns completely to CO₂ and water; used as a solvent and fuel.",
+    "Polymers are large molecules made from many monomers, e.g. poly(ethene) from ethene by addition polymerisation. [E] Condensation polymers (e.g. nylon) also release a small molecule such as water; identify repeat units."
+   ]
+  },
+  {
+   "id": "C12",
+   "title": "Experimental techniques and chemical analysis",
+   "ext": false,
+   "notes": [
+    "Apparatus: measuring cylinder, burette, volumetric pipette for volumes; balance for mass; stop-watch; thermometer.",
+    "Acid–base titration: pipette a fixed volume of alkali into a flask, add indicator, run in acid from a burette until colour change; repeat for concordant results.",
+    "Paper chromatography: spots on a pencil baseline above the solvent; a pure substance gives one spot. [E] Rf = distance moved by substance ÷ distance moved by solvent.",
+    "Separation: filtration (insoluble solid from liquid), crystallisation (solid from solution), simple distillation (solvent from solution), fractional distillation (miscible liquids), using a suitable solvent.",
+    "Purity: pure substances have sharp, fixed melting and boiling points; impurities lower melting point and raise boiling point.",
+    "Cation tests (NaOH/NH₃): Cu²⁺ light blue precipitate; Fe²⁺ green; Fe³⁺ red-brown; Zn²⁺ white, dissolves in excess. Flame tests: Li red, Na yellow, K lilac, Cu blue-green.",
+    "Anion tests: carbonate – add acid, CO₂ turns limewater milky; chloride – acidified silver nitrate gives white precipitate; sulfate – acidified barium nitrate/chloride gives white precipitate.",
+    "Gas tests: H₂ squeaky pop with lighted splint; O₂ relights glowing splint; CO₂ limewater milky; Cl₂ bleaches damp litmus; NH₃ turns damp red litmus blue."
+   ]
+  },
+  {
+   "id": "P1",
+   "title": "Motion, forces and energy",
+   "ext": false,
+   "notes": [
+    "speed = distance ÷ time; average speed = total distance ÷ total time. Distance–time gradient = speed; speed–time gradient = acceleration; area under speed–time = distance.",
+    "[E] Velocity is speed in a given direction; acceleration = change in velocity ÷ time; deceleration is negative acceleration. g ≈ 9.8 m/s² near Earth.",
+    "Weight W = mg (g = 9.8 N/kg). Density ρ = m ÷ V; irregular solids by displacement; objects less dense than a liquid float.",
+    "Forces can change shape, speed or direction. Resultant force = combined effect. Balanced forces → constant speed or rest. [E] F = ma; spring constant k = F ÷ x; limit of proportionality.",
+    "Moment = force × perpendicular distance from pivot. Equilibrium: no resultant force and no resultant moment. [E] Apply the principle of moments to calculations.",
+    "Energy stores: kinetic, gravitational potential, chemical, elastic, nuclear, electrostatic, internal. Energy is conserved. [E] Ek = ½mv²; ΔEp = mgΔh.",
+    "Work done = force × distance = energy transferred. Power = work done ÷ time. [E] Efficiency = useful output ÷ total input × 100%.",
+    "Energy resources: fossil fuels, nuclear, wind, water (waves, tides, hydroelectric), geothermal, solar, biofuels – compare renewability, reliability, cost, pollution. [E] Most resources ultimately depend on the Sun's energy from fusion.",
+    "Pressure = force ÷ area; liquid pressure increases with depth and density."
+   ]
+  },
+  {
+   "id": "P2",
+   "title": "Thermal physics",
+   "ext": false,
+   "notes": [
+    "Solids, liquids and gases described by particle arrangement and motion; gas pressure is caused by particles colliding with container walls.",
+    "Brownian motion: random movement of small visible particles caused by collisions with fast-moving invisible molecules.",
+    "Thermal expansion: gases expand most, solids least. Applications: thermometer liquids, gaps in bridges/rails.",
+    "Melting and boiling occur at constant temperature. Evaporation happens at the surface at any temperature and cools the liquid. [E] Rate increases with temperature, surface area and air movement; boiling occurs throughout the liquid at a fixed temperature.",
+    "Conduction: best in metals. [E] In metals, free electrons and lattice vibrations transfer energy. Convection: fluid heated, expands, becomes less dense and rises.",
+    "Radiation: infrared, needs no medium. Black dull surfaces are good emitters and absorbers; white shiny surfaces are poor. [E] The Earth's temperature depends on the balance between radiation absorbed and emitted.",
+    "Applications: vacuum flasks, cooking pans, radiators, house insulation."
+   ]
+  },
+  {
+   "id": "P3",
+   "title": "Waves",
+   "ext": false,
+   "notes": [
+    "Waves transfer energy without transferring matter. v = fλ. Key terms: amplitude, wavelength, frequency, wavefront, crest, trough.",
+    "[E] Transverse: vibration perpendicular to direction of travel (light). Longitudinal: vibration parallel (sound).",
+    "Reflection: angle of incidence = angle of reflection. Plane mirror image: virtual, upright, same size, same distance behind mirror.",
+    "Refraction: change of direction due to change of speed at a boundary. [E] n = sin i ÷ sin r; critical angle and total internal reflection (optical fibres).",
+    "Thin converging lens: principal focus and focal length; ray diagrams for real images. [E] Magnifying glass gives a virtual, upright, enlarged image.",
+    "Dispersion: white light split into seven colours by a prism (red refracted least, violet most).",
+    "EM spectrum order: radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma; same speed in vacuum (3.0 × 10⁸ m/s); know uses and dangers.",
+    "Sound: produced by vibrations, needs a medium, audible range 20 Hz–20 kHz, speed in air about 330–350 m/s; echoes are reflections. [E] Sound is longitudinal with compressions and rarefactions; faster in solids than liquids than gases.",
+    "[E] Diffraction is greatest when the gap size is similar to the wavelength."
+   ]
+  },
+  {
+   "id": "P4",
+   "title": "Electricity and magnetism",
+   "ext": false,
+   "notes": [
+    "Magnets: like poles repel, unlike attract; field lines run N to S. Soft iron = temporary magnetism; steel = permanent. [E] Induced magnetism – a magnetic material becomes a magnet when placed in a field.",
+    "Charges: like repel, unlike attract; charging by friction transfers electrons. [E] Charge in coulombs; I = Q ÷ t; electric field is a region where a charge feels a force.",
+    "Current in amperes (ammeter in series); p.d. in volts (voltmeter in parallel). R = V ÷ I.",
+    "[E] Filament lamp I–V graph curves because resistance increases with temperature; ohmic resistor gives a straight line.",
+    "Power P = IV; energy E = IVt. Series: same current, p.d.s add, R_total = R₁ + R₂. Parallel: same p.d. across branches, currents add, combined resistance less than either. [E] Calculate combined resistance of two resistors in parallel.",
+    "Safety: fuses and circuit breakers, earthing, double insulation; hazards of damaged insulation, overheating cables, damp.",
+    "Electromagnetic induction: moving a conductor through a magnetic field (or changing the field) induces an e.m.f. Factors: speed, field strength, number of turns.",
+    "[E] Motor effect: current-carrying wire in a field feels a force; d.c. motor uses a split-ring commutator. A.c. generator uses slip rings. Transformers: Vp/Vs = Np/Ns; IpVp = IsVs at 100% efficiency; high-voltage transmission reduces power losses."
+   ]
+  },
+  {
+   "id": "P5",
+   "title": "Nuclear physics",
+   "ext": false,
+   "notes": [
+    "Atom: nucleus of protons and neutrons surrounded by electrons. Proton number Z and nucleon number A; isotopes differ in neutron number.",
+    "[E] Nuclear fission splits a large nucleus; fusion joins small nuclei; both release energy.",
+    "Background radiation: radon gas, rocks and buildings, food and drink, cosmic rays.",
+    "Alpha: helium nucleus, very ionising, stopped by paper. Beta: fast electron, stopped by thin aluminium. Gamma: EM radiation, weakly ionising, reduced by thick lead.",
+    "Radioactive decay is random and spontaneous. Half-life = time for half the nuclei (or activity) to decay.",
+    "[E] Decay equations in nuclide notation: alpha reduces A by 4 and Z by 2; beta increases Z by 1.",
+    "Safety: minimise time of exposure, maximise distance, use shielding (lead); ionising radiation damages cells/DNA.",
+    "Uses: smoke detectors (alpha), thickness gauges (beta), sterilising and medical treatment (gamma)."
+   ]
+  },
+  {
+   "id": "P6",
+   "title": "Space physics",
+   "ext": false,
+   "notes": [
+    "Solar System: one star (the Sun), eight planets in order (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune), minor planets including dwarf planets like Pluto and asteroids, and moons.",
+    "The Sun is our closest star. A light-year is the distance light travels through space in one year.",
+    "Light travel time = distance ÷ 3.0 × 10⁸ m/s.",
+    "The Sun has most of the Solar System's mass; its gravitational attraction keeps planets in orbit. It is a medium-sized star of mostly hydrogen and helium, radiating mainly infrared, visible and ultraviolet.",
+    "[E] Orbital speed v = 2πr ÷ T; the Sun's gravitational field and planets' orbital speeds decrease with distance from the Sun. Stars are powered by fusion of hydrogen into helium.",
+    "Stars form as protostars from clouds of gas and dust collapsing under gravity. Small (Sun-sized) star: red giant → white dwarf + planetary nebula. Large: red supergiant → supernova → neutron star. Very large: red supergiant → supernova → black hole. [E] Supernova nebulae can form new stars and planets.",
+    "Galaxies contain billions of stars; the Sun is in the Milky Way. [E] The Big Bang theory, supported by astronomical observations, says the Universe expanded from a single point."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "B1",
+   "q": "What is excretion?",
+   "a": "Removal of the toxic waste products of metabolism and substances in excess, e.g. CO₂ from respiration, urea.",
+   "ext": false
+  },
+  {
+   "t": "B1",
+   "q": "Define growth.",
+   "a": "A permanent increase in size and dry mass.",
+   "ext": false
+  },
+  {
+   "t": "B2",
+   "q": "Name three structures in plant cells but not animal cells.",
+   "a": "Cellulose cell wall, chloroplasts, large permanent vacuole (with cell sap).",
+   "ext": false
+  },
+  {
+   "t": "B2",
+   "q": "Function of mitochondria?",
+   "a": "Site of aerobic respiration, releasing energy for the cell.",
+   "ext": false
+  },
+  {
+   "t": "B2",
+   "q": "How is a bacterial cell different from a plant cell?",
+   "a": "No nucleus – it has circular DNA and plasmids in the cytoplasm; no chloroplasts; small ribosomes.",
+   "ext": false
+  },
+  {
+   "t": "B2",
+   "q": "An image is 30 mm long; magnification ×200. Actual length in µm?",
+   "a": "Actual = 30 ÷ 200 = 0.15 mm = 150 µm.",
+   "ext": true
+  },
+  {
+   "t": "B3",
+   "q": "Define osmosis.",
+   "a": "Net movement of water molecules through a partially permeable membrane from a dilute solution (high water potential) to a more concentrated solution (low water potential).",
+   "ext": false
+  },
+  {
+   "t": "B3",
+   "q": "Why does a potato cylinder gain mass in pure water?",
+   "a": "Water enters the cells by osmosis because the cell contents are more concentrated than the surrounding water.",
+   "ext": false
+  },
+  {
+   "t": "B3",
+   "q": "What is plasmolysis?",
+   "a": "When a plant cell loses so much water that the membrane and cytoplasm pull away from the cell wall.",
+   "ext": true
+  },
+  {
+   "t": "B3",
+   "q": "How does active transport differ from diffusion?",
+   "a": "Active transport moves particles against a concentration gradient using energy from respiration and carrier proteins; diffusion is passive, down the gradient.",
+   "ext": false
+  },
+  {
+   "t": "B4",
+   "q": "Describe the Benedict's test.",
+   "a": "Add Benedict's solution to the food solution and heat in a water bath; blue → green/yellow/brick-red shows reducing sugar.",
+   "ext": false
+  },
+  {
+   "t": "B4",
+   "q": "Which elements are found in proteins but not carbohydrates?",
+   "a": "Nitrogen (proteins contain C, H, O and N).",
+   "ext": false
+  },
+  {
+   "t": "B4",
+   "q": "Result of a positive biuret test?",
+   "a": "Blue turns to purple (violet) – protein present.",
+   "ext": false
+  },
+  {
+   "t": "B5",
+   "q": "Why does enzyme activity fall above the optimum temperature?",
+   "a": "The active site changes shape (denatured), so the substrate no longer fits and fewer enzyme–substrate complexes form.",
+   "ext": true
+  },
+  {
+   "t": "B5",
+   "q": "What is meant by enzyme specificity?",
+   "a": "Each enzyme's active site has a shape complementary to only one substrate, so it catalyses only one reaction.",
+   "ext": true
+  },
+  {
+   "t": "B6",
+   "q": "Write the word equation for photosynthesis.",
+   "a": "carbon dioxide + water → glucose + oxygen (in light, with chlorophyll).",
+   "ext": false
+  },
+  {
+   "t": "B6",
+   "q": "Why is a leaf boiled in ethanol in the starch test?",
+   "a": "To remove the chlorophyll so the iodine colour change can be seen clearly.",
+   "ext": false
+  },
+  {
+   "t": "B6",
+   "q": "Why do plants need magnesium ions?",
+   "a": "To make chlorophyll; deficiency causes yellow leaves.",
+   "ext": true
+  },
+  {
+   "t": "B6",
+   "q": "Explain why rate of photosynthesis stops rising as light increases.",
+   "a": "Another factor (CO₂ concentration or temperature) has become limiting.",
+   "ext": true
+  },
+  {
+   "t": "B6",
+   "q": "What colour does hydrogencarbonate indicator go around a pondweed in bright light?",
+   "a": "Purple – the plant uses up CO₂ by photosynthesis faster than respiration releases it.",
+   "ext": true
+  },
+  {
+   "t": "B7",
+   "q": "Which deficiencies cause scurvy and rickets?",
+   "a": "Scurvy – lack of vitamin C. Rickets – lack of vitamin D (and/or calcium), giving weak, soft bones.",
+   "ext": false
+  },
+  {
+   "t": "B7",
+   "q": "Why is fibre important in the diet?",
+   "a": "It adds bulk so muscles of the gut can push food along by peristalsis, preventing constipation.",
+   "ext": false
+  },
+  {
+   "t": "B7",
+   "q": "What does lipase do and where is it made?",
+   "a": "Breaks fats/oils into fatty acids and glycerol; made in the pancreas, acts in the small intestine.",
+   "ext": true
+  },
+  {
+   "t": "B7",
+   "q": "Two roles of bile.",
+   "a": "Neutralises stomach acid in the duodenum (alkaline) and emulsifies fats into droplets to increase surface area for lipase.",
+   "ext": true
+  },
+  {
+   "t": "B8",
+   "q": "Function of xylem?",
+   "a": "Transports water and mineral ions from the roots to the leaves, and supports the plant.",
+   "ext": false
+  },
+  {
+   "t": "B8",
+   "q": "Explain why transpiration is faster on a windy day.",
+   "a": "Wind removes water vapour from around the leaf, keeping a steep concentration gradient for diffusion out of the stomata.",
+   "ext": true
+  },
+  {
+   "t": "B8",
+   "q": "What is a sink in translocation?",
+   "a": "A part of the plant that uses or stores sucrose/amino acids, e.g. roots, fruits, growing tips.",
+   "ext": true
+  },
+  {
+   "t": "B9",
+   "q": "Why is the left ventricle wall thicker than the right?",
+   "a": "It pumps blood at higher pressure all round the body; the right only pumps to the nearby lungs.",
+   "ext": false
+  },
+  {
+   "t": "B9",
+   "q": "Advantage of double circulation?",
+   "a": "Blood returns to the heart after the lungs, so it can be pumped at high pressure to the body, delivering oxygen quickly.",
+   "ext": true
+  },
+  {
+   "t": "B9",
+   "q": "Why do veins have valves?",
+   "a": "Blood is at low pressure, so valves prevent backflow.",
+   "ext": false
+  },
+  {
+   "t": "B9",
+   "q": "Name two risk factors for coronary heart disease.",
+   "a": "Diet high in saturated fat, smoking, stress, lack of exercise, genetic factors, age, being male.",
+   "ext": false
+  },
+  {
+   "t": "B10",
+   "q": "What is a pathogen?",
+   "a": "A disease-causing organism, e.g. a bacterium, virus or fungus.",
+   "ext": false
+  },
+  {
+   "t": "B10",
+   "q": "How does vaccination give immunity?",
+   "a": "A harmless form of the pathogen/antigen stimulates lymphocytes to make specific antibodies and memory cells, so a later infection is destroyed quickly.",
+   "ext": true
+  },
+  {
+   "t": "B10",
+   "q": "Give two ways to control the spread of disease.",
+   "a": "Clean water supply, hygienic food preparation, good personal hygiene, proper waste disposal, sewage treatment.",
+   "ext": false
+  },
+  {
+   "t": "B11",
+   "q": "Four features of a good gas exchange surface.",
+   "a": "Large surface area, thin, good blood supply, good ventilation.",
+   "ext": true
+  },
+  {
+   "t": "B11",
+   "q": "Why does breathing rate rise during exercise?",
+   "a": "More CO₂ is produced by respiration; the brain detects higher CO₂ in the blood and increases rate and depth of breathing.",
+   "ext": true
+  },
+  {
+   "t": "B12",
+   "q": "Balanced equation for aerobic respiration.",
+   "a": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
+   "ext": true
+  },
+  {
+   "t": "B12",
+   "q": "Word equation for anaerobic respiration in muscles.",
+   "a": "glucose → lactic acid",
+   "ext": true
+  },
+  {
+   "t": "B12",
+   "q": "Give three uses of energy from respiration in humans.",
+   "a": "Muscle contraction, protein synthesis, cell division, active transport, growth, nerve impulses, maintaining body temperature.",
+   "ext": false
+  },
+  {
+   "t": "B13",
+   "q": "Describe the pathway of a reflex arc.",
+   "a": "Receptor → sensory neurone → relay neurone (CNS) → motor neurone → effector (muscle or gland).",
+   "ext": false
+  },
+  {
+   "t": "B13",
+   "q": "State three effects of adrenaline.",
+   "a": "Increased heart rate, increased breathing rate, increased pupil diameter.",
+   "ext": false
+  },
+  {
+   "t": "B13",
+   "q": "What happens when blood glucose rises after a meal?",
+   "a": "The pancreas releases insulin; the liver converts glucose into glycogen, so blood glucose falls back to the set point (negative feedback).",
+   "ext": true
+  },
+  {
+   "t": "B13",
+   "q": "How does vasodilation cool the body?",
+   "a": "Arterioles to the skin widen, so more blood flows through surface capillaries and more heat is lost by radiation.",
+   "ext": true
+  },
+  {
+   "t": "B14",
+   "q": "Why don't antibiotics work on viruses?",
+   "a": "Antibiotics target bacterial structures/processes; viruses don't have these and reproduce inside host cells.",
+   "ext": false
+  },
+  {
+   "t": "B14",
+   "q": "How can antibiotic resistance be limited?",
+   "a": "Only use antibiotics when essential and complete the course, so resistant bacteria have less chance to be selected and spread.",
+   "ext": true
+  },
+  {
+   "t": "B15",
+   "q": "Define pollination.",
+   "a": "Transfer of pollen grains from an anther to a stigma.",
+   "ext": false
+  },
+  {
+   "t": "B15",
+   "q": "Two features of wind-pollinated flowers.",
+   "a": "Anthers and stigmas hang outside the flower; feathery stigmas; large amounts of light, smooth pollen; small dull petals, no nectar.",
+   "ext": false
+  },
+  {
+   "t": "B15",
+   "q": "Where does fertilisation happen in humans?",
+   "a": "In the oviduct.",
+   "ext": false
+  },
+  {
+   "t": "B15",
+   "q": "Two adaptations of a sperm cell.",
+   "a": "Flagellum for swimming, many mitochondria for energy, enzymes in the acrosome to digest into the egg.",
+   "ext": true
+  },
+  {
+   "t": "B16",
+   "q": "Define allele.",
+   "a": "An alternative form of a gene.",
+   "ext": false
+  },
+  {
+   "t": "B16",
+   "q": "Two heterozygous tall plants (Tt) are crossed. Ratio of tall to short?",
+   "a": "Offspring TT, Tt, Tt, tt → 3 tall : 1 short.",
+   "ext": false
+  },
+  {
+   "t": "B16",
+   "q": "How many chromosomes in a human gamete?",
+   "a": "23 (haploid – one set).",
+   "ext": true
+  },
+  {
+   "t": "B16",
+   "q": "Mitosis vs meiosis.",
+   "a": "Mitosis gives genetically identical diploid cells for growth/repair. Meiosis halves chromosome number, giving genetically different haploid gametes.",
+   "ext": true
+  },
+  {
+   "t": "B17",
+   "q": "Continuous vs discontinuous variation – examples.",
+   "a": "Continuous: range of values, e.g. height or body length. Discontinuous: distinct groups, e.g. ABO blood groups.",
+   "ext": false
+  },
+  {
+   "t": "B17",
+   "q": "Outline selective breeding.",
+   "a": "Choose individuals with desired features, breed them, select the best offspring, repeat over many generations.",
+   "ext": false
+  },
+  {
+   "t": "B18",
+   "q": "Why do food chains rarely have more than five trophic levels?",
+   "a": "Energy is lost at each level (heat from respiration, movement, waste), so too little remains to support further levels.",
+   "ext": true
+  },
+  {
+   "t": "B18",
+   "q": "Name processes that release CO₂ into the atmosphere.",
+   "a": "Respiration, combustion of fuels, decomposition by microorganisms.",
+   "ext": false
+  },
+  {
+   "t": "B19",
+   "q": "Give three effects of deforestation.",
+   "a": "Loss of habitats and biodiversity/extinction, soil erosion, flooding, more CO₂ in the atmosphere.",
+   "ext": false
+  },
+  {
+   "t": "B19",
+   "q": "Name two conservation methods for endangered species.",
+   "a": "Monitoring and protecting species and habitats, education, captive breeding programmes, seed banks.",
+   "ext": false
+  },
+  {
+   "t": "C1",
+   "q": "Why do gases diffuse faster at higher temperature?",
+   "a": "Particles have more kinetic energy and move faster.",
+   "ext": false
+  },
+  {
+   "t": "C1",
+   "q": "Which diffuses faster, NH₃ or HCl? Why?",
+   "a": "Ammonia – it has a lower relative molecular mass (17 vs 36.5), so its molecules move faster.",
+   "ext": true
+  },
+  {
+   "t": "C2",
+   "q": "Element X has 11 protons and 12 neutrons. Mass number and configuration?",
+   "a": "Mass number 23; electronic configuration 2,8,1.",
+   "ext": false
+  },
+  {
+   "t": "C2",
+   "q": "Why do isotopes have the same chemical properties?",
+   "a": "They have the same number of electrons and the same electronic configuration.",
+   "ext": true
+  },
+  {
+   "t": "C2",
+   "q": "Why does sodium chloride conduct when molten but not solid?",
+   "a": "In the solid the ions are fixed in a lattice; when molten the ions are free to move and carry charge.",
+   "ext": true
+  },
+  {
+   "t": "C2",
+   "q": "Why is graphite a good lubricant?",
+   "a": "Its layers are held by weak forces and can slide over each other.",
+   "ext": false
+  },
+  {
+   "t": "C3",
+   "q": "Calculate Mr of CaCO₃ (Ca = 40, C = 12, O = 16).",
+   "a": "40 + 12 + 3 × 16 = 100.",
+   "ext": false
+  },
+  {
+   "t": "C3",
+   "q": "How many moles in 8.8 g of CO₂ (Mr 44)?",
+   "a": "8.8 ÷ 44 = 0.20 mol.",
+   "ext": true
+  },
+  {
+   "t": "C3",
+   "q": "Volume of 0.25 mol of gas at r.t.p.?",
+   "a": "0.25 × 24 = 6.0 dm³.",
+   "ext": true
+  },
+  {
+   "t": "C3",
+   "q": "Mass of CO₂ from 25 g of CaCO₃ (CaCO₃ → CaO + CO₂)?",
+   "a": "25 ÷ 100 = 0.25 mol CaCO₃ → 0.25 mol CO₂ × 44 = 11 g.",
+   "ext": true
+  },
+  {
+   "t": "C4",
+   "q": "Products of electrolysing concentrated aqueous sodium chloride?",
+   "a": "Hydrogen at the cathode, chlorine at the anode; sodium hydroxide remains in solution.",
+   "ext": false
+  },
+  {
+   "t": "C4",
+   "q": "Products of electrolysing molten lead(II) bromide?",
+   "a": "Lead at the cathode (negative), bromine at the anode (positive).",
+   "ext": false
+  },
+  {
+   "t": "C4",
+   "q": "Half-equation at the cathode in copper(II) sulfate electrolysis.",
+   "a": "Cu²⁺ + 2e⁻ → Cu (reduction).",
+   "ext": true
+  },
+  {
+   "t": "C4",
+   "q": "What is the only chemical product of a hydrogen–oxygen fuel cell?",
+   "a": "Water.",
+   "ext": false
+  },
+  {
+   "t": "C5",
+   "q": "How can you tell a reaction is endothermic?",
+   "a": "The temperature of the surroundings (e.g. the solution) decreases.",
+   "ext": false
+  },
+  {
+   "t": "C5",
+   "q": "Is bond breaking exothermic or endothermic?",
+   "a": "Endothermic – energy must be taken in to break bonds.",
+   "ext": true
+  },
+  {
+   "t": "C6",
+   "q": "Why does powdered marble react faster with acid than lumps?",
+   "a": "Larger surface area, so more particles are exposed and collisions are more frequent.",
+   "ext": false
+  },
+  {
+   "t": "C6",
+   "q": "How does a catalyst increase rate?",
+   "a": "It provides a pathway with lower activation energy, so more collisions have enough energy to react.",
+   "ext": true
+  },
+  {
+   "t": "C6",
+   "q": "Define oxidation in terms of electrons.",
+   "a": "Loss of electrons (OIL RIG: oxidation is loss, reduction is gain).",
+   "ext": true
+  },
+  {
+   "t": "C7",
+   "q": "Products of magnesium + hydrochloric acid?",
+   "a": "Magnesium chloride + hydrogen.",
+   "ext": false
+  },
+  {
+   "t": "C7",
+   "q": "Products of copper(II) carbonate + sulfuric acid?",
+   "a": "Copper(II) sulfate + water + carbon dioxide.",
+   "ext": false
+  },
+  {
+   "t": "C7",
+   "q": "What is an amphoteric oxide? Example.",
+   "a": "An oxide that reacts with both acids and bases to give salt + water, e.g. Al₂O₃ or ZnO.",
+   "ext": true
+  },
+  {
+   "t": "C7",
+   "q": "How do you make pure dry crystals of copper(II) sulfate?",
+   "a": "Add excess copper(II) oxide to warm sulfuric acid, filter off excess, heat filtrate to crystallisation point, cool, filter crystals, dry between filter papers.",
+   "ext": false
+  },
+  {
+   "t": "C8",
+   "q": "Trend in reactivity down Group I and Group VII?",
+   "a": "Group I: reactivity increases down the group. Group VII: reactivity decreases down the group.",
+   "ext": false
+  },
+  {
+   "t": "C8",
+   "q": "Observation when chlorine water is added to potassium iodide solution.",
+   "a": "Solution turns brown – iodine is displaced because chlorine is more reactive.",
+   "ext": true
+  },
+  {
+   "t": "C8",
+   "q": "Why are noble gases unreactive?",
+   "a": "They have full outer electron shells, so they don't need to gain, lose or share electrons.",
+   "ext": false
+  },
+  {
+   "t": "C9",
+   "q": "Why are alloys harder than pure metals?",
+   "a": "Different-sized atoms disrupt the regular layers so they cannot slide over each other easily.",
+   "ext": true
+  },
+  {
+   "t": "C9",
+   "q": "Explain sacrificial protection.",
+   "a": "Zinc is more reactive than iron, so it loses electrons/corrodes in preference, protecting the iron even if scratched.",
+   "ext": true
+  },
+  {
+   "t": "C9",
+   "q": "What two substances are needed for rusting?",
+   "a": "Water and oxygen.",
+   "ext": false
+  },
+  {
+   "t": "C9",
+   "q": "Equation for the reduction of iron(III) oxide in the blast furnace.",
+   "a": "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+   "ext": true
+  },
+  {
+   "t": "C10",
+   "q": "Test for water and result.",
+   "a": "Anhydrous copper(II) sulfate turns from white to blue (or cobalt(II) chloride blue to pink).",
+   "ext": false
+  },
+  {
+   "t": "C10",
+   "q": "Why is chlorine added to drinking water?",
+   "a": "To kill harmful microbes (pathogens).",
+   "ext": false
+  },
+  {
+   "t": "C10",
+   "q": "Source and effect of sulfur dioxide.",
+   "a": "Burning fossil fuels containing sulfur compounds; causes acid rain.",
+   "ext": false
+  },
+  {
+   "t": "C10",
+   "q": "How do catalytic converters reduce pollution?",
+   "a": "They convert CO and NO into CO₂ and N₂: 2CO + 2NO → 2CO₂ + N₂.",
+   "ext": true
+  },
+  {
+   "t": "C11",
+   "q": "Test to distinguish ethane from ethene.",
+   "a": "Shake with aqueous bromine: ethene decolourises it (orange → colourless); ethane does not.",
+   "ext": false
+  },
+  {
+   "t": "C11",
+   "q": "Use of the bitumen and naphtha fractions.",
+   "a": "Bitumen – making roads. Naphtha – chemical feedstock.",
+   "ext": false
+  },
+  {
+   "t": "C11",
+   "q": "What is cracking and what conditions are used?",
+   "a": "Breaking large alkane molecules into smaller alkanes and alkenes (and hydrogen) using high temperature and a catalyst.",
+   "ext": true
+  },
+  {
+   "t": "C11",
+   "q": "Product of ethene + steam?",
+   "a": "Ethanol (needs an acid catalyst).",
+   "ext": true
+  },
+  {
+   "t": "C12",
+   "q": "Calculate Rf: spot moved 3.6 cm; solvent 9.0 cm.",
+   "a": "Rf = 3.6 ÷ 9.0 = 0.40.",
+   "ext": true
+  },
+  {
+   "t": "C12",
+   "q": "Test for chloride ions.",
+   "a": "Add dilute nitric acid then silver nitrate solution – white precipitate.",
+   "ext": false
+  },
+  {
+   "t": "C12",
+   "q": "Result of NaOH(aq) with Fe³⁺ ions?",
+   "a": "Red-brown precipitate.",
+   "ext": false
+  },
+  {
+   "t": "C12",
+   "q": "Why is the chromatography baseline drawn in pencil?",
+   "a": "Pencil (graphite) doesn't dissolve in the solvent, so it won't run up the paper.",
+   "ext": false
+  },
+  {
+   "t": "P1",
+   "q": "A runner covers 400 m in 50 s. Average speed?",
+   "a": "400 ÷ 50 = 8 m/s.",
+   "ext": false
+  },
+  {
+   "t": "P1",
+   "q": "Weight of a 2.5 kg mass (g = 9.8 N/kg)?",
+   "a": "W = mg = 2.5 × 9.8 = 24.5 N.",
+   "ext": false
+  },
+  {
+   "t": "P1",
+   "q": "Density of a 240 g object with volume 30 cm³?",
+   "a": "240 ÷ 30 = 8 g/cm³.",
+   "ext": false
+  },
+  {
+   "t": "P1",
+   "q": "Resultant force 30 N on a 6 kg mass. Acceleration?",
+   "a": "a = F ÷ m = 5 m/s².",
+   "ext": true
+  },
+  {
+   "t": "P1",
+   "q": "Kinetic energy of a 1000 kg car at 20 m/s?",
+   "a": "½ × 1000 × 20² = 200 000 J.",
+   "ext": true
+  },
+  {
+   "t": "P1",
+   "q": "A crane lifts 500 N through 12 m in 10 s. Power?",
+   "a": "Work = 500 × 12 = 6000 J; P = 6000 ÷ 10 = 600 W.",
+   "ext": false
+  },
+  {
+   "t": "P2",
+   "q": "Why does sweating cool you?",
+   "a": "Sweat evaporates; the most energetic water molecules escape, lowering the average energy (temperature) of what remains on the skin.",
+   "ext": false
+  },
+  {
+   "t": "P2",
+   "q": "Why are kettles and pans made of metal?",
+   "a": "Metals are good thermal conductors (free electrons) so energy transfers quickly to the contents.",
+   "ext": false
+  },
+  {
+   "t": "P3",
+   "q": "Wave of frequency 200 Hz, speed 340 m/s. Wavelength?",
+   "a": "λ = v ÷ f = 340 ÷ 200 = 1.7 m.",
+   "ext": false
+  },
+  {
+   "t": "P3",
+   "q": "Which EM wave is used to sterilise medical equipment?",
+   "a": "Gamma rays.",
+   "ext": false
+  },
+  {
+   "t": "P3",
+   "q": "What happens to white light passing through a prism?",
+   "a": "It disperses into the spectrum: red, orange, yellow, green, blue, indigo, violet (violet refracted most).",
+   "ext": false
+  },
+  {
+   "t": "P3",
+   "q": "Refractive index if i = 50° and r = 30°?",
+   "a": "n = sin 50° ÷ sin 30° = 0.766 ÷ 0.5 ≈ 1.53.",
+   "ext": true
+  },
+  {
+   "t": "P4",
+   "q": "p.d. of 6 V gives current 0.2 A. Resistance?",
+   "a": "R = V ÷ I = 30 Ω.",
+   "ext": false
+  },
+  {
+   "t": "P4",
+   "q": "Total resistance of 4 Ω and 6 Ω in series?",
+   "a": "10 Ω.",
+   "ext": false
+  },
+  {
+   "t": "P4",
+   "q": "Power of a lamp: 230 V, 0.26 A?",
+   "a": "P = IV = 230 × 0.26 ≈ 60 W.",
+   "ext": false
+  },
+  {
+   "t": "P4",
+   "q": "Transformer: 1000 primary turns, 50 secondary, 240 V input. Output?",
+   "a": "Vs = 240 × 50 ÷ 1000 = 12 V (step-down).",
+   "ext": true
+  },
+  {
+   "t": "P4",
+   "q": "State two factors that increase the induced e.m.f.",
+   "a": "Moving the magnet/wire faster, using a stronger magnet, more turns on the coil.",
+   "ext": false
+  },
+  {
+   "t": "P5",
+   "q": "Most and least penetrating types of radiation?",
+   "a": "Gamma is most penetrating; alpha least (stopped by paper).",
+   "ext": false
+  },
+  {
+   "t": "P5",
+   "q": "Half-life 5 years; 80 g sample. Mass left after 15 years?",
+   "a": "3 half-lives: 80 → 40 → 20 → 10 g.",
+   "ext": false
+  },
+  {
+   "t": "P5",
+   "q": "Uranium-238 (Z = 92) emits an alpha particle. New A and Z?",
+   "a": "A = 234, Z = 90 (thorium).",
+   "ext": true
+  },
+  {
+   "t": "P6",
+   "q": "List the planets in order from the Sun.",
+   "a": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+   "ext": false
+  },
+  {
+   "t": "P6",
+   "q": "Life cycle of a Sun-sized star after the stable stage.",
+   "a": "Red giant → planetary nebula with a white dwarf.",
+   "ext": false
+  },
+  {
+   "t": "P6",
+   "q": "What keeps the planets in orbit?",
+   "a": "The gravitational attraction of the Sun, which has most of the Solar System's mass.",
+   "ext": false
+  },
+  {
+   "t": "P6",
+   "q": "Moon orbit radius 3.8 × 10⁸ m, period 2.4 × 10⁶ s. Orbital speed?",
+   "a": "v = 2πr ÷ T = 2π × 3.8 × 10⁸ ÷ 2.4 × 10⁶ ≈ 1000 m/s.",
+   "ext": true
+  }
+ ]
+}

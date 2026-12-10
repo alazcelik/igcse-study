@@ -1,0 +1,2845 @@
+{
+ "code": "0610",
+ "questions": [
+  {
+   "id": "0610-1",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "A small animal has jointed legs, an exoskeleton, two body sections and four pairs of legs. To which group does it belong?",
+   "options": [
+    "Arachnids",
+    "Insects",
+    "Crustaceans",
+    "Myriapods"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Arachnids have 8 legs (four pairs) and two body parts. Insects have 6 legs and three body parts."
+  },
+  {
+   "id": "0610-2",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which shows the correct way to write the binomial name of the lion?",
+   "options": [
+    "Panthera leo",
+    "panthera Leo",
+    "Panthera Leo",
+    "leo Panthera"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Genus first with a capital letter, then species in lower case: Panthera leo."
+  },
+  {
+   "id": "0610-3",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Define the term species. [2]",
+   "marks": 2,
+   "points": [
+    "A group of organisms that can reproduce / breed together",
+    "To produce fertile offspring"
+   ],
+   "keywords": [
+    [
+     "breed",
+     "reproduc",
+     "interbreed"
+    ],
+    [
+     "fertile"
+    ]
+   ],
+   "model": "A species is a group of organisms that can reproduce with each other to produce fertile offspring."
+  },
+  {
+   "id": "0610-4",
+   "t": "1",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why viruses are not placed in any of the five kingdoms of living organisms. [2]",
+   "marks": 2,
+   "points": [
+    "Viruses are not made of cells",
+    "They have only a protein coat around genetic material (no cytoplasm, membrane, ribosomes)",
+    "They cannot carry out life processes / reproduce except inside a host cell"
+   ],
+   "keywords": [
+    [
+     "not cell",
+     "no cell",
+     "not made of cell",
+     "acellular"
+    ],
+    [
+     "protein coat",
+     "genetic material",
+     "no cytoplasm",
+     "no ribosome",
+     "no membrane"
+    ],
+    [
+     "host",
+     "inside",
+     "life process"
+    ]
+   ],
+   "model": "The five kingdoms are all made of cells, but a virus is not a cell. It is just a protein coat surrounding genetic material (DNA or RNA), with no cytoplasm, membrane or ribosomes, and it can only reproduce inside a host cell."
+  },
+  {
+   "id": "0610-5",
+   "t": "1",
+   "ext": true,
+   "type": "mcq",
+   "q": "A flowering plant has leaves with parallel veins and flowers with petals in multiples of three. How should it be classified?",
+   "options": [
+    "Fern",
+    "Dicotyledon",
+    "Monocotyledon",
+    "Conifer"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Parallel leaf veins and floral parts in threes are features of monocotyledons. Dicots have branching (net) veins and parts in fours or fives."
+  },
+  {
+   "id": "0610-6",
+   "t": "1",
+   "ext": true,
+   "type": "text",
+   "q": "Scientists compared the DNA base sequences of a gene in three species of bird, P, Q and R. The sequences of P and Q differed at 3 positions; P and R differed at 21 positions. Explain what this suggests about how closely related the species are. [2]",
+   "marks": 2,
+   "points": [
+    "P and Q are more closely related than P and R",
+    "More similar base sequences mean a more recent common ancestor"
+   ],
+   "keywords": [
+    [
+     "more closely related",
+     "closer",
+     "p and q"
+    ],
+    [
+     "common ancestor",
+     "recent",
+     "similar sequence"
+    ]
+   ],
+   "model": "P and Q are more closely related than P and R, because the more similar the DNA base sequences, the more recently the species shared a common ancestor."
+  },
+  {
+   "id": "0610-7",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "A student says a car is alive because it moves and needs fuel. Using the characteristics of living organisms, give three reasons why a car is not a living organism. [3]",
+   "marks": 3,
+   "points": [
+    "It does not grow",
+    "It does not reproduce",
+    "It does not show sensitivity / respond to stimuli by itself",
+    "It does not respire (in cells) / it is not made of cells",
+    "It does not excrete metabolic waste from cells / no nutrition in the biological sense"
+   ],
+   "keywords": [
+    [
+     "grow"
+    ],
+    [
+     "reproduc"
+    ],
+    [
+     "sensitiv",
+     "respond",
+     "stimul"
+    ],
+    [
+     "respir",
+     "cell"
+    ],
+    [
+     "excret",
+     "nutrition"
+    ]
+   ],
+   "model": "A car does not grow, cannot reproduce to make new cars, and does not show sensitivity (it cannot detect and respond to changes in its surroundings on its own). It also has no cells, so it does not carry out respiration."
+  },
+  {
+   "id": "0610-8",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "A drawing of a cell is 36 mm long. The actual length of the cell is 0.012 mm. Calculate the magnification of the drawing.",
+   "answer": 3000,
+   "tol": 0.0,
+   "unit": "×",
+   "marks": 2,
+   "explain": "Magnification = image size ÷ actual size = 36 ÷ 0.012 = ×3000."
+  },
+  {
+   "id": "0610-9",
+   "t": "2",
+   "ext": true,
+   "type": "num",
+   "q": "A photomicrograph shows a cell 45 mm long at a magnification of ×1500. Calculate the actual length of the cell in micrometres (µm).",
+   "answer": 30,
+   "tol": 0.0,
+   "unit": "µm",
+   "marks": 3,
+   "explain": "Actual size = image ÷ magnification = 45 ÷ 1500 = 0.03 mm. 0.03 × 1000 = 30 µm."
+  },
+  {
+   "id": "0610-10",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which structure is found in a bacterial cell but NOT in a palisade mesophyll cell?",
+   "options": [
+    "Cell wall",
+    "Ribosome",
+    "Plasmid",
+    "Cell membrane"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Bacteria contain plasmids (small rings of DNA). Palisade cells also have a cell wall, ribosomes and a membrane, but not plasmids."
+  },
+  {
+   "id": "0610-11",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how a root hair cell is adapted for absorbing water and mineral ions. [2]",
+   "marks": 2,
+   "points": [
+    "Long extension / hair gives a large surface area",
+    "Thin cell wall / no chloroplasts / many mitochondria for active transport",
+    "Large vacuole / partially permeable membrane helps take in water by osmosis"
+   ],
+   "keywords": [
+    [
+     "surface area",
+     "long",
+     "extension",
+     "hair"
+    ],
+    [
+     "thin",
+     "mitochondria",
+     "active transport"
+    ],
+    [
+     "vacuole",
+     "osmosis",
+     "membrane"
+    ]
+   ],
+   "model": "The root hair is a long, thin extension that greatly increases the surface area for absorption. It has many mitochondria to release energy for the active uptake of mineral ions."
+  },
+  {
+   "id": "0610-12",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which list shows the levels of organisation in the correct order, from smallest to largest?",
+   "options": [
+    "Cell → organ → tissue → organ system",
+    "Tissue → cell → organ → organ system",
+    "Cell → tissue → organ → organ system",
+    "Organ → tissue → cell → organ system"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Cells form tissues, tissues form organs, and organs work together in organ systems."
+  },
+  {
+   "id": "0610-13",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "A student states that the cell wall of a plant cell controls which substances enter and leave the cell. Explain why the student is wrong. [2]",
+   "marks": 2,
+   "points": [
+    "The cell wall is fully permeable / freely permeable",
+    "It is the cell membrane that controls entry and exit (partially permeable)"
+   ],
+   "keywords": [
+    [
+     "fully permeable",
+     "freely permeable",
+     "permeable"
+    ],
+    [
+     "membrane"
+    ]
+   ],
+   "model": "The cellulose cell wall is fully permeable and lets almost everything through; it gives support. It is the partially permeable cell membrane that controls what enters and leaves."
+  },
+  {
+   "id": "0610-14",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "A potato cylinder had a mass of 2.50 g. After 30 minutes in a concentrated sugar solution, its mass was 2.15 g. Calculate the percentage change in mass. Give your answer to 1 decimal place (include the sign).",
+   "answer": -14,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Change = 2.15 − 2.50 = −0.35 g. Percentage change = −0.35 ÷ 2.50 × 100 = -14.0%."
+  },
+  {
+   "id": "0610-15",
+   "t": "3",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why the potato cylinder lost mass in the concentrated sugar solution. [3]",
+   "marks": 3,
+   "points": [
+    "The sugar solution has a lower water potential than the potato cells (cells have higher water potential)",
+    "Water moves out of the cells by osmosis",
+    "Through the partially permeable (cell) membrane",
+    "Cells become flaccid / plasmolysed"
+   ],
+   "keywords": [
+    [
+     "water potential",
+     "concentrated",
+     "dilute"
+    ],
+    [
+     "osmosis",
+     "water moves out",
+     "water leaves"
+    ],
+    [
+     "partially permeable",
+     "membrane"
+    ],
+    [
+     "flaccid",
+     "plasmoly"
+    ]
+   ],
+   "model": "The solution has a lower water potential than the cytoplasm/vacuole of the potato cells. Water therefore moves out of the cells by osmosis, through the partially permeable cell membranes, down the water potential gradient, so the cells lose mass and become flaccid."
+  },
+  {
+   "id": "0610-16",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Root hair cells take up nitrate ions from the soil by active transport. Explain why active transport is needed and what it requires. [3]",
+   "marks": 3,
+   "points": [
+    "Nitrate ions are at a lower concentration in the soil than in the root hair cell",
+    "So they must move against the concentration gradient",
+    "Energy is needed, released by respiration",
+    "Carrier proteins in the membrane are used"
+   ],
+   "keywords": [
+    [
+     "lower concentration",
+     "low concentration",
+     "more concentrated inside"
+    ],
+    [
+     "against",
+     "gradient"
+    ],
+    [
+     "energy",
+     "respiration",
+     "atp"
+    ],
+    [
+     "carrier",
+     "protein"
+    ]
+   ],
+   "model": "The concentration of nitrate ions in the soil is lower than inside the root hair cell, so the ions must be moved against their concentration gradient. This needs energy from respiration, and uses carrier proteins in the cell membrane."
+  },
+  {
+   "id": "0610-17",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which change would DECREASE the rate of diffusion of oxygen into a cell?",
+   "options": [
+    "Increasing the temperature",
+    "Increasing the surface area of the membrane",
+    "Increasing the diffusion distance",
+    "Making the concentration gradient steeper"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "A longer diffusion distance slows diffusion. The other three changes all increase the rate."
+  },
+  {
+   "id": "0610-18",
+   "t": "3",
+   "ext": true,
+   "type": "mcq",
+   "q": "A plant cell is placed in distilled water. Which describes the cell after one hour?",
+   "options": [
+    "Plasmolysed — the membrane pulls away from the wall",
+    "Turgid — the membrane pushes against the cell wall",
+    "Burst — the cell wall breaks",
+    "Flaccid — the vacuole has shrunk"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Water enters by osmosis; the cell wall resists expansion so the cell becomes turgid. Plant cells do not burst because of the wall."
+  },
+  {
+   "id": "0610-19",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Define diffusion. [2]",
+   "marks": 2,
+   "points": [
+    "Net movement of particles from a region of higher concentration to lower concentration / down a concentration gradient",
+    "As a result of their random movement"
+   ],
+   "keywords": [
+    [
+     "higher concentration",
+     "high concentration",
+     "down a concentration gradient",
+     "net movement"
+    ],
+    [
+     "random"
+    ]
+   ],
+   "model": "Diffusion is the net movement of particles from a region of their higher concentration to a region of their lower concentration (down a concentration gradient), as a result of their random movement."
+  },
+  {
+   "id": "0610-20",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which reagent and result show that a food contains protein?",
+   "options": [
+    "Iodine solution turns blue-black",
+    "Benedict's solution turns brick red",
+    "Biuret solution turns purple",
+    "Ethanol gives a cloudy white emulsion"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Biuret solution changes from blue to purple (violet) with protein."
+  },
+  {
+   "id": "0610-21",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how you would test a sample of food for starch and state the positive result. [2]",
+   "marks": 2,
+   "points": [
+    "Add (a few drops of) iodine solution",
+    "Colour changes from orange-brown to blue-black"
+   ],
+   "keywords": [
+    [
+     "iodine"
+    ],
+    [
+     "blue-black",
+     "blue black",
+     "black"
+    ]
+   ],
+   "model": "Add a few drops of iodine solution to the food sample. If starch is present the colour changes from orange-brown to blue-black."
+  },
+  {
+   "id": "0610-22",
+   "t": "4",
+   "ext": true,
+   "type": "num",
+   "q": "In a sample of DNA, 30% of the bases are adenine (A). What percentage of the bases are cytosine (C)?",
+   "answer": 20,
+   "tol": 0.0,
+   "unit": "%",
+   "marks": 2,
+   "explain": "A pairs with T, so T = 30%. A + T = 60%, leaving 40% for C + G. C pairs with G, so C = 20%."
+  },
+  {
+   "id": "0610-23",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Name one chemical element found in all proteins but not in carbohydrates, and name the smaller molecules from which proteins are made. [2]",
+   "marks": 2,
+   "points": [
+    "Nitrogen (or sulfur)",
+    "Amino acids"
+   ],
+   "keywords": [
+    [
+     "nitrogen",
+     "sulfur",
+     "sulphur"
+    ],
+    [
+     "amino acid"
+    ]
+   ],
+   "model": "Proteins contain nitrogen (and sometimes sulfur) as well as carbon, hydrogen and oxygen. Proteins are made from amino acids."
+  },
+  {
+   "id": "0610-24",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which molecule is made only from glucose units?",
+   "options": [
+    "Glycogen",
+    "Protein",
+    "Fat",
+    "DNA"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Starch, glycogen and cellulose are all polymers of glucose. Proteins are made of amino acids; fats of fatty acids and glycerol."
+  },
+  {
+   "id": "0610-25",
+   "t": "5",
+   "ext": true,
+   "type": "text",
+   "q": "An enzyme has an optimum temperature of 40 °C. Explain why the rate of reaction falls sharply when the temperature is raised from 40 °C to 60 °C. [3]",
+   "marks": 3,
+   "points": [
+    "The enzyme is denatured",
+    "The shape of the active site changes",
+    "The substrate no longer fits / is not complementary, so fewer enzyme-substrate complexes form",
+    "The change is irreversible / bonds holding the shape are broken"
+   ],
+   "keywords": [
+    [
+     "denatur"
+    ],
+    [
+     "active site",
+     "shape"
+    ],
+    [
+     "fit",
+     "complementary",
+     "enzyme-substrate",
+     "complex"
+    ],
+    [
+     "irreversib",
+     "permanent",
+     "bonds"
+    ]
+   ],
+   "model": "Above the optimum, the enzyme molecules are denatured: the bonds holding the protein's shape break, so the shape of the active site changes permanently. The substrate no longer fits the active site (it is no longer complementary), so fewer enzyme-substrate complexes form and the rate falls."
+  },
+  {
+   "id": "0610-26",
+   "t": "5",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why the enzyme amylase can break down starch but not protein. [2]",
+   "marks": 2,
+   "points": [
+    "The active site has a specific shape",
+    "That is complementary to starch (its substrate) only; protein does not fit, so no enzyme-substrate complex forms"
+   ],
+   "keywords": [
+    [
+     "active site",
+     "specific",
+     "shape"
+    ],
+    [
+     "complementary",
+     "fit",
+     "enzyme-substrate"
+    ]
+   ],
+   "model": "Enzymes are specific. The active site of amylase has a shape that is complementary to starch molecules, so only starch can fit and form an enzyme-substrate complex. Protein molecules have a different shape and do not fit."
+  },
+  {
+   "id": "0610-27",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which statement about enzymes is correct?",
+   "options": [
+    "They are carbohydrates that speed up reactions",
+    "They are proteins that act as biological catalysts",
+    "They are used up during the reaction",
+    "They are killed by high temperatures"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Enzymes are proteins acting as biological catalysts; they are not used up. They are denatured, not 'killed', because they are not alive."
+  },
+  {
+   "id": "0610-28",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "Catalase was added to hydrogen peroxide. 24 cm³ of oxygen was collected in 60 seconds. Calculate the mean rate of oxygen production in cm³ per second.",
+   "answer": 0.4,
+   "tol": 0.001,
+   "unit": "cm³/s",
+   "marks": 2,
+   "explain": "Rate = volume ÷ time = 24 ÷ 60 = 0.4 cm³/s."
+  },
+  {
+   "id": "0610-29",
+   "t": "5",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why increasing the temperature from 15 °C to 35 °C increases the rate of an enzyme-controlled reaction (the optimum is 40 °C). [3]",
+   "marks": 3,
+   "points": [
+    "Molecules gain more kinetic energy / move faster",
+    "More frequent collisions between enzyme and substrate",
+    "More successful collisions / more enzyme-substrate complexes form per second"
+   ],
+   "keywords": [
+    [
+     "kinetic energy",
+     "move faster",
+     "more energy"
+    ],
+    [
+     "collision",
+     "collide"
+    ],
+    [
+     "successful",
+     "enzyme-substrate",
+     "complex"
+    ]
+   ],
+   "model": "As temperature rises, enzyme and substrate molecules gain kinetic energy and move faster. They collide more frequently, so more successful collisions occur and more enzyme-substrate complexes form per second, increasing the rate."
+  },
+  {
+   "id": "0610-30",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Write the word equation for photosynthesis. [2]",
+   "marks": 2,
+   "points": [
+    "Reactants: carbon dioxide + water",
+    "Products: glucose + oxygen (light / chlorophyll as conditions)"
+   ],
+   "keywords": [
+    [
+     "carbon dioxide",
+     "water"
+    ],
+    [
+     "glucose",
+     "oxygen"
+    ]
+   ],
+   "model": "carbon dioxide + water → glucose + oxygen (in the presence of light and chlorophyll)."
+  },
+  {
+   "id": "0610-31",
+   "t": "6",
+   "ext": true,
+   "type": "mcq",
+   "q": "In an experiment, the rate of photosynthesis increased with light intensity and then levelled off. When the carbon dioxide concentration was then increased, the rate rose again. Which factor was limiting the rate where the graph had levelled off?",
+   "options": [
+    "Light intensity",
+    "Temperature",
+    "Chlorophyll",
+    "Carbon dioxide concentration"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Raising the CO₂ concentration increased the rate, so CO₂ was the factor in shortest supply (the limiting factor) on the plateau."
+  },
+  {
+   "id": "0610-32",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "A piece of pondweed produced 42 bubbles of gas in 3 minutes. Calculate the rate of bubble production per minute.",
+   "answer": 14,
+   "tol": 0.0,
+   "unit": "bubbles/min",
+   "marks": 1,
+   "explain": "42 ÷ 3 = 14 bubbles per minute."
+  },
+  {
+   "id": "0610-33",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Before an experiment to show that light is needed for photosynthesis, a plant is kept in the dark for 48 hours. Explain why. [2]",
+   "marks": 2,
+   "points": [
+    "To destarch the plant / remove (use up) the starch already in the leaves",
+    "So that any starch found at the end must have been made during the experiment"
+   ],
+   "keywords": [
+    [
+     "destarch",
+     "remove starch",
+     "use up",
+     "no starch"
+    ],
+    [
+     "during the experiment",
+     "made during",
+     "made in the experiment",
+     "valid"
+    ]
+   ],
+   "model": "Keeping it in the dark destarches the leaves: the plant uses up its stored starch. Any starch detected afterwards must then have been made by photosynthesis during the experiment."
+  },
+  {
+   "id": "0610-34",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "A plant grown in soil lacking magnesium ions has yellow leaves. Explain why. [2]",
+   "marks": 2,
+   "points": [
+    "Magnesium is needed to make chlorophyll",
+    "Less chlorophyll so leaves are yellow (chlorosis) and less photosynthesis"
+   ],
+   "keywords": [
+    [
+     "chlorophyll"
+    ],
+    [
+     "less",
+     "yellow",
+     "chlorosis",
+     "photosynthesis"
+    ]
+   ],
+   "model": "Magnesium ions are needed to make chlorophyll. Without enough magnesium the plant makes less chlorophyll, so the leaves turn yellow (and less light is absorbed for photosynthesis)."
+  },
+  {
+   "id": "0610-35",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which tissue in a leaf contains the most chloroplasts per cell?",
+   "options": [
+    "Upper epidermis",
+    "Spongy mesophyll",
+    "Palisade mesophyll",
+    "Xylem"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Palisade mesophyll cells are packed with chloroplasts and lie near the upper surface where light is strongest."
+  },
+  {
+   "id": "0610-36",
+   "t": "6",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which is the balanced symbol equation for photosynthesis?",
+   "options": [
+    "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+    "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
+    "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂",
+    "CO₂ + H₂O → C₆H₁₂O₆ + O₂"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Six molecules of carbon dioxide and six of water form one glucose and six oxygen molecules. The first option is aerobic respiration."
+  },
+  {
+   "id": "0610-37",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "A sailor on a long voyage develops bleeding gums. Which nutrient is most likely to be lacking in his diet?",
+   "options": [
+    "Vitamin D",
+    "Iron",
+    "Calcium",
+    "Vitamin C"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Bleeding gums are a symptom of scurvy, caused by a lack of vitamin C."
+  },
+  {
+   "id": "0610-38",
+   "t": "7",
+   "ext": true,
+   "type": "text",
+   "q": "Describe the roles of bile in digestion. [3]",
+   "marks": 3,
+   "points": [
+    "Bile is alkaline / neutralises stomach acid (in the duodenum)",
+    "Gives a suitable pH for enzymes in the small intestine",
+    "Emulsifies fats (into small droplets)",
+    "Increases the surface area for lipase to act on"
+   ],
+   "keywords": [
+    [
+     "alkaline",
+     "neutralis"
+    ],
+    [
+     "ph",
+     "optimum",
+     "enzymes"
+    ],
+    [
+     "emulsif",
+     "droplets"
+    ],
+    [
+     "surface area",
+     "lipase"
+    ]
+   ],
+   "model": "Bile is alkaline, so it neutralises the acidic mixture leaving the stomach, giving a suitable pH for the enzymes in the small intestine. It also emulsifies fats, breaking large drops into small droplets, which increases the surface area for lipase to digest them."
+  },
+  {
+   "id": "0610-39",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "In which part of the alimentary canal does the chemical digestion of protein begin?",
+   "options": [
+    "Mouth",
+    "Oesophagus",
+    "Colon",
+    "Stomach"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Protease (pepsin) in the stomach starts protein digestion. The mouth contains amylase, which digests starch."
+  },
+  {
+   "id": "0610-40",
+   "t": "7",
+   "ext": true,
+   "type": "text",
+   "q": "Describe how a villus is adapted for the absorption of digested food. [3]",
+   "marks": 3,
+   "points": [
+    "Microvilli give a large surface area",
+    "Thin epithelium (one cell thick) gives a short diffusion distance",
+    "Network of capillaries absorbs glucose and amino acids / maintains concentration gradient",
+    "Lacteal absorbs fatty acids and glycerol (fats)"
+   ],
+   "keywords": [
+    [
+     "microvilli",
+     "surface area"
+    ],
+    [
+     "thin",
+     "one cell",
+     "short distance"
+    ],
+    [
+     "capillar",
+     "blood supply"
+    ],
+    [
+     "lacteal"
+    ]
+   ],
+   "model": "Villi are covered in microvilli, giving a very large surface area. The epithelium is only one cell thick, so the diffusion distance is short. Each villus has a dense capillary network that carries away glucose and amino acids, keeping a steep concentration gradient, and a lacteal that absorbs fats."
+  },
+  {
+   "id": "0610-41",
+   "t": "7",
+   "ext": true,
+   "type": "text",
+   "q": "Explain how infection with cholera bacteria can lead to dehydration. [4]",
+   "marks": 4,
+   "points": [
+    "Cholera bacteria release a toxin",
+    "The toxin causes chloride ions to be secreted into the small intestine / gut",
+    "This lowers the water potential in the gut, so water moves out of the blood/cells into the gut by osmosis",
+    "Causing severe diarrhoea and loss of water (and ions) from the body"
+   ],
+   "keywords": [
+    [
+     "toxin"
+    ],
+    [
+     "chloride"
+    ],
+    [
+     "osmosis",
+     "water potential",
+     "water moves"
+    ],
+    [
+     "diarrhoea",
+     "loss of water",
+     "lost"
+    ]
+   ],
+   "model": "The bacteria produce a toxin that makes cells lining the small intestine secrete chloride ions into the gut. This lowers the water potential of the gut contents, so water moves out of the tissues and blood into the gut by osmosis. The result is severe watery diarrhoea, so the body loses large amounts of water and salts, causing dehydration."
+  },
+  {
+   "id": "0610-42",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how chewing food helps chemical digestion. [2]",
+   "marks": 2,
+   "points": [
+    "Chewing (physical digestion) breaks food into smaller pieces",
+    "Increases the surface area for enzymes to act on"
+   ],
+   "keywords": [
+    [
+     "smaller pieces",
+     "break",
+     "physical",
+     "mechanical"
+    ],
+    [
+     "surface area"
+    ]
+   ],
+   "model": "Chewing breaks food into smaller pieces without changing it chemically. This increases the surface area, so enzymes can act on more of the food at once and chemical digestion is faster."
+  },
+  {
+   "id": "0610-43",
+   "t": "8",
+   "ext": false,
+   "type": "num",
+   "q": "In a potometer, an air bubble moved 36 mm along the capillary tube in 4 minutes. Calculate the rate of water uptake in mm per minute.",
+   "answer": 9,
+   "tol": 0.0,
+   "unit": "mm/min",
+   "marks": 1,
+   "explain": "Rate = 36 ÷ 4 = 9 mm per minute."
+  },
+  {
+   "id": "0610-44",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why the rate of transpiration increases on a windy day. [2]",
+   "marks": 2,
+   "points": [
+    "Wind removes / blows away water vapour from around the leaf",
+    "Keeping a steep concentration (diffusion) gradient so more water vapour diffuses out of the stomata"
+   ],
+   "keywords": [
+    [
+     "blow",
+     "removes",
+     "carried away",
+     "moves away"
+    ],
+    [
+     "gradient",
+     "diffus",
+     "stomata"
+    ]
+   ],
+   "model": "Wind blows away the water vapour that collects around the leaf surface. This keeps the concentration gradient between the air spaces inside the leaf and the outside air steep, so water vapour diffuses out through the stomata faster."
+  },
+  {
+   "id": "0610-45",
+   "t": "8",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which feature of xylem vessels allows water to flow in a continuous column up the stem?",
+   "options": [
+    "Living cells with cytoplasm",
+    "No cross walls between cells",
+    "Sieve plates between cells",
+    "Companion cells alongside"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Xylem vessels are dead, hollow tubes without end (cross) walls, forming a continuous pipe. Sieve plates and companion cells belong to phloem."
+  },
+  {
+   "id": "0610-46",
+   "t": "8",
+   "ext": true,
+   "type": "text",
+   "q": "Explain what is meant by 'sources' and 'sinks' in translocation, using a potato plant as an example. [3]",
+   "marks": 3,
+   "points": [
+    "Translocation is the movement of sucrose and amino acids in the phloem",
+    "A source is where sucrose is made or released, e.g. leaves photosynthesising",
+    "A sink is where sucrose is used or stored, e.g. a developing potato tuber / roots",
+    "The same part can be a source or a sink at different times, e.g. the tuber is a source when it sprouts"
+   ],
+   "keywords": [
+    [
+     "phloem",
+     "sucrose",
+     "amino acid"
+    ],
+    [
+     "source",
+     "leaf",
+     "leaves"
+    ],
+    [
+     "sink",
+     "tuber",
+     "root",
+     "stor"
+    ],
+    [
+     "different time",
+     "sprout",
+     "spring"
+    ]
+   ],
+   "model": "Translocation is the movement of sucrose and amino acids through the phloem. A source is where they are made or released — e.g. the leaves in summer. A sink is where they are used or stored — e.g. the growing tuber. A part can be both at different times: the tuber is a sink while being filled, but a source in spring when its starch is converted to sucrose for new shoots."
+  },
+  {
+   "id": "0610-47",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is the correct order of the pathway taken by water through a plant?",
+   "options": [
+    "Root hair cell → root cortex → xylem → mesophyll → stomata",
+    "Root hair cell → xylem → root cortex → mesophyll → stomata",
+    "Root cortex → root hair cell → phloem → mesophyll → stomata",
+    "Stomata → mesophyll → xylem → root cortex → root hair cell"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Water enters root hair cells, crosses the cortex, travels up the xylem to the leaf mesophyll, evaporates into air spaces and leaves through stomata."
+  },
+  {
+   "id": "0610-48",
+   "t": "8",
+   "ext": true,
+   "type": "text",
+   "q": "Explain how water is drawn up the xylem of a tall tree. [3]",
+   "marks": 3,
+   "points": [
+    "Water evaporates from mesophyll cells and diffuses out through stomata (transpiration)",
+    "This creates a pull / tension in the water in the xylem (transpiration pull)",
+    "Water molecules are attracted to each other (cohesion), so a continuous column is pulled up"
+   ],
+   "keywords": [
+    [
+     "evaporat",
+     "transpiration"
+    ],
+    [
+     "pull",
+     "tension"
+    ],
+    [
+     "cohesion",
+     "stick together",
+     "attract"
+    ]
+   ],
+   "model": "Water evaporates from the mesophyll cell surfaces and diffuses out through the stomata. This loss creates a tension (transpiration pull) in the xylem. Because water molecules stick together by cohesion, the whole continuous column of water is pulled up the xylem from the roots."
+  },
+  {
+   "id": "0610-49",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why does the left ventricle have a thicker muscular wall than the right ventricle?",
+   "options": [
+    "It pumps blood around the whole body at higher pressure",
+    "It receives blood from the lungs",
+    "It contains deoxygenated blood",
+    "It has to hold a larger volume of blood"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The left ventricle pumps blood through the whole body circulation, which needs a much higher pressure than pumping to the nearby lungs."
+  },
+  {
+   "id": "0610-50",
+   "t": "9",
+   "ext": true,
+   "type": "text",
+   "q": "Explain the advantage of a double circulation in mammals compared with the single circulation of fish. [2]",
+   "marks": 2,
+   "points": [
+    "Blood returns to the heart after the lungs to be pumped again",
+    "So blood reaches the body at higher pressure / faster, delivering oxygen more quickly (for a high metabolic rate)",
+    "Low pressure in lungs avoids damage to capillaries"
+   ],
+   "keywords": [
+    [
+     "returns to the heart",
+     "twice",
+     "pumped again"
+    ],
+    [
+     "higher pressure",
+     "faster",
+     "quickly",
+     "metabolic"
+    ],
+    [
+     "low pressure",
+     "lungs"
+    ]
+   ],
+   "model": "In a double circulation, blood returns to the heart after passing through the lungs and is pumped again. This means it can be sent to the body tissues at high pressure and quickly, delivering oxygen fast enough for the high metabolic rate of a mammal (while pressure in the lungs is kept lower)."
+  },
+  {
+   "id": "0610-51",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "A student counted 15 pulse beats in 12 seconds. Calculate the heart rate in beats per minute.",
+   "answer": 75,
+   "tol": 0.0,
+   "unit": "beats/min",
+   "marks": 1,
+   "explain": "15 beats in 12 s → 15 × (60 ÷ 12) = 15 × 5 = 75 beats per minute."
+  },
+  {
+   "id": "0610-52",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "Describe three differences in structure between an artery and a vein. [3]",
+   "marks": 3,
+   "points": [
+    "Artery has a thicker wall (vein thinner)",
+    "Artery has more muscle and elastic tissue",
+    "Artery has a narrower lumen (vein wider lumen)",
+    "Veins have valves; arteries do not (except at the heart)"
+   ],
+   "keywords": [
+    [
+     "thick",
+     "thinner"
+    ],
+    [
+     "muscle",
+     "elastic"
+    ],
+    [
+     "lumen"
+    ],
+    [
+     "valve"
+    ]
+   ],
+   "model": "Arteries have thicker walls than veins, with more muscle and elastic tissue, and a narrower lumen. Veins have thin walls, a wide lumen and contain valves to stop backflow."
+  },
+  {
+   "id": "0610-53",
+   "t": "9",
+   "ext": true,
+   "type": "mcq",
+   "q": "What happens during blood clotting?",
+   "options": [
+    "Soluble fibrinogen is converted to insoluble fibrin",
+    "Red blood cells release antibodies",
+    "Platelets engulf bacteria",
+    "Plasma proteins are converted into glucose"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Fibrinogen (soluble) is converted to fibrin, which forms a mesh of fibres that traps blood cells and seals the wound."
+  },
+  {
+   "id": "0610-54",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "State two factors that increase the risk of coronary heart disease and explain how one of them could be reduced. [2]",
+   "marks": 2,
+   "points": [
+    "Any two of: diet high in saturated fat/cholesterol, smoking, lack of exercise, stress, being overweight, age, genetics, being male",
+    "Valid way to reduce: e.g. eat less saturated fat, stop smoking, exercise regularly"
+   ],
+   "keywords": [
+    [
+     "diet",
+     "fat",
+     "smok",
+     "exercise",
+     "stress",
+     "genetic",
+     "age",
+     "male",
+     "weight"
+    ],
+    [
+     "eat less",
+     "stop smoking",
+     "give up",
+     "regular exercise",
+     "reduce"
+    ]
+   ],
+   "model": "Two risk factors are a diet high in saturated fat and smoking. The risk can be reduced by giving up smoking (or by eating less saturated fat and exercising regularly)."
+  },
+  {
+   "id": "0610-55",
+   "t": "10",
+   "ext": true,
+   "type": "text",
+   "q": "Explain how a vaccination gives long-term protection against a disease. [4]",
+   "marks": 4,
+   "points": [
+    "The vaccine contains weakened/dead pathogens or their antigens",
+    "Lymphocytes with complementary antibodies are activated and produce antibodies",
+    "Memory cells are produced",
+    "On later infection memory cells cause a faster, larger antibody response so the pathogen is destroyed before symptoms occur"
+   ],
+   "keywords": [
+    [
+     "weakened",
+     "dead",
+     "antigen",
+     "inactiv"
+    ],
+    [
+     "lymphocyte",
+     "antibod"
+    ],
+    [
+     "memory"
+    ],
+    [
+     "faster",
+     "quicker",
+     "secondary",
+     "more antibodies",
+     "before symptoms"
+    ]
+   ],
+   "model": "The vaccine contains weakened or dead pathogens (or their antigens). Lymphocytes with complementary receptors recognise the antigens and produce specific antibodies; memory cells are also made. If the real pathogen later enters, the memory cells trigger a much faster and larger antibody response, destroying the pathogen before it causes illness. This is active immunity."
+  },
+  {
+   "id": "0610-56",
+   "t": "10",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which is an example of passive immunity?",
+   "options": [
+    "Making antibodies after a measles vaccination",
+    "A baby receiving antibodies in breast milk",
+    "Recovering from chickenpox",
+    "Producing memory cells after an infection"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Passive immunity: antibodies come from another source (placenta, breast milk); no memory cells are produced, so it is short-term."
+  },
+  {
+   "id": "0610-57",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Describe two ways the body stops pathogens entering the body, other than white blood cells. [2]",
+   "marks": 2,
+   "points": [
+    "Skin acts as a barrier",
+    "Hairs in the nose trap particles",
+    "Mucus traps pathogens (in airways)",
+    "Hydrochloric acid in the stomach kills pathogens"
+   ],
+   "keywords": [
+    [
+     "skin"
+    ],
+    [
+     "hair"
+    ],
+    [
+     "mucus"
+    ],
+    [
+     "acid",
+     "stomach"
+    ]
+   ],
+   "model": "The skin forms a physical barrier. Mucus in the airways traps pathogens, and hydrochloric acid in the stomach kills pathogens swallowed in food."
+  },
+  {
+   "id": "0610-58",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is a pathogen?",
+   "options": [
+    "A chemical made by white blood cells",
+    "A substance that kills bacteria",
+    "Any organism that lives in the gut",
+    "A disease-causing organism"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A pathogen is a disease-causing organism, such as a bacterium, virus, fungus or protoctist."
+  },
+  {
+   "id": "0610-59",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Suggest how a supply of clean water and proper sewage treatment reduce the spread of transmissible diseases such as cholera. [2]",
+   "marks": 2,
+   "points": [
+    "Treatment kills / removes pathogens from drinking water",
+    "Sewage contains pathogens; treating it stops them contaminating water supplies / food"
+   ],
+   "keywords": [
+    [
+     "kill",
+     "remov",
+     "chlorin",
+     "clean"
+    ],
+    [
+     "sewage",
+     "faeces",
+     "contaminat"
+    ]
+   ],
+   "model": "Pathogens such as cholera bacteria are passed out in faeces. Treating sewage stops them getting into rivers and drinking water, and treating drinking water (e.g. chlorination) kills any pathogens that remain, so people do not swallow them."
+  },
+  {
+   "id": "0610-60",
+   "t": "11",
+   "ext": true,
+   "type": "text",
+   "q": "Describe the role of the muscles and ribcage when a person breathes in. [4]",
+   "marks": 4,
+   "points": [
+    "External intercostal muscles contract",
+    "Ribcage moves up and out",
+    "Diaphragm contracts and flattens",
+    "Volume of thorax increases so pressure decreases below atmospheric and air flows in"
+   ],
+   "keywords": [
+    [
+     "external intercostal",
+     "intercostal"
+    ],
+    [
+     "up and out",
+     "upwards and outwards"
+    ],
+    [
+     "diaphragm",
+     "flatten"
+    ],
+    [
+     "volume",
+     "pressure"
+    ]
+   ],
+   "model": "The external intercostal muscles contract, pulling the ribcage up and out. At the same time the diaphragm contracts and flattens. Both increase the volume of the thorax, so the pressure inside the lungs falls below atmospheric pressure and air flows in."
+  },
+  {
+   "id": "0610-61",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "Compared with inspired air, expired air contains:",
+   "options": [
+    "less carbon dioxide and more oxygen",
+    "more carbon dioxide and less water vapour",
+    "the same amount of nitrogen and more oxygen",
+    "more carbon dioxide and more water vapour"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Expired air has less oxygen, more carbon dioxide (from respiration) and more water vapour (evaporated from the moist alveoli)."
+  },
+  {
+   "id": "0610-62",
+   "t": "11",
+   "ext": false,
+   "type": "num",
+   "q": "At rest a person breathes 16 times per minute, taking in 0.5 dm³ of air each breath. Calculate the volume of air breathed in per minute.",
+   "answer": 8,
+   "tol": 0.0,
+   "unit": "dm³/min",
+   "marks": 1,
+   "explain": "Volume per minute = 0.5 × 16 = 8 dm³ per minute."
+  },
+  {
+   "id": "0610-63",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "State three features of the alveoli that make them efficient gas exchange surfaces. [3]",
+   "marks": 3,
+   "points": [
+    "Large surface area",
+    "Thin walls / one cell thick / short diffusion distance",
+    "Good blood supply (many capillaries)",
+    "Good ventilation / moist surface"
+   ],
+   "keywords": [
+    [
+     "surface area"
+    ],
+    [
+     "thin",
+     "one cell"
+    ],
+    [
+     "blood supply",
+     "capillar"
+    ],
+    [
+     "ventilat",
+     "moist"
+    ]
+   ],
+   "model": "Alveoli have a very large total surface area, thin walls (one cell thick) giving a short diffusion distance, and a dense network of capillaries giving a good blood supply. They are also well ventilated."
+  },
+  {
+   "id": "0610-64",
+   "t": "11",
+   "ext": true,
+   "type": "mcq",
+   "q": "What is the function of goblet cells in the trachea?",
+   "options": [
+    "To sweep mucus upwards",
+    "To keep the trachea open",
+    "To produce mucus that traps particles and pathogens",
+    "To absorb oxygen"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Goblet cells secrete mucus; ciliated cells sweep it away; cartilage keeps the trachea open."
+  },
+  {
+   "id": "0610-65",
+   "t": "11",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why the rate and depth of breathing increase during exercise. [3]",
+   "marks": 3,
+   "points": [
+    "Muscles respire faster, producing more carbon dioxide",
+    "Increased CO₂ in the blood is detected by the brain",
+    "Brain sends impulses to the breathing muscles to increase rate/depth, removing CO₂ faster and supplying more oxygen"
+   ],
+   "keywords": [
+    [
+     "respir",
+     "more carbon dioxide",
+     "co₂",
+     "co2"
+    ],
+    [
+     "brain",
+     "detect"
+    ],
+    [
+     "impulse",
+     "remove",
+     "more oxygen"
+    ]
+   ],
+   "model": "During exercise, muscles respire faster and produce more carbon dioxide, which enters the blood. The brain detects the increased CO₂ concentration and sends more impulses to the intercostal muscles and diaphragm, so breathing becomes faster and deeper. This removes CO₂ faster and supplies more oxygen."
+  },
+  {
+   "id": "0610-66",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which substance is produced by anaerobic respiration in human muscle?",
+   "options": [
+    "Ethanol",
+    "Lactic acid",
+    "Carbon dioxide",
+    "Glucose"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "In muscles, anaerobic respiration converts glucose to lactic acid. Yeast makes ethanol and carbon dioxide."
+  },
+  {
+   "id": "0610-67",
+   "t": "12",
+   "ext": true,
+   "type": "text",
+   "q": "After a 400 m race, an athlete continues to breathe deeply and quickly for several minutes. Explain why. [3]",
+   "marks": 3,
+   "points": [
+    "Lactic acid built up during anaerobic respiration / there is an oxygen debt",
+    "Fast heart rate carries lactic acid in the blood to the liver",
+    "Oxygen is needed to break down lactic acid (aerobically) in the liver"
+   ],
+   "keywords": [
+    [
+     "lactic acid",
+     "oxygen debt",
+     "anaerobic"
+    ],
+    [
+     "liver",
+     "heart rate",
+     "blood"
+    ],
+    [
+     "break down",
+     "oxygen",
+     "aerobic",
+     "respired"
+    ]
+   ],
+   "model": "During the race the muscles respired anaerobically, producing lactic acid and an oxygen debt. Afterwards the heart rate stays high to carry lactic acid to the liver, and deep, fast breathing supplies the extra oxygen needed to respire the lactic acid aerobically and repay the oxygen debt."
+  },
+  {
+   "id": "0610-68",
+   "t": "12",
+   "ext": false,
+   "type": "text",
+   "q": "Give three differences between aerobic and anaerobic respiration in humans. [3]",
+   "marks": 3,
+   "points": [
+    "Aerobic needs oxygen; anaerobic does not",
+    "Aerobic releases much more energy per glucose molecule",
+    "Aerobic produces carbon dioxide and water; anaerobic produces lactic acid",
+    "Anaerobic causes an oxygen debt / fatigue"
+   ],
+   "keywords": [
+    [
+     "oxygen"
+    ],
+    [
+     "more energy",
+     "less energy",
+     "energy"
+    ],
+    [
+     "carbon dioxide",
+     "water",
+     "lactic"
+    ],
+    [
+     "debt",
+     "fatigue",
+     "cramp"
+    ]
+   ],
+   "model": "Aerobic respiration uses oxygen, releases much more energy per glucose molecule, and produces carbon dioxide and water. Anaerobic respiration needs no oxygen, releases much less energy, and produces lactic acid."
+  },
+  {
+   "id": "0610-69",
+   "t": "12",
+   "ext": false,
+   "type": "num",
+   "q": "Yeast in sugar solution produced 12 bubbles of carbon dioxide per minute at 20 °C and 33 bubbles per minute at 35 °C. Calculate the percentage increase in the rate.",
+   "answer": 175,
+   "tol": 0.0,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Increase = 33 − 12 = 21. Percentage increase = 21 ÷ 12 × 100 = 175%."
+  },
+  {
+   "id": "0610-70",
+   "t": "12",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which is the balanced equation for anaerobic respiration in yeast?",
+   "options": [
+    "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
+    "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
+    "C₆H₁₂O₆ → 2C₃H₆O₃",
+    "C₆H₁₂O₆ → C₂H₅OH + CO₂"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "One glucose gives two ethanol and two carbon dioxide molecules."
+  },
+  {
+   "id": "0610-71",
+   "t": "13",
+   "ext": true,
+   "type": "text",
+   "q": "Describe what happens to excess amino acids in the body. [3]",
+   "marks": 3,
+   "points": [
+    "They are deaminated in the liver",
+    "The nitrogen-containing (amino) group is removed",
+    "And converted into urea",
+    "Urea is carried in blood to the kidneys and excreted in urine"
+   ],
+   "keywords": [
+    [
+     "deaminat"
+    ],
+    [
+     "nitrogen",
+     "amino group",
+     "removed"
+    ],
+    [
+     "urea"
+    ],
+    [
+     "kidney",
+     "urine"
+    ]
+   ],
+   "model": "Excess amino acids cannot be stored. In the liver they are deaminated: the nitrogen-containing part is removed and converted into urea. Urea travels in the blood to the kidneys and is excreted in urine; the rest of the molecule can be respired."
+  },
+  {
+   "id": "0610-72",
+   "t": "13",
+   "ext": true,
+   "type": "num",
+   "q": "The kidneys filter 180 dm³ of fluid from the blood each day and produce 1.5 dm³ of urine. Calculate the percentage of the filtered fluid that is reabsorbed. Give your answer to 1 decimal place.",
+   "answer": 99.2,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Reabsorbed = 180 − 1.5 = 178.5 dm³. 178.5 ÷ 180 × 100 = 99.17% ≈ 99.2%."
+  },
+  {
+   "id": "0610-73",
+   "t": "13",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which substance is filtered out of the blood in the glomerulus but is normally ALL reabsorbed in a healthy person?",
+   "options": [
+    "Urea",
+    "Glucose",
+    "Protein",
+    "Water"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "All glucose is reabsorbed; most water and some ions are reabsorbed; proteins are too large to be filtered; urea is excreted."
+  },
+  {
+   "id": "0610-74",
+   "t": "13",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the difference between excretion and egestion, giving an example of a substance removed by each. [2]",
+   "marks": 2,
+   "points": [
+    "Excretion removes metabolic waste (made in cells), e.g. urea or carbon dioxide",
+    "Egestion removes undigested food / faeces, which was never absorbed into cells"
+   ],
+   "keywords": [
+    [
+     "metabolic",
+     "urea",
+     "carbon dioxide"
+    ],
+    [
+     "undigested",
+     "faeces"
+    ]
+   ],
+   "model": "Excretion is the removal of waste products of metabolism made inside cells, e.g. urea or carbon dioxide. Egestion is the removal of undigested food (faeces) that was never part of the body's cells."
+  },
+  {
+   "id": "0610-75",
+   "t": "14",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is the correct sequence in a reflex arc?",
+   "options": [
+    "Receptor → motor neurone → relay neurone → sensory neurone → effector",
+    "Effector → sensory neurone → relay neurone → motor neurone → receptor",
+    "Receptor → relay neurone → sensory neurone → motor neurone → effector",
+    "Receptor → sensory neurone → relay neurone → motor neurone → effector"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Stimulus is detected by a receptor, the impulse travels along sensory, relay and motor neurones to an effector."
+  },
+  {
+   "id": "0610-76",
+   "t": "14",
+   "ext": true,
+   "type": "text",
+   "q": "Describe how an impulse is passed across a synapse. [4]",
+   "marks": 4,
+   "points": [
+    "Impulse arrives and causes vesicles to release neurotransmitter",
+    "Neurotransmitter diffuses across the synaptic gap",
+    "Binds to receptor proteins on the next neurone",
+    "Which stimulates a new impulse; impulses only travel one way"
+   ],
+   "keywords": [
+    [
+     "vesicle",
+     "release"
+    ],
+    [
+     "diffus",
+     "gap",
+     "cleft"
+    ],
+    [
+     "receptor",
+     "bind"
+    ],
+    [
+     "new impulse",
+     "triggers",
+     "one way",
+     "one direction"
+    ]
+   ],
+   "model": "When an impulse reaches the end of the neurone, vesicles release neurotransmitter molecules into the synaptic gap. These diffuse across the gap and bind to receptor proteins on the membrane of the next neurone, which triggers a new impulse. Because only one side releases neurotransmitter, impulses travel in one direction."
+  },
+  {
+   "id": "0610-77",
+   "t": "14",
+   "ext": true,
+   "type": "text",
+   "q": "Describe how the eye focuses on a near object. [3]",
+   "marks": 3,
+   "points": [
+    "Ciliary muscles contract",
+    "Suspensory ligaments slacken / become loose",
+    "Lens becomes fatter / more convex, refracting light more onto the retina"
+   ],
+   "keywords": [
+    [
+     "ciliary"
+    ],
+    [
+     "suspensory",
+     "slack",
+     "loose"
+    ],
+    [
+     "fatter",
+     "thicker",
+     "convex",
+     "more refract"
+    ]
+   ],
+   "model": "The ciliary muscles contract, so the suspensory ligaments slacken. The lens, no longer pulled, becomes fatter (more convex) and refracts light more strongly, focusing the image on the retina."
+  },
+  {
+   "id": "0610-78",
+   "t": "14",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which response helps to cool the body when its temperature rises?",
+   "options": [
+    "Vasoconstriction of arterioles near the skin surface",
+    "Shivering",
+    "Vasodilation of arterioles near the skin surface",
+    "Reduced sweating"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Vasodilation sends more blood near the skin surface so more heat is lost by radiation. Sweating also increases."
+  },
+  {
+   "id": "0610-79",
+   "t": "14",
+   "ext": true,
+   "type": "text",
+   "q": "After a meal, a person's blood glucose concentration rises. Explain how it is returned to normal, and what happens if it later falls too low. [4]",
+   "marks": 4,
+   "points": [
+    "Pancreas detects the rise and secretes insulin",
+    "Insulin causes the liver (and muscles) to convert glucose to glycogen / cells take up glucose",
+    "If glucose falls too low, the pancreas secretes glucagon",
+    "Glucagon causes glycogen to be converted to glucose; this is negative feedback"
+   ],
+   "keywords": [
+    [
+     "pancreas",
+     "insulin"
+    ],
+    [
+     "glycogen",
+     "liver",
+     "take up"
+    ],
+    [
+     "glucagon"
+    ],
+    [
+     "negative feedback",
+     "glycogen to glucose",
+     "converted to glucose"
+    ]
+   ],
+   "model": "The pancreas detects the rise and secretes insulin. Insulin makes the liver and muscles take up glucose and convert it into glycogen, lowering blood glucose. If blood glucose falls too low, the pancreas secretes glucagon, which makes the liver break glycogen down into glucose. This is an example of negative feedback."
+  },
+  {
+   "id": "0610-80",
+   "t": "14",
+   "ext": true,
+   "type": "text",
+   "q": "A shoot is lit from one side and bends towards the light. Explain how auxin causes this. [3]",
+   "marks": 3,
+   "points": [
+    "Auxin is made in the shoot tip",
+    "Auxin moves to (accumulates on) the shaded side",
+    "Auxin stimulates cell elongation on the shaded side, so that side grows faster and the shoot bends towards light"
+   ],
+   "keywords": [
+    [
+     "tip"
+    ],
+    [
+     "shaded",
+     "shade",
+     "dark side"
+    ],
+    [
+     "elongat",
+     "grow faster",
+     "longer"
+    ]
+   ],
+   "model": "Auxin is made in the shoot tip and diffuses down the shoot. Light from one side causes auxin to move to the shaded side. There it stimulates cell elongation, so cells on the shaded side grow longer than on the lit side and the shoot bends towards the light (positive phototropism)."
+  },
+  {
+   "id": "0610-81",
+   "t": "14",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which hormone is secreted by the adrenal glands in a 'fight or flight' situation?",
+   "options": [
+    "Insulin",
+    "Testosterone",
+    "Oestrogen",
+    "Adrenaline"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Adrenaline increases heart rate, breathing rate and pupil diameter in fight-or-flight situations."
+  },
+  {
+   "id": "0610-82",
+   "t": "14",
+   "ext": false,
+   "type": "mcq",
+   "q": "A person moves from a dark room into bright sunlight. What happens to their pupils?",
+   "options": [
+    "They get smaller",
+    "They get wider",
+    "They stay the same size",
+    "They get wider then smaller"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The pupil reflex reduces pupil size in bright light, protecting the retina."
+  },
+  {
+   "id": "0610-83",
+   "t": "15",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why a doctor will not prescribe antibiotics for a cold, which is caused by a virus. [2]",
+   "marks": 2,
+   "points": [
+    "Antibiotics only work against bacteria",
+    "Viruses lack the structures that antibiotics target (e.g. cell wall) / viruses are not cells",
+    "Unnecessary use increases antibiotic resistance"
+   ],
+   "keywords": [
+    [
+     "bacteria"
+    ],
+    [
+     "structure",
+     "cell wall",
+     "not cell",
+     "no cell"
+    ],
+    [
+     "resistan"
+    ]
+   ],
+   "model": "Antibiotics kill bacteria or stop them growing by targeting bacterial structures such as the cell wall. Viruses do not have these structures, so antibiotics have no effect on them; prescribing them would also increase the risk of antibiotic resistance."
+  },
+  {
+   "id": "0610-84",
+   "t": "15",
+   "ext": true,
+   "type": "text",
+   "q": "Explain how a population of bacteria can become resistant to an antibiotic. [4]",
+   "marks": 4,
+   "points": [
+    "A random mutation gives some bacteria resistance",
+    "When the antibiotic is used, non-resistant bacteria are killed",
+    "Resistant bacteria survive and reproduce",
+    "Passing on the resistance allele/gene, so the proportion of resistant bacteria increases (natural selection)"
+   ],
+   "keywords": [
+    [
+     "mutation"
+    ],
+    [
+     "killed",
+     "die"
+    ],
+    [
+     "survive",
+     "reproduc"
+    ],
+    [
+     "pass",
+     "allele",
+     "gene",
+     "natural selection",
+     "increase"
+    ]
+   ],
+   "model": "By chance, a mutation gives a few bacteria resistance. When the antibiotic is used, the non-resistant bacteria are killed but the resistant ones survive. They reproduce rapidly with less competition and pass on the resistance gene, so over many generations most of the population becomes resistant. This is natural selection."
+  },
+  {
+   "id": "0610-85",
+   "t": "15",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which action helps to reduce the development of antibiotic-resistant bacteria?",
+   "options": [
+    "Stopping the course of antibiotics as soon as you feel better",
+    "Completing the full course of antibiotics",
+    "Using antibiotics to treat viral infections",
+    "Using the same antibiotic for every infection"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Completing the course kills all the bacteria, so no partly resistant survivors remain to multiply."
+  },
+  {
+   "id": "0610-86",
+   "t": "16",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which feature is typical of a wind-pollinated flower?",
+   "options": [
+    "Large, brightly coloured petals",
+    "Nectaries producing sugary nectar",
+    "Feathery stigma hanging outside the flower",
+    "Sticky stigma inside the flower"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Wind-pollinated flowers have large feathery stigmas outside the flower to catch pollen from the air."
+  },
+  {
+   "id": "0610-87",
+   "t": "16",
+   "ext": false,
+   "type": "text",
+   "q": "Compare sexual and asexual reproduction. [3]",
+   "marks": 3,
+   "points": [
+    "Sexual involves two parents (usually); asexual one parent",
+    "Sexual involves fusion of gametes / fertilisation; asexual does not",
+    "Sexual offspring are genetically different (variation); asexual offspring are genetically identical (clones)"
+   ],
+   "keywords": [
+    [
+     "two parent",
+     "one parent"
+    ],
+    [
+     "gamete",
+     "fertilis",
+     "fusion"
+    ],
+    [
+     "identical",
+     "different",
+     "variation",
+     "clone"
+    ]
+   ],
+   "model": "Sexual reproduction involves the fusion of two gametes, usually from two parents, producing genetically different offspring. Asexual reproduction involves one parent and no gametes, producing genetically identical offspring."
+  },
+  {
+   "id": "0610-88",
+   "t": "16",
+   "ext": true,
+   "type": "text",
+   "q": "Describe the functions of the placenta. [3]",
+   "marks": 3,
+   "points": [
+    "Allows oxygen and nutrients (e.g. glucose) to pass from mother to fetus",
+    "Allows carbon dioxide and urea (wastes) to pass from fetus to mother",
+    "Acts as a barrier to some pathogens and toxins (but some can cross)",
+    "Produces hormones / keeps blood of mother and fetus separate"
+   ],
+   "keywords": [
+    [
+     "oxygen",
+     "nutrient",
+     "glucose"
+    ],
+    [
+     "carbon dioxide",
+     "urea",
+     "waste"
+    ],
+    [
+     "barrier",
+     "pathogen",
+     "toxin"
+    ],
+    [
+     "hormone",
+     "separate"
+    ]
+   ],
+   "model": "The placenta allows oxygen and nutrients such as glucose to diffuse from the mother's blood into the fetus's blood, and carbon dioxide and urea to pass the other way. It acts as a barrier to some toxins and pathogens, although some (e.g. viruses, nicotine) can still cross."
+  },
+  {
+   "id": "0610-89",
+   "t": "16",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which hormone, released by the pituitary gland, triggers ovulation?",
+   "options": [
+    "Oestrogen",
+    "Progesterone",
+    "Insulin",
+    "LH"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A surge of LH (luteinising hormone) from the pituitary causes the egg to be released."
+  },
+  {
+   "id": "0610-90",
+   "t": "16",
+   "ext": true,
+   "type": "num",
+   "q": "The body cells of a dog contain 78 chromosomes. How many chromosomes are in a dog sperm cell?",
+   "answer": 39,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 1,
+   "explain": "Gametes are haploid (one set of chromosomes), so they contain half: 78 ÷ 2 = 39."
+  },
+  {
+   "id": "0610-91",
+   "t": "16",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which set of conditions is needed for most seeds to germinate?",
+   "options": [
+    "Light, water and carbon dioxide",
+    "Soil, light and oxygen",
+    "Water, oxygen and a suitable temperature",
+    "Water, light and fertiliser"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Germination needs water, oxygen (for respiration) and a suitable temperature (for enzymes). Most seeds do not need light."
+  },
+  {
+   "id": "0610-92",
+   "t": "16",
+   "ext": true,
+   "type": "text",
+   "q": "HIV infection can lead to AIDS. Explain why a person with AIDS often suffers from other infections. [2]",
+   "marks": 2,
+   "points": [
+    "HIV attacks / destroys lymphocytes",
+    "So fewer antibodies are made and the immune system is weakened, so pathogens are not destroyed"
+   ],
+   "keywords": [
+    [
+     "lymphocyte"
+    ],
+    [
+     "antibod",
+     "immune system",
+     "weaken"
+    ]
+   ],
+   "model": "HIV infects and destroys lymphocytes. With fewer lymphocytes, fewer antibodies are produced, so the immune system is weakened and other pathogens are not destroyed, leading to infections."
+  },
+  {
+   "id": "0610-93",
+   "t": "17",
+   "ext": false,
+   "type": "num",
+   "q": "Two plants heterozygous for flower colour (Rr) are crossed. R (red) is dominant to r (white). What percentage of the offspring are expected to have white flowers?",
+   "answer": 25,
+   "tol": 0.0,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Rr × Rr gives RR : Rr : Rr : rr. Only rr is white, so 1 in 4 = 25%."
+  },
+  {
+   "id": "0610-94",
+   "t": "17",
+   "ext": false,
+   "type": "num",
+   "q": "A heterozygous tall pea plant (Tt) is crossed with a short plant (tt). 120 offspring are produced. How many would you expect to be tall?",
+   "answer": 60,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Tt × tt gives Tt : tt in a 1 : 1 ratio. Half of 120 = 60 tall plants."
+  },
+  {
+   "id": "0610-95",
+   "t": "17",
+   "ext": true,
+   "type": "text",
+   "q": "A black rabbit could be homozygous (BB) or heterozygous (Bb). Describe how a test cross could find its genotype. [3]",
+   "marks": 3,
+   "points": [
+    "Cross the black rabbit with a homozygous recessive (bb) rabbit",
+    "If any offspring are white (bb), the black rabbit is heterozygous (Bb)",
+    "If all offspring are black (with a large number of offspring), it is probably homozygous (BB)"
+   ],
+   "keywords": [
+    [
+     "homozygous recessive",
+     "bb",
+     "white rabbit"
+    ],
+    [
+     "any",
+     "heterozygous",
+     "white offspring"
+    ],
+    [
+     "all",
+     "homozygous",
+     "large number"
+    ]
+   ],
+   "model": "Breed the black rabbit with a white, homozygous recessive (bb) rabbit. If any offspring are white (bb), the black parent must be Bb. If all of a large number of offspring are black, the parent is almost certainly BB."
+  },
+  {
+   "id": "0610-96",
+   "t": "17",
+   "ext": true,
+   "type": "text",
+   "q": "A man with blood group A (genotype IᴬIᴼ) and a woman with blood group B (genotype IᴮIᴼ) have children. State the possible blood groups of their children and the probability of each. [4]",
+   "marks": 4,
+   "points": [
+    "Gametes: Iᴬ, Iᴼ and Iᴮ, Iᴼ",
+    "Offspring genotypes IᴬIᴮ, IᴬIᴼ, IᴮIᴼ, IᴼIᴼ",
+    "Phenotypes AB, A, B, O",
+    "Each with probability 0.25 (25%)"
+   ],
+   "keywords": [
+    [
+     "gamete"
+    ],
+    [
+     "iᴬiᴮ",
+     "iᴬiᴼ",
+     "iᴮiᴼ",
+     "iᴼiᴼ",
+     "genotype"
+    ],
+    [
+     "ab",
+     "group o",
+     "a, b"
+    ],
+    [
+     "0.25",
+     "25%",
+     "1/4",
+     "¼",
+     "each"
+    ]
+   ],
+   "model": "Gametes: Iᴬ or Iᴼ from the father; Iᴮ or Iᴼ from the mother. Offspring genotypes: IᴬIᴮ (group AB), IᴬIᴼ (group A), IᴮIᴼ (group B) and IᴼIᴼ (group O). Each has a probability of 0.25. Iᴬ and Iᴮ are codominant; Iᴼ is recessive."
+  },
+  {
+   "id": "0610-97",
+   "t": "17",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is an allele?",
+   "options": [
+    "A section of DNA that codes for a protein",
+    "An alternative form of a gene",
+    "A thread of DNA in the nucleus",
+    "A pair of chromosomes"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Alleles are different versions of the same gene. A gene is a length of DNA coding for a protein."
+  },
+  {
+   "id": "0610-98",
+   "t": "17",
+   "ext": true,
+   "type": "text",
+   "q": "Describe how the information in a gene is used to make a protein. [4]",
+   "marks": 4,
+   "points": [
+    "The gene/DNA is copied into mRNA in the nucleus",
+    "mRNA moves out of the nucleus to a ribosome (in the cytoplasm)",
+    "The sequence of bases determines the order of amino acids",
+    "Amino acids are joined to form the protein (specific shape)"
+   ],
+   "keywords": [
+    [
+     "mrna",
+     "copied"
+    ],
+    [
+     "ribosome",
+     "cytoplasm"
+    ],
+    [
+     "sequence of bases",
+     "base sequence",
+     "order"
+    ],
+    [
+     "amino acid",
+     "joined",
+     "assembled"
+    ]
+   ],
+   "model": "In the nucleus, the base sequence of the gene is copied into an mRNA molecule. The mRNA leaves the nucleus and attaches to a ribosome in the cytoplasm. The ribosome reads the base sequence and joins amino acids in the corresponding order, making a protein with a specific shape."
+  },
+  {
+   "id": "0610-99",
+   "t": "17",
+   "ext": true,
+   "type": "mcq",
+   "q": "Red-green colour blindness is caused by a recessive allele on the X chromosome. A man with normal vision and a woman who is a carrier have a son. What is the probability that the son is colour blind?",
+   "options": [
+    "0",
+    "0.25",
+    "1",
+    "0.5"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A son gets Y from his father and one X from his mother. The mother is XᴺXⁿ, so the chance he receives Xⁿ is 1/2."
+  },
+  {
+   "id": "0610-100",
+   "t": "17",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which statement about mitosis is correct?",
+   "options": [
+    "It produces gametes",
+    "It halves the chromosome number",
+    "It only happens in the testes and ovaries",
+    "It produces genetically identical cells"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Mitosis produces genetically identical diploid cells for growth, repair and asexual reproduction. Meiosis makes gametes."
+  },
+  {
+   "id": "0610-101",
+   "t": "18",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is an example of continuous variation in humans?",
+   "options": [
+    "Blood group",
+    "Body mass",
+    "Ability to roll the tongue",
+    "Eye colour classified as blue or brown"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Body mass shows a range of values with no distinct groups and is affected by genes and the environment."
+  },
+  {
+   "id": "0610-102",
+   "t": "18",
+   "ext": false,
+   "type": "text",
+   "q": "On an island, a species of snail has shells that are either brown or yellow. Over many years the island's vegetation changed from yellow grasses to dark brown shrubs, and brown snails became much more common. Explain this change using the idea of natural selection. [4]",
+   "marks": 4,
+   "points": [
+    "There is variation in shell colour (due to different alleles)",
+    "Brown snails are better camouflaged against brown shrubs, so yellow snails are more likely to be eaten by predators",
+    "Brown snails survive and reproduce more",
+    "Passing on the alleles for brown shell, so the frequency of brown snails increases over generations"
+   ],
+   "keywords": [
+    [
+     "variation",
+     "allele"
+    ],
+    [
+     "camouflag",
+     "predator",
+     "eaten",
+     "seen"
+    ],
+    [
+     "survive",
+     "reproduc"
+    ],
+    [
+     "pass",
+     "allele",
+     "generation",
+     "offspring"
+    ]
+   ],
+   "model": "Snails vary in shell colour because of different alleles. Against brown shrubs, brown snails are better camouflaged, so birds eat more of the yellow snails. Brown snails are more likely to survive and reproduce, passing on their alleles for brown shells, so over many generations brown snails become more common."
+  },
+  {
+   "id": "0610-103",
+   "t": "18",
+   "ext": true,
+   "type": "text",
+   "q": "Describe three adaptations of a cactus (a xerophyte) that reduce water loss. [3]",
+   "marks": 3,
+   "points": [
+    "Leaves reduced to spines (small surface area)",
+    "Thick waxy cuticle",
+    "Few stomata / sunken stomata / stomata closed in day",
+    "Deep or wide-spreading roots / water storage in stem"
+   ],
+   "keywords": [
+    [
+     "spine"
+    ],
+    [
+     "wax",
+     "cuticle"
+    ],
+    [
+     "stomata"
+    ],
+    [
+     "root",
+     "store",
+     "swollen stem"
+    ]
+   ],
+   "model": "Its leaves are reduced to spines, cutting the surface area for transpiration. It has a thick waxy cuticle and only a few, often sunken, stomata. It also has extensive roots and stores water in its swollen stem."
+  },
+  {
+   "id": "0610-104",
+   "t": "18",
+   "ext": false,
+   "type": "text",
+   "q": "A farmer wants to produce cows that give a high yield of milk. Describe how selective breeding could be used. [3]",
+   "marks": 3,
+   "points": [
+    "Choose (select) cows that give the most milk (and bulls whose mothers did)",
+    "Breed them together",
+    "Select the offspring with the highest milk yield and breed them",
+    "Repeat over many generations"
+   ],
+   "keywords": [
+    [
+     "select",
+     "choose"
+    ],
+    [
+     "breed",
+     "cross"
+    ],
+    [
+     "offspring"
+    ],
+    [
+     "repeat",
+     "generations"
+    ]
+   ],
+   "model": "Select the cows with the highest milk yield and a bull from a high-yield line, and breed them together. From the offspring, select those with the highest milk yield and breed them. Repeat this over many generations."
+  },
+  {
+   "id": "0610-105",
+   "t": "18",
+   "ext": true,
+   "type": "text",
+   "q": "Explain how a gene mutation can lead to a change in a protein. [2]",
+   "marks": 2,
+   "points": [
+    "A mutation is a (random) change in the base sequence of DNA",
+    "This changes the sequence of amino acids so the protein may have a different shape / function"
+   ],
+   "keywords": [
+    [
+     "base sequence",
+     "sequence of bases",
+     "change in dna"
+    ],
+    [
+     "amino acid",
+     "shape",
+     "function"
+    ]
+   ],
+   "model": "A gene mutation is a random change in the base sequence of the DNA. The changed base sequence can code for a different sequence of amino acids, so the protein may fold into a different shape and work differently or not at all."
+  },
+  {
+   "id": "0610-106",
+   "t": "19",
+   "ext": true,
+   "type": "num",
+   "q": "In a food chain, the producers contain 15 000 kJ of energy per m² per year and the primary consumers contain 1200 kJ per m² per year. Calculate the percentage of energy transferred.",
+   "answer": 8,
+   "tol": 0.0,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Efficiency = 1200 ÷ 15 000 × 100 = 8%."
+  },
+  {
+   "id": "0610-107",
+   "t": "19",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why food chains rarely have more than five trophic levels. [3]",
+   "marks": 3,
+   "points": [
+    "Energy is lost at each trophic level / only about 10% is passed on",
+    "Energy is lost as heat from respiration / used for movement",
+    "Lost in uneaten parts / egestion / excretion",
+    "So there is not enough energy left to support further levels"
+   ],
+   "keywords": [
+    [
+     "lost",
+     "10%",
+     "small fraction"
+    ],
+    [
+     "heat",
+     "respiration",
+     "movement"
+    ],
+    [
+     "uneaten",
+     "egest",
+     "faeces",
+     "excret"
+    ],
+    [
+     "not enough",
+     "too little"
+    ]
+   ],
+   "model": "At each trophic level, only a small fraction (about 10%) of the energy is passed on. Much is lost as heat from respiration and used in movement, and some is in uneaten parts or egested in faeces. After a few transfers there is too little energy left to support another level."
+  },
+  {
+   "id": "0610-108",
+   "t": "19",
+   "ext": true,
+   "type": "text",
+   "q": "Describe the roles of bacteria in the nitrogen cycle. [3]",
+   "marks": 3,
+   "points": [
+    "Decomposers break down proteins/urea in dead organisms and waste into ammonium ions",
+    "Nitrifying bacteria convert ammonium ions into nitrate ions",
+    "Nitrogen-fixing bacteria (in soil or root nodules) convert nitrogen gas into nitrogen compounds",
+    "Denitrifying bacteria convert nitrate into nitrogen gas"
+   ],
+   "keywords": [
+    [
+     "decompos",
+     "ammonium",
+     "ammonia"
+    ],
+    [
+     "nitrifying",
+     "nitrate"
+    ],
+    [
+     "fixing",
+     "nodule"
+    ],
+    [
+     "denitrif"
+    ]
+   ],
+   "model": "Decomposers break down proteins in dead organisms and urea into ammonium ions. Nitrifying bacteria oxidise ammonium to nitrate, which plants absorb. Nitrogen-fixing bacteria in soil and root nodules turn nitrogen gas into ammonium compounds. Denitrifying bacteria turn nitrates back into nitrogen gas."
+  },
+  {
+   "id": "0610-109",
+   "t": "19",
+   "ext": false,
+   "type": "mcq",
+   "q": "In a sigmoid population growth curve, what is happening during the stationary phase?",
+   "options": [
+    "The birth rate equals the death rate",
+    "The birth rate is much higher than the death rate",
+    "There are no deaths",
+    "The population is falling rapidly"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "In the stationary phase the population size stays roughly constant because births and deaths are balanced (limited by food, predation, disease)."
+  },
+  {
+   "id": "0610-110",
+   "t": "19",
+   "ext": false,
+   "type": "num",
+   "q": "A student placed ten 0.25 m² quadrats at random in a 400 m² field and counted 46 daisy plants in total. Estimate the number of daisies in the whole field.",
+   "answer": 7360,
+   "tol": 0.0,
+   "unit": "plants",
+   "marks": 3,
+   "explain": "Area sampled = 10 × 0.25 = 2.5 m². Density = 46 ÷ 2.5 = 18.4 per m². Estimate = 18.4 × 400 = 7360."
+  },
+  {
+   "id": "0610-111",
+   "t": "19",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which process removes carbon dioxide from the atmosphere?",
+   "options": [
+    "Combustion",
+    "Respiration",
+    "Photosynthesis",
+    "Decomposition"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Photosynthesis takes in CO₂; the other three release it."
+  },
+  {
+   "id": "0610-112",
+   "t": "19",
+   "ext": false,
+   "type": "text",
+   "q": "In a food web, owls eat mice and mice eat grass seeds. Disease kills most of the owls. Suggest and explain what would happen to the population of mice. [2]",
+   "marks": 2,
+   "points": [
+    "Mouse population increases",
+    "Because fewer are eaten / less predation"
+   ],
+   "keywords": [
+    [
+     "increase",
+     "rise",
+     "more mice"
+    ],
+    [
+     "fewer eaten",
+     "less predation",
+     "fewer predators",
+     "not eaten"
+    ]
+   ],
+   "model": "The mouse population would increase, because there are fewer owls to eat them (less predation). It may later fall if they run short of seeds."
+  },
+  {
+   "id": "0610-113",
+   "t": "20",
+   "ext": true,
+   "type": "text",
+   "q": "Explain how fertiliser running off farmland into a lake can lead to the death of fish. [4]",
+   "marks": 4,
+   "points": [
+    "Nitrates (fertiliser) cause rapid growth of algae",
+    "Algae block light so plants under the surface die (no photosynthesis)",
+    "Decomposers/bacteria increase and decompose dead plants",
+    "Bacteria use up oxygen in (aerobic) respiration",
+    "Fish die from lack of oxygen"
+   ],
+   "keywords": [
+    [
+     "algae",
+     "algal"
+    ],
+    [
+     "light",
+     "block"
+    ],
+    [
+     "decompos",
+     "bacteria"
+    ],
+    [
+     "respir",
+     "use oxygen",
+     "use up oxygen"
+    ],
+    [
+     "lack of oxygen",
+     "less oxygen",
+     "suffocat",
+     "fish die"
+    ]
+   ],
+   "model": "Nitrates from fertiliser cause rapid growth of algae (an algal bloom). The algae block light, so plants below cannot photosynthesise and die. Decomposing bacteria multiply and break down the dead plants, using up dissolved oxygen in aerobic respiration. The oxygen concentration falls and fish die. This is eutrophication."
+  },
+  {
+   "id": "0610-114",
+   "t": "20",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is a consequence of large-scale deforestation?",
+   "options": [
+    "Increased soil stability",
+    "Increased biodiversity",
+    "Decreased flooding",
+    "Increased carbon dioxide in the atmosphere"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Fewer trees remove CO₂ by photosynthesis, and burning or decay of wood releases CO₂. Deforestation also causes soil erosion, flooding and habitat loss."
+  },
+  {
+   "id": "0610-115",
+   "t": "20",
+   "ext": false,
+   "type": "text",
+   "q": "Describe three ways that fish stocks in the sea can be conserved. [3]",
+   "marks": 3,
+   "points": [
+    "Fishing quotas limit the number/mass caught",
+    "Larger net mesh size lets young fish escape and breed",
+    "Closed seasons (no fishing during breeding season)",
+    "Protected areas / monitoring stocks / education / restocking"
+   ],
+   "keywords": [
+    [
+     "quota"
+    ],
+    [
+     "net",
+     "mesh"
+    ],
+    [
+     "season",
+     "breeding"
+    ],
+    [
+     "protected",
+     "monitor",
+     "educat",
+     "restock"
+    ]
+   ],
+   "model": "Set quotas limiting how many fish can be caught; enforce a minimum net mesh size so young fish escape and can breed; ban fishing during the breeding season (closed seasons). Stocks can also be monitored and protected areas set up."
+  },
+  {
+   "id": "0610-116",
+   "t": "20",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why a very small population of an endangered species is at risk of extinction even if it is protected. [2]",
+   "marks": 2,
+   "points": [
+    "Reduced genetic variation (inbreeding)",
+    "So less likely to adapt to environmental change or resist a new disease"
+   ],
+   "keywords": [
+    [
+     "genetic variation",
+     "inbreed",
+     "gene pool"
+    ],
+    [
+     "adapt",
+     "disease",
+     "change"
+    ]
+   ],
+   "model": "A small population has little genetic variation. It is therefore less likely that any individuals have alleles allowing them to survive a new disease or a change in the environment, so the whole population could die out."
+  },
+  {
+   "id": "0610-117",
+   "t": "20",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is a negative effect of growing a monoculture crop over a large area?",
+   "options": [
+    "Pests of that crop can spread easily",
+    "It increases biodiversity",
+    "It reduces the need for pesticides",
+    "It increases the number of habitats"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A single crop provides a huge food supply for its pests, which spread easily; biodiversity is reduced."
+  },
+  {
+   "id": "0610-118",
+   "t": "21",
+   "ext": true,
+   "type": "text",
+   "q": "Describe how bacteria can be genetically modified to produce human insulin. [4]",
+   "marks": 4,
+   "points": [
+    "The human insulin gene is cut out using a restriction enzyme",
+    "The plasmid is cut with the same restriction enzyme, giving complementary sticky ends",
+    "The gene is joined into the plasmid using DNA ligase (recombinant plasmid)",
+    "The plasmid is inserted into bacteria, which multiply and express the gene to make insulin"
+   ],
+   "keywords": [
+    [
+     "restriction"
+    ],
+    [
+     "sticky ends",
+     "same enzyme",
+     "plasmid"
+    ],
+    [
+     "ligase",
+     "recombinant"
+    ],
+    [
+     "insert",
+     "multiply",
+     "reproduc",
+     "express"
+    ]
+   ],
+   "model": "The insulin gene is cut from human DNA with a restriction enzyme, leaving sticky ends. A bacterial plasmid is cut with the same restriction enzyme, giving complementary sticky ends. The gene and plasmid are joined with DNA ligase to make a recombinant plasmid, which is inserted into bacteria. The bacteria multiply in a fermenter and express the gene, producing human insulin."
+  },
+  {
+   "id": "0610-119",
+   "t": "21",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why is pectinase added to crushed fruit when making fruit juice?",
+   "options": [
+    "To kill bacteria in the juice",
+    "To break down cell walls so more juice is released",
+    "To convert sugars into alcohol",
+    "To make the juice more acidic"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Pectinase breaks down pectin in plant cell walls, releasing more juice and making it clearer."
+  },
+  {
+   "id": "0610-120",
+   "t": "21",
+   "ext": false,
+   "type": "text",
+   "q": "Give two reasons why bacteria are useful in biotechnology and genetic modification. [2]",
+   "marks": 2,
+   "points": [
+    "They reproduce rapidly",
+    "They contain plasmids (easy to transfer genes)",
+    "Few ethical concerns over their use",
+    "They share the same genetic code / can make complex molecules"
+   ],
+   "keywords": [
+    [
+     "reproduc",
+     "quick",
+     "rapid",
+     "fast"
+    ],
+    [
+     "plasmid"
+    ],
+    [
+     "ethic"
+    ],
+    [
+     "genetic code",
+     "complex"
+    ]
+   ],
+   "model": "Bacteria reproduce very rapidly, and they contain plasmids into which genes can easily be inserted. There are also few ethical concerns about using them."
+  },
+  {
+   "id": "0610-121",
+   "t": "21",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which enzyme is used to produce lactose-free milk?",
+   "options": [
+    "Lipase",
+    "Pectinase",
+    "Protease",
+    "Lactase"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Lactase breaks lactose down into glucose and galactose."
+  },
+  {
+   "id": "0610-122",
+   "t": "21",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why the temperature and pH inside an industrial fermenter producing penicillin must be controlled. [3]",
+   "marks": 3,
+   "points": [
+    "Enzymes in the fungus work best at an optimum temperature and pH",
+    "Too high a temperature (respiration releases heat) or wrong pH denatures enzymes",
+    "Too low slows growth / reaction rate, reducing yield",
+    "Water jacket / sensors and adding acid or alkali used to control them"
+   ],
+   "keywords": [
+    [
+     "optimum",
+     "enzyme"
+    ],
+    [
+     "denatur",
+     "heat",
+     "too high"
+    ],
+    [
+     "slow",
+     "yield",
+     "too low"
+    ],
+    [
+     "water jacket",
+     "cooling",
+     "probe",
+     "sensor"
+    ]
+   ],
+   "model": "The fungus's enzymes work best at an optimum temperature and pH. Respiration releases heat, so without cooling (a water jacket) the temperature could rise and denature enzymes; the wrong pH would also denature them. If too cold, growth is slow. Either way the yield of penicillin would fall."
+  },
+  {
+   "id": "0610-123",
+   "t": "21",
+   "ext": false,
+   "type": "num",
+   "q": "A bacterium divides every 20 minutes. Starting with 500 bacteria, how many would there be after 2 hours, assuming no cells die?",
+   "answer": 32000,
+   "tol": 0.0,
+   "unit": "bacteria",
+   "marks": 2,
+   "explain": "2 hours = 120 minutes = 6 divisions. 500 × 2⁶ = 500 × 64 = 32 000."
+  },
+  {
+   "id": "0610-124",
+   "t": "21",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why is yeast added to bread dough?",
+   "options": [
+    "It produces lactic acid to flavour the bread",
+    "It respires anaerobically, producing carbon dioxide that makes the dough rise",
+    "It digests starch into protein",
+    "It produces oxygen that makes the dough rise"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Yeast respires anaerobically, producing CO₂ (and ethanol, evaporated during baking); the gas makes the dough rise."
+  }
+ ]
+}

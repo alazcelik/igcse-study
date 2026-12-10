@@ -1,0 +1,2796 @@
+{
+ "code": "0460",
+ "questions": [
+  {
+   "id": "0460-1",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the boundary of a drainage basin called?",
+   "options": [
+    "Confluence",
+    "Tributary",
+    "Watershed",
+    "Floodplain"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The watershed is the high ground forming the edge of a drainage basin."
+  },
+  {
+   "id": "0460-2",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which process describes water moving downwards from the soil into the rock below?",
+   "options": [
+    "Percolation",
+    "Infiltration",
+    "Throughflow",
+    "Overland flow"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Infiltration is water entering the soil; percolation is downward movement from soil into rock."
+  },
+  {
+   "id": "0460-3",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "According to the Bradshaw model, which characteristic decreases downstream?",
+   "options": [
+    "Discharge",
+    "Channel width",
+    "Cross-sectional area",
+    "Gradient"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Gradient, load particle size and channel roughness decrease downstream; discharge, width, depth and area increase."
+  },
+  {
+   "id": "0460-4",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which process of transportation involves small particles bouncing along the river bed?",
+   "options": [
+    "Traction",
+    "Saltation",
+    "Suspension",
+    "Solution"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Saltation is the bouncing movement of small particles."
+  },
+  {
+   "id": "0460-5",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "At a river site, the channel is 8.0 m wide and the mean depth is 0.75 m. The mean velocity is 1.2 m/s. Calculate the discharge.",
+   "answer": 7.2,
+   "tol": 0.01,
+   "unit": "cumecs",
+   "marks": 2,
+   "explain": "Cross-sectional area = 8.0 × 0.75 = 6.0 m². Discharge = 6.0 × 1.2 = 7.2 m³/s (cumecs)."
+  },
+  {
+   "id": "0460-6",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how a waterfall is formed. [5]",
+   "marks": 5,
+   "points": [
+    "Band of hard/resistant rock lies over softer/less resistant rock",
+    "Softer rock is eroded faster (hydraulic action/abrasion)",
+    "Undercutting forms an overhang of hard rock",
+    "Plunge pool formed at base by abrasion/hydraulic action",
+    "Overhang collapses as it is unsupported",
+    "Waterfall retreats upstream leaving a gorge"
+   ],
+   "keywords": [
+    [
+     "hard",
+     "resistant"
+    ],
+    [
+     "soft",
+     "erode"
+    ],
+    [
+     "undercut",
+     "overhang"
+    ],
+    [
+     "plunge pool"
+    ],
+    [
+     "collapse"
+    ],
+    [
+     "retreat",
+     "gorge"
+    ]
+   ],
+   "model": "A waterfall forms where a band of hard, resistant rock lies over softer rock. The river erodes the softer rock more quickly by hydraulic action and abrasion, undercutting the hard rock and leaving an overhang. Swirling water and rocks deepen a plunge pool at the base. Eventually the unsupported overhang collapses, and the process repeats, so the waterfall retreats upstream, leaving a steep-sided gorge."
+  },
+  {
+   "id": "0460-7",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how urbanisation can increase the risk of river flooding. [4]",
+   "marks": 4,
+   "points": [
+    "Impermeable surfaces (concrete, tarmac) replace vegetation/soil",
+    "Less infiltration so more surface/overland flow",
+    "Drains and gutters carry water quickly to the river",
+    "Shorter lag time / higher peak discharge",
+    "Building on floodplain reduces storage / puts property at risk"
+   ],
+   "keywords": [
+    [
+     "impermeable",
+     "concrete",
+     "tarmac"
+    ],
+    [
+     "infiltration",
+     "overland",
+     "surface run"
+    ],
+    [
+     "drain",
+     "gutter",
+     "sewer"
+    ],
+    [
+     "lag time",
+     "peak"
+    ],
+    [
+     "floodplain",
+     "storage"
+    ]
+   ],
+   "model": "Urbanisation replaces fields and woodland with impermeable concrete and tarmac, so rain cannot infiltrate and instead runs off as overland flow. Drains and gutters carry the water rapidly into the river, reducing the lag time and raising the peak discharge, so the river is more likely to burst its banks."
+  },
+  {
+   "id": "0460-8",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Evaluate the use of hard engineering, such as dams and embankments, to manage river flooding. [7]",
+   "marks": 7,
+   "points": [
+    "Dams store water and control discharge – very effective at reducing flood peaks",
+    "Dams can also provide HEP/water supply/recreation",
+    "Embankments/levées raise bank height so channel holds more water",
+    "Very expensive to build and maintain",
+    "Dams trap sediment/flood farmland/displace people; ecosystems harmed",
+    "May move flooding downstream / give false sense of security; can fail in extreme floods",
+    "Soft engineering (afforestation, zoning, warnings) cheaper and more sustainable but less protection for large cities",
+    "Judgement: best depends on cost, value of land protected, combination"
+   ],
+   "keywords": [
+    [
+     "store",
+     "dam",
+     "control"
+    ],
+    [
+     "hep",
+     "electric",
+     "water supply"
+    ],
+    [
+     "embankment",
+     "levee",
+     "levée",
+     "bank height"
+    ],
+    [
+     "expensive",
+     "cost"
+    ],
+    [
+     "sediment",
+     "displace",
+     "ecosystem",
+     "habitat"
+    ],
+    [
+     "downstream",
+     "false sense",
+     "fail"
+    ],
+    [
+     "soft",
+     "afforest",
+     "zoning",
+     "warning"
+    ],
+    [
+     "depend",
+     "combination",
+     "overall"
+    ]
+   ],
+   "model": "Hard engineering can be very effective. A dam stores flood water in a reservoir and releases it slowly, reducing peak discharge, and can also generate HEP. Embankments raise the banks so the channel holds more water, protecting towns. However, these schemes are very expensive to build and maintain. Dams flood valleys, displace people and trap sediment, harming ecosystems, while embankments can speed water downstream and increase flooding elsewhere. They can also give a false sense of security and fail in extreme floods. Soft methods such as floodplain zoning, afforestation and warning systems are cheaper and more sustainable but give less protection to large cities. Overall hard engineering is justified where valuable property is at risk, but works best combined with soft approaches."
+  },
+  {
+   "id": "0460-9",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how fertiliser run-off from farmland can cause the pollution of a river. [4]",
+   "marks": 4,
+   "points": [
+    "Rain washes nitrates/phosphates into the river",
+    "Nutrients cause rapid growth of algae (algal bloom)",
+    "Algae block sunlight; plants die and decompose",
+    "Bacteria decomposing them use up oxygen – fish die (eutrophication)"
+   ],
+   "keywords": [
+    [
+     "nitrate",
+     "phosphate",
+     "fertiliser",
+     "run-off"
+    ],
+    [
+     "algae",
+     "algal"
+    ],
+    [
+     "sunlight",
+     "decompos"
+    ],
+    [
+     "oxygen",
+     "fish",
+     "eutroph"
+    ]
+   ],
+   "model": "Heavy rain washes nitrates and phosphates from fertilised fields into the river. These nutrients cause algae to grow rapidly, forming an algal bloom that blocks sunlight, so water plants die. Bacteria decomposing the dead material use up dissolved oxygen, so fish suffocate – a process called eutrophication."
+  },
+  {
+   "id": "0460-10",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which type of wave has a strong backwash and tends to erode beaches?",
+   "options": [
+    "Constructive",
+    "Refracted",
+    "Destructive",
+    "Tidal"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Destructive waves are high and frequent with strong backwash."
+  },
+  {
+   "id": "0460-11",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the correct order of features formed as a headland is eroded?",
+   "options": [
+    "Cave → arch → stack → stump",
+    "Arch → cave → stack → stump",
+    "Stack → arch → cave → stump",
+    "Cave → stack → arch → stump"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A crack widens into a cave, which breaks through to form an arch; the roof collapses to leave a stack, which is eroded into a stump."
+  },
+  {
+   "id": "0460-12",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which conditions are needed for a tropical storm to form?",
+   "options": [
+    "Directly on the equator where there is no spin",
+    "Cold ocean water near the poles",
+    "Over large land masses in the tropics",
+    "Ocean water above about 26–27°C, between about 5° and 30° from the equator"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Tropical storms need warm oceans (26–27°C+) and enough Coriolis effect, found about 5–30° from the equator."
+  },
+  {
+   "id": "0460-13",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which coastal management method is an example of soft engineering?",
+   "options": [
+    "Sea wall",
+    "Beach nourishment",
+    "Rock armour",
+    "Groynes"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Beach nourishment adds sand to a beach – a soft, natural approach."
+  },
+  {
+   "id": "0460-14",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how longshore drift moves material along a coastline. [4]",
+   "marks": 4,
+   "points": [
+    "Waves approach the coast at an angle (direction of prevailing wind)",
+    "Swash carries material up the beach at an angle",
+    "Backwash carries material straight down the beach (gravity)",
+    "Repeated zigzag movement transports material along the coast"
+   ],
+   "keywords": [
+    [
+     "angle",
+     "prevailing wind"
+    ],
+    [
+     "swash"
+    ],
+    [
+     "backwash",
+     "straight",
+     "gravity"
+    ],
+    [
+     "zigzag",
+     "along"
+    ]
+   ],
+   "model": "Waves approach the coast at an angle because of the prevailing wind. The swash carries sand and shingle up the beach at that angle, but the backwash drags it straight back down the slope under gravity. This is repeated many times, so material moves in a zigzag along the coast."
+  },
+  {
+   "id": "0460-15",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how a spit is formed. [4]",
+   "marks": 4,
+   "points": [
+    "Longshore drift transports material along the coast",
+    "Coastline changes direction (e.g. at a river mouth/bay)",
+    "Material is deposited, building out into the sea as energy falls",
+    "Change in wind direction/waves curves the end – hooked/recurved end",
+    "Sheltered area behind becomes salt marsh"
+   ],
+   "keywords": [
+    [
+     "longshore drift"
+    ],
+    [
+     "change direction",
+     "bend",
+     "river mouth",
+     "estuary"
+    ],
+    [
+     "deposit"
+    ],
+    [
+     "hook",
+     "curve",
+     "recurve"
+    ],
+    [
+     "marsh",
+     "shelter"
+    ]
+   ],
+   "model": "Longshore drift moves sand and shingle along the coast. Where the coastline changes direction, for example at a river mouth, the material continues to be deposited in the sea, building a long ridge outwards. Changes in wind and wave direction can curve the end, forming a hooked spit, and the sheltered water behind it may become a salt marsh."
+  },
+  {
+   "id": "0460-16",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the conditions coral reefs need to grow and explain why they are important. [6]",
+   "marks": 6,
+   "points": [
+    "Warm water (about 18–30°C / above about 18°C)",
+    "Clear water so sunlight reaches algae/photosynthesis",
+    "Shallow water (sunlit)",
+    "Salty water / unpolluted",
+    "Importance: protect coasts by absorbing wave energy",
+    "Importance: high biodiversity / nursery for fish – supports fisheries",
+    "Importance: tourism income / medicines"
+   ],
+   "keywords": [
+    [
+     "warm"
+    ],
+    [
+     "clear",
+     "sunlight",
+     "light"
+    ],
+    [
+     "shallow"
+    ],
+    [
+     "salt",
+     "unpolluted"
+    ],
+    [
+     "protect",
+     "wave energy",
+     "coast"
+    ],
+    [
+     "biodivers",
+     "fish",
+     "habitat"
+    ],
+    [
+     "tourism",
+     "income",
+     "medicine"
+    ]
+   ],
+   "model": "Coral reefs need warm water, usually above about 18°C, that is clear, shallow and salty so that sunlight reaches the algae living in the coral. They are important because they absorb wave energy and protect coastlines from erosion and storm surges, they support very high biodiversity and act as nurseries for fish that local people catch, and they attract tourists, bringing income."
+  },
+  {
+   "id": "0460-17",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why tropical storms can cause great damage in coastal areas. [4]",
+   "marks": 4,
+   "points": [
+    "Strong winds destroy buildings/trees/power lines",
+    "Storm surge – sea level raised so coastal flooding",
+    "Heavy rainfall causes river flooding and landslides",
+    "Low-lying coasts / dense population / poor-quality buildings",
+    "Contaminated water spreads disease"
+   ],
+   "keywords": [
+    [
+     "wind"
+    ],
+    [
+     "storm surge",
+     "surge"
+    ],
+    [
+     "rain",
+     "landslide"
+    ],
+    [
+     "low-lying",
+     "population",
+     "building"
+    ],
+    [
+     "disease",
+     "water"
+    ]
+   ],
+   "model": "Tropical storms bring extremely strong winds that destroy houses and bring down power lines. Low pressure and onshore winds create a storm surge that floods low-lying coasts. Torrential rain causes river flooding and landslides, and damaged water supplies can spread disease."
+  },
+  {
+   "id": "0460-18",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Evaluate the use of sea walls to protect a coastline from erosion. [6]",
+   "marks": 6,
+   "points": [
+    "Sea walls reflect wave energy – very effective at stopping erosion",
+    "Protect valuable property/roads/promenades for tourism",
+    "Long lifespan",
+    "Very expensive to build and maintain",
+    "Reflected waves scour the beach / erosion moved further along coast",
+    "Ugly / restrict beach access",
+    "Judgement – depends on value of land; soft methods/managed retreat may be more sustainable"
+   ],
+   "keywords": [
+    [
+     "reflect",
+     "effective"
+    ],
+    [
+     "property",
+     "road",
+     "tourism",
+     "promenade"
+    ],
+    [
+     "long"
+    ],
+    [
+     "expensive",
+     "cost"
+    ],
+    [
+     "scour",
+     "elsewhere",
+     "further along"
+    ],
+    [
+     "ugly",
+     "access",
+     "visual"
+    ],
+    [
+     "depend",
+     "managed retreat",
+     "soft",
+     "overall"
+    ]
+   ],
+   "model": "Sea walls are very effective at stopping erosion because they reflect wave energy, protecting valuable buildings and roads, and they can include a promenade for tourists. However, they are very expensive to build and maintain, the reflected waves can scour away the beach in front, and erosion may be moved further along the coast. They can also be unattractive. Sea walls are worth building to protect towns with high land values, but for rural coasts managed retreat or beach nourishment is more sustainable."
+  },
+  {
+   "id": "0460-19",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why does Antarctica receive very little precipitation?",
+   "options": [
+    "It is near the equator",
+    "Constant low pressure",
+    "Persistent high pressure with sinking, dry air",
+    "Strong convectional rainfall"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "High pressure means sinking air that does not form clouds, making Antarctica a polar desert."
+  },
+  {
+   "id": "0460-20",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which agreement bans mineral mining in Antarctica?",
+   "options": [
+    "Madrid Protocol",
+    "Kyoto Protocol",
+    "Paris Agreement",
+    "Montreal Protocol"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The Madrid Protocol (1991) bans mineral resource activities and requires environmental impact assessment."
+  },
+  {
+   "id": "0460-21",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is an adaptation of rainforest trees to heavy rainfall?",
+   "options": [
+    "Long tap roots to reach deep water",
+    "Thick bark to resist fire",
+    "Needle-shaped leaves",
+    "Drip-tip leaves"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Drip tips allow water to run off leaves quickly, preventing fungi and algae growth."
+  },
+  {
+   "id": "0460-22",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which layer of the rainforest contains the tallest trees that rise above the rest?",
+   "options": [
+    "Canopy",
+    "Emergent",
+    "Under-canopy",
+    "Shrub layer"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Emergent trees grow above the canopy."
+  },
+  {
+   "id": "0460-23",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why the Antarctic is extremely cold. [4]",
+   "marks": 4,
+   "points": [
+    "High latitude – sun's rays strike at low angle",
+    "Energy spread over large area / passes through more atmosphere",
+    "High albedo – ice and snow reflect sunlight",
+    "Long periods of darkness in winter",
+    "High altitude of ice sheet / katabatic winds"
+   ],
+   "keywords": [
+    [
+     "latitude",
+     "low angle"
+    ],
+    [
+     "spread",
+     "large area",
+     "atmosphere"
+    ],
+    [
+     "albedo",
+     "reflect"
+    ],
+    [
+     "dark",
+     "winter"
+    ],
+    [
+     "altitude",
+     "high",
+     "katabatic"
+    ]
+   ],
+   "model": "Antarctica is at a very high latitude, so the sun's rays hit the surface at a low angle and their energy is spread over a large area after passing through more atmosphere. The white ice and snow have a high albedo, reflecting most of the sunlight. In winter there are months of darkness, and the high altitude of the ice sheet lowers temperatures further."
+  },
+  {
+   "id": "0460-24",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how animals in the Antarctic are adapted to survive the cold. [4]",
+   "marks": 4,
+   "points": [
+    "Thick layer of blubber/fat for insulation",
+    "Dense feathers/fur trap air",
+    "Huddling to share warmth (e.g. penguins)",
+    "Migration away in winter (e.g. whales, many seabirds)",
+    "Small extremities / counter-current blood flow"
+   ],
+   "keywords": [
+    [
+     "blubber",
+     "fat"
+    ],
+    [
+     "feather",
+     "fur"
+    ],
+    [
+     "huddl"
+    ],
+    [
+     "migrat"
+    ],
+    [
+     "extremit",
+     "counter-current",
+     "blood"
+    ]
+   ],
+   "model": "Seals and whales have a thick layer of blubber that insulates them. Penguins have dense, waterproof feathers that trap air, and emperor penguins huddle together in large groups to share warmth. Many whales and seabirds migrate north in winter to avoid the harshest conditions."
+  },
+  {
+   "id": "0460-25",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why deforestation of tropical rainforests leads to soil erosion and infertile soils. [4]",
+   "marks": 4,
+   "points": [
+    "Most nutrients are stored in the vegetation/biomass, not the soil",
+    "Removing trees breaks the nutrient cycle / no leaf litter",
+    "Heavy rain hits bare soil – no interception",
+    "Nutrients washed away (leaching) and soil eroded by run-off",
+    "Roots no longer bind the soil"
+   ],
+   "keywords": [
+    [
+     "biomass",
+     "vegetation",
+     "stored"
+    ],
+    [
+     "nutrient cycle",
+     "leaf litter"
+    ],
+    [
+     "rain",
+     "intercept",
+     "bare"
+    ],
+    [
+     "leach",
+     "washed"
+    ],
+    [
+     "root",
+     "bind"
+    ]
+   ],
+   "model": "In rainforests most nutrients are stored in the vegetation and recycled quickly through leaf litter. When trees are cleared this cycle is broken. Heavy daily rain falls directly onto the bare soil because there is no canopy to intercept it, and no roots hold the soil together, so topsoil is washed away and nutrients are leached, leaving infertile soil."
+  },
+  {
+   "id": "0460-26",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Evaluate ecotourism as a way of managing a tropical rainforest sustainably. [6]",
+   "marks": 6,
+   "points": [
+    "Provides income/jobs for local people so they protect forest rather than log it",
+    "Small numbers of visitors – low environmental impact",
+    "Entry fees fund conservation",
+    "Raises awareness / education",
+    "But visitors still travel by air – emissions; trails, waste and disturbance to wildlife",
+    "Only small scale – cannot replace income from logging/farming",
+    "Judgement – useful when combined with protected areas/selective logging"
+   ],
+   "keywords": [
+    [
+     "income",
+     "job",
+     "local"
+    ],
+    [
+     "small",
+     "low impact"
+    ],
+    [
+     "fee",
+     "fund",
+     "conservation"
+    ],
+    [
+     "awareness",
+     "educat"
+    ],
+    [
+     "emission",
+     "waste",
+     "disturb",
+     "flight"
+    ],
+    [
+     "small scale",
+     "replace"
+    ],
+    [
+     "combin",
+     "overall",
+     "depend"
+    ]
+   ],
+   "model": "Ecotourism provides jobs as guides and in lodges, so local people earn more from keeping the forest than from clearing it, and entry fees can pay for rangers. Visitor numbers are kept small, limiting damage, and tourists learn about conservation. However, visitors usually fly long distances, causing emissions, and trails, waste and noise can disturb wildlife. It only benefits small areas and cannot replace the income from large-scale logging or ranching. Ecotourism is useful but works best alongside protected areas and selective logging."
+  },
+  {
+   "id": "0460-27",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "At which type of plate boundary do plates slide past each other without volcanic activity?",
+   "options": [
+    "Divergent",
+    "Convergent",
+    "Conservative",
+    "Collision"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Conservative (transform) boundaries produce earthquakes but no volcanoes."
+  },
+  {
+   "id": "0460-28",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the point on the Earth's surface directly above the focus of an earthquake?",
+   "options": [
+    "Epicentre",
+    "Fault",
+    "Hypocentre",
+    "Seismograph"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The epicentre is directly above the focus."
+  },
+  {
+   "id": "0460-29",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which volcanic hazard is a fast-moving flow of very hot gas, ash and rock?",
+   "options": [
+    "Lahar",
+    "Lava flow",
+    "Ash fall",
+    "Pyroclastic flow"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Pyroclastic flows are fast and extremely hot; lahars are volcanic mudflows."
+  },
+  {
+   "id": "0460-30",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which type of volcano has gentle slopes and runny basaltic lava?",
+   "options": [
+    "Strato-volcano",
+    "Shield volcano",
+    "Cinder cone",
+    "Composite volcano"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Shield volcanoes form from fluid basaltic lava at divergent boundaries and hotspots."
+  },
+  {
+   "id": "0460-31",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "On the Richter scale each whole number represents ten times more ground shaking. How many times greater is the ground shaking of a magnitude 7 earthquake than a magnitude 4 earthquake?",
+   "answer": 1000,
+   "tol": 0.5,
+   "unit": "times",
+   "marks": 1,
+   "explain": "Difference of 3 whole numbers: 10 × 10 × 10 = 1,000 times."
+  },
+  {
+   "id": "0460-32",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why strong earthquakes and explosive volcanoes occur at destructive (convergent) plate boundaries. [5]",
+   "marks": 5,
+   "points": [
+    "Denser oceanic plate subducts under less dense continental plate",
+    "Friction as plates move causes pressure to build up",
+    "Sudden release of pressure/stress causes earthquakes",
+    "Subducted plate melts in the mantle forming magma",
+    "Magma rises through cracks; it is viscous/gas-rich causing explosive eruptions"
+   ],
+   "keywords": [
+    [
+     "subduct",
+     "denser",
+     "oceanic"
+    ],
+    [
+     "friction",
+     "pressure",
+     "stress"
+    ],
+    [
+     "release",
+     "jolt"
+    ],
+    [
+     "melt",
+     "magma"
+    ],
+    [
+     "viscous",
+     "gas",
+     "explosive",
+     "rise"
+    ]
+   ],
+   "model": "At a destructive boundary the denser oceanic plate is forced under the less dense continental plate. Friction between the plates causes stress to build up, and when it is suddenly released, a strong earthquake occurs. As the oceanic plate descends into the mantle it melts, forming magma that rises through cracks in the crust. This magma is thick and gas-rich, so pressure builds and eruptions are explosive."
+  },
+  {
+   "id": "0460-33",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why many people continue to live near active volcanoes. [4]",
+   "marks": 4,
+   "points": [
+    "Fertile soils from weathered volcanic ash/lava – good farming",
+    "Geothermal energy",
+    "Minerals/precious metals to mine",
+    "Tourism provides jobs/income",
+    "Family ties/poverty – cannot afford to move; eruptions rare/risk seen as low; monitoring makes them feel safe"
+   ],
+   "keywords": [
+    [
+     "fertile",
+     "soil",
+     "farm"
+    ],
+    [
+     "geothermal"
+    ],
+    [
+     "mineral",
+     "mining",
+     "sulphur"
+    ],
+    [
+     "touris"
+    ],
+    [
+     "family",
+     "poor",
+     "afford",
+     "risk",
+     "rare",
+     "monitor"
+    ]
+   ],
+   "model": "Volcanic ash weathers into very fertile soils, so farmers can grow high-yielding crops. Volcanic areas also provide geothermal energy and minerals, and tourists come to see the volcano, creating jobs. Many people are poor or have family ties and cannot afford to move, and because eruptions are rare and the volcano is monitored, they see the risk as low."
+  },
+  {
+   "id": "0460-34",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how buildings can be designed to reduce the effects of earthquakes. [4]",
+   "marks": 4,
+   "points": [
+    "Base isolators/rubber shock absorbers in foundations absorb shaking",
+    "Cross-bracing / steel frames make building flexible/stronger",
+    "Counterweights/dampers on roof reduce sway",
+    "Deep foundations / reinforced concrete",
+    "Shatterproof glass / automatic gas shut-off"
+   ],
+   "keywords": [
+    [
+     "base isolat",
+     "shock absorb",
+     "rubber"
+    ],
+    [
+     "cross-brac",
+     "steel",
+     "frame",
+     "flexib"
+    ],
+    [
+     "counterweight",
+     "damper"
+    ],
+    [
+     "foundation",
+     "reinforc"
+    ],
+    [
+     "glass",
+     "shatter",
+     "gas"
+    ]
+   ],
+   "model": "Base isolators made of rubber and steel are placed between the building and its foundations to absorb shaking. Steel frames with cross-bracing allow the building to bend without collapsing. Tall buildings can have a heavy counterweight or damper in the roof to reduce sway, and shatterproof glass prevents injuries from falling glass."
+  },
+  {
+   "id": "0460-35",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Evaluate the effectiveness of monitoring and prediction in reducing deaths from volcanic eruptions. [6]",
+   "marks": 6,
+   "points": [
+    "Seismometers detect small earthquakes as magma rises",
+    "Tiltmeters/GPS detect swelling of the volcano",
+    "Gas sensors detect changes in sulphur dioxide emissions",
+    "Warnings allow evacuation – saves many lives",
+    "Cannot predict exact time/size of eruption; false alarms reduce trust",
+    "Expensive equipment – poorer countries may lack it; warnings need communication and evacuation plans",
+    "Judgement – effective when combined with planning/evacuation"
+   ],
+   "keywords": [
+    [
+     "seismometer",
+     "earthquake"
+    ],
+    [
+     "tiltmeter",
+     "gps",
+     "swell",
+     "bulg"
+    ],
+    [
+     "gas",
+     "sulphur"
+    ],
+    [
+     "evacuat",
+     "warn"
+    ],
+    [
+     "exact",
+     "false alarm",
+     "trust"
+    ],
+    [
+     "expensive",
+     "poor",
+     "lic"
+    ],
+    [
+     "combin",
+     "planning",
+     "overall"
+    ]
+   ],
+   "model": "Volcanoes give warning signs. Seismometers record small earthquakes as magma rises, tiltmeters and GPS measure the ground swelling, and gas sensors detect increases in sulphur dioxide. These allow scientists to issue warnings so people can be evacuated, saving many lives. However, the exact timing and size of an eruption cannot be predicted, and false alarms may make people ignore later warnings. The equipment is expensive, so poorer countries may have few instruments, and warnings only help if there are evacuation routes and plans. Monitoring is very effective when combined with good planning."
+  },
+  {
+   "id": "0460-36",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "How do ice cores provide evidence of past climate?",
+   "options": [
+    "Ice cores show the number of past volcanic eruptions only",
+    "The colour of the ice shows past rainfall",
+    "Air bubbles trapped in the ice show past carbon dioxide levels and temperatures",
+    "They show past sea levels directly"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Trapped air bubbles preserve samples of past atmosphere, indicating CO₂ levels and temperature."
+  },
+  {
+   "id": "0460-37",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is a natural cause of climate change?",
+   "options": [
+    "Changes in the Earth's orbit (Milankovitch cycles)",
+    "Burning coal",
+    "Cattle farming",
+    "Deforestation"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Milankovitch cycles are natural; the others are human causes."
+  },
+  {
+   "id": "0460-38",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is an example of adaptation to climate change rather than mitigation?",
+   "options": [
+    "Building wind farms",
+    "Capturing carbon from power stations",
+    "Introducing a carbon tax",
+    "Planting drought-resistant crops"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Adaptation reduces the effects of climate change; the others reduce its causes (mitigation)."
+  },
+  {
+   "id": "0460-39",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why does a large volcanic eruption cause short-term global cooling?",
+   "options": [
+    "It releases large amounts of methane",
+    "Ash and sulphur aerosols block incoming sunlight",
+    "It melts ice caps",
+    "It increases sunspot activity"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Aerosols in the stratosphere reflect sunlight for a few years."
+  },
+  {
+   "id": "0460-40",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "A city's mean annual temperature rose from 13.9°C in 1960 to 15.0°C in 2020. Calculate the average rate of increase per decade.",
+   "answer": 0.183,
+   "tol": 0.01,
+   "unit": "°C per decade",
+   "marks": 2,
+   "explain": "Increase = 15.0 − 13.9 = 1.1°C over 6 decades = 0.18°C per decade."
+  },
+  {
+   "id": "0460-41",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the enhanced greenhouse effect. [4]",
+   "marks": 4,
+   "points": [
+    "Short-wave radiation from the sun passes through the atmosphere and heats the Earth",
+    "Earth emits long-wave (infrared) radiation",
+    "Greenhouse gases (CO₂, methane) absorb/trap long-wave radiation",
+    "Human activities (burning fossil fuels, deforestation, farming) increase greenhouse gases",
+    "More heat trapped – global temperatures rise"
+   ],
+   "keywords": [
+    [
+     "short-wave",
+     "sun",
+     "incoming"
+    ],
+    [
+     "long-wave",
+     "infrared"
+    ],
+    [
+     "absorb",
+     "trap"
+    ],
+    [
+     "fossil",
+     "human",
+     "deforest",
+     "farming"
+    ],
+    [
+     "temperature",
+     "warm"
+    ]
+   ],
+   "model": "Short-wave radiation from the sun passes through the atmosphere and heats the Earth's surface, which then gives off long-wave radiation. Greenhouse gases such as carbon dioxide and methane absorb some of this and re-radiate it, keeping the Earth warm. Human activities such as burning fossil fuels and deforestation have increased these gases, so more heat is trapped and global temperatures rise."
+  },
+  {
+   "id": "0460-42",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two ways climate change is causing sea levels to rise. [4]",
+   "marks": 4,
+   "points": [
+    "Thermal expansion – oceans expand as they warm",
+    "Explanation: warmer water takes up more volume",
+    "Melting of land ice/glaciers/ice sheets (Greenland, Antarctica)",
+    "Explanation: meltwater adds water to the oceans (sea ice melting has little effect)"
+   ],
+   "keywords": [
+    [
+     "thermal expansion",
+     "expand"
+    ],
+    [
+     "volume",
+     "warmer water"
+    ],
+    [
+     "glacier",
+     "ice sheet",
+     "land ice",
+     "melt"
+    ],
+    [
+     "add",
+     "meltwater",
+     "runoff"
+    ]
+   ],
+   "model": "First, thermal expansion: as the oceans warm, the water expands and takes up more volume, so sea level rises. Second, glaciers and ice sheets on land, such as those in Greenland, are melting, and the meltwater flows into the sea, adding to its volume."
+  },
+  {
+   "id": "0460-43",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Evaluate whether mitigation is more important than adaptation in responding to climate change. [6]",
+   "marks": 6,
+   "points": [
+    "Mitigation tackles the cause – reduces future warming (renewables, afforestation, carbon tax)",
+    "Benefits are global and long-term",
+    "Needs international cooperation (Paris Agreement) – hard to achieve; costly for poorer countries",
+    "Adaptation protects people now from impacts already happening (sea walls, drought-resistant crops)",
+    "Adaptation is local and can be expensive; poorer countries may not afford it",
+    "Both needed – judgement"
+   ],
+   "keywords": [
+    [
+     "cause",
+     "renewable",
+     "afforest",
+     "carbon"
+    ],
+    [
+     "global",
+     "long-term"
+    ],
+    [
+     "cooperat",
+     "paris",
+     "agreement"
+    ],
+    [
+     "protect",
+     "sea wall",
+     "drought"
+    ],
+    [
+     "local",
+     "expensive",
+     "afford"
+    ],
+    [
+     "both",
+     "overall",
+     "judgement"
+    ]
+   ],
+   "model": "Mitigation, such as switching to renewable energy and planting forests, tackles the cause of climate change and reduces future warming worldwide, so in the long term it is vital. However, it needs international cooperation, as in the Paris Agreement, which is hard to achieve, and some warming is already unavoidable. Adaptation, such as sea walls and drought-resistant crops, protects people now from impacts already happening, but it is local and can be expensive, so poorer countries may not afford it. Overall, mitigation is more important in the long run, but both are needed because adaptation saves lives today."
+  },
+  {
+   "id": "0460-44",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "In which stage of the demographic transition model does the death rate fall rapidly while the birth rate stays high?",
+   "options": [
+    "Stage 1",
+    "Stage 4",
+    "Stage 2",
+    "Stage 5"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Stage 2: improvements in health and food reduce the death rate, causing rapid growth."
+  },
+  {
+   "id": "0460-45",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "A person who has applied for protection in another country and is waiting for a decision is:",
+   "options": [
+    "An asylum seeker",
+    "A refugee",
+    "An economic migrant",
+    "An internal migrant"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "An asylum seeker awaits a decision on refugee status."
+  },
+  {
+   "id": "0460-46",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the approximate replacement level fertility rate?",
+   "options": [
+    "1.1",
+    "4.5",
+    "3.1",
+    "2.1"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "About 2.1 children per woman replaces the parents and allows for some child deaths."
+  },
+  {
+   "id": "0460-47",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Country P has a birth rate of 31 per 1,000 and a death rate of 9 per 1,000. Calculate its rate of natural increase as a percentage.",
+   "answer": 2.2,
+   "tol": 0.01,
+   "unit": "%",
+   "marks": 2,
+   "explain": "Natural increase = 31 − 9 = 22 per 1,000 = 2.2%."
+  },
+  {
+   "id": "0460-48",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "A country has 4.2 million people aged 0–14, 10.5 million aged 15–64 and 2.4 million aged 65 and over. Calculate the dependency ratio.",
+   "answer": 62.86,
+   "tol": 0.1,
+   "unit": "",
+   "marks": 2,
+   "explain": "Dependency ratio = (4.2 + 2.4) ÷ 10.5 × 100 = 62.9."
+  },
+  {
+   "id": "0460-49",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why birth rates usually fall as countries develop. [5]",
+   "marks": 5,
+   "points": [
+    "Better education for women – careers, marry later",
+    "Wider availability of contraception/family planning",
+    "Lower infant mortality – fewer children needed",
+    "Urbanisation – children cost more/less needed for farm work",
+    "Pensions mean children not needed for old-age support",
+    "Cost of raising children rises"
+   ],
+   "keywords": [
+    [
+     "education",
+     "women",
+     "career"
+    ],
+    [
+     "contracept",
+     "family planning"
+    ],
+    [
+     "infant mortality"
+    ],
+    [
+     "urban",
+     "farm",
+     "labour"
+    ],
+    [
+     "pension",
+     "old age"
+    ],
+    [
+     "cost"
+    ]
+   ],
+   "model": "As countries develop, more women are educated and have careers, so they marry later and have fewer children. Contraception becomes widely available. Falling infant mortality means parents no longer need many children to ensure some survive. In cities, children are expensive to raise and are not needed to work on farms, and pensions mean parents do not depend on children in old age."
+  },
+  {
+   "id": "0460-50",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two problems and one opportunity of a youthful population. [6]",
+   "marks": 6,
+   "points": [
+    "Problem: high cost of schools and education",
+    "Problem: pressure on healthcare (child/maternal health)",
+    "Problem: not enough jobs when young people reach working age – unemployment",
+    "Problem: high dependency – fewer workers support many children",
+    "Opportunity: large future workforce",
+    "Opportunity: attracts investment / future taxpayers / demographic dividend"
+   ],
+   "keywords": [
+    [
+     "school",
+     "education"
+    ],
+    [
+     "health",
+     "maternal",
+     "child"
+    ],
+    [
+     "job",
+     "unemploy"
+    ],
+    [
+     "dependen"
+    ],
+    [
+     "workforce",
+     "labour"
+    ],
+    [
+     "invest",
+     "taxpayer",
+     "dividend"
+    ]
+   ],
+   "model": "One problem is the high cost of providing enough schools and teachers for so many children. Another is that, when these children reach working age, there may not be enough jobs, causing unemployment. However, a youthful population provides a large future workforce that can attract investment and boost economic growth."
+  },
+  {
+   "id": "0460-51",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the impacts of emigration on the country of origin. [5]",
+   "marks": 5,
+   "points": [
+    "Positive: remittances sent home raise family incomes",
+    "Positive: reduces unemployment/pressure on services",
+    "Positive: returning migrants bring skills/ideas",
+    "Negative: loss of young, skilled workers (brain drain)",
+    "Negative: ageing population left behind / elderly dependants",
+    "Negative: gender imbalance / families split / farms abandoned"
+   ],
+   "keywords": [
+    [
+     "remittance"
+    ],
+    [
+     "unemploy",
+     "pressure"
+    ],
+    [
+     "skill",
+     "return"
+    ],
+    [
+     "brain drain",
+     "skilled",
+     "young"
+    ],
+    [
+     "ageing",
+     "elderly"
+    ],
+    [
+     "gender",
+     "family",
+     "abandon"
+    ]
+   ],
+   "model": "Emigration brings benefits to the origin country: migrants send remittances home, raising family incomes, and unemployment and pressure on services fall. Returning migrants may bring new skills. However, it often loses young and skilled people such as doctors and engineers (brain drain), leaving an ageing population, and families may be split up, with farms short of labour."
+  },
+  {
+   "id": "0460-52",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Evaluate the success of anti-natalist population policies. [6]",
+   "marks": 6,
+   "points": [
+    "Can reduce birth rate quickly (e.g. China's one-child policy prevented many births)",
+    "Reduces pressure on resources/services, helps raise living standards",
+    "Can cause ageing population/future labour shortages",
+    "Gender imbalance where sons preferred",
+    "Human rights concerns / unpopular / hard to enforce",
+    "Voluntary approaches (education, contraception) may be more acceptable/sustainable",
+    "Judgement"
+   ],
+   "keywords": [
+    [
+     "reduce birth",
+     "one-child",
+     "fewer birth"
+    ],
+    [
+     "resource",
+     "living standard",
+     "pressure"
+    ],
+    [
+     "ageing",
+     "labour shortage"
+    ],
+    [
+     "gender",
+     "sons",
+     "boys"
+    ],
+    [
+     "rights",
+     "unpopular",
+     "enforce"
+    ],
+    [
+     "voluntary",
+     "education",
+     "contracept"
+    ],
+    [
+     "overall",
+     "depend",
+     "judgement"
+    ]
+   ],
+   "model": "Anti-natalist policies can reduce birth rates quickly; China's one-child policy prevented millions of births, reducing pressure on food, housing and services and helping raise living standards. However, it led to a rapidly ageing population and future labour shortages, and a preference for sons caused a gender imbalance. Strict policies raise human-rights concerns and are hard to enforce. Voluntary approaches such as educating women and providing contraception are slower but more acceptable. Overall, such policies can succeed in lowering growth but often create new problems."
+  },
+  {
+   "id": "0460-53",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is urbanisation?",
+   "options": [
+    "The growth of the physical area of a city",
+    "An increase in the proportion of people living in urban areas",
+    "The movement of people from cities to rural areas",
+    "The redevelopment of city centres"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Urbanisation is the increasing proportion of a population living in towns and cities."
+  },
+  {
+   "id": "0460-54",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is an example of a rural push factor?",
+   "options": [
+    "Better healthcare in the city",
+    "More jobs in factories",
+    "Drought causing crop failure",
+    "Bright lights and entertainment"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Push factors drive people away from rural areas."
+  },
+  {
+   "id": "0460-55",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "A scheme where the authorities provide plots of land with basic water, sanitation and electricity for people to build their own homes is:",
+   "options": [
+    "A site-and-service scheme",
+    "A green belt",
+    "Brownfield redevelopment",
+    "A new town"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Site-and-service schemes give basic infrastructure; residents build homes."
+  },
+  {
+   "id": "0460-56",
+   "t": "7",
+   "ext": false,
+   "type": "num",
+   "q": "A city's population grew from 2.4 million in 2000 to 3.6 million in 2025. Calculate the percentage increase.",
+   "answer": 50,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "(3.6 − 2.4) ÷ 2.4 × 100 = 50%."
+  },
+  {
+   "id": "0460-57",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why cities in many low-income countries are growing rapidly. [5]",
+   "marks": 5,
+   "points": [
+    "Rural–urban migration",
+    "Rural push: poverty, lack of services, drought, mechanisation",
+    "Urban pull: jobs, higher wages, schools, healthcare",
+    "Natural increase – young migrants have children / high birth rate",
+    "Better healthcare in cities lowers death rate"
+   ],
+   "keywords": [
+    [
+     "rural-urban",
+     "rural–urban",
+     "migration"
+    ],
+    [
+     "poverty",
+     "drought",
+     "mechanis",
+     "lack"
+    ],
+    [
+     "job",
+     "wage",
+     "school",
+     "health"
+    ],
+    [
+     "natural increase",
+     "young",
+     "birth"
+    ],
+    [
+     "death rate"
+    ]
+   ],
+   "model": "Cities in low-income countries grow rapidly mainly because of rural–urban migration. People are pushed from rural areas by poverty, drought and lack of services, and pulled to cities by the hope of jobs, higher wages, schools and hospitals. Most migrants are young adults, so they have children in the city, giving high natural increase, while better healthcare lowers the death rate."
+  },
+  {
+   "id": "0460-58",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the problems faced by people living in informal (squatter) settlements. [5]",
+   "marks": 5,
+   "points": [
+    "Lack of clean water / shared standpipes",
+    "Poor sanitation – disease spread",
+    "Overcrowded, poorly built homes – fire/collapse risk",
+    "Often on hazardous land – floodplains/steep slopes",
+    "No legal tenure – risk of eviction",
+    "Unemployment / informal low-paid work",
+    "Crime, lack of schools/healthcare, no electricity"
+   ],
+   "keywords": [
+    [
+     "water"
+    ],
+    [
+     "sanitation",
+     "sewage",
+     "disease"
+    ],
+    [
+     "overcrowd",
+     "fire",
+     "collapse"
+    ],
+    [
+     "flood",
+     "slope",
+     "hazard"
+    ],
+    [
+     "eviction",
+     "tenure",
+     "legal"
+    ],
+    [
+     "unemploy",
+     "informal",
+     "low-paid"
+    ],
+    [
+     "crime",
+     "school",
+     "electric"
+    ]
+   ],
+   "model": "People in informal settlements often lack clean water and must queue at shared standpipes. Poor sanitation means sewage flows in open channels, spreading diseases such as cholera. Homes are overcrowded and built from scrap materials, so fires spread quickly. Many settlements are on floodplains or steep slopes, and residents have no legal right to the land so may be evicted. Many people work in the informal sector for low, irregular pay."
+  },
+  {
+   "id": "0460-59",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how a city can be made more sustainable. [5]",
+   "marks": 5,
+   "points": [
+    "Efficient public transport/mass transit (bus rapid transit) – reduces car use and emissions",
+    "Cycle lanes / pedestrian zones",
+    "Green spaces/urban trees",
+    "Renewable energy / energy-efficient buildings",
+    "Recycling / waste reduction",
+    "Brownfield redevelopment to stop sprawl",
+    "Community involvement"
+   ],
+   "keywords": [
+    [
+     "public transport",
+     "mass transit",
+     "bus",
+     "tram",
+     "metro"
+    ],
+    [
+     "cycl",
+     "pedestrian",
+     "walk"
+    ],
+    [
+     "green space",
+     "park",
+     "tree"
+    ],
+    [
+     "renewable",
+     "solar",
+     "efficien"
+    ],
+    [
+     "recycl",
+     "waste"
+    ],
+    [
+     "brownfield",
+     "sprawl"
+    ],
+    [
+     "communit"
+    ]
+   ],
+   "model": "A city can become more sustainable by investing in mass transit, such as bus rapid transit, which reduces car use, congestion and air pollution, and by adding cycle lanes. Green spaces and street trees improve air quality and reduce heat. Buildings can use solar panels and insulation to cut energy use, and recycling schemes reduce waste sent to landfill. Redeveloping brownfield sites stops sprawl into the countryside."
+  },
+  {
+   "id": "0460-60",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the impacts of urban sprawl on the rural–urban fringe. [4]",
+   "marks": 4,
+   "points": [
+    "Loss of farmland/countryside",
+    "Loss of wildlife habitats",
+    "More car use – congestion and pollution",
+    "New housing/business parks/retail parks provide jobs and homes",
+    "Increased land values / rural character lost"
+   ],
+   "keywords": [
+    [
+     "farmland",
+     "countryside"
+    ],
+    [
+     "habitat",
+     "wildlife"
+    ],
+    [
+     "car",
+     "congest",
+     "pollution"
+    ],
+    [
+     "housing",
+     "business park",
+     "retail",
+     "job"
+    ],
+    [
+     "land value",
+     "character"
+    ]
+   ],
+   "model": "Urban sprawl replaces farmland and countryside with housing estates, business parks and retail parks. This destroys wildlife habitats and increases car use as people commute, causing congestion and pollution. However, it provides new homes and jobs."
+  },
+  {
+   "id": "0460-61",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is a social indicator of development?",
+   "options": [
+    "GNI per capita",
+    "Value of exports",
+    "GDP",
+    "Infant mortality rate"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Infant mortality is a social (health) indicator; the others are economic."
+  },
+  {
+   "id": "0460-62",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why can GNI per capita be a misleading indicator of development?",
+   "options": [
+    "It measures life expectancy",
+    "It is an average and hides inequality",
+    "It includes literacy rates",
+    "It is always given in local currency"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "An average hides how income is distributed."
+  },
+  {
+   "id": "0460-63",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Aid given by one government directly to another government is called:",
+   "options": [
+    "Multilateral aid",
+    "NGO aid",
+    "Bilateral aid",
+    "Emergency aid"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Bilateral aid is from one country to another."
+  },
+  {
+   "id": "0460-64",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is an example of appropriate (intermediate) technology?",
+   "options": [
+    "A hand-operated water pump maintained by villagers",
+    "A large hydroelectric dam",
+    "A nuclear power station",
+    "An automated car factory"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Appropriate technology is affordable, simple and maintained locally."
+  },
+  {
+   "id": "0460-65",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how physical factors can contribute to a country's low level of development. [5]",
+   "marks": 5,
+   "points": [
+    "Being landlocked – higher transport costs for trade",
+    "Natural hazards (earthquakes, floods, droughts) destroy infrastructure/crops",
+    "Unreliable climate/drought – food shortages",
+    "Tropical diseases (malaria) reduce workforce productivity",
+    "Few natural resources / poor soils"
+   ],
+   "keywords": [
+    [
+     "landlocked",
+     "port",
+     "coast"
+    ],
+    [
+     "hazard",
+     "earthquake",
+     "flood",
+     "cyclone"
+    ],
+    [
+     "drought",
+     "climate",
+     "rain"
+    ],
+    [
+     "disease",
+     "malaria"
+    ],
+    [
+     "resource",
+     "soil"
+    ]
+   ],
+   "model": "A landlocked country has no ports, so exporting and importing goods is expensive, limiting trade. Frequent natural hazards such as floods and droughts destroy crops, homes and roads, so money must be spent on rebuilding rather than development. Tropical diseases such as malaria reduce the number of people able to work, and poor soils or few natural resources limit income."
+  },
+  {
+   "id": "0460-66",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the difference between standard of living and quality of life. [3]",
+   "marks": 3,
+   "points": [
+    "Standard of living: material wealth – income, goods, housing",
+    "Quality of life: wider wellbeing – health, happiness, safety, environment, freedom",
+    "Quality of life harder to measure / a person can have high standard of living but poor quality of life"
+   ],
+   "keywords": [
+    [
+     "material",
+     "income",
+     "wealth",
+     "goods"
+    ],
+    [
+     "wellbeing",
+     "happiness",
+     "health",
+     "safety",
+     "freedom"
+    ],
+    [
+     "measure",
+     "can have"
+    ]
+   ],
+   "model": "Standard of living refers to material wealth, such as income, possessions and housing. Quality of life is broader and includes wellbeing – health, safety, freedom, a clean environment and happiness. A person can have a high income but a poor quality of life, for example if they live in a polluted, unsafe city."
+  },
+  {
+   "id": "0460-67",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Evaluate the role of international aid in reducing the development gap. [6]",
+   "marks": 6,
+   "points": [
+    "Emergency aid saves lives after disasters",
+    "Long-term aid builds schools, clinics, wells, infrastructure – improves development",
+    "Training/appropriate technology builds local skills – sustainable",
+    "Tied aid – must buy donor's goods; benefits donor",
+    "Corruption – may not reach the poorest",
+    "Dependency on aid",
+    "Judgement – best when long-term, untied, locally managed (NGO/community projects)"
+   ],
+   "keywords": [
+    [
+     "emergency",
+     "disaster",
+     "save"
+    ],
+    [
+     "school",
+     "clinic",
+     "well",
+     "infrastructure"
+    ],
+    [
+     "training",
+     "appropriate",
+     "skill"
+    ],
+    [
+     "tied"
+    ],
+    [
+     "corrupt",
+     "not reach"
+    ],
+    [
+     "dependen"
+    ],
+    [
+     "overall",
+     "judgement",
+     "depend"
+    ]
+   ],
+   "model": "Emergency aid saves lives after disasters, and long-term aid can build schools, clinics and wells that improve health and education. Projects using appropriate technology and training build local skills, so benefits last. However, tied aid forces recipients to buy goods from the donor, corruption may prevent aid reaching the poorest, and long-term reliance may create dependency. Aid can help reduce the development gap, but it is most effective when it is long-term, untied and managed with local communities, alongside fairer trade."
+  },
+  {
+   "id": "0460-68",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how fair trade can help farmers in lower-income countries. [4]",
+   "marks": 4,
+   "points": [
+    "Guaranteed minimum price – protects against falling world prices",
+    "Stable income allows planning/investment",
+    "Fair trade premium invested in community projects (schools, clean water)",
+    "Better working conditions / no child labour",
+    "Cooperatives give farmers more bargaining power"
+   ],
+   "keywords": [
+    [
+     "minimum price",
+     "guarantee"
+    ],
+    [
+     "stable",
+     "plan",
+     "invest"
+    ],
+    [
+     "premium",
+     "communit",
+     "school",
+     "water"
+    ],
+    [
+     "condition",
+     "child labour"
+    ],
+    [
+     "cooperative",
+     "bargain"
+    ]
+   ],
+   "model": "Fair trade guarantees farmers a minimum price, protecting them when world prices fall, so they have a stable income and can plan and invest in their farms. An extra premium is paid that communities spend on projects such as schools and clean water, and farmers must provide fair working conditions."
+  },
+  {
+   "id": "0460-69",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Software developers and research scientists work in which sector?",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Tertiary",
+    "Quaternary"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "The quaternary sector involves knowledge, research and information technology."
+  },
+  {
+   "id": "0460-70",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "In the Butler model, which stage follows consolidation?",
+   "options": [
+    "Exploration",
+    "Stagnation",
+    "Involvement",
+    "Development"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Exploration → involvement → development → consolidation → stagnation → decline or rejuvenation."
+  },
+  {
+   "id": "0460-71",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is economic 'leakage' in tourism?",
+   "options": [
+    "Water leaking from hotel pipes",
+    "Tourists spending money in local shops",
+    "Profits leaving the host country, e.g. to foreign-owned hotel chains",
+    "Taxes collected from tourists"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Leakage is money that flows out of the local economy."
+  },
+  {
+   "id": "0460-72",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which factor has most helped TNCs locate factories in distant countries?",
+   "options": [
+    "Containerisation and cheaper shipping",
+    "Rising import tariffs",
+    "Higher fuel prices",
+    "Slower internet connections"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Containerisation greatly reduced the cost of transporting goods worldwide."
+  },
+  {
+   "id": "0460-73",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "A country's employment structure is: primary 12%, secondary 23%, tertiary 51% and quaternary. Calculate the percentage employed in the quaternary sector.",
+   "answer": 14,
+   "tol": 0.01,
+   "unit": "%",
+   "marks": 1,
+   "explain": "100 − 12 − 23 − 51 = 14%."
+  },
+  {
+   "id": "0460-74",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "Tourist arrivals in an island country rose from 1.8 million to 2.7 million in five years. Calculate the percentage increase.",
+   "answer": 50,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "(2.7 − 1.8) ÷ 1.8 × 100 = 50%."
+  },
+  {
+   "id": "0460-75",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why employment structure changes as a country develops. [5]",
+   "marks": 5,
+   "points": [
+    "Mechanisation of farming reduces need for primary workers",
+    "Industrialisation creates manufacturing (secondary) jobs",
+    "Rising incomes increase demand for services (tertiary) – health, education, leisure",
+    "Education/skills allow quaternary jobs (research, IT)",
+    "In HICs manufacturing moves abroad to cheaper locations (deindustrialisation)"
+   ],
+   "keywords": [
+    [
+     "mechanis",
+     "machine",
+     "farm"
+    ],
+    [
+     "industrial",
+     "manufactur",
+     "factor"
+    ],
+    [
+     "income",
+     "service",
+     "tertiary"
+    ],
+    [
+     "education",
+     "quaternary",
+     "research",
+     "computing"
+    ],
+    [
+     "abroad",
+     "deindustrial",
+     "cheaper"
+    ]
+   ],
+   "model": "In low-income countries most people work in farming. As the country develops, farming becomes mechanised so fewer primary workers are needed, and industrialisation creates factory jobs in the secondary sector. As incomes rise, people demand more services such as healthcare, education and leisure, so tertiary employment grows. In high-income countries, better education allows quaternary jobs in research and IT, while manufacturing often moves abroad to cheaper locations."
+  },
+  {
+   "id": "0460-76",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why TNCs often locate their factories in lower-income countries. [4]",
+   "marks": 4,
+   "points": [
+    "Cheap labour / lower wages",
+    "Cheap land/rent",
+    "Government incentives – tax breaks, grants, export processing zones",
+    "Fewer regulations (environmental/labour laws)",
+    "Access to raw materials / growing markets / avoid trade barriers"
+   ],
+   "keywords": [
+    [
+     "cheap labour",
+     "low wage",
+     "lower wage"
+    ],
+    [
+     "land",
+     "rent"
+    ],
+    [
+     "incentive",
+     "tax",
+     "grant",
+     "zone"
+    ],
+    [
+     "regulation",
+     "law"
+    ],
+    [
+     "raw material",
+     "market",
+     "barrier"
+    ]
+   ],
+   "model": "TNCs locate factories in lower-income countries mainly because wages are much lower, reducing production costs. Land is also cheap, and governments offer incentives such as tax breaks in special economic zones. Environmental and labour regulations may be less strict, and the location may give access to raw materials or growing markets."
+  },
+  {
+   "id": "0460-77",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the negative impacts of mass tourism on a coastal destination. [5]",
+   "marks": 5,
+   "points": [
+    "Seasonal, low-paid jobs",
+    "Leakage of profits to foreign companies",
+    "Pollution – sewage, litter, noise",
+    "Erosion/damage to dunes, coral reefs, habitats",
+    "Water shortages as hotels use large amounts",
+    "Loss of local culture / rising prices for locals / congestion"
+   ],
+   "keywords": [
+    [
+     "seasonal",
+     "low-paid",
+     "low paid"
+    ],
+    [
+     "leakage",
+     "foreign"
+    ],
+    [
+     "pollution",
+     "sewage",
+     "litter"
+    ],
+    [
+     "erosion",
+     "coral",
+     "dune",
+     "habitat"
+    ],
+    [
+     "water"
+    ],
+    [
+     "culture",
+     "price",
+     "congest"
+    ]
+   ],
+   "model": "Many tourism jobs are seasonal and low-paid, so local workers may be unemployed for part of the year, and much of the profit leaks to foreign-owned hotel chains. Hotels release sewage and litter onto beaches and into the sea, damaging coral reefs, and trampling erodes sand dunes. Hotels and swimming pools use large amounts of water, causing shortages for local people, and traditional culture may be lost."
+  },
+  {
+   "id": "0460-78",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "Evaluate whether the benefits of TNCs outweigh the problems for a host country. [6]",
+   "marks": 6,
+   "points": [
+    "Benefit: jobs and higher wages than local alternatives",
+    "Benefit: investment in infrastructure, skills/training, technology",
+    "Benefit: tax revenue and exports",
+    "Problem: low wages/poor conditions/long hours",
+    "Problem: profits sent back to home country",
+    "Problem: pollution / local firms out-competed / may leave suddenly",
+    "Judgement depending on regulation/type of TNC"
+   ],
+   "keywords": [
+    [
+     "job",
+     "wage"
+    ],
+    [
+     "infrastructure",
+     "skill",
+     "training",
+     "technolog"
+    ],
+    [
+     "tax",
+     "export"
+    ],
+    [
+     "poor condition",
+     "long hours",
+     "exploit"
+    ],
+    [
+     "profit",
+     "home country",
+     "leak"
+    ],
+    [
+     "pollution",
+     "local firm",
+     "leave"
+    ],
+    [
+     "overall",
+     "depend",
+     "judgement"
+    ]
+   ],
+   "model": "TNCs create many jobs, often paying more than local farm work, and bring investment, new technology and training. They also pay taxes and boost exports. However, wages can be low and working conditions poor, much of the profit goes back to the home country, factories may pollute rivers and air, and local firms can be out-competed. TNCs may also close factories suddenly if costs become cheaper elsewhere. On balance, the benefits can outweigh the problems if the host government enforces labour and environmental laws and encourages links with local suppliers."
+  },
+  {
+   "id": "0460-79",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Growing plants with their roots in a nutrient-rich water solution, without soil, is called:",
+   "options": [
+    "Aeroponics",
+    "Irrigation",
+    "Aquaponics",
+    "Hydroponics"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Hydroponics uses nutrient solution; aeroponics mists the roots; aquaponics uses fish waste."
+  },
+  {
+   "id": "0460-80",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is a renewable energy source?",
+   "options": [
+    "Natural gas",
+    "Geothermal",
+    "Coal",
+    "Uranium (nuclear)"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Geothermal heat is continuously replenished."
+  },
+  {
+   "id": "0460-81",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which method reduces soil erosion on steep hillsides?",
+   "options": [
+    "Monoculture",
+    "Overgrazing",
+    "Terracing",
+    "Removing hedgerows"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Terraces create flat steps that slow run-off."
+  },
+  {
+   "id": "0460-82",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "Fuelwood is considered a renewable resource only when:",
+   "options": [
+    "Trees are replanted at least as fast as they are cut",
+    "It is burned slowly",
+    "It is used for cooking",
+    "It is imported"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Fuelwood is renewable only if harvesting is matched by regrowth."
+  },
+  {
+   "id": "0460-83",
+   "t": "10",
+   "ext": false,
+   "type": "num",
+   "q": "In a country's energy mix, coal provides 18%, natural gas 34%, oil 22% and renewables the rest. Calculate the percentage supplied by fossil fuels.",
+   "answer": 74,
+   "tol": 0.01,
+   "unit": "%",
+   "marks": 1,
+   "explain": "18 + 34 + 22 = 74%."
+  },
+  {
+   "id": "0460-84",
+   "t": "10",
+   "ext": false,
+   "type": "num",
+   "q": "After an irrigation project, maize yields rose from 2.5 to 4.1 tonnes per hectare. Calculate the percentage increase.",
+   "answer": 64,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 2,
+   "explain": "(4.1 − 2.5) ÷ 2.5 × 100 = 64%."
+  },
+  {
+   "id": "0460-85",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why some countries experience food insecurity. [5]",
+   "marks": 5,
+   "points": [
+    "Drought/unreliable rainfall/climate change reduce harvests",
+    "Pests and diseases destroy crops/animals",
+    "Conflict disrupts farming and food distribution",
+    "Poverty – people cannot afford food",
+    "Poor infrastructure/storage – food wasted or cannot reach markets",
+    "Soil erosion/desertification",
+    "Land used for cash/biofuel crops instead of food"
+   ],
+   "keywords": [
+    [
+     "drought",
+     "rain",
+     "climate"
+    ],
+    [
+     "pest",
+     "disease",
+     "locust"
+    ],
+    [
+     "conflict",
+     "war"
+    ],
+    [
+     "poverty",
+     "afford"
+    ],
+    [
+     "infrastructure",
+     "storage",
+     "road"
+    ],
+    [
+     "soil",
+     "desertif"
+    ],
+    [
+     "cash crop",
+     "biofuel"
+    ]
+   ],
+   "model": "Food insecurity occurs when drought or unreliable rainfall causes harvests to fail, and pests such as locusts destroy crops. Conflict stops farmers planting and blocks food deliveries. Many people are too poor to buy enough food even when it is available, poor roads and storage mean food rots before reaching markets, and land may be used for export cash crops rather than food."
+  },
+  {
+   "id": "0460-86",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Evaluate the use of the Green Revolution and GM crops to increase food supply. [6]",
+   "marks": 6,
+   "points": [
+    "High-yield varieties greatly increase output per hectare",
+    "GM crops can resist pests/drought – fewer losses",
+    "Can feed growing populations / reduce imports",
+    "Need fertilisers, pesticides and irrigation – expensive, debt for poor farmers",
+    "Environmental problems – water use, pollution, loss of biodiversity",
+    "Benefits richer farmers more / seeds bought each year / health or ethical concerns",
+    "Judgement"
+   ],
+   "keywords": [
+    [
+     "yield",
+     "output"
+    ],
+    [
+     "resist",
+     "pest",
+     "drought"
+    ],
+    [
+     "feed",
+     "population"
+    ],
+    [
+     "fertiliser",
+     "irrigat",
+     "debt",
+     "expensive"
+    ],
+    [
+     "pollution",
+     "water",
+     "biodivers"
+    ],
+    [
+     "rich",
+     "seed",
+     "ethical",
+     "concern"
+    ],
+    [
+     "overall",
+     "judgement",
+     "depend"
+    ]
+   ],
+   "model": "Green Revolution high-yield varieties have greatly increased output per hectare, helping countries feed growing populations, and GM crops can resist pests or drought, reducing losses. However, these crops need fertilisers, pesticides and irrigation, which are expensive and can push poor farmers into debt; they also pollute water, use large amounts of water and reduce biodiversity. Richer farmers usually benefit most, and some people have health or ethical concerns about GM food. Overall they increase supply significantly but must be combined with sustainable practices and support for small farmers."
+  },
+  {
+   "id": "0460-87",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Compare the advantages and disadvantages of wind power and coal as sources of electricity. [6]",
+   "marks": 6,
+   "points": [
+    "Wind: renewable – will not run out",
+    "Wind: no greenhouse gas emissions when operating / cheap to run",
+    "Wind: unreliable – depends on wind speed; needs backup/storage",
+    "Wind: visual/noise impact, bird deaths, large area",
+    "Coal: reliable, constant output, existing infrastructure, relatively cheap",
+    "Coal: non-renewable and high CO₂ emissions / air pollution / mining damage"
+   ],
+   "keywords": [
+    [
+     "renewable",
+     "run out"
+    ],
+    [
+     "emission",
+     "clean",
+     "cheap to run"
+    ],
+    [
+     "unreliable",
+     "wind speed",
+     "intermittent"
+    ],
+    [
+     "visual",
+     "noise",
+     "bird"
+    ],
+    [
+     "reliable",
+     "constant",
+     "cheap"
+    ],
+    [
+     "non-renewable",
+     "carbon",
+     "co2",
+     "co₂",
+     "pollution"
+    ]
+   ],
+   "model": "Wind power is renewable and produces no greenhouse gases once built, and running costs are low. However, output is unreliable because it depends on wind speed, so backup or storage is needed, and turbines can be noisy, spoil views and kill birds. Coal provides a reliable, constant supply using established power stations, but it is non-renewable, emits large amounts of carbon dioxide and air pollutants, and mining damages landscapes."
+  },
+  {
+   "id": "0460-88",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why global demand for energy is increasing. [4]",
+   "marks": 4,
+   "points": [
+    "Population growth – more people need energy",
+    "Economic development/industrialisation – more factories",
+    "Rising incomes – more cars, appliances, air conditioning",
+    "Technology/digital devices/data centres",
+    "Urbanisation"
+   ],
+   "keywords": [
+    [
+     "population"
+    ],
+    [
+     "develop",
+     "industr",
+     "factor"
+    ],
+    [
+     "income",
+     "car",
+     "appliance",
+     "air con"
+    ],
+    [
+     "technolog",
+     "device",
+     "data"
+    ],
+    [
+     "urban"
+    ]
+   ],
+   "model": "Global energy demand is rising because the world population is growing, so more people need power. Countries such as those in Asia are industrialising, so factories use more energy. As incomes rise, people buy cars, fridges and air conditioners, and new technology such as data centres also uses large amounts of electricity."
+  },
+  {
+   "id": "0460-89",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "On a map with a scale of 1:50 000, how many centimetres represent 1 km?",
+   "options": [
+    "1 cm",
+    "5 cm",
+    "4 cm",
+    "2 cm"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "1 km = 100,000 cm; 100,000 ÷ 50,000 = 2 cm."
+  },
+  {
+   "id": "0460-90",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which sampling method chooses a point every 10 metres along a transect?",
+   "options": [
+    "Random",
+    "Systematic",
+    "Stratified",
+    "Opportunistic"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Sampling at regular intervals is systematic."
+  },
+  {
+   "id": "0460-91",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "When giving a grid reference, which value is given first?",
+   "options": [
+    "Northing",
+    "Height",
+    "Easting",
+    "Bearing"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Eastings (along the corridor) come before northings (up the stairs)."
+  },
+  {
+   "id": "0460-92",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the main purpose of a pilot survey?",
+   "options": [
+    "To test the methods and questions before the main investigation",
+    "To collect all the final data",
+    "To present the results",
+    "To write the conclusion"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A pilot survey checks methods work before the main data collection."
+  },
+  {
+   "id": "0460-93",
+   "t": "11",
+   "ext": false,
+   "type": "num",
+   "q": "On a 1:50 000 map, the straight-line distance between two villages measures 7.3 cm. Calculate the real distance in kilometres.",
+   "answer": 3.65,
+   "tol": 0.01,
+   "unit": "km",
+   "marks": 1,
+   "explain": "7.3 cm × 50,000 = 365,000 cm = 3.65 km."
+  },
+  {
+   "id": "0460-94",
+   "t": "11",
+   "ext": false,
+   "type": "num",
+   "q": "A hillside drops from 240 m to 90 m over a horizontal distance of 1.5 km. Express the gradient as 1 in x. Give the value of x.",
+   "answer": 10,
+   "tol": 0.1,
+   "unit": "",
+   "marks": 2,
+   "explain": "Height difference = 150 m. Distance = 1,500 m. Gradient = 150/1,500 = 1 in 10."
+  },
+  {
+   "id": "0460-95",
+   "t": "11",
+   "ext": false,
+   "type": "num",
+   "q": "A climate station records these mean monthly temperatures (°C) from January to December: 27.1, 27.8, 28.4, 28.0, 27.3, 26.5, 26.0, 26.2, 26.9, 27.4, 27.6, 27.0. Calculate the annual temperature range.",
+   "answer": 2.4,
+   "tol": 0.01,
+   "unit": "°C",
+   "marks": 1,
+   "explain": "Range = highest − lowest = 28.4 − 26.0 = 2.4°C."
+  },
+  {
+   "id": "0460-96",
+   "t": "11",
+   "ext": false,
+   "type": "num",
+   "q": "Using the same temperature data, calculate the mean annual temperature to one decimal place.",
+   "answer": 27.2,
+   "tol": 0.05,
+   "unit": "°C",
+   "marks": 2,
+   "explain": "Sum = 326.2; ÷ 12 = 27.18 → 27.2°C."
+  },
+  {
+   "id": "0460-97",
+   "t": "11",
+   "ext": false,
+   "type": "num",
+   "q": "Students count pedestrians at seven sites in a town for 10 minutes each: 42, 57, 18, 63, 35, 71, 29. Calculate the median count.",
+   "answer": 42,
+   "tol": 0.01,
+   "unit": "pedestrians",
+   "marks": 1,
+   "explain": "Ordered: 18, 29, 35, 42, 57, 63, 71. The middle (4th) value = 42."
+  },
+  {
+   "id": "0460-98",
+   "t": "11",
+   "ext": false,
+   "type": "num",
+   "q": "Of 85 questionnaires handed out to shoppers, 68 were completed. Calculate the percentage completed.",
+   "answer": 80,
+   "tol": 0.05,
+   "unit": "%",
+   "marks": 1,
+   "explain": "68 ÷ 85 × 100 = 80%."
+  },
+  {
+   "id": "0460-99",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "Students want to investigate the hypothesis 'River velocity increases downstream'. Describe how they could measure velocity at each site. [4]",
+   "marks": 4,
+   "points": [
+    "Measure a set distance along the river (e.g. 10 m) with a tape",
+    "Drop a float (e.g. orange/dog biscuit) upstream of start",
+    "Time how long it takes to travel the distance with a stopwatch",
+    "Repeat several times and calculate an average",
+    "Velocity = distance ÷ time (or use a flow meter at set depths)"
+   ],
+   "keywords": [
+    [
+     "tape",
+     "distance",
+     "10 m"
+    ],
+    [
+     "float",
+     "orange",
+     "biscuit"
+    ],
+    [
+     "stopwatch",
+     "time"
+    ],
+    [
+     "repeat",
+     "average",
+     "mean"
+    ],
+    [
+     "distance ÷ time",
+     "divide",
+     "flow meter",
+     "impeller"
+    ]
+   ],
+   "model": "Measure a 10 m stretch of river with a tape and place ranging poles at the start and end. Drop a float such as an orange just upstream of the start and use a stopwatch to time how long it takes to travel the 10 m. Repeat three to five times and calculate the mean time, then velocity = distance ÷ time. A flow meter could be used instead."
+  },
+  {
+   "id": "0460-100",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "Suggest how students could improve the reliability of a pedestrian count survey in a town centre. [4]",
+   "marks": 4,
+   "points": [
+    "Count at more sites / larger sample",
+    "Repeat counts on different days/times",
+    "Count for the same length of time at each site",
+    "Use more than one person per site / clickers to avoid miscounts",
+    "Avoid unusual times e.g. market day/bad weather or record conditions",
+    "Use a pilot survey"
+   ],
+   "keywords": [
+    [
+     "more sites",
+     "larger sample"
+    ],
+    [
+     "repeat",
+     "different day",
+     "different time"
+    ],
+    [
+     "same length",
+     "same time",
+     "same duration"
+    ],
+    [
+     "two people",
+     "more than one",
+     "clicker",
+     "tally"
+    ],
+    [
+     "unusual",
+     "weather",
+     "market"
+    ],
+    [
+     "pilot"
+    ]
+   ],
+   "model": "The students could count at more sites to give a larger sample, and repeat counts at each site on different days and times so that one unusual result does not distort the findings. Each count should last the same length of time, and two students per site using tally counters would reduce miscounting. Avoiding unusual events, such as a market day, would also make results more representative."
+  },
+  {
+   "id": "0460-101",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "A bar chart shows that the percentage of shoppers who travel to a town centre by car is 62% on Saturday but 38% on Tuesday, while the percentage walking is 15% on Saturday and 34% on Tuesday. Describe the pattern shown and suggest one reason for it. [4]",
+   "marks": 4,
+   "points": [
+    "Car use is higher on Saturday than Tuesday (62% vs 38%, a 24 percentage-point difference)",
+    "Walking is higher on Tuesday than Saturday (34% vs 15%)",
+    "Car is the most common method on both days",
+    "Reason: on Saturday more people come from further away/out of town to shop/leisure",
+    "Reason: on Tuesday shoppers are mostly local residents/workers nearby who walk"
+   ],
+   "keywords": [
+    [
+     "62",
+     "car",
+     "saturday"
+    ],
+    [
+     "34",
+     "walk",
+     "tuesday"
+    ],
+    [
+     "most common",
+     "both days"
+    ],
+    [
+     "further",
+     "out of town",
+     "leisure",
+     "weekend"
+    ],
+    [
+     "local",
+     "nearby",
+     "work"
+    ]
+   ],
+   "model": "Car use is much higher on Saturday (62%) than on Tuesday (38%), a difference of 24 percentage points, while walking is more than twice as common on Tuesday (34%) as on Saturday (15%). The car is the most common way to travel on both days. This may be because on Saturdays people travel in from surrounding villages for leisure shopping, whereas on weekdays most shoppers are local residents or people working nearby who walk."
+  }
+ ]
+}

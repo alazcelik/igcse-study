@@ -1,0 +1,844 @@
+{
+ "code": "0417",
+ "name": "Information and Communication Technology",
+ "tiers": [
+  "All"
+ ],
+ "syllabusYears": "2026-2028",
+ "currentStructureFrom": 2023,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-information-and-communication-technology-0417/",
+  "https://www.cambridgeinternational.org/Images/697139-2026-2028-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/731697-2026-2028-syllabus-update.pdf",
+  "https://www.cambridgeinternational.org/Images/595352-2023-2025-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/466435-2020-2022-syllabus.pdf"
+ ],
+ "unverified": [
+  "Calculator use: the 2026-2028 syllabus does not state whether calculators are allowed in Paper 1, so 'calculator' is null for Paper 1. Papers 2 and 3 are done on a computer with spreadsheet software, so calculation is done in the software; set to null as well because no rule is stated.",
+  "Legacy structure is confirmed for 2020-2022 from the official 2020-2022 syllabus; 2018-2019 papers are assumed to have the same structure (believed true but not checked against the 2017-2019 syllabus)."
+ ],
+ "changes": [
+  "2026-2028 syllabus (version 3, Dec 2025): no significant changes vs 2023-2025 – same papers, timings and content. Past papers from 2023 onwards match.",
+  "From 2023 every paper got shorter with fewer marks: Paper 1 went from 2 h / 100 marks to 1 h 30 / 80 marks; Papers 2 and 3 went from 2 h 30 / 80 marks to 2 h 15 / 70 marks. Weightings (40/30/30) did not change. If you time yourself on a pre-2023 paper, allow the old time or scale down.",
+  "Paper titles changed in 2023: Paper 2 'Document Production, Data Manipulation and Presentations' became 'Document Production, Databases and Presentations'; Paper 3 'Data Analysis and Website Authoring' became 'Spreadsheets and Website Authoring'. Topic names changed the same way (Data manipulation → Databases, Data analysis → Spreadsheets).",
+  "Some subtopics and learning outcomes were added or removed in 2023 and wording was made more precise. The current syllabus explicitly lists items such as AI and extended reality, XLOOKUP and the three web development layers – if an older paper asks about something not in the current syllabus, don't spend long on it.",
+  "Practical papers: no internet or email access; source files are provided; you produce screenshots in an Evidence Document and printouts – always put your name, centre number and candidate number on every piece of evidence.",
+  "No marks are given for brand names of software or hardware in theory answers – use generic terms (e.g. 'word processor', not a product name)."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Theory",
+   "tier": "All",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 80,
+   "weight": "40%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Document Production, Databases and Presentations",
+   "tier": "All",
+   "duration": "2h 15m",
+   "minutes": 135,
+   "marks": 70,
+   "weight": "30%",
+   "calculator": null,
+   "type": "practical"
+  },
+  {
+   "paper": 3,
+   "name": "Spreadsheets and Website Authoring",
+   "tier": "All",
+   "duration": "2h 15m",
+   "minutes": 135,
+   "marks": 70,
+   "weight": "30%",
+   "calculator": null,
+   "type": "practical"
+  }
+ ],
+ "legacyComponents": [
+  {
+   "paper": 1,
+   "name": "Theory",
+   "tier": "All",
+   "minutes": 120,
+   "marks": 100,
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Document Production, Data Manipulation and Presentations",
+   "tier": "All",
+   "minutes": 150,
+   "marks": 80,
+   "calculator": null,
+   "type": "practical"
+  },
+  {
+   "paper": 3,
+   "name": "Data Analysis and Website Authoring",
+   "tier": "All",
+   "minutes": 150,
+   "marks": 80,
+   "calculator": null,
+   "type": "practical"
+  }
+ ],
+ "topics": [
+  {
+   "id": "1",
+   "title": "Types and components of computer systems",
+   "ext": false,
+   "notes": [
+    "Hardware = physical parts; software = programs. Application software does user tasks (word processing, spreadsheets, databases, graphics, video/audio editing, CAD, control software). System software runs the computer (OS, compilers, linkers, device drivers, utilities).",
+    "Internal components: CPU/microprocessor, motherboard, RAM, ROM, graphics card, sound card, NIC, internal storage.",
+    "RAM is volatile, read/write, stores programs and data in use. ROM is non-volatile, read-only, stores the start-up (boot) instructions. Backing storage is non-volatile and much larger but slower.",
+    "Interfaces: CLI (typed commands – powerful, low resources, hard to learn), GUI (WIMP – easy, uses more resources), dialogue-based (voice) and gesture-based.",
+    "Computer types: desktop, mobile computers (laptop, smartphone, tablet, phablet) – compare portability, battery life, processing power, screen size, cost.",
+    "Emerging technologies: artificial intelligence and extended reality (virtual reality – fully computer-generated environment; augmented reality – digital images overlaid on the real world).",
+    "Exam tip: when comparing devices, give a specific feature AND its consequence (e.g. 'smaller screen, so harder to read large documents')."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Input and output devices",
+   "ext": false,
+   "notes": [
+    "Manual input devices: keyboard, numeric keypad, pointing devices (mouse, touchpad, trackerball), remote control, joystick/driving wheel, touch screen, scanner, digital camera, microphone.",
+    "Direct data entry devices: magnetic stripe reader, chip and PIN reader, contactless (RFID/NFC) reader, OCR, OMR, barcode reader, QR code scanner.",
+    "OMR reads marks in set positions (multiple-choice sheets, lottery tickets); OCR converts printed/handwritten text images into editable text.",
+    "Sensors (temperature, pressure, light, moisture, humidity, pH, gas, infrared/motion, proximity, acoustic) send analogue data to a computer via an ADC; they are used in monitoring and control.",
+    "Output devices: monitors (LCD, LED), touch screen, projectors, laser printer (fast, high volume, quiet), inkjet printer (cheap to buy, high-quality photos, slow for volume), dot matrix (multipart forms, works in dirty/damp places), plotter, 3D printer, speaker, actuator (motors, valves).",
+    "Choose a device by matching its features to the scenario – e.g. a factory floor ticket printer → dot matrix (robust, carbon copies)."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Storage devices and media",
+   "ext": false,
+   "notes": [
+    "Magnetic: hard disk drives (large capacity, cheap per GB, moving parts) and magnetic tape (very large, cheap, serial access – used for backups/archives).",
+    "Optical: CD, DVD, Blu-ray – read by laser; R = write once, RW = rewritable; DVD-RAM allows simultaneous read/write. Blu-ray uses a shorter-wavelength (blue) laser so stores more.",
+    "Solid-state: SSD, memory cards, USB flash drives – no moving parts, fast, robust, low power, but higher cost per GB and limited write cycles.",
+    "Direct access goes straight to data (disks); serial/sequential access reads from the start (tape) – fine for backups and payroll batch processing.",
+    "Choosing storage: consider capacity, speed, portability, durability, cost and whether data must be updated.",
+    "Exam trap: storage device = the hardware that reads/writes (e.g. DVD drive); storage medium = what the data is held on (the DVD)."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Networks and the effects of using them",
+   "ext": false,
+   "notes": [
+    "Network devices: NIC (connects a device to a network, has a MAC address), hub (sends data to every device), switch (sends data only to the intended device using MAC addresses), router (connects networks and forwards packets using IP addresses, e.g. LAN to internet).",
+    "Wi-Fi: longer range and faster than Bluetooth, used for networks. Bluetooth: short range, low power, connects a few devices directly.",
+    "LAN (small area, e.g. school), WLAN (wireless LAN – flexible, but slower and less secure), WAN (large area, e.g. the internet).",
+    "Cloud computing: data and software held on remote servers – accessible anywhere, scalable, but needs internet, security/privacy concerns and ongoing costs.",
+    "Internet = global public network; intranet = private network within an organisation; extranet = part of an intranet that authorised outsiders can access.",
+    "Security issues on networks: hacking, malware, data interception. Authentication: strong passwords (changed regularly, mixed characters), biometrics, magnetic stripe cards, smart cards, physical tokens, zero-login, two-factor authentication.",
+    "Anti-malware scans files, quarantines/deletes threats and must be updated regularly.",
+    "Remote communication: video conferencing (hardware: webcam, microphone, speakers, screen; saves travel but needs good connection, time zones), audio conferencing, web conferencing (webinars)."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "The effects of using IT",
+   "ext": false,
+   "notes": [
+    "Microprocessor-controlled devices at home (washing machines, smart thermostats, security systems) save time and energy but can create dependence, reduce physical activity and raise security risks.",
+    "Effects on lifestyle and leisure: more free time, convenience, but possible unhealthy habits (convenience food, less exercise) and data privacy concerns.",
+    "Health issues from heavy computer use: repetitive strain injury (RSI), back/neck problems, eye strain, headaches.",
+    "Prevention: ergonomic keyboards/mice, wrist rests, adjustable chairs, correct posture, regular breaks, anti-glare screens, correct lighting, eye tests.",
+    "Exam tip: link each health problem to its cause and a specific prevention, e.g. 'eye strain from screen glare – fit an anti-glare filter'.",
+    "Effects on work: some jobs lost (e.g. manufacturing, banking clerks) but new ones created (IT support, web design); remaining staff may need retraining.",
+    "Exam trap: 'bad posture' alone rarely scores – state the health problem (back ache), its cause (sitting badly for long periods) and the remedy (adjustable chair, correct posture)."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "ICT applications",
+   "ext": false,
+   "notes": [
+    "Communication: newsletters, posters, websites, multimedia presentations, mobile phones (SMS, VoIP, video calls, internet access).",
+    "Modelling (spreadsheets/simulations) – e.g. traffic lights, weather, building design. Benefits: cheaper, safer, can test 'what if' scenarios quickly; limitations: only as good as its data/rules.",
+    "Computer-controlled systems: robotics in manufacturing (consistent, 24/7, but expensive, deskilling) and production control.",
+    "School management (registration, timetables, learning platforms), booking systems (theatre, flights – avoid double booking, e-tickets), banking (ATMs, EFT, internet banking), medical (patient records, 3D printing prosthetics, tissue engineering).",
+    "Expert systems: user interface, inference engine, knowledge base, rules base, explanation system. Examples: medical diagnosis, car fault diagnosis, mineral prospecting, chess.",
+    "Retail: POS terminals with barcode readers update stock automatically; EFTPOS processes card payments; internet shopping offers convenience but risks fraud and fewer jobs.",
+    "Recognition systems: OMR, OCR, barcodes/QR codes, RFID (contactless tracking), biometrics (fingerprint, face, iris, voice).",
+    "Satellite systems: GPS (location from several satellites' signals), satnav, GIS (layered map data), satellite media (TV, phone)."
+   ]
+  },
+  {
+   "id": "7",
+   "title": "The systems life cycle",
+   "ext": false,
+   "notes": [
+    "Stages: analysis → design → development and testing → implementation → documentation → evaluation.",
+    "Analysis research methods: observation, interviews, questionnaires, examining existing documents – each with pros and cons (e.g. questionnaires reach many people but can't follow up answers).",
+    "Design: file/data structures, validation rules, input forms, output formats, verification methods.",
+    "Validation checks: range, character/type, length, format, presence, check digit, lookup. Verification: visual check and double data entry.",
+    "Testing uses normal, abnormal and extreme test data with expected results; modules are tested separately then together.",
+    "Implementation methods: direct changeover (fast, risky), parallel running (safe, costly), pilot (one branch first), phased (one part at a time).",
+    "Documentation: technical (for programmers – program listings, file structures, flowcharts) and user (how to use, troubleshooting, FAQs).",
+    "Evaluation compares the system against the original requirements and gathers user feedback to identify improvements."
+   ]
+  },
+  {
+   "id": "8",
+   "title": "Safety and security",
+   "ext": false,
+   "notes": [
+    "Physical safety hazards: electrocution (spills, exposed wires), fire (overloaded sockets, overheating), tripping over trailing cables, heavy equipment falling. Prevent with cable management, no drinks near computers, fire extinguishers (CO₂), ventilation.",
+    "Data protection laws require personal data to be processed fairly, kept secure, accurate, up to date, used only for stated purposes and not kept longer than needed.",
+    "Personal data (name, address, medical, banking, photos with ID) must be kept confidential to prevent identity theft and misuse.",
+    "eSafety: use trusted websites, don't share personal details, use privacy settings, block/report suspicious users, avoid inappropriate content, be careful meeting online contacts.",
+    "Threats: hacking, phishing (fake emails), smishing (fake SMS), vishing (fake voice calls), pharming (malicious code redirects to fake sites), viruses/malware, card fraud (shoulder surfing, skimming), spam.",
+    "Protection: firewalls, anti-malware, encryption, strong passwords, biometrics, two-factor authentication, digital certificates, SSL/TLS (padlock icon, https).",
+    "Encryption makes intercepted data unreadable without the key – it does not prevent the data being intercepted."
+   ]
+  },
+  {
+   "id": "9",
+   "title": "Audience",
+   "ext": false,
+   "notes": [
+    "Before producing a solution, consider the audience's age, technical knowledge, reading level, interests, special needs and expectations.",
+    "Use appropriate language, font size, colours and images; avoid jargon for non-experts; consider accessibility (contrast, alt text).",
+    "Copyright protects software and media; software piracy is illegal. Protection methods: product keys/serial numbers, licence agreements, dongles, digital signatures, encryption.",
+    "Exam tip: always explain WHY a design choice suits the audience, e.g. 'large font and simple words because the audience is young children'.",
+    "Audience needs checklist: who they are, what they already know, why they need the information, how they will use it (print/screen).",
+    "Software licensing: single-user, multi-user/site licences; using software without a valid licence is illegal."
+   ]
+  },
+  {
+   "id": "10",
+   "title": "Communication",
+   "ext": false,
+   "notes": [
+    "Email: fast and cheap, attachments, multiple recipients; constraints – laws, acceptable language, copyright, netiquette, security, spam, and employer guidelines.",
+    "CC sends a visible copy; BCC hides recipients from each other (protects privacy in group emails). Groups/contacts save time; forward and reply-all should be used with care.",
+    "Spam: unsolicited bulk email – clogs inboxes and may carry malware or phishing links. Use spam filters and don't reply to it.",
+    "The internet vs WWW: internet is the global network infrastructure; WWW is the web pages accessed over it using HTTP/HTTPS.",
+    "Evaluate information found online for reliability: check author, date, bias, other sources, .gov/.ac domains, advertising. Information may be inaccurate or out of date.",
+    "Search engines: use specific keywords and advanced search operators; information overload and unreliable results are disadvantages.",
+    "Web terms: URL, hyperlink, web browser, ISP, HTTP/HTTPS, FTP (transferring files), blogs, wikis, forums, social networking."
+   ]
+  },
+  {
+   "id": "11",
+   "title": "File management",
+   "ext": false,
+   "notes": [
+    "Common file types: .css, .csv (generic data), .gif, .jpg, .pdf, .png, .rtf (generic text), .txt, .zip, .mp3, .mp4, .htm/.html.",
+    "Generic file formats (csv, rtf, txt) can be opened by many applications, so they are used to share data between different software.",
+    "Compress files (zip, or reduce image resolution/size) to reduce storage space and upload/transmission time.",
+    "Practical tip: save files with sensible names in the right folder and in the format the task asks for (e.g. save as .css or .html, export as .pdf).",
+    "Locate files from the source folder provided in the exam; never use the internet in the practical exams.",
+    "Image formats: .jpg (lossy, photos), .png (lossless, supports transparency), .gif (limited colours, simple animations). Video .mp4; audio .mp3.",
+    "Exam tip: when saving or exporting, check the file name, the folder and the file type match the instructions exactly."
+   ]
+  },
+  {
+   "id": "12",
+   "title": "Images",
+   "ext": false,
+   "notes": [
+    "Image editing tasks: place an image, resize (maintain aspect ratio so it doesn't distort), crop, rotate, reflect/flip, adjust colour depth, brightness and contrast.",
+    "Reducing resolution or colour depth reduces file size (useful for web pages).",
+    "Aspect ratio = width : height; locking it while resizing avoids stretching.",
+    "Text wrapping options: square, tight, above/below, behind, in front – set as the task specifies.",
+    "Exam trap: examiners check that images are not distorted and are positioned/aligned exactly as instructed.",
+    "Brightness lightens/darkens the whole image; contrast changes the difference between light and dark areas.",
+    "Crop removes unwanted outer parts of an image without changing the scale of what remains."
+   ]
+  },
+  {
+   "id": "13",
+   "title": "Layout",
+   "ext": false,
+   "notes": [
+    "Insert and edit text, tables, images, headers and footers; use automated objects such as page numbers, total pages, date, time, file name and file path.",
+    "Headers/footers repeat on each page; align them consistently with the page margins (left, centre, right).",
+    "Tables: insert/delete rows and columns, merge cells, set gridlines/borders, shading and text alignment.",
+    "Use text alignment (left, right, centre, fully justified) and spacing correctly.",
+    "Exam tip: when told to place an item 'in the header, right aligned', check it aligns to the right margin, not the page edge.",
+    "Margins set the white space around the page content; gutter margins leave room for binding.",
+    "Use page breaks to start content on a new page rather than pressing Enter repeatedly (which moves if text changes)."
+   ]
+  },
+  {
+   "id": "14",
+   "title": "Styles",
+   "ext": false,
+   "notes": [
+    "A corporate house style gives a consistent look across documents: same fonts, colours, logos, layout – it builds brand identity and saves time.",
+    "Styles define font type (serif/sans-serif), size, colour, alignment, enhancements (bold, italic, underline), line spacing and spacing before/after.",
+    "Create and apply named styles (e.g. heading, subheading, body text, bulleted list) rather than formatting text by hand – changes update everywhere.",
+    "Serif fonts have small strokes at letter ends; sans-serif fonts do not (often easier to read on screen).",
+    "Exam trap: apply the style exactly as specified – wrong spacing (e.g. 6 pt after instead of 0 pt) loses marks.",
+    "Paragraph spacing (before/after) and line spacing (single, 1.5, double) are part of a style definition.",
+    "House styles often specify heading hierarchy (heading 1 > heading 2 > subheading) so readers can navigate long documents."
+   ]
+  },
+  {
+   "id": "15",
+   "title": "Proofing",
+   "ext": false,
+   "notes": [
+    "Software proofing tools: spell check (may not recognise names/technical terms; can miss correctly spelt wrong words), grammar check, validation routines.",
+    "Manual proofing: check consistent line spacing, no widows/orphans, no blank pages, consistent styles, tables/lists not split across pages or columns.",
+    "Widow: last line of a paragraph alone at the top of a page/column. Orphan: first line alone at the bottom.",
+    "Verification of data entry: visual checking and double data entry.",
+    "Exam tip: before final printing/saving, proof-read the whole document against the instructions.",
+    "Check numbers, dates, names and email addresses carefully – spell check will not catch typing errors in them.",
+    "After editing, check that tables, bulleted lists and images have not split across pages or columns."
+   ]
+  },
+  {
+   "id": "16",
+   "title": "Graphs and charts",
+   "ext": false,
+   "notes": [
+    "Choose the right chart: bar/column to compare categories, pie to show proportions of a whole, line for trends over time.",
+    "Select the correct (possibly non-adjacent) data ranges, including labels.",
+    "Add chart title, axis titles, category labels, legend (only if needed), data labels/percentages as instructed.",
+    "Adjust axis scale (min, max, increments) and format segments (e.g. extract a pie segment, change colours).",
+    "Exam trap: a pie chart with one series doesn't need a legend if each segment is labelled – follow instructions exactly.",
+    "Secondary axis: used when two data series have very different scales (e.g. temperature and rainfall).",
+    "Line graphs suit continuous data over time; bar/column charts suit separate (discrete) categories."
+   ]
+  },
+  {
+   "id": "17",
+   "title": "Document production",
+   "ext": false,
+   "notes": [
+    "Page setup: page size, orientation, margins, gutter; columns (and column breaks), page and section breaks.",
+    "Format text: font, size, enhancements, alignment, line spacing, indentation; bulleted and numbered lists.",
+    "Tables: insert, edit, format, set gridlines, wrap text in cells, merge cells, align contents.",
+    "Mail merge: create a master document with merge fields linked to a data source; select records and merge to produce personalised letters/labels. Saves time and reduces errors.",
+    "Headers and footers with automated fields (page numbers, file name, date).",
+    "Practical tip: section breaks allow a different layout (e.g. 2 columns) for part of a page without changing the rest."
+   ]
+  },
+  {
+   "id": "18",
+   "title": "Databases",
+   "ext": false,
+   "notes": [
+    "Flat-file database = single table; relational = linked tables, reducing data duplication (redundancy) and improving consistency.",
+    "Primary key uniquely identifies each record; foreign key is a field in one table that links to the primary key in another, forming relationships (e.g. one-to-many).",
+    "Field types: text/alphanumeric, numeric (integer, decimal, currency), date/time, Boolean/logical. Choose sensible field sizes and formats.",
+    "Data entry forms should be simple, have clear labels, appropriate controls (drop-downs, radio buttons, check boxes) and validation.",
+    "Perform calculations: calculated fields in queries, calculated controls in reports; aggregate functions (sum, average, maximum, minimum, count).",
+    "Sorting (ascending/descending on one or more fields) and searching (queries with criteria using AND, OR, NOT, >, <, =, >=, <=, <>, wildcards).",
+    "Reports: present selected fields with titles, labels fully visible, sensible orientation, grouped/sorted as instructed.",
+    "Import data from csv files: check field types are set correctly (e.g. phone numbers as text to keep leading zeros)."
+   ]
+  },
+  {
+   "id": "19",
+   "title": "Presentations",
+   "ext": false,
+   "notes": [
+    "Use a master slide to place consistent elements (logo, background, footers, slide numbers) on every slide.",
+    "Insert and edit text, images, charts, sound/video, shapes, lines and action buttons; apply styles consistently.",
+    "Transitions (between slides) and animations (on objects) should be used sparingly and suit the audience.",
+    "Speaker notes help the presenter; audience notes/handouts can be printed (e.g. 3 slides per page).",
+    "Exam tip: keep text concise (bullet points), use consistent fonts and contrasting colours for readability.",
+    "Hyperlinks and action buttons can jump to other slides, files or websites.",
+    "Charts in presentations can be created from spreadsheet data; label them clearly with titles and legends."
+   ]
+  },
+  {
+   "id": "20",
+   "title": "Spreadsheets",
+   "ext": false,
+   "notes": [
+    "A formula is user-written (=A1*B1); a function is a built-in named formula (=SUM(A1:A10)). Order of operations: brackets, indices, ×/÷, +/−.",
+    "Relative references change when copied (A1 → A2); absolute references stay fixed ($A$1). Mixed references fix only the row or column ($A1, A$1).",
+    "Named cells/ranges (e.g. VAT_Rate) make formulae easier to read and act as absolute references.",
+    "Functions: SUM, AVERAGE, MAX, MIN, INT, ROUND (and ROUNDUP/ROUNDDOWN), COUNT/COUNTA/COUNTIF, IF, nested IF, LOOKUP, VLOOKUP, HLOOKUP, XLOOKUP; lookups may refer to an external file.",
+    "VLOOKUP(value, table, column number, FALSE) searches the first column of a vertical table for an exact match and returns the value from the given column.",
+    "Sort by one or more criteria; filter/search with operators AND, OR, NOT, >, <, =, >=, <=, <> and wildcards (* for any characters).",
+    "Presentation: display formulae or values, adjust column widths so everything is fully visible, wrap text, hide rows/columns, number formats (decimal places, currency, %), conditional formatting.",
+    "Page layout: orientation, fit to a set number of pages, print area, show/hide gridlines and row/column headings (formulae printouts must be fully readable)."
+   ]
+  },
+  {
+   "id": "21",
+   "title": "Website authoring",
+   "ext": false,
+   "notes": [
+    "Three layers: content (HTML – structure and content), presentation (CSS – formatting), behaviour (scripting, e.g. JavaScript – interactivity).",
+    "Head section: <title>, <link> to an external stylesheet (relative path), <meta> tags (charset, description, keywords, author, viewport), and <base target> for default link windows.",
+    "Body content: headings h1–h3, p, ordered/unordered lists, tables (table, tr, th, td, rowspan, colspan), images with alt text, audio and video (controls, autoplay), div with classes.",
+    "Hyperlinks: <a href=\"page2.html\">; to a bookmark: id=\"top\" then href=\"#top\"; email: href=\"mailto:name@example.com\"; new window: target=\"_blank\"; named window: target=\"name\".",
+    "Use relative file paths for local files – absolute paths (e.g. C:\\Users\\…) break when the site is moved to another computer or server.",
+    "CSS rule syntax: selector { property: value; }. A class selector starts with a dot (.note); applied with class=\"note\".",
+    "Cascade/hierarchy: inline style overrides internal (in <style> in the head), which overrides external stylesheets. If several external sheets are attached, the one attached last wins for conflicting rules.",
+    "Common CSS properties: background-color, background-image, font-family (with a generic fallback e.g. sans-serif), font-size, color, text-align, border, border-collapse, padding, margin (spacing), width/height in px or %.",
+    "Exam trap: CSS colours in hex use # (e.g. #FF0000); a missing semicolon or bracket breaks the rule; save stylesheets as .css with no HTML tags in them."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "RAM vs ROM (two differences).",
+   "a": "RAM is volatile and can be read from and written to; holds programs/data in use. ROM is non-volatile and read-only; holds start-up (boot) instructions.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Give one advantage and one disadvantage of a CLI compared with a GUI.",
+   "a": "Advantage: uses less memory/processing and gives direct, powerful control. Disadvantage: must learn and type exact commands, so harder for beginners and errors are easy.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Virtual reality vs augmented reality?",
+   "a": "VR: user is fully immersed in a computer-generated environment (headset). AR: digital information/images are overlaid on the user's view of the real world (e.g. phone camera).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Name two types of system software.",
+   "a": "Operating system, device drivers, compilers, linkers, utilities (e.g. anti-virus, backup, disk defragmenter).",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "OCR vs OMR?",
+   "a": "OCR converts scanned printed/handwritten characters into editable text. OMR detects marks made in fixed positions on a form (e.g. multiple-choice answer sheets).",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why is a dot matrix printer used in a warehouse?",
+   "a": "It works in dusty/damp environments, can print carbon-copy multipart forms and is cheap to run.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Give an advantage of contactless card payment.",
+   "a": "Faster transactions with no PIN needed for small amounts; card doesn't leave the customer's hand.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What is an actuator?",
+   "a": "An output device that produces physical movement or action from a computer signal, e.g. a motor, valve, pump or heater switch.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Laser vs inkjet for printing 500 leaflets?",
+   "a": "Laser – faster, cheaper per page for high volume, toner doesn't smudge and large paper trays.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why is magnetic tape still used for backups?",
+   "a": "Huge capacity at low cost per GB, robust; serial access is fine since backups are written and read in order.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Two advantages of SSD over HDD.",
+   "a": "Faster data access, no moving parts (more robust), lighter, quieter, uses less power.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Direct vs serial access?",
+   "a": "Direct access goes straight to the required data (disk). Serial access reads data in order from the start until the item is found (tape).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Hub vs switch?",
+   "a": "A hub broadcasts data to every device on the network. A switch uses MAC addresses to send data only to the intended device – more secure and less traffic.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What does a router do?",
+   "a": "Connects different networks (e.g. a LAN to the internet) and forwards data packets towards their destination using IP addresses.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Wi-Fi vs Bluetooth.",
+   "a": "Wi-Fi: longer range, faster, many devices, used for networks/internet. Bluetooth: short range, slower, low power, pairs a few devices (e.g. headphones).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Intranet vs extranet.",
+   "a": "Intranet: private network for an organisation's own members only. Extranet: allows authorised external users (e.g. suppliers) access to part of the intranet.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Two advantages and one disadvantage of cloud storage.",
+   "a": "Access files from any device anywhere; automatic backup/scalable storage. Disadvantage: needs internet; security/privacy risk; ongoing subscription cost.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What is two-factor authentication?",
+   "a": "Proving identity in two different ways, e.g. a password plus a one-time code sent to a phone.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Give two drawbacks of video conferencing.",
+   "a": "Time-zone differences, poor connection causing lag/lost picture, cost of equipment, lack of personal contact, security risks.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Cause and prevention of RSI.",
+   "a": "Repetitive typing/mouse use. Prevent with ergonomic keyboard/mouse, wrist rests, correct posture and regular breaks.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "How can eye strain be reduced?",
+   "a": "Anti-glare screens, correct lighting, regular breaks/looking away, adjusting brightness, regular eye tests.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Give a negative effect of smart home devices.",
+   "a": "Less physical activity/laziness, dependence on technology, can be hacked (security/privacy), wasteful if left on standby.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "List the parts of an expert system.",
+   "a": "User interface, inference engine, knowledge base, rules base, explanation system.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "How does a POS system update stock?",
+   "a": "Barcode is scanned; the product's record is found in the database using the barcode number; price is returned and the stock level is reduced by one. If below the reorder level, a reorder is triggered.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Why use computer modelling for a new road junction?",
+   "a": "Cheaper and safer than real trials, many 'what if' scenarios can be tested quickly, and results are available sooner.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "How does GPS find your position?",
+   "a": "The receiver picks up signals from at least 3 (usually 4) satellites; using the time each signal took, it calculates distance to each and works out its location.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Give an advantage of RFID over barcodes.",
+   "a": "No line of sight needed, many tags read at once, data can be read at a distance and some tags can be rewritten.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "List the stages of the systems life cycle.",
+   "a": "Analysis, design, development and testing, implementation, documentation, evaluation.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Parallel running vs direct changeover.",
+   "a": "Parallel: old and new systems run together – safe backup but costly and double work. Direct: old system stops and new starts immediately – fast and cheap but risky if the new system fails.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Give one advantage and one disadvantage of interviews.",
+   "a": "Advantage: can ask follow-up questions for detailed answers. Disadvantage: time-consuming and expensive; interviewee may not be honest.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What is a format check? Give an example.",
+   "a": "Checks data follows a set pattern, e.g. a student ID must be two letters then four digits (AB1234).",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Name items found in technical documentation.",
+   "a": "Program listing/coding, system flowcharts, file structures, hardware and software requirements, validation rules, purpose of the system.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Why can't validation guarantee data is correct?",
+   "a": "It only checks data is reasonable/within rules – e.g. an age of 15 passes a range check even if the real age is 16.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Three ways to prevent electrocution in a computer room.",
+   "a": "No drinks near equipment, insulate/replace damaged cables, don't overload sockets, use RCBs, regular equipment checks.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What is smishing?",
+   "a": "Phishing via SMS text messages, tricking users into calling a number or opening a link to give personal details.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What is pharming and how can it be avoided?",
+   "a": "Malicious code changes DNS/host files so the user is redirected to a fake website even when typing the correct address. Use anti-malware, check for https/valid certificate and unusual site appearance.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Give four principles of data protection.",
+   "a": "Data must be processed fairly and lawfully, used only for the stated purpose, accurate and up to date, not kept longer than necessary, kept secure, not transferred without adequate protection.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What does a padlock in the browser bar show?",
+   "a": "The site uses SSL/TLS (HTTPS) so data between browser and server is encrypted and the site has a digital certificate.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Name three methods to protect software copyright.",
+   "a": "Product key/serial number, licence agreement, dongle, digital signature, encryption of the software, make copying impossible (e.g. guard tracks).",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "How should a presentation for 7-year-olds differ from one for adults?",
+   "a": "Simpler language, larger font, more images and colour, fewer words per slide, interactive elements.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "CC vs BCC in email?",
+   "a": "CC recipients are visible to all. BCC recipients are hidden from other recipients, protecting their email addresses.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "How can you judge if a website is reliable?",
+   "a": "Check author/organisation, date updated, domain (.gov, .ac/.edu), cross-check with other sources, look for bias or excessive adverts, check spelling and references.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Give two constraints on sending emails at work.",
+   "a": "Company policy, laws, acceptable language (netiquette), copyright on attachments, security (don't send confidential data unencrypted), spam rules.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Why use .csv or .rtf files?",
+   "a": "They are generic formats that can be opened by many different applications/operating systems, so data can be shared easily.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Why compress files before emailing?",
+   "a": "Reduces file size so it uploads/downloads faster, may fit attachment limits and uses less storage.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "Why maintain aspect ratio when resizing?",
+   "a": "So the image keeps its proportions and doesn't look stretched or squashed.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "How can an image's file size be reduced for a web page?",
+   "a": "Reduce resolution/dimensions, reduce colour depth, crop unwanted parts, or save in a compressed format such as JPG.",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "Name three automated fields for a header/footer.",
+   "a": "Page number, total number of pages, date, time, file name, file path.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Why do organisations use a corporate house style?",
+   "a": "Consistent look across all documents, recognisable brand identity, professional appearance, saves time making design decisions.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Serif vs sans-serif fonts?",
+   "a": "Serif fonts have small decorative strokes at the ends of letters (Times-style). Sans-serif fonts don't (Arial-style) – often clearer on screen.",
+   "ext": false
+  },
+  {
+   "t": "15",
+   "q": "What is a widow in a document?",
+   "a": "The final line of a paragraph left on its own at the top of a new page or column.",
+   "ext": false
+  },
+  {
+   "t": "15",
+   "q": "Why might spell check not find all errors?",
+   "a": "It misses correctly spelt but wrong words (their/there), may flag names or technical terms, and may use a different language dictionary.",
+   "ext": false
+  },
+  {
+   "t": "16",
+   "q": "Which chart shows the proportion of each fruit sold?",
+   "a": "A pie chart – it shows each item as a share of the whole.",
+   "ext": false
+  },
+  {
+   "t": "17",
+   "q": "What is mail merge and why use it?",
+   "a": "Combines a master document containing merge fields with a data source to produce personalised documents for many recipients. Saves time and reduces errors.",
+   "ext": false
+  },
+  {
+   "t": "17",
+   "q": "Why insert a section break rather than a page break?",
+   "a": "A section break lets you change layout (e.g. columns, orientation, margins) for part of the document without affecting the rest.",
+   "ext": false
+  },
+  {
+   "t": "18",
+   "q": "What is a foreign key?",
+   "a": "A field in one table that is the primary key of another table, used to create a relationship between the tables.",
+   "ext": false
+  },
+  {
+   "t": "18",
+   "q": "Why store phone numbers as text?",
+   "a": "They are not used in calculations, may start with 0 (which numeric types drop) and may contain spaces or + signs.",
+   "ext": false
+  },
+  {
+   "t": "18",
+   "q": "Write search criteria for products costing over $10 in category 'Toys'.",
+   "a": "Price > 10 AND Category = \"Toys\" (in the query: Price criterion >10, Category criterion \"Toys\" on the same row).",
+   "ext": false
+  },
+  {
+   "t": "18",
+   "q": "Relational vs flat-file database – advantage of relational?",
+   "a": "Less duplicated data, so less storage and fewer inconsistencies; updating a value in one place updates it everywhere it's linked.",
+   "ext": false
+  },
+  {
+   "t": "19",
+   "q": "What is a master slide used for?",
+   "a": "To set elements that appear on every slide (background, logo, fonts, footer, slide numbers) so the presentation is consistent.",
+   "ext": false
+  },
+  {
+   "t": "19",
+   "q": "Transition vs animation?",
+   "a": "A transition is the effect when moving from one slide to the next. An animation is an effect applied to an object on a slide.",
+   "ext": false
+  },
+  {
+   "t": "20",
+   "q": "Relative vs absolute cell reference?",
+   "a": "Relative (A1) adjusts when the formula is copied. Absolute ($A$1) stays fixed, e.g. for a single tax rate cell.",
+   "ext": false
+  },
+  {
+   "t": "20",
+   "q": "Formula vs function?",
+   "a": "A formula is an expression you build, e.g. =B2*C2. A function is a predefined named formula, e.g. =SUM(B2:B10).",
+   "ext": false
+  },
+  {
+   "t": "20",
+   "q": "Write an IF: show 'Pass' if B2 is 50 or more, else 'Fail'.",
+   "a": "=IF(B2>=50,\"Pass\",\"Fail\")",
+   "ext": false
+  },
+  {
+   "t": "20",
+   "q": "What does =VLOOKUP(A2,Prices,3,FALSE) do?",
+   "a": "Searches the first column of the named range Prices for an exact match to A2 and returns the value in the 3rd column of that row.",
+   "ext": false
+  },
+  {
+   "t": "20",
+   "q": "What does =ROUND(C4,1) do vs =INT(C4)?",
+   "a": "ROUND gives C4 to 1 decimal place (rounded). INT removes the fractional part, leaving the whole number (rounds down for positive numbers).",
+   "ext": false
+  },
+  {
+   "t": "20",
+   "q": "Count cells in D2:D50 containing 'Yes'.",
+   "a": "=COUNTIF(D2:D50,\"Yes\")",
+   "ext": false
+  },
+  {
+   "t": "20",
+   "q": "Formula printout trap?",
+   "a": "Display formulae, then widen columns so every formula is fully visible, and show row/column headings if asked – partially hidden formulae lose marks.",
+   "ext": false
+  },
+  {
+   "t": "21",
+   "q": "Name the three web development layers.",
+   "a": "Content layer (HTML), presentation layer (CSS), behaviour layer (scripting, e.g. JavaScript).",
+   "ext": false
+  },
+  {
+   "t": "21",
+   "q": "Why use relative file paths in a website?",
+   "a": "Absolute paths point to a location on one computer (e.g. C:\\...), so links/images break when the site is uploaded or moved; relative paths still work.",
+   "ext": false
+  },
+  {
+   "t": "21",
+   "q": "HTML for a link to page2.htm opening in a new window.",
+   "a": "<a href=\"page2.htm\" target=\"_blank\">Next page</a>",
+   "ext": false
+  },
+  {
+   "t": "21",
+   "q": "What is the viewport meta tag for?",
+   "a": "It makes the page scale to fit the width of the device's screen, so it displays well on mobiles and tablets.",
+   "ext": false
+  },
+  {
+   "t": "21",
+   "q": "Write a CSS class 'warn' with red bold Arial text.",
+   "a": ".warn { color: #FF0000; font-weight: bold; font-family: Arial, sans-serif; }",
+   "ext": false
+  },
+  {
+   "t": "21",
+   "q": "An external sheet sets h1 blue; an inline style sets it green. Result?",
+   "a": "Green – inline styles override internal and external styles.",
+   "ext": false
+  },
+  {
+   "t": "21",
+   "q": "How do you link to a bookmark at the top of the same page?",
+   "a": "Give the target element an id, e.g. <h1 id=\"top\">, then link with <a href=\"#top\">Back to top</a>.",
+   "ext": false
+  }
+ ]
+}

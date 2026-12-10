@@ -1,0 +1,640 @@
+{
+ "code": "0478",
+ "name": "Computer Science",
+ "tiers": [
+  "All"
+ ],
+ "syllabusYears": "2026-2028",
+ "currentStructureFrom": 2023,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-computer-science-0478/",
+  "https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/711263-2026-2028-syllabus-update.pdf",
+  "https://www.cambridgeinternational.org/Images/595424-2023-2025-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/557087-2022-syllabus.pdf"
+ ],
+ "unverified": [
+  "Legacy (pre-2023) 0478 component details are taken from the 2023-2025 syllabus change list (Paper 2 was 50 marks/40% with pre-release material; now 75 marks/50%) and from the identically structured O Level 2210 syllabus for 2022 (Paper 1 1h45, 75 marks, 60%; Paper 2 1h45, 50 marks, 40%). The original 0478 2020-2022 IGCSE PDF itself was not retrieved."
+ ],
+ "changes": [
+  "2026-2028 syllabus is currently version 6 (Sept 2026). Content and papers are the same as the 2023-2025 syllabus; updates were clarifications only (operator names, number of parameters, ROUND function wording, two's complement on 8-bit integers, 1024-based storage units).",
+  "Paper 2 rule (clarified May 2024): where a question needs code, write PSEUDOCODE – answers in a real programming language get no marks, EXCEPT the final 15-mark scenario question, which may be answered in pseudocode, Python, Visual Basic or Java.",
+  "Structure changed in 2023: Paper 2 went from 50 marks (40%) to 75 marks (50%); both papers now 50%. Paper 1 renamed 'Computer Systems', Paper 2 renamed 'Algorithms, Programming and Logic'.",
+  "Pre-release material was removed in 2023. Older Paper 2s (2022 and earlier) open with questions on a pre-released task – skip those; they are replaced by an unseen 15-mark scenario question at the end of Paper 2 (about 30 minutes).",
+  "Content changes from 2023: Boolean logic moved to Paper 2; added topics include robotics, artificial intelligence and 2D arrays (new topic 6 'Automated and emerging technologies'); ethics was removed. Data storage calculations must use 1024 (KiB/MiB-style), not 1000.",
+  "No calculators in either paper – practise binary/hex conversions and file-size arithmetic by hand.",
+  "Looking ahead (not for 2027): the 2029-2031 syllabus drops pseudocode in favour of Python 3 only and allows calculators in Paper 2."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Computer Systems",
+   "tier": "All",
+   "duration": "1h 45m",
+   "minutes": 105,
+   "marks": 75,
+   "weight": "50%",
+   "calculator": false,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Algorithms, Programming and Logic",
+   "tier": "All",
+   "duration": "1h 45m",
+   "minutes": 105,
+   "marks": 75,
+   "weight": "50%",
+   "calculator": false,
+   "type": "written"
+  }
+ ],
+ "legacyComponents": [
+  {
+   "paper": 1,
+   "name": "Theory",
+   "tier": "All",
+   "minutes": 105,
+   "marks": 75,
+   "calculator": false,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Problem-solving and Programming (with pre-release material)",
+   "tier": "All",
+   "minutes": 105,
+   "marks": 50,
+   "calculator": false,
+   "type": "written"
+  }
+ ],
+ "topics": [
+  {
+   "id": "1",
+   "title": "Data representation",
+   "ext": false,
+   "notes": [
+    "Computers use binary because their circuits are made of switches with two states (on/off). All data – numbers, text, sound, images – must be converted to binary to be processed.",
+    "Convert between denary, binary (up to 16 bits) and hexadecimal. Each hex digit = 4 bits (nibble); hex is shorter and less error-prone for humans – used for colour codes, MAC addresses, error codes, memory dumps, assembly.",
+    "Binary addition of two 8-bit numbers: carry 1 when a column sums to 2 (10) or 3 (11). A result needing a 9th bit causes overflow – the value is too big for the register.",
+    "Logical shift: left shift by n multiplies by 2ⁿ, right shift divides by 2ⁿ (bits shifted out are lost, zeros fill the gaps) – lost bits cause inaccuracy.",
+    "Two's complement (8-bit): the MSB is worth −128. To negate, invert all bits and add 1. Range −128 to +127.",
+    "Text: each character has a binary code from a character set. ASCII (7/8 bits) covers English; Unicode uses more bits per character so it covers far more symbols and languages but takes more storage.",
+    "Sound: the amplitude of the analogue wave is sampled at intervals. Higher sample rate and higher sample resolution (bits per sample) → more accurate sound, larger file.",
+    "Images: made of pixels; colour depth = bits per pixel; resolution = number of pixels. Increasing either improves quality and increases file size.",
+    "Units use 1024: 1 KiB = 1024 bytes, 1 MiB = 1024 KiB, then GiB, TiB, PiB, EiB. A nibble = 4 bits, a byte = 8 bits.",
+    "File size: image = width × height × colour depth (bits); sound = sample rate × resolution × seconds (bits). Divide by 8 for bytes, then by 1024 for KiB.",
+    "Compression reduces storage, upload/download time and bandwidth. Lossy permanently removes data (JPEG, MP3: reduce resolution/colour depth, remove sounds humans can't hear). Lossless keeps all data (e.g. run-length encoding: store a value and how many times it repeats)."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Data transmission",
+   "ext": false,
+   "notes": [
+    "Data is broken into packets: header (destination IP, source IP, packet number), payload (data), trailer (end marker, error-check). Packet switching: packets may take different routes via routers and are reassembled in order at the destination.",
+    "Serial = one bit at a time down one wire (reliable over long distances, no skew). Parallel = several bits at once on several wires (fast, but skew over distance). Simplex = one direction; half-duplex = both ways, not at once; full-duplex = both ways at once.",
+    "USB: serial, universal standard, plugs only fit one way, supplies power, devices auto-detected; limited cable length and slower than some newer standards.",
+    "Errors arise from interference, data loss or corruption. Detection methods: parity check (odd/even bit, parity byte/block can locate the bit), checksum (calculated value sent with data), echo check (receiver sends data back to compare), check digit (for data entry, e.g. ISBN, barcodes).",
+    "ARQ (Automatic Repeat reQuest): receiver sends positive/negative acknowledgement; sender resends after a timeout if no acknowledgement arrives.",
+    "Encryption scrambles data so intercepted data cannot be understood. Symmetric: one shared key for encrypting and decrypting (key must be sent securely). Asymmetric: public key encrypts, only the matching private key decrypts.",
+    "Plaintext is the original data; ciphertext is the encrypted form. Encryption does not stop interception, it stops the data being understood.",
+    "Exam trap: a parity check cannot detect an error in which two bits are flipped (parity stays the same), and it cannot correct errors on its own."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Hardware",
+   "ext": false,
+   "notes": [
+    "The CPU processes instructions and data. Von Neumann architecture: instructions and data stored together in memory; components include ALU (calculations and logic), CU (decodes instructions, sends control signals), registers (PC, MAR, MDR, CIR, ACC) and buses (address, data, control).",
+    "Fetch–decode–execute (FDE): PC address → MAR via address bus; instruction fetched to MDR via data bus; copied to CIR; PC incremented; CU decodes; instruction executed.",
+    "Performance factors: more cores (more instructions in parallel), larger cache (frequently used data closer to the CPU), higher clock speed (more cycles per second). Gains are not always proportional.",
+    "Instruction set: the list of machine-code commands a CPU can process. Embedded systems are dedicated computers inside larger devices (washing machines, cars, security systems).",
+    "Input devices: barcode/QR scanner, digital camera, keyboard, microphone, optical mouse, 2D/3D scanner, touch screens (resistive, capacitive, infrared). Output devices: actuator, DLP/LCD projector, LED/LCD screens, inkjet, laser and 3D printers, speakers.",
+    "Sensors measure physical quantities (temperature, light, pressure, humidity, gas, pH, infrared, proximity, level, accelerometer, flow, moisture, magnetic field, acoustic). Readings are analogue and need an ADC; a microprocessor compares to stored values.",
+    "Primary storage: RAM (volatile, read/write, holds running programs and data) and ROM (non-volatile, read-only, holds bootstrap/start-up instructions). Secondary storage is non-volatile and much larger.",
+    "Virtual memory: when RAM is full, pages of data are moved to secondary storage and swapped back when needed; prevents crashes but slows performance (disk thrashing if excessive).",
+    "Magnetic (HDD: platters, read/write heads, tracks/sectors), optical (CD/DVD/Blu-ray: laser reads pits and lands), solid-state (NAND/NOR flash, transistors and control gates; no moving parts, fast, durable). Cloud storage = data on remote servers accessed via the internet.",
+    "Network hardware: NIC (network interface card) with a unique MAC address (assigned by manufacturer, hex). IP address (IPv4 = 4 groups of denary 0–255; IPv6 = 8 groups of hex) assigned by the network, may be static or dynamic. A router forwards packets between networks using IP addresses."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Software",
+   "ext": false,
+   "notes": [
+    "System software runs the computer (operating system, utilities); application software lets the user do tasks (word processor, spreadsheet, browser).",
+    "OS functions: file management, handling interrupts, providing an interface, managing peripherals and drivers, managing memory, multitasking, platform for applications, security/user accounts.",
+    "Hierarchy: hardware → firmware (e.g. BIOS / bootloader) → operating system → applications.",
+    "Interrupts: signals from hardware (key press, printer out of paper) or software (division by zero, two programs accessing same memory) that make the CPU pause, run an interrupt service routine, then resume.",
+    "High-level languages are close to English, portable and easier to debug; low-level languages (machine code, assembly) give direct hardware control and efficient code. An assembler translates assembly into machine code.",
+    "Compiler: translates the whole program into an executable once; reports errors after attempting the whole code; executable runs without the compiler. Interpreter: translates and runs line by line; stops at first error; useful while developing.",
+    "IDE features: code editor, run-time environment, translator, error diagnostics, auto-completion, auto-correction, prettyprinting (colour/indent).",
+    "Exam trap: firmware is not the same as the OS – it is software stored in ROM/flash that starts the hardware."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "The internet and its uses",
+   "ext": false,
+   "notes": [
+    "The internet is the global infrastructure of connected networks; the World Wide Web is the collection of web pages and resources accessed over it.",
+    "URL parts: protocol (https), domain name, web page/file name. A browser renders HTML, stores bookmarks, history, cookies, offers tabs and a navigation bar.",
+    "Loading a page: browser sends URL to DNS server → DNS returns the IP address (or asks another DNS server) → browser requests page from web server → server returns HTML → browser renders it.",
+    "HTTP vs HTTPS: HTTPS adds encryption (SSL/TLS), so data between browser and server cannot be read if intercepted.",
+    "Cookies: session cookies are deleted when the browser closes (e.g. shopping basket); persistent cookies stay saved (logins, preferences, tracking).",
+    "Digital currency exists only electronically; blockchain is a decentralised digital ledger where each block of transactions is time-stamped and linked to the previous one, making tampering obvious.",
+    "Cyber threats: brute-force attack, data interception, DDoS, hacking, malware (virus, worm, Trojan, spyware, adware, ransomware), pharming (redirect to fake site via altered DNS/code), phishing (fake emails), social engineering.",
+    "Protection: access levels, anti-malware, authentication (passwords, biometrics, two-step verification), automated updates, checking spelling of URLs, firewalls, privacy settings, proxy servers, SSL, user education.",
+    "Firewall: monitors incoming and outgoing traffic against a set of rules and blocks traffic that doesn't meet them. Proxy server: sits between user and web server, hides the user's IP, filters and caches pages."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Automated and emerging technologies",
+   "ext": false,
+   "notes": [
+    "Automated systems combine sensors, a microprocessor and actuators to act without human input – e.g. industrial production lines, traffic lights, greenhouses, weather stations, security, games.",
+    "Advantages of automation: faster, consistent, works 24/7, safer in hazardous places. Disadvantages: expensive to set up/maintain, can fail if sensors break, reduces some jobs, vulnerable to hacking.",
+    "Robotics is the branch of computer science dealing with design, construction and operation of robots. Robots have a mechanical structure, electrical components (sensors, actuators) and are programmable.",
+    "Robots are used in factories (welding, painting), homes (vacuum cleaners), medicine (surgery), agriculture (harvesting), transport (driverless cars), domestic delivery (drones).",
+    "Artificial intelligence: a computer simulating intelligent behaviour – collecting data, applying rules, reasoning, and learning/adapting.",
+    "Expert systems: knowledge base + rule base + inference engine + user interface. Used for medical diagnosis, car fault finding, mineral prospecting.",
+    "Machine learning: a program changes its own data/rules after experience, so its performance improves without being explicitly reprogrammed (e.g. spam filters, recommendations).",
+    "Exam tip: when evaluating a robot or AI system, always give both sides (benefits and drawbacks) tied to the given context."
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Algorithm design and problem-solving",
+   "ext": false,
+   "notes": [
+    "Program development life cycle: analysis (abstraction, decomposition, identify requirements), design (structure diagrams, flowcharts, pseudocode), coding (with iterative testing), testing.",
+    "Decomposition breaks a problem into smaller sub-problems; abstraction removes unnecessary detail. Every system has inputs, processes, outputs and storage.",
+    "Standard methods: linear search (check each item in turn), bubble sort (repeatedly swap adjacent pairs in wrong order; stop when a pass has no swaps), totalling, counting, finding max/min/average.",
+    "Validation checks that data is reasonable: range, length, type, presence, format, check digit. Verification checks data was copied/entered correctly: double entry, visual (screen) check.",
+    "Test data: normal (accepted), abnormal/erroneous (rejected), extreme (largest/smallest acceptable), boundary (on each side of the limit – one accepted, one rejected).",
+    "Trace tables record the values of variables as an algorithm runs line by line – use them to find outputs and logic errors.",
+    "Errors: syntax (breaks language rules – won't translate), logic (runs but wrong result, e.g. < instead of <=), run-time (crashes while running, e.g. divide by zero).",
+    "Flowchart symbols: terminator (start/stop), process (rectangle), input/output (parallelogram), decision (diamond), flow lines, subroutine.",
+    "Exam trap: when writing an algorithm, initialise totals/counters before the loop, and declare outputs clearly; examiners award marks for each separate step."
+   ]
+  },
+  {
+   "id": "8",
+   "title": "Programming",
+   "ext": false,
+   "notes": [
+    "Data types: INTEGER, REAL, CHAR, STRING, BOOLEAN. Variables change; constants are fixed for the run (makes code easier to update and read).",
+    "Three basic constructs: sequence, selection (IF…THEN…ELSE…ENDIF, CASE OF…OTHERWISE…ENDCASE), iteration (count-controlled FOR…TO…NEXT; pre-condition WHILE…DO…ENDWHILE; post-condition REPEAT…UNTIL).",
+    "REPEAT…UNTIL always runs at least once; WHILE may run zero times; FOR is used when the number of repeats is known.",
+    "Operators: arithmetic + − * / ^, DIV (integer division), MOD (remainder); comparison = <> < <= > >=; Boolean AND, OR, NOT. Assignment uses ←.",
+    "String handling: LENGTH, SUBSTRING(string, start, length) (first character is position 1), UCASE, LCASE. Library routines include ROUND(value, places) and RANDOM().",
+    "Procedures (PROCEDURE…ENDPROCEDURE, called with CALL) perform tasks; functions (FUNCTION…RETURNS type … RETURN … ENDFUNCTION) return a single value used in an expression. Parameters pass values in.",
+    "Local variables exist only inside their subroutine; global variables are accessible everywhere. Prefer local to avoid accidental changes.",
+    "Arrays: 1D – DECLARE Names : ARRAY[1:30] OF STRING; 2D – ARRAY[1:10, 1:5] OF INTEGER. Use nested FOR loops to process 2D arrays (row, column).",
+    "File handling: OPENFILE <file> FOR READ/WRITE, READFILE, WRITEFILE, CLOSEFILE. Files store data permanently so it is kept after the program stops.",
+    "Maintainable programs: meaningful identifiers, comments, procedures/functions, indentation, constants."
+   ]
+  },
+  {
+   "id": "9",
+   "title": "Databases",
+   "ext": false,
+   "notes": [
+    "A single-table database stores data as records (rows) and fields (columns). Each field has a data type: text/alphanumeric, character, Boolean, integer, real, date/time.",
+    "A primary key is a field that uniquely identifies each record (e.g. StudentID). Names are poor primary keys because they repeat.",
+    "SQL SELECT…FROM…WHERE…ORDER BY (ASC/DESC) retrieves data. Aggregate functions: SUM, COUNT. Conditions can use AND, OR.",
+    "Example: SELECT Name, Score FROM Students WHERE Score > 50 ORDER BY Score DESC; – lists names and scores above 50, highest first.",
+    "Validation rules in the database (range, presence, format) reduce input errors.",
+    "Exam trap: COUNT counts records; SUM adds the values in a numeric field. Field names in SQL must exactly match the table given."
+   ]
+  },
+  {
+   "id": "10",
+   "title": "Boolean logic",
+   "ext": false,
+   "notes": [
+    "Gates: NOT (inverts), AND (1 only if both 1), OR (1 if either is 1), NAND (NOT AND), NOR (NOT OR), XOR (1 only if inputs differ). Learn each standard symbol.",
+    "Truth tables list every input combination: 2 inputs → 4 rows, 3 inputs → 8 rows. Write rows in binary counting order (000, 001 … 111) to avoid missing any.",
+    "Build a logic circuit from a statement or expression, e.g. X = (A AND B) OR (NOT C). Each gate may have at most 2 inputs, except NOT which has 1.",
+    "Convert between problem statements, logic expressions, circuits and truth tables – exam questions often ask for all four.",
+    "Work out the truth table in stages: add a column for each intermediate gate output before the final output.",
+    "Exam trap: NAND and NOR outputs are the opposite of AND and OR – draw the small circle (bubble) on the output."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "Convert denary 173 to 8-bit binary.",
+   "a": "128 + 32 + 8 + 4 + 1 = 173 → 10101101.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Convert binary 1011 1110 to hexadecimal.",
+   "a": "1011 = B, 1110 = E → BE.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Convert hex 3F to denary.",
+   "a": "3 × 16 + 15 = 63.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Give two reasons hex is used instead of binary.",
+   "a": "It is shorter (one hex digit per 4 bits) and easier for people to read, remember and type with fewer errors. Each hex digit maps directly to a nibble.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Add 11001000 + 01010000 in 8 bits. What happens?",
+   "a": "Sum = 1 00011000 – it needs 9 bits (200 + 80 = 280 > 255), so an overflow error occurs.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Shift 00011010 two places left. Result and effect?",
+   "a": "01101000 – the value is multiplied by 4 (26 → 104).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Write −20 as 8-bit two's complement.",
+   "a": "+20 = 00010100. Invert: 11101011. Add 1: 11101100.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Why does Unicode need more storage than ASCII?",
+   "a": "It uses more bits per character (e.g. 16 or 32) so it can represent many more characters, including all world languages and emoji.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Image 800 × 600 pixels, 24-bit colour. Size in KiB?",
+   "a": "800 × 600 × 24 = 11 520 000 bits ÷ 8 = 1 440 000 bytes ÷ 1024 ≈ 1406.25 KiB.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Effect of increasing sample resolution on a sound file?",
+   "a": "Each sample is stored with more bits, so amplitude is recorded more precisely – better accuracy but a larger file.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Lossy vs lossless compression?",
+   "a": "Lossy permanently removes data (smaller files, some quality lost – JPEG, MP3). Lossless reduces size but the original can be perfectly rebuilt (e.g. RLE) – needed for text and program files.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Run-length encode: AAAAABBBCC",
+   "a": "5A 3B 2C (store each value with the count of consecutive repeats).",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What is in a packet header?",
+   "a": "Destination IP address, source (sender) IP address and the packet number.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why may packets arrive out of order?",
+   "a": "Each packet can take a different route through the network (packet switching), depending on congestion, so they are reordered by packet number at the destination.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why is serial better than parallel over long distances?",
+   "a": "Bits travel one at a time on one wire, so there is no skew (bits arriving out of sync) and less interference/crosstalk; cabling is cheaper.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Half-duplex vs full-duplex?",
+   "a": "Half-duplex: data in both directions but only one direction at a time (walkie-talkie). Full-duplex: both directions simultaneously (phone call).",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Byte 1011001 is sent with even parity. Parity bit?",
+   "a": "The 7 bits contain four 1s (even), so the parity bit is 0 → 01011001.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "How does an echo check work?",
+   "a": "The receiver sends the received data back to the sender, which compares it with the original; if different, an error occurred and data is resent. Doesn't show which way the error happened.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Describe ARQ.",
+   "a": "Receiver checks data and sends a positive or negative acknowledgement. If negative, or no acknowledgement arrives before a timeout, the sender retransmits.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Symmetric vs asymmetric encryption?",
+   "a": "Symmetric uses the same key to encrypt and decrypt (key must be shared securely). Asymmetric uses a public key to encrypt and a matching private key, kept secret, to decrypt.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Role of the MAR and MDR.",
+   "a": "MAR holds the address of the memory location being read from or written to. MDR holds the data/instruction just fetched from, or about to be written to, that location.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Describe the fetch stage of the FDE cycle.",
+   "a": "Address in PC copied to MAR (address bus); instruction at that address sent to MDR (data bus); copied to CIR; PC incremented by 1.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why does cache improve performance?",
+   "a": "It is very fast memory close to/inside the CPU storing frequently used instructions and data, so the CPU waits less than when fetching from RAM.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What is an embedded system? Give an example.",
+   "a": "A microprocessor-based system with a dedicated function inside a larger device, e.g. a washing machine controller, car engine management, a thermostat.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "RAM vs ROM.",
+   "a": "RAM: volatile, read and write, stores currently running programs/data. ROM: non-volatile, read-only, stores start-up (bootstrap) instructions.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "How does a capacitive touch screen detect a touch?",
+   "a": "A finger (a conductor) changes the electrostatic field on the screen surface; sensors measure where the change in capacitance happens to calculate the touch position.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Explain virtual memory.",
+   "a": "Part of secondary storage used as extra memory when RAM is full: pages not currently needed are moved out of RAM, then swapped back when needed. Slower than RAM.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why is SSD suited to a laptop?",
+   "a": "No moving parts, so more durable if dropped, faster access, uses less power and is lighter/thinner.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "MAC address vs IP address.",
+   "a": "MAC: unique, permanent ID set by the manufacturer on the NIC (48-bit, hex). IP: assigned by the network/ISP, can change (dynamic) and identifies the device's location on a network/internet.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Describe how a sensor-based system keeps a greenhouse at 25 °C.",
+   "a": "Temperature sensor sends readings (via ADC) to microprocessor, which compares with 25 °C. If below, it signals an actuator to switch on a heater; if above, to open windows/switch on fan. This repeats continuously.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Give four functions of an operating system.",
+   "a": "Managing files, memory, peripherals/drivers and multitasking; handling interrupts; providing a user interface; providing security (user accounts).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What is an interrupt? Give a software example.",
+   "a": "A signal to the CPU that something needs attention; the CPU saves its state and runs an interrupt service routine. Example: division by zero, two processes accessing the same memory.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Compiler vs interpreter (two differences).",
+   "a": "Compiler translates the whole program at once and makes an executable; reports all errors at the end. Interpreter translates/executes one line at a time, stops at the first error, needs the interpreter each run.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Why might a programmer use assembly language?",
+   "a": "Direct control of hardware, efficient use of memory and speed, needed for specialised hardware/device drivers.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Name three IDE features.",
+   "a": "Code editor, run-time environment, translator, error diagnostics, auto-completion, auto-correction, prettyprint.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Internet vs World Wide Web?",
+   "a": "The internet is the global network infrastructure of connected computers. The WWW is the collection of websites/web pages accessed using the internet.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What does a DNS server do?",
+   "a": "It looks up the domain name in a URL and returns the matching IP address of the web server so the browser can request the page.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Session vs persistent cookies?",
+   "a": "Session cookies are temporary and deleted when the browser closes (e.g. a shopping basket). Persistent cookies are stored until an expiry date (remember logins, preferences).",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Phishing vs pharming?",
+   "a": "Phishing: fake emails trick the user into clicking a link to a fake site. Pharming: malicious code/altered DNS redirects the user to a fake site even when they type the correct URL.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "How does a firewall protect a network?",
+   "a": "It sits between the computer/network and the internet, checks all incoming and outgoing traffic against set rules and blocks traffic that does not meet the criteria.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is a DDoS attack?",
+   "a": "A distributed denial of service: many compromised computers (a botnet) flood a server with requests so it cannot serve genuine users.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "How does blockchain prevent tampering?",
+   "a": "Each block stores transactions, a timestamp, its own hash and the previous block's hash. Changing one block changes its hash, breaking the chain, and copies are held by many computers.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Three characteristics of a robot.",
+   "a": "A mechanical structure/framework; electrical components such as sensors, microprocessors and actuators; it is programmable.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Name the four parts of an expert system.",
+   "a": "Knowledge base, rule base, inference engine, user interface.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What is machine learning?",
+   "a": "When a program automatically adapts its own processes/data after experience, improving performance without being explicitly reprogrammed.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Two drawbacks of automated factory systems.",
+   "a": "High setup and maintenance costs; job losses for unskilled workers; system failure stops production; vulnerable to hacking.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "List the stages of the program development life cycle.",
+   "a": "Analysis, design, coding, testing.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Validation vs verification?",
+   "a": "Validation: automatic check that data is reasonable/sensible (range, type...). Verification: check data has been copied/entered accurately (double entry, visual check). Neither guarantees data is correct.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Range 1–100: give boundary test data.",
+   "a": "0 and 1 (reject/accept at bottom) and 100 and 101 (accept/reject at top).",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "How does bubble sort know it has finished?",
+   "a": "A complete pass through the list makes no swaps (a flag stays FALSE), so the list is in order.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Syntax vs logic error?",
+   "a": "Syntax error breaks the language rules, so the program won't translate/run. Logic error lets the program run but produces the wrong result.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Describe a linear search.",
+   "a": "Start at the first item and compare each item in turn with the search value until it is found or the end of the list is reached.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "WHILE vs REPEAT…UNTIL?",
+   "a": "WHILE tests its condition before the loop body (may run zero times). REPEAT…UNTIL tests after (always runs at least once).",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What do 17 DIV 5 and 17 MOD 5 return?",
+   "a": "DIV gives 3 (whole number part). MOD gives 2 (remainder).",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What does SUBSTRING(\"COMPUTER\", 4, 3) return?",
+   "a": "\"PUT\" – starting at character 4, take 3 characters (first character is position 1).",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Procedure vs function?",
+   "a": "A function returns a single value and is used in an expression; a procedure performs a task and is called with CALL without returning a value.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Why use local variables?",
+   "a": "They exist only inside the subroutine, so they can't be changed accidentally elsewhere, save memory and allow reuse of names; subroutines are easier to test and reuse.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Write pseudocode to total the 10 values in array Nums[1:10].",
+   "a": "Total ← 0\nFOR i ← 1 TO 10\n  Total ← Total + Nums[i]\nNEXT i\nOUTPUT Total",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Why store data in a file rather than variables?",
+   "a": "Data in variables is lost when the program closes; a file stores it permanently so it can be reused later or by another program.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Paper 2 trap: may you write Python for a 6-mark algorithm question?",
+   "a": "No – it must be pseudocode (or a flowchart if asked). Real programming code only earns marks in the final 15-mark scenario question (Python, VB or Java allowed there).",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What is a primary key?",
+   "a": "A field whose value is unique for every record, so it identifies each record (e.g. ProductID).",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Write SQL to show Name and Age of members older than 16, youngest first, from table Members.",
+   "a": "SELECT Name, Age FROM Members WHERE Age > 16 ORDER BY Age ASC;",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Which SQL function gives the number of records that match?",
+   "a": "COUNT, e.g. SELECT COUNT(*) FROM Members WHERE Town = 'Leeds';",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Output of XOR for inputs A=1, B=1?",
+   "a": "0 – XOR outputs 1 only when inputs differ.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "How many rows in a truth table with 3 inputs?",
+   "a": "2³ = 8 rows.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Write the expression: alarm X sounds if door D is open AND (system S is on OR window W is open).",
+   "a": "X = D AND (S OR W).",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "NOR gate outputs for inputs 00, 01, 10, 11?",
+   "a": "1, 0, 0, 0 – the opposite of OR.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "For X = NOT A AND B, give the truth table.",
+   "a": "A B X: 0 0 → 0; 0 1 → 1; 1 0 → 0; 1 1 → 0.",
+   "ext": false
+  }
+ ]
+}

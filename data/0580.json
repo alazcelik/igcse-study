@@ -1,0 +1,723 @@
+{
+ "code": "0580",
+ "name": "Mathematics",
+ "tiers": [
+  "Core",
+  "Extended"
+ ],
+ "syllabusYears": "2025-2027",
+ "currentStructureFrom": 2025,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/Images/662466-2025-2027-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/709706-2025-2027-syllabus-update.pdf",
+  "https://www.cambridgeinternational.org/Images/665417-getting-ready-factsheet-for-igcse-maths.pdf",
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-mathematics-0580/"
+ ],
+ "unverified": [
+  "legacyComponents (2018-2024 structure) are from past-paper covers and prior knowledge; Paper 1 (56 marks, 1h) , Paper 3 (104 marks, 2h) and Paper 4 (130 marks, 2h30) were seen on past-paper listings, but Paper 2 (70 marks, 1h30) and the old 35%/65% weightings were not re-checked against the official 2020-2024 syllabus PDF (not downloadable during research).",
+  "Calculator permitted on all pre-2025 papers is from prior knowledge of the old syllabus, not re-checked against the 2020-2024 PDF."
+ ],
+ "changes": [
+  "From 2025, Paper 1 (Core) and Paper 2 (Extended) are NON-CALCULATOR. Papers 3 (Core) and 4 (Extended) still require a scientific calculator. Older Paper 1/2 past papers assumed a calculator, so practise them without one or pick questions that work by hand.",
+  "From 2025, both papers in a tier are the same length and value: Core papers are 1h 30m, 80 marks, 50% each; Extended papers are 2h, 100 marks, 50% each. Pre-2025 papers were unequal (Paper 1 1h/56, Paper 2 1h30/70, Paper 3 2h/104, Paper 4 2h30/130), so timings from old papers will not match.",
+  "Pre-2025 Paper 2/4 were short-answer vs structured; now every paper mixes structured and unstructured questions, so old Paper 2 short-answer style appears inside longer papers too.",
+  "Every paper now prints a List of formulas on page 2 (a Core list and an Extended list). Old papers did not have a formula sheet, so you can be less reliant on memorising those formulas — but you still must know which one to use.",
+  "Topics removed from 2025 (skip these in old papers): Core — adding/subtracting vectors and multiplying a vector by a scalar; Extended — proper subsets, linear programming, box-and-whisker plots, congruence criteria (congruence itself stays). Data collection is no longer examined.",
+  "Topics added from 2025 (old papers won't have practice): Core — inequalities, recalling certain squares/cubes/roots; Extended — surds and rationalising denominators, domain and range, exact trig values (0°, 30°, 45°, 60°, 90°), and graphs of axⁿ with n = ½ and −½.",
+  "Grades: Core candidates can get C to G; Extended candidates A* to E (not A* to G).",
+  "The 2025-2027 syllabus has a 'version 3' (May 2024); later versions only clarified wording (prisms, reciprocal/exponential graph drawing, the word 'random') — no new topics."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Non-calculator (Core)",
+   "tier": "Core",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": false,
+   "type": "written"
+  },
+  {
+   "paper": 3,
+   "name": "Calculator (Core)",
+   "tier": "Core",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Non-calculator (Extended)",
+   "tier": "Extended",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 100,
+   "weight": "50%",
+   "calculator": false,
+   "type": "written"
+  },
+  {
+   "paper": 4,
+   "name": "Calculator (Extended)",
+   "tier": "Extended",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 100,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  }
+ ],
+ "legacyComponents": [
+  {
+   "paper": 1,
+   "name": "Core short-answer paper",
+   "tier": "Core",
+   "minutes": 60,
+   "marks": 56,
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 3,
+   "name": "Core structured paper",
+   "tier": "Core",
+   "minutes": 120,
+   "marks": 104,
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Extended short-answer paper",
+   "tier": "Extended",
+   "minutes": 90,
+   "marks": 70,
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 4,
+   "name": "Extended structured paper",
+   "tier": "Extended",
+   "minutes": 150,
+   "marks": 130,
+   "calculator": true,
+   "type": "written"
+  }
+ ],
+ "topics": [
+  {
+   "id": "1",
+   "title": "Number",
+   "ext": false,
+   "notes": [
+    "Know the number types: natural, integer, prime, square, cube, rational (can be written as a/b) and irrational (e.g. √2, π). Reals include both.",
+    "HCF/LCM: write each number as a product of primes; HCF takes the lowest powers of shared primes, LCM takes the highest powers of all primes.",
+    "Standard form is A × 10ⁿ with 1 ≤ A < 10 and n an integer. To multiply, multiply the A parts and add the powers, then re-adjust A.",
+    "Rounding: decimal places count after the point; significant figures start at the first non-zero digit. Estimate by rounding every value to 1 s.f.",
+    "Limits of accuracy: a value rounded to the nearest 10 can be up to 5 below or above (lower bound ≤ x < upper bound).",
+    "[E] For bounds in calculations: max of a − b uses upper a and lower b; max of a ÷ b uses upper a ÷ lower b.",
+    "Percentage change = change ÷ original × 100. Reverse percentage: divide by the multiplier (e.g. after a 20% rise, original = new ÷ 1.2).",
+    "Simple interest = P × r × t ÷ 100. Compound: P × (1 + r/100)ⁿ. Depreciation uses (1 − r/100)ⁿ.",
+    "[E] Exponential growth/decay: amount = initial × kⁿ where k is the multiplier per time period.",
+    "Ratio: share an amount by adding the parts, finding one part, then multiplying. Speed = distance ÷ time; density = mass ÷ volume; pressure = force ÷ area.",
+    "[E] Surds: √(ab) = √a × √b; simplify by taking out square factors (√50 = 5√2). Rationalise a/√b by multiplying by √b/√b; for 1/(a + √b) multiply by (a − √b).",
+    "Non-calculator papers: learn squares to 15², cubes of 1-5 and 10, and fraction/decimal/percentage equivalents like ⅛ = 0.125 = 12.5%."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Algebra and graphs",
+   "ext": false,
+   "notes": [
+    "Expand brackets by multiplying every term inside; factorise by taking out the highest common factor first.",
+    "Solve linear equations by doing the same to both sides; with fractions, multiply through by the common denominator first.",
+    "Quadratics: solve by factorising, [E] by completing the square, or [E] by the formula x = (−b ± √(b² − 4ac)) ÷ 2a.",
+    "Inequalities: solve like equations, but flip the sign when multiplying or dividing by a negative. Show on a number line with open (<) or closed (≤) circles.",
+    "Simultaneous linear equations: eliminate one variable (add/subtract) or substitute. [E] With one linear and one quadratic, substitute the linear into the quadratic.",
+    "Sequences: a linear nth term is dn + (first term − d). [E] Quadratic sequences have a constant second difference; the n² coefficient is half of it.",
+    "Indices: aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ, a⁰ = 1, a⁻ⁿ = 1/aⁿ, [E] a^(1/n) = ⁿ√a and a^(m/n) = (ⁿ√a)ᵐ.",
+    "[E] Direct proportion y = kx (or kx², k√x); inverse proportion y = k/x (or k/x²). Find k from given values first.",
+    "Recognise graph shapes: linear, quadratic (parabola), cubic, reciprocal (two branches, asymptotes), [E] exponential (aˣ).",
+    "Solve equations graphically by reading x-values where two graphs cross. Distance-time gradient = speed; [E] area under a speed-time graph = distance.",
+    "[E] Functions: f⁻¹ found by swapping x and y and rearranging; fg(x) means do g first, then f. Domain = allowed inputs, range = possible outputs.",
+    "[E] Differentiation: if y = axⁿ, dy/dx = naxⁿ⁻¹. Turning points where dy/dx = 0; second derivative negative → maximum, positive → minimum."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Coordinate geometry",
+   "ext": false,
+   "notes": [
+    "Gradient = change in y ÷ change in x (rise over run). Uphill left-to-right is positive.",
+    "Straight line equation y = mx + c: m is the gradient, c is the y-intercept.",
+    "To find a line through two points: work out m, then substitute one point to find c.",
+    "Parallel lines have equal gradients.",
+    "[E] Perpendicular gradients multiply to −1 (negative reciprocal: 2 becomes −½).",
+    "[E] Midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2). Length = √((x₂ − x₁)² + (y₂ − y₁)²).",
+    "[E] Perpendicular bisector: passes through the midpoint with the negative reciprocal gradient.",
+    "Rearrange lines like 2y − 3x = 8 to y = 1.5x + 4 before reading the gradient.",
+    "Lines x = k are vertical; lines y = k are horizontal (gradient 0)."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Geometry",
+   "ext": false,
+   "notes": [
+    "Angles on a straight line sum to 180°, around a point 360°, triangle 180°, quadrilateral 360°.",
+    "Parallel lines: alternate angles are equal, corresponding angles are equal, co-interior angles add to 180°. Name the rule in reasons.",
+    "Polygon interior angles sum to (n − 2) × 180°. Exterior angles of any polygon sum to 360°; regular polygon exterior angle = 360° ÷ n.",
+    "Similar shapes: corresponding lengths in the same ratio k. [E] Areas scale by k², volumes by k³.",
+    "Constructions with ruler and compasses: perpendicular bisector, angle bisector, triangle from three sides; leave arcs visible.",
+    "Bearings are measured clockwise from North and written with three figures (e.g. 045°). Back bearing = bearing ± 180°.",
+    "Circle facts (Core): angle in a semicircle is 90°; tangent meets radius at 90°. [E] also: tangents from an external point are equal; equal chords are equidistant from the centre.",
+    "[E] Angle at the centre is twice the angle at the circumference; angles in the same segment are equal; opposite angles of a cyclic quadrilateral add to 180°.",
+    "[E] Alternate segment theorem: the angle between tangent and chord equals the angle in the alternate segment. The perpendicular bisector of a chord passes through the centre.",
+    "Lines of symmetry and order of rotational symmetry; [E] symmetry of 3D solids (planes and axes).",
+    "Congruent = same shape and size; similar = same shape, possibly different size."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Mensuration",
+   "ext": false,
+   "notes": [
+    "Unit conversions: 1 cm² = 100 mm², 1 m² = 10 000 cm², 1 m³ = 1 000 000 cm³, 1 litre = 1000 cm³.",
+    "Area of triangle = ½ × base × height; parallelogram = base × height; trapezium = ½(a + b)h.",
+    "Circle: circumference = πd = 2πr; area = πr². Leave answers in terms of π when asked (common on non-calculator papers).",
+    "Arc length = (θ/360) × 2πr; sector area = (θ/360) × πr².",
+    "Prism volume = cross-sectional area × length; cylinder volume = πr²h; curved surface area of cylinder = 2πrh.",
+    "Formulas for cone, sphere and pyramid volume/surface area are printed in the List of formulas on each paper — know how to choose and substitute.",
+    "Compound shapes: split into simple pieces; for 'parts of shapes' (e.g. a hemisphere or frustum) subtract or halve as needed.",
+    "Common mistake: using diameter instead of radius, or forgetting to add the circular ends when finding total surface area.",
+    "[E] Questions may combine units, similar solids and rearranging formulas (e.g. find r from volume)."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Trigonometry",
+   "ext": false,
+   "notes": [
+    "Pythagoras: a² + b² = c² where c is the hypotenuse (side opposite the right angle).",
+    "SOH CAH TOA: sin = opp/hyp, cos = adj/hyp, tan = opp/adj. Label sides relative to the angle you are using.",
+    "Use inverse trig (sin⁻¹ etc.) to find an angle; make sure the calculator is in degrees.",
+    "Angles of elevation are measured up from the horizontal; depression down from the horizontal.",
+    "[E] Exact values: sin 30° = ½, cos 30° = √3/2, tan 30° = 1/√3, sin 45° = cos 45° = √2/2, tan 45° = 1, sin 60° = √3/2, cos 60° = ½, tan 60° = √3.",
+    "[E] Sine rule a/sin A = b/sin B; use when you know a side and its opposite angle. Ambiguous case: sin x = k has solutions x and 180° − x.",
+    "[E] Cosine rule a² = b² + c² − 2bc cos A; use with two sides and the included angle, or all three sides.",
+    "[E] Area of any triangle = ½ab sin C.",
+    "[E] Graphs of sin, cos (period 360°) and tan (period 180°, asymptotes at 90°, 270°); solve sin x = k for 0° ≤ x ≤ 360° using symmetry.",
+    "[E] 3D problems: find a right-angled triangle in the solid; angle between a line and a plane uses the line's projection onto the plane."
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Transformations and vectors",
+   "ext": false,
+   "notes": [
+    "Reflection: give the mirror line equation (e.g. y = x).",
+    "Rotation: give centre, angle and direction (clockwise/anticlockwise).",
+    "Translation: give the column vector (x right, y up).",
+    "Enlargement: give centre and scale factor. Scale factor between 0 and 1 makes it smaller; [E] a negative factor puts the image on the other side of the centre, inverted.",
+    "Describing a single transformation: name ONE transformation with all its details; never combine two.",
+    "[E] Vectors: add head-to-tail; AB = b − a in terms of position vectors; multiplying by a scalar changes length, not direction (unless negative).",
+    "[E] Magnitude of (x, y) column vector = √(x² + y²).",
+    "[E] Vector geometry: to prove points are collinear, show one vector is a multiple of another and they share a point; parallel vectors are scalar multiples.",
+    "Note: Core no longer tests adding vectors or scalar multiples (removed from 2025) — Core only needs translations by column vectors."
+   ]
+  },
+  {
+   "id": "8",
+   "title": "Probability",
+   "ext": false,
+   "notes": [
+    "Probability is between 0 (impossible) and 1 (certain); write as a fraction, decimal or percentage, never as a ratio.",
+    "P(not A) = 1 − P(A).",
+    "Relative frequency = number of times event happens ÷ number of trials; it approaches the true probability as trials increase.",
+    "Expected frequency = probability × number of trials.",
+    "Sample space diagrams list every outcome of two events, e.g. two dice give 36 outcomes.",
+    "Mutually exclusive: P(A or B) = P(A) + P(B). Independent: P(A and B) = P(A) × P(B).",
+    "Tree diagrams: multiply along branches, add between final outcomes. Each branch set sums to 1.",
+    "[E] Without replacement, the second-stage numerator and denominator both change (e.g. 4/10 then 3/9).",
+    "[E] Conditional probability: P(A given B) = P(A and B) ÷ P(B); also read from Venn diagrams or two-way tables by restricting to the given group."
+   ]
+  },
+  {
+   "id": "9",
+   "title": "Statistics",
+   "ext": false,
+   "notes": [
+    "Data types: categorical vs numerical; numerical may be discrete (counted) or continuous (measured).",
+    "Mean = total ÷ number of values; median = middle value when ordered; mode = most common; range = largest − smallest.",
+    "From a frequency table: mean = Σfx ÷ Σf. [E] For grouped data use midpoints, so the mean is an estimate.",
+    "Charts: bar charts, pie charts (angle = frequency ÷ total × 360°), pictograms, stem-and-leaf (include a key).",
+    "Scatter diagrams: describe correlation (positive, negative, none) and draw a line of best fit through the middle of the points; don't extrapolate far outside the data.",
+    "[E] Cumulative frequency: plot at the upper class boundaries; median at n/2, quartiles at n/4 and 3n/4; IQR = UQ − LQ.",
+    "[E] Histograms (unequal widths): frequency density = frequency ÷ class width; area of bar represents frequency.",
+    "[E] Percentiles can be read from a cumulative frequency curve (e.g. 90th percentile at 0.9n).",
+    "Comparing distributions: compare one average AND one measure of spread, in context.",
+    "Box-and-whisker plots are no longer on the Extended syllabus (removed for 2025)."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "Write 0.000 504 in standard form.",
+   "a": "5.04 × 10⁻⁴",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Find the HCF and LCM of 24 and 60.",
+   "a": "24 = 2³×3, 60 = 2²×3×5. HCF = 2²×3 = 12; LCM = 2³×3×5 = 120.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "A price rises 15% to $69. What was the original price?",
+   "a": "Original = 69 ÷ 1.15 = $60. Trap: don't take 15% of 69.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "$2000 at 3% compound interest for 2 years: total?",
+   "a": "2000 × 1.03² = 2000 × 1.0609 = $2121.80",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Length is 12 cm to the nearest cm. Lower and upper bounds?",
+   "a": "11.5 cm ≤ L < 12.5 cm",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Simplify √72.",
+   "a": "√72 = √36 × √2 = 6√2",
+   "ext": true
+  },
+  {
+   "t": "1",
+   "q": "Rationalise 6/√3.",
+   "a": "6√3/3 = 2√3",
+   "ext": true
+  },
+  {
+   "t": "1",
+   "q": "Rationalise 1/(2 + √3).",
+   "a": "Multiply by (2 − √3)/(2 − √3): (2 − √3)/(4 − 3) = 2 − √3",
+   "ext": true
+  },
+  {
+   "t": "1",
+   "q": "Estimate 49.7 × 0.203 ÷ 9.87.",
+   "a": "≈ 50 × 0.2 ÷ 10 = 1",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Max value of a ÷ b if a = 20 (nearest whole) and b = 4 (nearest whole)?",
+   "a": "Upper a ÷ lower b = 20.5 ÷ 3.5 ≈ 5.857",
+   "ext": true
+  },
+  {
+   "t": "1",
+   "q": "Is √9 rational or irrational? What about √10?",
+   "a": "√9 = 3 is rational; √10 is irrational (non-terminating, non-repeating decimal).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Share $84 in the ratio 3 : 4.",
+   "a": "7 parts, 1 part = $12, so $36 and $48.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "A car depreciates 12% per year from $15 000. Value after 3 years?",
+   "a": "15 000 × 0.88³ ≈ $10 222.08",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "Expand and simplify (x + 5)(x − 3).",
+   "a": "x² + 2x − 15",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Factorise x² − 49.",
+   "a": "(x + 7)(x − 7) — difference of two squares.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Solve 3x − 7 < 11.",
+   "a": "3x < 18, so x < 6.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Solve −2x ≥ 8.",
+   "a": "x ≤ −4 (sign flips when dividing by a negative).",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "nth term of 5, 9, 13, 17, …?",
+   "a": "Difference 4, so 4n + 1.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Simplify (2x³)⁴.",
+   "a": "16x¹²",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Evaluate 8^(2/3).",
+   "a": "Cube root of 8 is 2, squared is 4.",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "Solve x² − 5x + 6 = 0.",
+   "a": "(x − 2)(x − 3) = 0, so x = 2 or x = 3.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Write x² + 6x + 2 in the form (x + a)² + b.",
+   "a": "(x + 3)² − 7",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "y is inversely proportional to x². y = 3 when x = 2. Find y when x = 4.",
+   "a": "k = 3 × 4 = 12, so y = 12/16 = 0.75",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "f(x) = 2x + 3. Find f⁻¹(x).",
+   "a": "y = 2x + 3 → x = (y − 3)/2, so f⁻¹(x) = (x − 3)/2",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "f(x) = x², g(x) = x + 1. Find fg(x).",
+   "a": "fg(x) = f(x + 1) = (x + 1)². Do g first.",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "Differentiate y = 4x³ − 5x + 2.",
+   "a": "dy/dx = 12x² − 5",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "Find the turning point of y = x² − 6x.",
+   "a": "dy/dx = 2x − 6 = 0 → x = 3, y = −9. Turning point (3, −9), a minimum.",
+   "ext": true
+  },
+  {
+   "t": "2",
+   "q": "Make r the subject of A = πr².",
+   "a": "r = √(A/π)",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What does the gradient of a distance-time graph represent?",
+   "a": "Speed (velocity). A horizontal section means stationary.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Gradient of the line through (1, 2) and (4, 11)?",
+   "a": "(11 − 2)/(4 − 1) = 3",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Equation of the line with gradient 2 through (3, 1)?",
+   "a": "1 = 2(3) + c → c = −5, so y = 2x − 5",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Gradient of a line perpendicular to y = 4x − 1?",
+   "a": "−1/4",
+   "ext": true
+  },
+  {
+   "t": "3",
+   "q": "Midpoint and length of AB with A(1, 2), B(7, 10).",
+   "a": "Midpoint (4, 6). Length √(6² + 8²) = 10.",
+   "ext": true
+  },
+  {
+   "t": "3",
+   "q": "Gradient and y-intercept of 3y + 6x = 9?",
+   "a": "y = −2x + 3: gradient −2, intercept 3.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Interior angle sum of a hexagon?",
+   "a": "(6 − 2) × 180° = 720°",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Exterior angle of a regular decagon?",
+   "a": "360° ÷ 10 = 36°",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Bearing of A from B is 070°. Bearing of B from A?",
+   "a": "070° + 180° = 250°",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Two similar shapes have length ratio 2 : 3. Ratio of areas and volumes?",
+   "a": "Areas 4 : 9, volumes 8 : 27.",
+   "ext": true
+  },
+  {
+   "t": "4",
+   "q": "Angle at the centre is 140°. Angle at the circumference on the same arc?",
+   "a": "70° (half the angle at the centre).",
+   "ext": true
+  },
+  {
+   "t": "4",
+   "q": "Opposite angles of a cyclic quadrilateral?",
+   "a": "They add up to 180°.",
+   "ext": true
+  },
+  {
+   "t": "4",
+   "q": "Command word 'Give a reason': what earns the mark in angle questions?",
+   "a": "Name the geometric rule in words, e.g. 'alternate angles are equal' — not just 'Z angles'.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What angle does a tangent make with the radius at the point of contact?",
+   "a": "90°",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Area of a circle of radius 6 cm, in terms of π.",
+   "a": "36π cm²",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Arc length of a 60° sector of radius 9 cm.",
+   "a": "(60/360) × 2π × 9 = 3π ≈ 9.42 cm",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Volume of a cylinder of radius 3 cm and height 10 cm.",
+   "a": "π × 9 × 10 = 90π ≈ 283 cm³",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Convert 2.5 m² to cm².",
+   "a": "2.5 × 10 000 = 25 000 cm²",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Area of a trapezium with parallel sides 5 cm and 9 cm and height 4 cm.",
+   "a": "½ × (5 + 9) × 4 = 28 cm²",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "How many litres in 1 m³?",
+   "a": "1000 litres (1 m³ = 1 000 000 cm³ and 1 litre = 1000 cm³).",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Right triangle legs 5 and 12. Hypotenuse?",
+   "a": "√(25 + 144) = 13",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Opposite = 7, hypotenuse = 10. Find the angle.",
+   "a": "sin θ = 0.7 → θ ≈ 44.4°",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Exact value of cos 30° and tan 60°.",
+   "a": "cos 30° = √3/2; tan 60° = √3",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "When do you use the cosine rule?",
+   "a": "Two sides and the included angle (find the third side), or all three sides (find an angle).",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "Area of triangle with sides 8 and 10 and included angle 30°.",
+   "a": "½ × 8 × 10 × sin 30° = 20",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "Solve sin x = 0.5 for 0° ≤ x ≤ 360°.",
+   "a": "x = 30° or 150°",
+   "ext": true
+  },
+  {
+   "t": "6",
+   "q": "Period of y = tan x?",
+   "a": "180°, with asymptotes at 90° and 270°.",
+   "ext": true
+  },
+  {
+   "t": "7",
+   "q": "Describe fully: a rotation.",
+   "a": "Rotation, centre (a, b), angle (e.g. 90°), direction (clockwise/anticlockwise).",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Translate (2, 5) by the vector (−3, 4).",
+   "a": "(−1, 9)",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Enlargement scale factor −2: what happens?",
+   "a": "Image is twice as big, on the opposite side of the centre and upside-down.",
+   "ext": true
+  },
+  {
+   "t": "7",
+   "q": "Magnitude of the vector (6, −8).",
+   "a": "√(36 + 64) = 10",
+   "ext": true
+  },
+  {
+   "t": "7",
+   "q": "OA = a, OB = b. Write AB.",
+   "a": "AB = −a + b = b − a",
+   "ext": true
+  },
+  {
+   "t": "7",
+   "q": "How do you show A, B, C are collinear using vectors?",
+   "a": "Show AB is a scalar multiple of BC (or AC) and note they share point B.",
+   "ext": true
+  },
+  {
+   "t": "8",
+   "q": "P(rain) = 0.3. P(no rain)?",
+   "a": "0.7",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "A fair die is rolled 120 times. Expected number of sixes?",
+   "a": "120 × 1/6 = 20",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "P(A) = 0.4, P(B) = 0.5, independent. P(A and B)?",
+   "a": "0.4 × 0.5 = 0.2",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Bag: 3 red, 2 blue. Two taken without replacement. P(both red)?",
+   "a": "3/5 × 2/4 = 6/20 = 3/10",
+   "ext": true
+  },
+  {
+   "t": "8",
+   "q": "Trap: writing probability as '2 : 5' or '2 in 5'.",
+   "a": "Not accepted. Use 2/5, 0.4 or 40%.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Of 30 students, 12 play chess; 5 of those also play tennis. P(tennis given chess)?",
+   "a": "5/12",
+   "ext": true
+  },
+  {
+   "t": "9",
+   "q": "Find the mean of 4, 7, 7, 9, 13.",
+   "a": "40 ÷ 5 = 8",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Median of 3, 8, 1, 9, 6, 4?",
+   "a": "Ordered: 1, 3, 4, 6, 8, 9 → (4 + 6)/2 = 5",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Pie chart: 18 out of 60 people. Sector angle?",
+   "a": "18/60 × 360° = 108°",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Why is a mean from grouped data an estimate?",
+   "a": "Midpoints are used because the exact values in each class are unknown.",
+   "ext": true
+  },
+  {
+   "t": "9",
+   "q": "Frequency density formula?",
+   "a": "Frequency ÷ class width. Bar area shows frequency.",
+   "ext": true
+  },
+  {
+   "t": "9",
+   "q": "Where do you plot cumulative frequency points?",
+   "a": "At the upper boundary of each class.",
+   "ext": true
+  },
+  {
+   "t": "9",
+   "q": "Comparing two data sets: what do you need for full marks?",
+   "a": "Compare an average AND a spread (range or IQR), using the context of the question.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What does strong negative correlation mean?",
+   "a": "As one variable increases, the other decreases, with points close to a straight line.",
+   "ext": false
+  }
+ ]
+}

@@ -1,0 +1,1343 @@
+{
+ "code": "0580",
+ "questions": [
+  {
+   "id": "0580-1",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "Find the highest common factor (HCF) of 84 and 126.",
+   "answer": 42,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "84 = 2² × 3 × 7 and 126 = 2 × 3² × 7. HCF takes the lowest power of each shared prime: 2 × 3 × 7 = 42."
+  },
+  {
+   "id": "0580-2",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "Find the lowest common multiple (LCM) of 18, 30 and 45.",
+   "answer": 90,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "18 = 2 × 3², 30 = 2 × 3 × 5, 45 = 3² × 5. LCM takes the highest power of every prime: 2 × 3² × 5 = 90."
+  },
+  {
+   "id": "0580-3",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "Work out (4.2 × 10⁵) × (3 × 10⁻²). Give your answer as an ordinary number.",
+   "answer": 12600,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "4.2 × 3 = 12.6 and 10⁵ × 10⁻² = 10³, so the product is 12.6 × 10³ = 1.26 × 10⁴ = 12 600."
+  },
+  {
+   "id": "0580-4",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "In a sale, the price of a jacket is reduced by 15%. The sale price is $57.80. Find the original price.",
+   "answer": 68,
+   "tol": 0.005,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Sale price = 85% of the original, so original = 57.80 ÷ 0.85 = $68."
+  },
+  {
+   "id": "0580-5",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "Priya invests $2500 at a rate of 3.2% per year compound interest. Find the value of the investment after 4 years. Give your answer correct to the nearest cent.",
+   "answer": 2835.69,
+   "tol": 0.005,
+   "unit": "$",
+   "marks": 3,
+   "explain": "Value = 2500 × 1.032⁴ = 2835.6903… = $2835.69."
+  },
+  {
+   "id": "0580-6",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "A car is bought for $18 000. Its value decreases by 12% each year. After how many complete years is the car first worth less than $9000?",
+   "answer": 6,
+   "tol": 0.0,
+   "unit": "years",
+   "marks": 3,
+   "explain": "Multiplier 0.88 each year. 18 000 × 0.88⁵ = 9499 (still above 9000); 18 000 × 0.88⁶ = 8359 (below 9000). So 6 years."
+  },
+  {
+   "id": "0580-7",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "A train travels 342 km in 2 hours 15 minutes. Work out its average speed in km/h.",
+   "answer": 152,
+   "tol": 0.0,
+   "unit": "km/h",
+   "marks": 2,
+   "explain": "2 h 15 min = 2.25 h. Speed = 342 ÷ 2.25 = 152 km/h."
+  },
+  {
+   "id": "0580-8",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "Ahmed, Bea and Carl share $420 in the ratio 2 : 3 : 7. How much does Carl receive?",
+   "answer": 245,
+   "tol": 0.0,
+   "unit": "$",
+   "marks": 2,
+   "explain": "Total parts = 12, one part = 420 ÷ 12 = $35. Carl gets 7 × 35 = $245."
+  },
+  {
+   "id": "0580-9",
+   "t": "1",
+   "ext": true,
+   "type": "num",
+   "q": "A rectangle has length 8.4 cm and width 5.2 cm, both measured correct to the nearest 0.1 cm. Work out the upper bound of the area of the rectangle.",
+   "answer": 44.3625,
+   "tol": 0.0001,
+   "unit": "cm²",
+   "marks": 2,
+   "explain": "Upper bounds are 8.45 cm and 5.25 cm. Upper bound of area = 8.45 × 5.25 = 44.3625 cm²."
+  },
+  {
+   "id": "0580-10",
+   "t": "1",
+   "ext": true,
+   "type": "num",
+   "q": "p = 12 correct to the nearest whole number and q = 4.6 correct to 1 decimal place. Find the lower bound of p ÷ q. Give your answer correct to 3 significant figures.",
+   "answer": 2.47,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 2,
+   "explain": "For the smallest quotient use the lower bound of p and the upper bound of q: 11.5 ÷ 4.65 = 2.47312… = 2.47."
+  },
+  {
+   "id": "0580-11",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which one of these numbers is irrational?",
+   "options": [
+    "√49",
+    "0.3̇ (0.333… recurring)",
+    "√12",
+    "22/7"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "√12 = 2√3 cannot be written as a fraction a/b. √49 = 7, 0.3̇ = 1/3 and 22/7 are all rational."
+  },
+  {
+   "id": "0580-12",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is 0.0040560 correct to 3 significant figures?",
+   "options": [
+    "0.00406",
+    "0.004",
+    "0.0041",
+    "0.00405"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Significant figures start at the first non-zero digit (4). The first three are 4, 0, 5 and the next digit is 6, so round up to 0.00406."
+  },
+  {
+   "id": "0580-13",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Lena says that 7.5 × 10⁻³ is larger than 2 × 10⁻² because 7.5 is larger than 2. Explain whether Lena is correct. [2]",
+   "marks": 2,
+   "points": [
+    "Converts or compares powers: 7.5 × 10⁻³ = 0.0075 and 2 × 10⁻² = 0.02",
+    "States Lena is wrong: 2 × 10⁻² is larger (the power of ten matters more than the front number)"
+   ],
+   "keywords": [
+    [
+     "0.0075",
+     "0.02",
+     "power",
+     "10⁻²"
+    ],
+    [
+     "wrong",
+     "incorrect",
+     "not correct",
+     "larger",
+     "bigger"
+    ]
+   ],
+   "model": "7.5 × 10⁻³ = 0.0075 and 2 × 10⁻² = 0.02. Since 0.02 > 0.0075, Lena is wrong: you must compare the powers of ten first, and 10⁻² is bigger than 10⁻³."
+  },
+  {
+   "id": "0580-14",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "Work out the exact value of 2⅔ ÷ 1⅗. Give your answer as a decimal, correct to 4 significant figures.",
+   "answer": 1.667,
+   "tol": 0.0005,
+   "unit": "",
+   "marks": 2,
+   "explain": "2⅔ = 8/3 and 1⅗ = 8/5. 8/3 ÷ 8/5 = 8/3 × 5/8 = 5/3 = 1.66667… ≈ 1.667."
+  },
+  {
+   "id": "0580-15",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "Solve 5(x − 3) = 2x + 9.",
+   "answer": 8,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "5x − 15 = 2x + 9 → 3x = 24 → x = 8."
+  },
+  {
+   "id": "0580-16",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "Solve (x + 4)/3 − (x − 2)/5 = 2.",
+   "answer": 2,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "Multiply by 15: 5(x + 4) − 3(x − 2) = 30 → 5x + 20 − 3x + 6 = 30 → 2x = 4 → x = 2."
+  },
+  {
+   "id": "0580-17",
+   "t": "2",
+   "ext": true,
+   "type": "num",
+   "q": "Solve 3x² − 5x − 4 = 0. Give the positive solution correct to 2 decimal places.",
+   "answer": 2.26,
+   "tol": 0.005,
+   "unit": "",
+   "marks": 3,
+   "explain": "x = (5 ± √(25 + 48)) ÷ 6 = (5 ± √73) ÷ 6. Positive root = (5 + 8.5440) ÷ 6 = 2.2573… = 2.26."
+  },
+  {
+   "id": "0580-18",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "Solve the simultaneous equations 3x + 2y = 17 and 5x − 2y = 7. Write down the value of y.",
+   "answer": 4,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "Add the equations: 8x = 24, so x = 3. Then 9 + 2y = 17 → y = 4."
+  },
+  {
+   "id": "0580-19",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "The first four terms of a sequence are 7, 11, 15, 19. Find the 50th term.",
+   "answer": 203,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Common difference 4, so nth term = 4n + 3. 50th term = 4 × 50 + 3 = 203."
+  },
+  {
+   "id": "0580-20",
+   "t": "2",
+   "ext": true,
+   "type": "num",
+   "q": "The first five terms of a sequence are 3, 8, 15, 24, 35. Find the 20th term.",
+   "answer": 440,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "First differences 5, 7, 9, 11; second difference 2, so the n² coefficient is 1. Subtracting n² leaves 2, 4, 6, 8, 10 = 2n. nth term = n² + 2n; 20th term = 400 + 40 = 440."
+  },
+  {
+   "id": "0580-21",
+   "t": "2",
+   "ext": true,
+   "type": "num",
+   "q": "Find the value of 125^(2/3) ÷ 25^(1/2).",
+   "answer": 5,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "125^(1/3) = 5 so 125^(2/3) = 25. 25^(1/2) = 5. 25 ÷ 5 = 5."
+  },
+  {
+   "id": "0580-22",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "Find the largest integer x that satisfies 4x − 7 < 2x + 6.",
+   "answer": 6,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "2x < 13 → x < 6.5. The largest integer is 6."
+  },
+  {
+   "id": "0580-23",
+   "t": "2",
+   "ext": true,
+   "type": "num",
+   "q": "f(x) = 3x − 2 and g(x) = x² + 1. Find fg(2).",
+   "answer": 13,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "g(2) = 4 + 1 = 5, then f(5) = 15 − 2 = 13. (Apply g first.)"
+  },
+  {
+   "id": "0580-24",
+   "t": "2",
+   "ext": true,
+   "type": "num",
+   "q": "f(x) = (2x + 7) ÷ 3. Find f⁻¹(5).",
+   "answer": 4,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "f⁻¹(5) is the x with f(x) = 5: (2x + 7) ÷ 3 = 5 → 2x + 7 = 15 → x = 4. (Or f⁻¹(x) = (3x − 7) ÷ 2.)"
+  },
+  {
+   "id": "0580-25",
+   "t": "2",
+   "ext": true,
+   "type": "num",
+   "q": "y is inversely proportional to the square of x. When x = 2, y = 12. Find y when x = 4.",
+   "answer": 3,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 3,
+   "explain": "y = k/x². 12 = k/4 so k = 48. When x = 4, y = 48/16 = 3."
+  },
+  {
+   "id": "0580-26",
+   "t": "2",
+   "ext": true,
+   "type": "num",
+   "q": "The curve y = x³ − 6x² + 5 has a minimum point with a positive x-coordinate. Find the y-coordinate of this minimum point.",
+   "answer": -27,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 4,
+   "explain": "dy/dx = 3x² − 12x = 3x(x − 4) = 0 → x = 0 or x = 4. At x = 4: y = 64 − 96 + 5 = −27. (d²y/dx² = 6x − 12 = 12 > 0, so it is a minimum.)"
+  },
+  {
+   "id": "0580-27",
+   "t": "2",
+   "ext": true,
+   "type": "num",
+   "q": "Find the gradient of the curve y = 2x³ − 5x + 1 at the point where x = −2.",
+   "answer": 19,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "dy/dx = 6x² − 5. At x = −2: 6 × 4 − 5 = 19."
+  },
+  {
+   "id": "0580-28",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "Use the formula s = ut + ½at² to find s when u = 3, a = 4 and t = 5.",
+   "answer": 65,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "s = 3 × 5 + ½ × 4 × 25 = 15 + 50 = 65."
+  },
+  {
+   "id": "0580-29",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which of these is the complete factorisation of x² − 9x + 20?",
+   "options": [
+    "(x − 4)(x − 5)",
+    "(x − 10)(x + 2)",
+    "(x + 4)(x + 5)",
+    "(x − 2)(x − 10)"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Need two numbers that multiply to +20 and add to −9: −4 and −5. So x² − 9x + 20 = (x − 4)(x − 5)."
+  },
+  {
+   "id": "0580-30",
+   "t": "2",
+   "ext": true,
+   "type": "mcq",
+   "q": "x² − 6x + 11 is written in the form (x − p)² + q. What are the values of p and q?",
+   "options": [
+    "p = 6, q = −25",
+    "p = 3, q = 2",
+    "p = 3, q = 20",
+    "p = −3, q = 2"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Half of −6 is −3: (x − 3)² = x² − 6x + 9, so x² − 6x + 11 = (x − 3)² + 2. Hence p = 3, q = 2."
+  },
+  {
+   "id": "0580-31",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "A rectangle has length (x + 5) cm and width (x − 2) cm. Its area is 30 cm². Show that x² + 3x − 40 = 0. [2]",
+   "marks": 2,
+   "points": [
+    "Writes area as (x + 5)(x − 2) = 30",
+    "Expands correctly to x² + 3x − 10 = 30 and rearranges to x² + 3x − 40 = 0"
+   ],
+   "keywords": [
+    [
+     "(x + 5)(x − 2)",
+     "length × width",
+     "= 30"
+    ],
+    [
+     "x² + 3x − 10",
+     "− 40",
+     "-40",
+     "rearrang"
+    ]
+   ],
+   "model": "Area = (x + 5)(x − 2) = 30. Expanding: x² − 2x + 5x − 10 = 30, so x² + 3x − 10 − 30 = 0, giving x² + 3x − 40 = 0."
+  },
+  {
+   "id": "0580-32",
+   "t": "2",
+   "ext": false,
+   "type": "num",
+   "q": "Using the equation x² + 3x − 40 = 0 for a rectangle of length (x + 5) cm and width (x − 2) cm, find the length of the rectangle.",
+   "answer": 10,
+   "tol": 0.0,
+   "unit": "cm",
+   "marks": 2,
+   "explain": "(x + 8)(x − 5) = 0 so x = −8 or x = 5. The width x − 2 must be positive, so x = 5 and length = 5 + 5 = 10 cm."
+  },
+  {
+   "id": "0580-33",
+   "t": "2",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which is the correct rearrangement of T = 2π√(L/g) to make L the subject?",
+   "options": [
+    "L = gT ÷ (2π)",
+    "L = g ÷ (4π²T²)",
+    "L = gT² ÷ (4π²)",
+    "L = 4π²g ÷ T²"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "T/(2π) = √(L/g) → T²/(4π²) = L/g → L = gT²/(4π²)."
+  },
+  {
+   "id": "0580-34",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "Find the gradient of the straight line joining (−2, 5) and (4, −7).",
+   "answer": -2,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Gradient = (−7 − 5) ÷ (4 − (−2)) = −12 ÷ 6 = −2."
+  },
+  {
+   "id": "0580-35",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "The line 2y − 3x = 8 crosses the y-axis at (0, c). Find c.",
+   "answer": 4,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 1,
+   "explain": "Rearrange: 2y = 3x + 8 → y = 1.5x + 4, so c = 4."
+  },
+  {
+   "id": "0580-36",
+   "t": "3",
+   "ext": true,
+   "type": "num",
+   "q": "Find the length of the line segment joining A(1, −2) and B(7, 6).",
+   "answer": 10,
+   "tol": 0.0,
+   "unit": "units",
+   "marks": 3,
+   "explain": "Length = √((7 − 1)² + (6 − (−2))²) = √(36 + 64) = √100 = 10."
+  },
+  {
+   "id": "0580-37",
+   "t": "3",
+   "ext": true,
+   "type": "mcq",
+   "q": "What is the gradient of a line perpendicular to y = 4x − 1?",
+   "options": [
+    "−1/4",
+    "4",
+    "−4",
+    "1/4"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Perpendicular gradients multiply to −1, so m = −1/4 (the negative reciprocal of 4)."
+  },
+  {
+   "id": "0580-38",
+   "t": "3",
+   "ext": true,
+   "type": "num",
+   "q": "A is (2, 1) and B is (6, 9). The perpendicular bisector of AB has equation y = mx + c. Find c.",
+   "answer": 7,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 4,
+   "explain": "Midpoint (4, 5). Gradient AB = 8/4 = 2, so perpendicular gradient = −½. 5 = −½ × 4 + c → c = 7. Equation y = −½x + 7."
+  },
+  {
+   "id": "0580-39",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "A line is parallel to y = 2x + 1 and passes through (3, 11). Find the y-intercept of this line.",
+   "answer": 5,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Parallel so gradient 2: 11 = 2 × 3 + c → c = 5."
+  },
+  {
+   "id": "0580-40",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Does the point (5, 14) lie on the line y = 3x − 2? Show how you decide. [2]",
+   "marks": 2,
+   "points": [
+    "Substitutes x = 5: y = 3 × 5 − 2 = 13",
+    "Concludes no, because 13 ≠ 14"
+   ],
+   "keywords": [
+    [
+     "13",
+     "3 × 5",
+     "substitut"
+    ],
+    [
+     "no",
+     "not",
+     "≠",
+     "does not"
+    ]
+   ],
+   "model": "When x = 5, y = 3 × 5 − 2 = 13. The point has y = 14, and 14 ≠ 13, so (5, 14) does not lie on the line."
+  },
+  {
+   "id": "0580-41",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "Find the size of one interior angle of a regular 12-sided polygon.",
+   "answer": 150,
+   "tol": 0.0,
+   "unit": "°",
+   "marks": 2,
+   "explain": "Exterior angle = 360 ÷ 12 = 30°, so interior angle = 180 − 30 = 150°."
+  },
+  {
+   "id": "0580-42",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "Each exterior angle of a regular polygon is 24°. How many sides does the polygon have?",
+   "answer": 15,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Number of sides = 360 ÷ 24 = 15."
+  },
+  {
+   "id": "0580-43",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "The bearing of B from A is 072°. Find the bearing of A from B.",
+   "answer": 252,
+   "tol": 0.0,
+   "unit": "°",
+   "marks": 2,
+   "explain": "Back bearing = 072 + 180 = 252°."
+  },
+  {
+   "id": "0580-44",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Two parallel lines are crossed by a transversal. One of the angles between the transversal and the lines, on the same side of the transversal and between the parallel lines, is 112°. What is the other such angle?",
+   "options": [
+    "112°",
+    "78°",
+    "248°",
+    "68°"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "These are co-interior angles, which add up to 180°: 180 − 112 = 68°."
+  },
+  {
+   "id": "0580-45",
+   "t": "4",
+   "ext": true,
+   "type": "num",
+   "q": "A, B and C lie on a circle with centre O. Angle ABC = 64°, where B is on the major arc. Find angle OAC.",
+   "answer": 26,
+   "tol": 0.0,
+   "unit": "°",
+   "marks": 3,
+   "explain": "Angle at the centre is twice the angle at the circumference: angle AOC = 128°. Triangle AOC is isosceles (OA = OC are radii), so angle OAC = (180 − 128) ÷ 2 = 26°."
+  },
+  {
+   "id": "0580-46",
+   "t": "4",
+   "ext": true,
+   "type": "num",
+   "q": "ABCD is a cyclic quadrilateral. Angle ABC = 107° and angle BAD = 81°. Find angle BCD.",
+   "answer": 99,
+   "tol": 0.0,
+   "unit": "°",
+   "marks": 2,
+   "explain": "Opposite angles of a cyclic quadrilateral add to 180°. Angle BCD is opposite angle BAD: 180 − 81 = 99°."
+  },
+  {
+   "id": "0580-47",
+   "t": "4",
+   "ext": true,
+   "type": "num",
+   "q": "Two mathematically similar bottles have heights 12 cm and 18 cm. The smaller bottle has volume 320 cm³. Find the volume of the larger bottle.",
+   "answer": 1080,
+   "tol": 0.0,
+   "unit": "cm³",
+   "marks": 3,
+   "explain": "Length scale factor = 18/12 = 1.5, so volume scale factor = 1.5³ = 3.375. Volume = 320 × 3.375 = 1080 cm³."
+  },
+  {
+   "id": "0580-48",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "Triangles PQR and XYZ are similar. PQ = 6 cm corresponds to XY = 9 cm. QR = 8 cm. Find YZ.",
+   "answer": 12,
+   "tol": 0.0,
+   "unit": "cm",
+   "marks": 2,
+   "explain": "Scale factor = 9/6 = 1.5. YZ = 8 × 1.5 = 12 cm."
+  },
+  {
+   "id": "0580-49",
+   "t": "4",
+   "ext": true,
+   "type": "num",
+   "q": "TA is a tangent to a circle at A. B and C are points on the circle. The angle between the tangent TA and the chord AB is 52°, and angle ABC = 71°, where C lies in the alternate segment. Find angle BAC.",
+   "answer": 57,
+   "tol": 0.0,
+   "unit": "°",
+   "marks": 3,
+   "explain": "Alternate segment theorem: angle ACB = 52°. Angles in triangle ABC: angle BAC = 180 − 52 − 71 = 57°."
+  },
+  {
+   "id": "0580-50",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Lines AB and CD are parallel. A straight line crosses AB at P and CD at Q. Angle APQ = 58°, where A and D are on opposite sides of the line PQ. Find angle PQD, giving a geometrical reason. [2]",
+   "marks": 2,
+   "points": [
+    "Angle PQD = 58°",
+    "Reason: alternate angles are equal"
+   ],
+   "keywords": [
+    [
+     "58"
+    ],
+    [
+     "alternate"
+    ]
+   ],
+   "model": "Angle PQD = 58° because alternate angles (between parallel lines) are equal."
+  },
+  {
+   "id": "0580-51",
+   "t": "4",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why the two tangents drawn from an external point P to a circle with centre O are equal in length. [3]",
+   "marks": 3,
+   "points": [
+    "Join O to both points of contact A and B; OA = OB (radii)",
+    "Angle OAP = angle OBP = 90° (tangent perpendicular to radius)",
+    "OP is common, so triangles OAP and OBP are congruent (RHS), hence PA = PB",
+    "Alternatively Pythagoras: PA² = OP² − r² = PB²"
+   ],
+   "keywords": [
+    [
+     "radi",
+     "oa = ob"
+    ],
+    [
+     "90",
+     "perpendicular",
+     "right angle"
+    ],
+    [
+     "congruent",
+     "rhs",
+     "common"
+    ],
+    [
+     "pythagoras",
+     "op²"
+    ]
+   ],
+   "model": "Let the tangents touch the circle at A and B. OA = OB as they are radii. A tangent is perpendicular to the radius, so angles OAP and OBP are both 90°. OP is a common hypotenuse. So triangles OAP and OBP are congruent (RHS), giving PA = PB."
+  },
+  {
+   "id": "0580-52",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "A trapezium has parallel sides of length 7.5 cm and 12.3 cm. The perpendicular distance between them is 6 cm. Find its area.",
+   "answer": 59.4,
+   "tol": 0.01,
+   "unit": "cm²",
+   "marks": 2,
+   "explain": "Area = ½(7.5 + 12.3) × 6 = ½ × 19.8 × 6 = 59.4 cm²."
+  },
+  {
+   "id": "0580-53",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "A sector of a circle has radius 9 cm and angle 140°. Find the arc length. Give your answer correct to 3 significant figures.",
+   "answer": 22,
+   "tol": 0.05,
+   "unit": "cm",
+   "marks": 2,
+   "explain": "Arc = (140/360) × 2π × 9 = 7π = 21.9911… = 22.0 cm."
+  },
+  {
+   "id": "0580-54",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "A cylinder has radius 4 cm and height 15 cm. Find its volume, correct to 3 significant figures.",
+   "answer": 754,
+   "tol": 0.5,
+   "unit": "cm³",
+   "marks": 2,
+   "explain": "V = πr²h = π × 16 × 15 = 240π = 753.98… ≈ 754 cm³."
+  },
+  {
+   "id": "0580-55",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "Change 3.6 m² into cm².",
+   "answer": 36000,
+   "tol": 0.0,
+   "unit": "cm²",
+   "marks": 1,
+   "explain": "1 m² = 100 × 100 = 10 000 cm², so 3.6 m² = 36 000 cm²."
+  },
+  {
+   "id": "0580-56",
+   "t": "5",
+   "ext": true,
+   "type": "num",
+   "q": "A sphere has volume 500 cm³. Find its radius, correct to 3 significant figures. [Volume of a sphere = (4/3)πr³]",
+   "answer": 4.92,
+   "tol": 0.005,
+   "unit": "cm",
+   "marks": 3,
+   "explain": "(4/3)πr³ = 500 → r³ = 375/π = 119.3662 → r = 4.9237… = 4.92 cm."
+  },
+  {
+   "id": "0580-57",
+   "t": "5",
+   "ext": true,
+   "type": "num",
+   "q": "A solid cone has base radius 6 cm and slant height 10 cm. Find its total surface area, correct to 3 significant figures. [Curved surface area of a cone = πrl]",
+   "answer": 302,
+   "tol": 0.5,
+   "unit": "cm²",
+   "marks": 3,
+   "explain": "Curved area = π × 6 × 10 = 60π; base = π × 6² = 36π. Total = 96π = 301.59… ≈ 302 cm²."
+  },
+  {
+   "id": "0580-58",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "A cuboid-shaped tank measures 40 cm by 25 cm by 18 cm. How many litres of water does it hold when full?",
+   "answer": 18,
+   "tol": 0.0,
+   "unit": "litres",
+   "marks": 2,
+   "explain": "Volume = 40 × 25 × 18 = 18 000 cm³. 1 litre = 1000 cm³, so 18 litres."
+  },
+  {
+   "id": "0580-59",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which expression gives the area of a sector with radius r and angle θ°?",
+   "options": [
+    "(θ/360) × 2πr",
+    "(θ/360) × πr²",
+    "(θ/180) × πr²",
+    "θ × r²"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "A sector is the fraction θ/360 of the whole circle, whose area is πr²."
+  },
+  {
+   "id": "0580-60",
+   "t": "5",
+   "ext": true,
+   "type": "num",
+   "q": "A solid is made from a cylinder of radius 5 cm and height 12 cm with a hemisphere of radius 5 cm on top. Find the total volume of the solid, correct to the nearest cm³. [Volume of a sphere = (4/3)πr³]",
+   "answer": 1204,
+   "tol": 0.5,
+   "unit": "cm³",
+   "marks": 3,
+   "explain": "Cylinder = π × 25 × 12 = 300π. Hemisphere = ½ × (4/3)π × 125 = 250π/3. Total = 383.333π = 1204.28… ≈ 1204 cm³."
+  },
+  {
+   "id": "0580-61",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "A ladder 6.5 m long leans against a vertical wall. The foot of the ladder is 1.8 m from the wall on horizontal ground. How far up the wall does the ladder reach? Give your answer correct to 3 significant figures.",
+   "answer": 6.25,
+   "tol": 0.005,
+   "unit": "m",
+   "marks": 3,
+   "explain": "h² = 6.5² − 1.8² = 42.25 − 3.24 = 39.01, h = 6.2458… = 6.25 m."
+  },
+  {
+   "id": "0580-62",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "From a point on level ground 80 m from the foot of a vertical tower, the angle of elevation of the top of the tower (35 m tall) is x°. Find x, correct to 1 decimal place.",
+   "answer": 23.6,
+   "tol": 0.05,
+   "unit": "°",
+   "marks": 2,
+   "explain": "tan x = 35/80, x = tan⁻¹(0.4375) = 23.629… = 23.6°."
+  },
+  {
+   "id": "0580-63",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "In a right-angled triangle the hypotenuse is 14 cm and one angle is 37°. Find the side opposite the 37° angle, correct to 3 significant figures.",
+   "answer": 8.43,
+   "tol": 0.005,
+   "unit": "cm",
+   "marks": 2,
+   "explain": "opp = 14 × sin 37° = 8.4254… = 8.43 cm."
+  },
+  {
+   "id": "0580-64",
+   "t": "6",
+   "ext": true,
+   "type": "num",
+   "q": "In triangle ABC, BC = 11 cm, angle A = 48° and angle B = 63°. Find AC, correct to 3 significant figures.",
+   "answer": 13.2,
+   "tol": 0.05,
+   "unit": "cm",
+   "marks": 3,
+   "explain": "Sine rule: AC/sin B = BC/sin A → AC = 11 sin 63° ÷ sin 48° = 13.1886… = 13.2 cm."
+  },
+  {
+   "id": "0580-65",
+   "t": "6",
+   "ext": true,
+   "type": "num",
+   "q": "In triangle PQR, PQ = 9 cm, PR = 7 cm and angle QPR = 52°. Find QR, correct to 3 significant figures.",
+   "answer": 7.24,
+   "tol": 0.005,
+   "unit": "cm",
+   "marks": 3,
+   "explain": "Cosine rule: QR² = 7² + 9² − 2 × 7 × 9 × cos 52° = 52.4267, QR = 7.2406… = 7.24 cm."
+  },
+  {
+   "id": "0580-66",
+   "t": "6",
+   "ext": true,
+   "type": "num",
+   "q": "Two sides of a triangle are 8 cm and 13 cm, and the angle between them is 115°. Find the area of the triangle, correct to 3 significant figures.",
+   "answer": 47.1,
+   "tol": 0.05,
+   "unit": "cm²",
+   "marks": 2,
+   "explain": "Area = ½ × 8 × 13 × sin 115° = 47.1280… = 47.1 cm²."
+  },
+  {
+   "id": "0580-67",
+   "t": "6",
+   "ext": true,
+   "type": "num",
+   "q": "A cuboid has a base 8 cm by 6 cm and height 5 cm. Find the angle between a space diagonal of the cuboid and the base, correct to 1 decimal place.",
+   "answer": 26.6,
+   "tol": 0.05,
+   "unit": "°",
+   "marks": 4,
+   "explain": "Diagonal of base = √(8² + 6²) = 10 cm. tan θ = 5/10, θ = 26.565… = 26.6°."
+  },
+  {
+   "id": "0580-68",
+   "t": "6",
+   "ext": true,
+   "type": "num",
+   "q": "A triangle has sides 5 cm, 7 cm and 9 cm. Find its largest angle, correct to 1 decimal place.",
+   "answer": 95.7,
+   "tol": 0.05,
+   "unit": "°",
+   "marks": 3,
+   "explain": "Largest angle is opposite 9 cm: cos θ = (5² + 7² − 9²) ÷ (2 × 5 × 7) = −7/70 = −0.1, θ = 95.739… = 95.7°."
+  },
+  {
+   "id": "0580-69",
+   "t": "6",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which values of x satisfy sin x = 0.5 for 0° ≤ x ≤ 360°?",
+   "options": [
+    "30° and 330°",
+    "30° and 150°",
+    "30° and 210°",
+    "60° and 120°"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "sin 30° = 0.5 and, by the symmetry of the sine graph, sin(180° − 30°) = sin 150° = 0.5. Sine is negative from 180° to 360°."
+  },
+  {
+   "id": "0580-70",
+   "t": "6",
+   "ext": true,
+   "type": "mcq",
+   "q": "What is the exact value of cos 30° × tan 60°?",
+   "options": [
+    "3/2",
+    "√3/2",
+    "1/2",
+    "3"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "cos 30° = √3/2 and tan 60° = √3, so the product is (√3 × √3)/2 = 3/2."
+  },
+  {
+   "id": "0580-71",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "Under a single transformation the point (3, 1) maps to (−1, 3), the point (0, 0) stays fixed and all distances from the origin are unchanged. Which transformation is it?",
+   "options": [
+    "Reflection in y = x",
+    "Rotation 90° clockwise about (0, 0)",
+    "Rotation 180° about (0, 0)",
+    "Rotation 90° anticlockwise about (0, 0)"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Rotating 90° anticlockwise about the origin maps (x, y) to (−y, x): (3, 1) → (−1, 3). A reflection in y = x would give (1, 3)."
+  },
+  {
+   "id": "0580-72",
+   "t": "7",
+   "ext": false,
+   "type": "num",
+   "q": "The point (4, −2) is translated by the column vector with top entry −6 and bottom entry 5. Find the x-coordinate of the image.",
+   "answer": -2,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 1,
+   "explain": "Image = (4 − 6, −2 + 5) = (−2, 3). x-coordinate = −2."
+  },
+  {
+   "id": "0580-73",
+   "t": "7",
+   "ext": true,
+   "type": "num",
+   "q": "Find the magnitude of the column vector with components (−5, 12).",
+   "answer": 13,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "|v| = √((−5)² + 12²) = √169 = 13."
+  },
+  {
+   "id": "0580-74",
+   "t": "7",
+   "ext": true,
+   "type": "num",
+   "q": "A triangle of area 7 cm² is enlarged with scale factor −2 about the origin. Find the area of the image.",
+   "answer": 28,
+   "tol": 0.0,
+   "unit": "cm²",
+   "marks": 2,
+   "explain": "Area scale factor = (−2)² = 4, so area = 7 × 4 = 28 cm². (A negative factor inverts the shape but areas still scale by k².)"
+  },
+  {
+   "id": "0580-75",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Triangle A has vertices (1, 1), (3, 1) and (1, 2). Triangle B has vertices (−1, 1), (−3, 1) and (−1, 2). Describe fully the single transformation that maps triangle A onto triangle B. [2]",
+   "marks": 2,
+   "points": [
+    "Reflection",
+    "In the y-axis (x = 0)"
+   ],
+   "keywords": [
+    [
+     "reflect"
+    ],
+    [
+     "y-axis",
+     "x = 0",
+     "x=0"
+    ]
+   ],
+   "model": "Reflection in the y-axis (the line x = 0)."
+  },
+  {
+   "id": "0580-76",
+   "t": "7",
+   "ext": true,
+   "type": "text",
+   "q": "O is the origin. OP = 2a and OQ = 3b. R is the point on PQ such that PR : RQ = 1 : 2. S is the point with OS = 4a + 3b. Show that O, R and S lie on a straight line. [4]",
+   "marks": 4,
+   "points": [
+    "PQ = 3b − 2a",
+    "PR = ⅓(3b − 2a)",
+    "OR = 2a + b − ⅔a = (4/3)a + b",
+    "OS = 3 × OR (a multiple) and they share point O, so collinear"
+   ],
+   "keywords": [
+    [
+     "3b − 2a",
+     "3b-2a",
+     "pq"
+    ],
+    [
+     "⅓",
+     "1/3",
+     "pr"
+    ],
+    [
+     "4/3",
+     "(4a + 3b)/3",
+     "or ="
+    ],
+    [
+     "3 × or",
+     "multiple",
+     "share",
+     "common point",
+     "collinear",
+     "parallel"
+    ]
+   ],
+   "model": "PQ = OQ − OP = 3b − 2a. PR = ⅓PQ = b − ⅔a. OR = OP + PR = 2a + b − ⅔a = (4/3)a + b = ⅓(4a + 3b). Then OS = 4a + 3b = 3 × OR. So OS is parallel to OR and they share the point O, hence O, R and S are collinear."
+  },
+  {
+   "id": "0580-77",
+   "t": "7",
+   "ext": true,
+   "type": "num",
+   "q": "The vectors (2k, 3) and (8, 6) (written as column vectors, top entry first) are parallel. Find k.",
+   "answer": 2,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Parallel vectors are scalar multiples: (8, 6) = 2 × (4, 3), so (2k, 3) = (4, 3) → 2k = 4 → k = 2."
+  },
+  {
+   "id": "0580-78",
+   "t": "8",
+   "ext": false,
+   "type": "num",
+   "q": "A bag contains red, blue, green and yellow counters only. P(red) = 0.2 and P(blue) = 0.35. A yellow counter is twice as likely as a green counter. Find P(yellow).",
+   "answer": 0.3,
+   "tol": 0.001,
+   "unit": "",
+   "marks": 3,
+   "explain": "Green + yellow = 1 − 0.2 − 0.35 = 0.45. If P(green) = x then 3x = 0.45 → x = 0.15, so P(yellow) = 0.3."
+  },
+  {
+   "id": "0580-79",
+   "t": "8",
+   "ext": false,
+   "type": "num",
+   "q": "The probability that a seed germinates is 0.88. 250 seeds are planted. How many seeds would you expect NOT to germinate?",
+   "answer": 30,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "P(not germinate) = 1 − 0.88 = 0.12. Expected number = 0.12 × 250 = 30."
+  },
+  {
+   "id": "0580-80",
+   "t": "8",
+   "ext": false,
+   "type": "num",
+   "q": "Two fair six-sided dice are thrown and the scores are added. Find the probability that the total is 8. Give your answer as a decimal correct to 3 significant figures.",
+   "answer": 0.139,
+   "tol": 0.0005,
+   "unit": "",
+   "marks": 2,
+   "explain": "Pairs giving 8: (2,6), (3,5), (4,4), (5,3), (6,2) — 5 out of 36 outcomes. 5/36 = 0.13889… = 0.139."
+  },
+  {
+   "id": "0580-81",
+   "t": "8",
+   "ext": true,
+   "type": "num",
+   "q": "A box contains 5 red and 7 blue pens. Two pens are taken at random without replacement. Find the probability that both pens are the same colour. Give your answer correct to 3 significant figures.",
+   "answer": 0.47,
+   "tol": 0.0005,
+   "unit": "",
+   "marks": 3,
+   "explain": "P(RR) = 5/12 × 4/11 = 20/132; P(BB) = 7/12 × 6/11 = 42/132. Total = 62/132 = 0.46970… = 0.47."
+  },
+  {
+   "id": "0580-82",
+   "t": "8",
+   "ext": false,
+   "type": "num",
+   "q": "The probability that Ken passes a theory test is 0.7 and that he passes a practical test is 0.4. The events are independent. Find the probability that he passes exactly one of the tests.",
+   "answer": 0.54,
+   "tol": 0.001,
+   "unit": "",
+   "marks": 3,
+   "explain": "P(pass theory, fail practical) = 0.7 × 0.6 = 0.42; P(fail theory, pass practical) = 0.3 × 0.4 = 0.12. Total = 0.54."
+  },
+  {
+   "id": "0580-83",
+   "t": "8",
+   "ext": true,
+   "type": "num",
+   "q": "In a class of 60 students, 28 study French, 22 study Spanish and 9 study both. A student is chosen at random from those who study Spanish. Find the probability that this student also studies French, correct to 3 significant figures.",
+   "answer": 0.409,
+   "tol": 0.0005,
+   "unit": "",
+   "marks": 2,
+   "explain": "Restrict to the 22 Spanish students; 9 of them study French. P = 9/22 = 0.40909… = 0.409."
+  },
+  {
+   "id": "0580-84",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "A spinner is spun 400 times and lands on blue 92 times. What is the relative frequency of blue?",
+   "options": [
+    "0.092",
+    "0.25",
+    "0.23",
+    "92"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Relative frequency = 92 ÷ 400 = 0.23."
+  },
+  {
+   "id": "0580-85",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "A coin is thrown 20 times and lands heads 14 times. Raj says the coin must be biased. Explain why Raj may not be correct, and what should be done to check. [2]",
+   "marks": 2,
+   "points": [
+    "20 throws is a small number of trials so the results can vary by chance",
+    "Throw the coin many more times; if the relative frequency stays far from 0.5 it is likely biased"
+   ],
+   "keywords": [
+    [
+     "small",
+     "few",
+     "only 20",
+     "chance"
+    ],
+    [
+     "more",
+     "many",
+     "relative frequency",
+     "repeat"
+    ]
+   ],
+   "model": "Only 20 throws is a small sample, so getting 14 heads could happen by chance with a fair coin. He should throw it many more times (e.g. several hundred); if the relative frequency of heads stays well away from 0.5 the coin is probably biased."
+  },
+  {
+   "id": "0580-86",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "The numbers of goals scored in 20 matches are: 0 goals in 4 matches, 1 goal in 7 matches, 2 goals in 5 matches, 3 goals in 3 matches and 4 goals in 1 match. Calculate the mean number of goals per match.",
+   "answer": 1.5,
+   "tol": 0.001,
+   "unit": "",
+   "marks": 3,
+   "explain": "Σfx = 0 + 7 + 10 + 9 + 4 = 30; Σf = 20. Mean = 30 ÷ 20 = 1.5."
+  },
+  {
+   "id": "0580-87",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "Find the median of these numbers: 14, 9, 21, 9, 16, 12, 18, 25.",
+   "answer": 15,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Ordered: 9, 9, 12, 14, 16, 18, 21, 25. Two middle values 14 and 16, median = 15."
+  },
+  {
+   "id": "0580-88",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "In a survey of 120 people, 18 chose tea. In a pie chart of the results, what angle represents tea?",
+   "answer": 54,
+   "tol": 0.0,
+   "unit": "°",
+   "marks": 2,
+   "explain": "Angle = 18/120 × 360 = 54°."
+  },
+  {
+   "id": "0580-89",
+   "t": "9",
+   "ext": true,
+   "type": "num",
+   "q": "The times, t minutes, taken by 40 students to travel to school are grouped as follows: 0 < t ≤ 10: 5 students; 10 < t ≤ 20: 12 students; 20 < t ≤ 40: 18 students; 40 < t ≤ 60: 5 students. Calculate an estimate of the mean time, correct to 3 significant figures.",
+   "answer": 24.9,
+   "tol": 0.05,
+   "unit": "minutes",
+   "marks": 4,
+   "explain": "Midpoints 5, 15, 30, 50. Σfx = 25 + 180 + 540 + 250 = 995. Mean ≈ 995 ÷ 40 = 24.875 ≈ 24.9 minutes."
+  },
+  {
+   "id": "0580-90",
+   "t": "9",
+   "ext": true,
+   "type": "num",
+   "q": "Using the grouping 20 < t ≤ 40 with frequency 18, find the frequency density that should be used for this class when drawing a histogram.",
+   "answer": 0.9,
+   "tol": 0.001,
+   "unit": "",
+   "marks": 2,
+   "explain": "Frequency density = frequency ÷ class width = 18 ÷ 20 = 0.9."
+  },
+  {
+   "id": "0580-91",
+   "t": "9",
+   "ext": false,
+   "type": "num",
+   "q": "The mean of five numbers is 12. Four of the numbers are 8, 15, 11 and 9. Find the fifth number.",
+   "answer": 17,
+   "tol": 0.0,
+   "unit": "",
+   "marks": 2,
+   "explain": "Total = 5 × 12 = 60. 60 − (8 + 15 + 11 + 9) = 60 − 43 = 17."
+  },
+  {
+   "id": "0580-92",
+   "t": "9",
+   "ext": true,
+   "type": "mcq",
+   "q": "A cumulative frequency graph shows the masses of 200 parcels. Which cumulative frequency should be used to read off the 80th percentile?",
+   "options": [
+    "80",
+    "150",
+    "120",
+    "160"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "80th percentile is at 80% of 200 = 160 on the cumulative frequency axis."
+  },
+  {
+   "id": "0580-93",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "The salaries in a small company are $21 000, $23 000, $24 000, $26 000 and $150 000. Which average best represents a typical salary?",
+   "options": [
+    "Mean, because it uses all the values",
+    "Range, because it shows the spread",
+    "Median, because it is not affected by the extreme value",
+    "Mode, because every value appears once"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The $150 000 outlier drags the mean up; the median ($24 000) is unaffected by extreme values. Range is not an average and there is no mode."
+  },
+  {
+   "id": "0580-94",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "A scatter diagram shows the engine size (in litres) and the fuel economy (in km per litre) for 12 cars. As engine size increases, fuel economy decreases. (a) What type of correlation is shown? (b) A line of best fit is drawn using engine sizes from 1.0 to 2.5 litres. Explain why it should not be used to estimate the fuel economy of a car with a 6.0 litre engine. [2]",
+   "marks": 2,
+   "points": [
+    "Negative correlation",
+    "6.0 litres is outside the range of the data (extrapolation), so the trend may not continue"
+   ],
+   "keywords": [
+    [
+     "negative"
+    ],
+    [
+     "outside",
+     "extrapolat",
+     "beyond",
+     "range of the data"
+    ]
+   ],
+   "model": "(a) Negative correlation. (b) 6.0 litres is well outside the range of the data used (1.0–2.5 litres); extrapolating assumes the trend continues, which may not be true, so the estimate would be unreliable."
+  },
+  {
+   "id": "0580-95",
+   "t": "9",
+   "ext": true,
+   "type": "num",
+   "q": "For a set of data the lower quartile is 34 kg and the interquartile range is 18 kg. Find the upper quartile.",
+   "answer": 52,
+   "tol": 0.0,
+   "unit": "kg",
+   "marks": 1,
+   "explain": "IQR = UQ − LQ, so UQ = 34 + 18 = 52 kg."
+  }
+ ]
+}

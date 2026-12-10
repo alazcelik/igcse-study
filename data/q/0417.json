@@ -1,0 +1,2887 @@
+{
+ "code": "0417",
+ "questions": [
+  {
+   "id": "0417-1",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which type of memory stores the start-up (boot) instructions and keeps them when the power is switched off?",
+   "options": [
+    "RAM",
+    "Virtual memory",
+    "Cache",
+    "ROM"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "ROM is non-volatile and read-only, so it is used for the instructions needed to start the computer. RAM is volatile."
+  },
+  {
+   "id": "0417-2",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "A network technician prefers a command line interface (CLI) to a graphical user interface (GUI). What is the most likely reason?",
+   "options": [
+    "A CLI gives more direct control and uses fewer system resources",
+    "A CLI is easier for beginners to learn",
+    "A CLI uses icons and menus",
+    "A CLI does not need a keyboard"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A CLI lets an expert type precise commands directly, giving more control, and it needs less memory and processing power than a GUI. It is, however, harder to learn."
+  },
+  {
+   "id": "0417-3",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "A salesperson is deciding whether to use a laptop or a smartphone when visiting customers. Give two advantages of the laptop and two advantages of the smartphone. [4]",
+   "marks": 4,
+   "points": [
+    "Laptop: larger screen – easier to show/read documents",
+    "Laptop: full-size keyboard – faster to type reports",
+    "Laptop: more processing power / storage – can run full applications",
+    "Smartphone: smaller and lighter – more portable / fits in a pocket",
+    "Smartphone: longer battery life",
+    "Smartphone: built-in mobile data / can make calls / always on"
+   ],
+   "keywords": [
+    [
+     "larger screen",
+     "bigger screen"
+    ],
+    [
+     "keyboard"
+    ],
+    [
+     "processing",
+     "storage",
+     "powerful",
+     "software"
+    ],
+    [
+     "smaller",
+     "lighter",
+     "portable",
+     "pocket"
+    ],
+    [
+     "battery"
+    ],
+    [
+     "calls",
+     "mobile data",
+     "4g",
+     "5g",
+     "signal"
+    ]
+   ],
+   "model": "Laptop: it has a larger screen, so documents and presentations are easier to show to customers, and a full-size keyboard makes typing reports faster. Smartphone: it is smaller and lighter, so it is easier to carry, and its battery usually lasts longer between charges."
+  },
+  {
+   "id": "0417-4",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the difference between virtual reality (VR) and augmented reality (AR), giving an example use of each. [4]",
+   "marks": 4,
+   "points": [
+    "VR: a completely computer-generated environment that the user is immersed in (using a headset)",
+    "VR example: flight/driving simulators, training surgeons, gaming, virtual tours",
+    "AR: computer-generated images overlaid on a view of the real world",
+    "AR example: phone games showing characters in the street, trying on glasses/furniture in a room, navigation overlays"
+   ],
+   "keywords": [
+    [
+     "computer-generated environment",
+     "completely",
+     "immers",
+     "headset",
+     "artificial"
+    ],
+    [
+     "simulat",
+     "training",
+     "game",
+     "tour"
+    ],
+    [
+     "overlay",
+     "real world",
+     "on top",
+     "real"
+    ],
+    [
+     "furniture",
+     "sofa",
+     "room",
+     "app",
+     "try on",
+     "camera",
+     "navigation",
+     "game"
+    ]
+   ],
+   "model": "Virtual reality places the user in a completely computer-generated environment, usually through a headset – for example a flight simulator used to train pilots. Augmented reality overlays computer-generated images on the user's view of the real world – for example an app that shows how a sofa would look in your room."
+  },
+  {
+   "id": "0417-5",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "A school marks multiple-choice answer sheets automatically. Students shade boxes with a pencil. Which input method is used?",
+   "options": [
+    "OCR",
+    "OMR",
+    "MICR",
+    "RFID"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Optical Mark Recognition detects marks in set positions on a form, such as shaded boxes."
+  },
+  {
+   "id": "0417-6",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "A factory needs to print delivery notes with carbon copies in a dusty, damp warehouse. Which printer is most suitable?",
+   "options": [
+    "Inkjet printer",
+    "Laser printer",
+    "Dot matrix printer",
+    "3D printer"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Dot matrix printers are robust, work in dirty or damp conditions and, because they use impact, can print on multi-part (carbon copy) stationery."
+  },
+  {
+   "id": "0417-7",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Compare paying in a shop by chip and PIN with paying by contactless card. Give one advantage and one disadvantage of contactless. [2]",
+   "marks": 2,
+   "points": [
+    "Advantage: faster – no need to enter a PIN / no need to insert card",
+    "Disadvantage: easier fraud if card is stolen / limit on amount / card could be read by a nearby scanner without the owner knowing"
+   ],
+   "keywords": [
+    [
+     "fast",
+     "quick",
+     "no pin",
+     "without pin",
+     "tap"
+    ],
+    [
+     "stolen",
+     "fraud",
+     "limit",
+     "scan",
+     "skim",
+     "without knowing"
+    ]
+   ],
+   "model": "Contactless is quicker because the customer just taps the card and does not enter a PIN. However, if the card is stolen a thief can make payments without knowing the PIN (up to the spending limit)."
+  },
+  {
+   "id": "0417-8",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "A library wants to convert old printed reports into documents it can edit. Name the input method it should use and explain why it is suitable. [2]",
+   "marks": 2,
+   "points": [
+    "Optical character recognition (OCR) (with a scanner)",
+    "Converts images of printed text into editable text – no need to retype, saving time"
+   ],
+   "keywords": [
+    [
+     "ocr",
+     "optical character"
+    ],
+    [
+     "editable",
+     "convert",
+     "no need to retype",
+     "retype",
+     "text"
+    ]
+   ],
+   "model": "Use a scanner with OCR software. OCR recognises the characters in the scanned image and converts them into editable text, so staff do not have to retype the reports."
+  },
+  {
+   "id": "0417-9",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "A greenhouse uses sensors to monitor conditions. Name three sensors that could be used and state what each measures. [3]",
+   "marks": 3,
+   "points": [
+    "Temperature sensor – air/soil temperature",
+    "Humidity sensor – moisture in the air",
+    "Moisture sensor – water content of the soil",
+    "Light sensor – light intensity",
+    "pH sensor – acidity of the soil"
+   ],
+   "keywords": [
+    [
+     "temperature"
+    ],
+    [
+     "humidity"
+    ],
+    [
+     "moisture"
+    ],
+    [
+     "light"
+    ],
+    [
+     "ph"
+    ]
+   ],
+   "model": "A temperature sensor measures air temperature, a humidity sensor measures the moisture in the air, and a light sensor measures light intensity."
+  },
+  {
+   "id": "0417-10",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "A company backs up all its data every night and keeps the backups for years. Which storage medium is most suitable?",
+   "options": [
+    "Blu-ray RW",
+    "DVD-R",
+    "Memory card",
+    "Magnetic tape"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Magnetic tape has a very large capacity and a low cost per GB. Serial access does not matter for backups that are written in order and rarely read."
+  },
+  {
+   "id": "0417-11",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why can a Blu-ray disc store more data than a DVD of the same size?",
+   "options": [
+    "It uses a laser with a shorter wavelength, so the pits can be smaller",
+    "It spins more slowly",
+    "It is magnetic",
+    "It has more moving parts"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Blu-ray uses a blue/violet laser with a shorter wavelength than the red laser used for DVDs, so data can be packed more closely."
+  },
+  {
+   "id": "0417-12",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Give three advantages of a solid-state drive (SSD) over a hard disk drive (HDD) in a laptop. [3]",
+   "marks": 3,
+   "points": [
+    "No moving parts – more robust / less likely to be damaged if dropped",
+    "Faster data access – faster boot and file loading",
+    "Uses less power – longer battery life",
+    "Lighter / thinner",
+    "Silent / runs cooler"
+   ],
+   "keywords": [
+    [
+     "moving parts",
+     "robust",
+     "durable",
+     "dropped"
+    ],
+    [
+     "faster",
+     "quick",
+     "speed"
+    ],
+    [
+     "power",
+     "battery"
+    ],
+    [
+     "light",
+     "thin"
+    ],
+    [
+     "silent",
+     "quiet",
+     "cool"
+    ]
+   ],
+   "model": "An SSD has no moving parts, so it is more robust if the laptop is dropped; it reads and writes data faster, so the laptop starts and loads files quickly; and it uses less power, so the battery lasts longer."
+  },
+  {
+   "id": "0417-13",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the difference between a storage device and a storage medium, using a DVD as an example. [2]",
+   "marks": 2,
+   "points": [
+    "The storage medium is what the data is stored on – the DVD (disc) itself",
+    "The storage device is the hardware that reads/writes the data – the DVD drive"
+   ],
+   "keywords": [
+    [
+     "medium",
+     "disc",
+     "disk",
+     "stored on"
+    ],
+    [
+     "device",
+     "drive",
+     "reads",
+     "writes"
+    ]
+   ],
+   "model": "The storage medium is the item the data is actually held on – the DVD disc. The storage device is the hardware that reads from and writes to it – the DVD drive."
+  },
+  {
+   "id": "0417-14",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which network device sends data only to the computer it is intended for, using MAC addresses?",
+   "options": [
+    "Hub",
+    "Switch",
+    "Router",
+    "Modem"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "A switch checks the destination MAC address and forwards the data only to that device. A hub broadcasts to every device; a router forwards packets between networks using IP addresses."
+  },
+  {
+   "id": "0417-15",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "A company has a private network that only its own employees can use to access internal news and documents. What is this?",
+   "options": [
+    "The internet",
+    "An extranet",
+    "An intranet",
+    "The World Wide Web"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "An intranet is a private network within an organisation. An extranet lets authorised outsiders (e.g. suppliers) access part of it."
+  },
+  {
+   "id": "0417-16",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "A small business is considering storing all its files in the cloud. Give two advantages and two disadvantages. [4]",
+   "marks": 4,
+   "points": [
+    "Files can be accessed from anywhere / any device with internet",
+    "Storage can be increased easily (scalable) / no need to buy own hardware",
+    "Backups and maintenance handled by the provider",
+    "Staff can collaborate on the same files",
+    "Needs an internet connection – no access if connection fails",
+    "Security / privacy concerns – data held by a third party, risk of hacking",
+    "Ongoing subscription costs",
+    "Slow upload/download with poor bandwidth"
+   ],
+   "keywords": [
+    [
+     "anywhere",
+     "any device",
+     "remote"
+    ],
+    [
+     "scalab",
+     "increase",
+     "no hardware",
+     "extra storage"
+    ],
+    [
+     "backup",
+     "maintenance",
+     "provider"
+    ],
+    [
+     "collaborat",
+     "share"
+    ],
+    [
+     "internet connection",
+     "connection",
+     "offline"
+    ],
+    [
+     "security",
+     "privacy",
+     "hack",
+     "third party"
+    ],
+    [
+     "subscription",
+     "ongoing",
+     "cost",
+     "fee"
+    ],
+    [
+     "slow",
+     "bandwidth",
+     "upload"
+    ]
+   ],
+   "model": "Advantages: staff can access files from anywhere with an internet connection, and storage can be increased easily without buying hardware. Disadvantages: if the internet connection fails the files cannot be reached, and the data is held by a third party, raising security and privacy concerns."
+  },
+  {
+   "id": "0417-17",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Name three items of hardware needed for video conferencing and give one disadvantage of video conferencing for a company. [4]",
+   "marks": 4,
+   "points": [
+    "Webcam",
+    "Microphone",
+    "Speakers / headset",
+    "Screen / monitor (or large display)",
+    "Disadvantage: time-zone differences / needs fast reliable internet / lag or poor picture / equipment cost / less personal"
+   ],
+   "keywords": [
+    [
+     "webcam",
+     "camera"
+    ],
+    [
+     "microphone",
+     "mic"
+    ],
+    [
+     "speaker",
+     "headset",
+     "headphone"
+    ],
+    [
+     "screen",
+     "monitor",
+     "display"
+    ],
+    [
+     "time zone",
+     "time-zone",
+     "internet",
+     "lag",
+     "connection",
+     "cost",
+     "personal"
+    ]
+   ],
+   "model": "A webcam, a microphone and speakers (plus a screen) are needed. A disadvantage is that it relies on a fast, reliable internet connection – lag or a dropped connection disrupts the meeting – and time-zone differences can make scheduling difficult."
+  },
+  {
+   "id": "0417-18",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Explain what is meant by two-factor authentication and give an example. [2]",
+   "marks": 2,
+   "points": [
+    "Two different methods/factors are used to prove identity (something you know, have or are)",
+    "Example: password then a one-time code sent to a phone / card and PIN / fingerprint and password"
+   ],
+   "keywords": [
+    [
+     "two",
+     "different",
+     "second",
+     "factor"
+    ],
+    [
+     "code",
+     "text",
+     "phone",
+     "pin",
+     "fingerprint",
+     "one-time"
+    ]
+   ],
+   "model": "Two-factor authentication requires two different types of evidence of identity, such as something you know and something you have. For example, after entering a password the user must type a one-time code sent to their mobile phone."
+  },
+  {
+   "id": "0417-19",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Compare Wi-Fi and Bluetooth for connecting devices. [3]",
+   "marks": 3,
+   "points": [
+    "Wi-Fi has a longer range",
+    "Wi-Fi has faster data transfer rates",
+    "Bluetooth uses less power",
+    "Bluetooth connects a small number of devices directly / used for peripherals like headphones; Wi-Fi used for networks/internet access"
+   ],
+   "keywords": [
+    [
+     "range",
+     "further",
+     "longer"
+    ],
+    [
+     "faster",
+     "speed",
+     "transfer rate"
+    ],
+    [
+     "less power",
+     "low power",
+     "battery"
+    ],
+    [
+     "few devices",
+     "direct",
+     "headphone",
+     "peripheral",
+     "network",
+     "internet"
+    ]
+   ],
+   "model": "Wi-Fi has a longer range and faster data transfer rates, so it is used to connect computers to a network and the internet. Bluetooth has a short range and uses less power, and is used to connect a few devices directly, such as wireless headphones to a phone."
+  },
+  {
+   "id": "0417-20",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "An office worker types for many hours a day and develops pain in her wrists and fingers. Which health problem is this most likely to be?",
+   "options": [
+    "Eye strain",
+    "Back ache",
+    "Headache",
+    "Repetitive strain injury (RSI)"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "RSI is caused by repeating the same movements, such as typing or clicking, over long periods."
+  },
+  {
+   "id": "0417-21",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Describe two health problems caused by using computers for long periods. For each, give a cause and a way to prevent it. [4]",
+   "marks": 4,
+   "points": [
+    "Back / neck ache – caused by sitting in a poor position / incorrect posture for long periods",
+    "Prevent with an adjustable chair / correct posture / footrest / regular breaks",
+    "Eye strain – caused by staring at the screen / glare / flickering",
+    "Prevent with anti-glare screen / regular breaks / correct lighting / eye tests",
+    "RSI – repetitive typing/clicking – prevent with wrist rest / ergonomic keyboard / breaks",
+    "Headache – glare/poor lighting – prevent with anti-glare filter / breaks"
+   ],
+   "keywords": [
+    [
+     "back",
+     "neck",
+     "posture"
+    ],
+    [
+     "adjustable chair",
+     "footrest",
+     "correct posture",
+     "sit"
+    ],
+    [
+     "eye strain",
+     "glare",
+     "screen"
+    ],
+    [
+     "anti-glare",
+     "lighting",
+     "eye test",
+     "break"
+    ],
+    [
+     "rsi",
+     "repetitive",
+     "wrist rest",
+     "ergonomic"
+    ],
+    [
+     "headache"
+    ]
+   ],
+   "model": "Back ache is caused by sitting with poor posture for long periods; use an adjustable chair and sit correctly, taking regular breaks. Eye strain is caused by staring at a screen with glare for a long time; fit an anti-glare screen, use suitable lighting and look away from the screen regularly."
+  },
+  {
+   "id": "0417-22",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Smart devices in the home, such as a smart thermostat, are controlled by microprocessors. Give two positive and two negative effects on the people who use them. [4]",
+   "marks": 4,
+   "points": [
+    "Saves time / more leisure time",
+    "Can be controlled remotely via a smartphone / convenient",
+    "Saves energy / money (e.g. heating only when needed)",
+    "Increases security (e.g. smart alarms, lights on timers)",
+    "Become dependent on technology / lazy / less physical activity",
+    "Risk of hacking / data privacy issues",
+    "Expensive to buy / repair / needs internet"
+   ],
+   "keywords": [
+    [
+     "time",
+     "leisure"
+    ],
+    [
+     "remote",
+     "smartphone",
+     "app",
+     "anywhere"
+    ],
+    [
+     "energy",
+     "money",
+     "bills"
+    ],
+    [
+     "security"
+    ],
+    [
+     "depend",
+     "lazy",
+     "exercise",
+     "physical"
+    ],
+    [
+     "hack",
+     "privacy",
+     "data"
+    ],
+    [
+     "expensive",
+     "cost",
+     "repair"
+    ]
+   ],
+   "model": "Positive: the heating can be controlled remotely from a phone, which is convenient, and it saves energy by heating only when needed. Negative: users can become dependent on the technology, and connected devices could be hacked, risking privacy and security."
+  },
+  {
+   "id": "0417-23",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "How does a satnav work out the car's position?",
+   "options": [
+    "It uses signals from several GPS satellites",
+    "It measures the speed of the car",
+    "It reads barcodes on road signs",
+    "It uses a compass only"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A GPS receiver uses the timing of signals from several satellites to calculate its position; the satnav then shows this on a map."
+  },
+  {
+   "id": "0417-24",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why does an online theatre booking system lock a seat while a customer is paying?",
+   "options": [
+    "To make the website load faster",
+    "To stop the seat being double-booked by another customer",
+    "To encrypt the customer's card",
+    "To print the e-ticket"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Locking the record prevents two customers buying the same seat at the same time (double booking)."
+  },
+  {
+   "id": "0417-25",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "An engineer uses a computer model to test the design of a new bridge before building it. Give three advantages of using a model. [3]",
+   "marks": 3,
+   "points": [
+    "Cheaper than building real prototypes",
+    "Safer – no risk to people if the design fails",
+    "Can test 'what if' scenarios / change variables quickly (e.g. wind speed, load)",
+    "Can test conditions that are hard to create in real life (e.g. earthquakes)",
+    "Faster – results quickly / can speed up time"
+   ],
+   "keywords": [
+    [
+     "cheap",
+     "cost"
+    ],
+    [
+     "safe",
+     "danger",
+     "risk"
+    ],
+    [
+     "what if",
+     "change",
+     "variables",
+     "scenario"
+    ],
+    [
+     "earthquake",
+     "extreme",
+     "impossible",
+     "hard to create"
+    ],
+    [
+     "faster",
+     "quick",
+     "time"
+    ]
+   ],
+   "model": "A model is cheaper than building a real prototype, it is safer because nobody is put at risk if the design fails, and the engineer can quickly test many 'what if' scenarios, such as different loads and wind speeds, including extreme conditions that would be hard to create in reality."
+  },
+  {
+   "id": "0417-26",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "A garage uses an expert system to diagnose car faults. Name four components of an expert system. [4]",
+   "marks": 4,
+   "points": [
+    "User interface",
+    "Inference engine",
+    "Knowledge base",
+    "Rules base",
+    "Explanation system"
+   ],
+   "keywords": [
+    [
+     "user interface",
+     "interface"
+    ],
+    [
+     "inference engine",
+     "inference"
+    ],
+    [
+     "knowledge base"
+    ],
+    [
+     "rule"
+    ],
+    [
+     "explanation"
+    ]
+   ],
+   "model": "An expert system has a user interface, an inference engine, a knowledge base and a rules base (and also an explanation system)."
+  },
+  {
+   "id": "0417-27",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how a supermarket's point-of-sale (POS) system updates stock levels automatically. [4]",
+   "marks": 4,
+   "points": [
+    "Barcode is scanned at the checkout",
+    "Barcode/product code is looked up in the stock database to find price and description",
+    "The number in stock is reduced by one for each item sold",
+    "If stock falls below the reorder level, an order is generated automatically",
+    "New stock deliveries update (increase) the stock level"
+   ],
+   "keywords": [
+    [
+     "barcode",
+     "scan"
+    ],
+    [
+     "database",
+     "look up",
+     "lookup",
+     "search"
+    ],
+    [
+     "reduce",
+     "decrease",
+     "subtract",
+     "minus"
+    ],
+    [
+     "reorder",
+     "order",
+     "re-order",
+     "minimum"
+    ],
+    [
+     "deliver",
+     "increase"
+    ]
+   ],
+   "model": "Each item's barcode is scanned at the checkout and the code is looked up in the stock database to find its price and description. The stock level for that item is reduced by one. When the stock level falls below the reorder level, the system automatically creates an order to the supplier."
+  },
+  {
+   "id": "0417-28",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "A hospital introduces a new patient-records system. The old and new systems are both used together for a month. What is this implementation method?",
+   "options": [
+    "Direct changeover",
+    "Pilot running",
+    "Parallel running",
+    "Phased implementation"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "In parallel running the old and new systems run side by side, so if the new system fails the old one is still available."
+  },
+  {
+   "id": "0417-29",
+   "t": "7",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the main disadvantage of direct changeover?",
+   "options": [
+    "It takes the longest time",
+    "It is only possible in one branch",
+    "Staff must do all the work twice",
+    "If the new system fails there is no old system to fall back on"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "With direct changeover the old system stops immediately, so any failure in the new system can cause loss of data or service."
+  },
+  {
+   "id": "0417-30",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "During analysis, a systems analyst can use questionnaires or interviews. Give two advantages of questionnaires and two advantages of interviews. [4]",
+   "marks": 4,
+   "points": [
+    "Questionnaires: can reach many people quickly / cheaply",
+    "Questionnaires: can be anonymous so more honest answers",
+    "Questionnaires: answers easy to analyse / people complete in own time",
+    "Interviews: can ask follow-up questions / adapt questions",
+    "Interviews: can see body language / clarify misunderstandings",
+    "Interviews: detailed answers"
+   ],
+   "keywords": [
+    [
+     "many people",
+     "large number",
+     "quick",
+     "cheap"
+    ],
+    [
+     "anonymous",
+     "honest"
+    ],
+    [
+     "analyse",
+     "own time"
+    ],
+    [
+     "follow-up",
+     "follow up",
+     "adapt",
+     "probe"
+    ],
+    [
+     "body language",
+     "clarify",
+     "explain"
+    ],
+    [
+     "detail",
+     "in-depth"
+    ]
+   ],
+   "model": "Questionnaires can be given to many people at once at low cost, and because they can be anonymous people may answer more honestly. Interviews allow the analyst to ask follow-up questions and to clarify answers, giving more detailed information."
+  },
+  {
+   "id": "0417-31",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the difference between technical documentation and user documentation, giving two items found in each. [4]",
+   "marks": 4,
+   "points": [
+    "Technical documentation is for programmers/technicians who maintain or upgrade the system",
+    "Technical items: program listing/code, file/data structures, flowcharts/algorithms, validation rules, hardware/software requirements",
+    "User documentation is for people using the system",
+    "User items: how to load/run/save, how to use features, troubleshooting/error messages, FAQs, tutorials"
+   ],
+   "keywords": [
+    [
+     "programmer",
+     "technician",
+     "maintain",
+     "upgrade"
+    ],
+    [
+     "program listing",
+     "code",
+     "file structure",
+     "flowchart",
+     "validation",
+     "algorithm"
+    ],
+    [
+     "user",
+     "using the system",
+     "how to use"
+    ],
+    [
+     "troubleshoot",
+     "faq",
+     "error message",
+     "tutorial",
+     "how to save",
+     "how to load",
+     "print"
+    ]
+   ],
+   "model": "Technical documentation is written for programmers and technicians who will maintain or improve the system; it includes program listings and file structures. User documentation is written for the people who will use the system; it explains how to carry out tasks such as saving and printing, and includes troubleshooting guides and FAQs."
+  },
+  {
+   "id": "0417-32",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "A customer reference number must have the format of two capital letters followed by four digits, for example KT4821. Name a suitable validation check and give one example of invalid data it would reject. [2]",
+   "marks": 2,
+   "points": [
+    "Format check (or length check / type check combined)",
+    "Invalid example: e.g. 4821KT / K48210 / KT482 / kt4821"
+   ],
+   "keywords": [
+    [
+     "format"
+    ],
+    [
+     "482",
+     "kt",
+     "invalid",
+     "reject"
+    ]
+   ],
+   "model": "A format check would make sure the entry has two letters followed by four digits. It would reject, for example, 48KT21."
+  },
+  {
+   "id": "0417-33",
+   "t": "7",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why a new system is evaluated after it has been implemented. [2]",
+   "marks": 2,
+   "points": [
+    "To compare the new system with the original requirements / objectives",
+    "To gather user feedback / identify limitations and any improvements needed"
+   ],
+   "keywords": [
+    [
+     "requirement",
+     "objective",
+     "compare"
+    ],
+    [
+     "feedback",
+     "improve",
+     "limitation",
+     "problems"
+    ]
+   ],
+   "model": "Evaluation checks whether the new system meets the original requirements, and gathers feedback from users to identify any limitations and the improvements that are needed."
+  },
+  {
+   "id": "0417-34",
+   "t": "8",
+   "ext": false,
+   "type": "mcq",
+   "q": "A customer receives a text message claiming to be from their bank, asking them to call a number and give their PIN. What is this type of attack?",
+   "options": [
+    "Smishing",
+    "Pharming",
+    "Hacking",
+    "Spam filtering"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Smishing (SMS phishing) uses fake text messages to trick people into revealing personal details."
+  },
+  {
+   "id": "0417-35",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "State two physical safety hazards in a computer room and give a method of preventing each. [4]",
+   "marks": 4,
+   "points": [
+    "Electrocution – from spilled drinks / exposed wires",
+    "Prevent: no drinks near computers / check and replace damaged cables / insulate wires",
+    "Fire – from overloaded sockets / overheating equipment",
+    "Prevent: don't overload sockets / good ventilation / CO₂ fire extinguisher",
+    "Tripping over trailing cables",
+    "Prevent: cable ducts / cable management / tie cables away",
+    "Heavy equipment falling – use strong desks / place equipment securely"
+   ],
+   "keywords": [
+    [
+     "electrocut",
+     "shock",
+     "spill"
+    ],
+    [
+     "no drinks",
+     "drink",
+     "insulat",
+     "damaged cable",
+     "check"
+    ],
+    [
+     "fire",
+     "overload",
+     "overheat"
+    ],
+    [
+     "socket",
+     "ventilat",
+     "extinguisher",
+     "fan"
+    ],
+    [
+     "trip",
+     "trailing"
+    ],
+    [
+     "duct",
+     "cable management",
+     "tidy",
+     "tape"
+    ],
+    [
+     "falling",
+     "heavy",
+     "sturdy",
+     "strong desk"
+    ]
+   ],
+   "model": "Electrocution from spilled drinks on equipment – ban food and drink near computers. Tripping over trailing cables – run cables through ducts or along walls using cable management."
+  },
+  {
+   "id": "0417-36",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "A school stores personal data about its students. State three principles of data protection legislation that the school must follow. [3]",
+   "marks": 3,
+   "points": [
+    "Data must be processed fairly and lawfully",
+    "Used only for the stated/specified purpose",
+    "Adequate, relevant and not excessive",
+    "Kept accurate and up to date",
+    "Not kept longer than necessary",
+    "Kept secure (protected from unauthorised access)",
+    "Processed in line with the data subject's rights / not transferred to countries without adequate protection"
+   ],
+   "keywords": [
+    [
+     "fair",
+     "lawful"
+    ],
+    [
+     "purpose"
+    ],
+    [
+     "relevant",
+     "excessive",
+     "adequate"
+    ],
+    [
+     "accurate",
+     "up to date"
+    ],
+    [
+     "longer than",
+     "necessary"
+    ],
+    [
+     "secure",
+     "unauthori"
+    ],
+    [
+     "rights",
+     "transfer",
+     "countr"
+    ]
+   ],
+   "model": "The data must be processed fairly and lawfully, kept accurate and up to date, and kept secure so that unauthorised people cannot access it. (Also: used only for the stated purpose and not kept longer than necessary.)"
+  },
+  {
+   "id": "0417-37",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Give three pieces of eSafety advice for a teenager using social networking sites. [3]",
+   "marks": 3,
+   "points": [
+    "Do not give out personal information (address, school, phone number)",
+    "Use privacy settings so only friends can see posts",
+    "Do not meet online contacts in person (or only with an adult)",
+    "Block and report users who send unwanted / inappropriate messages",
+    "Think before posting photos / don't post images showing location or school uniform",
+    "Use strong passwords and never share them"
+   ],
+   "keywords": [
+    [
+     "personal",
+     "address",
+     "phone"
+    ],
+    [
+     "privacy setting",
+     "private"
+    ],
+    [
+     "meet"
+    ],
+    [
+     "block",
+     "report"
+    ],
+    [
+     "photo",
+     "image",
+     "post"
+    ],
+    [
+     "password"
+    ]
+   ],
+   "model": "Never post personal details such as your address or school; set privacy settings so that only friends can see your posts; and block and report anyone who sends inappropriate messages – never arrange to meet online contacts alone."
+  },
+  {
+   "id": "0417-38",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how SSL/TLS protects a customer when buying from an online shop, and how the customer can tell it is being used. [3]",
+   "marks": 3,
+   "points": [
+    "Data between browser and web server is encrypted",
+    "so intercepted card details cannot be read / understood",
+    "Digital certificate authenticates the website as genuine",
+    "Shown by https in the URL / padlock icon"
+   ],
+   "keywords": [
+    [
+     "encrypt"
+    ],
+    [
+     "intercept",
+     "cannot be read",
+     "unreadable",
+     "understood"
+    ],
+    [
+     "certificate",
+     "authentic",
+     "genuine"
+    ],
+    [
+     "https",
+     "padlock"
+    ]
+   ],
+   "model": "SSL/TLS encrypts the data sent between the customer's browser and the shop's web server, so if card details are intercepted they cannot be understood. The site's digital certificate confirms it is genuine. The customer can see 'https' at the start of the URL and a padlock icon in the address bar."
+  },
+  {
+   "id": "0417-39",
+   "t": "8",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how a criminal could use skimming and shoulder surfing to commit card fraud at an ATM. [2]",
+   "marks": 2,
+   "points": [
+    "Skimming: a device fitted to the card slot copies the data from the card's magnetic stripe",
+    "Shoulder surfing: watching (or filming) the user typing their PIN"
+   ],
+   "keywords": [
+    [
+     "skim",
+     "copies",
+     "card slot",
+     "stripe",
+     "reader"
+    ],
+    [
+     "shoulder",
+     "watch",
+     "camera",
+     "film",
+     "pin"
+    ]
+   ],
+   "model": "Skimming uses a hidden device fitted over the ATM card slot to copy the card's details from its magnetic stripe. Shoulder surfing means watching (or secretly filming) the customer as they type their PIN. Together these let the criminal make a cloned card and use it."
+  },
+  {
+   "id": "0417-40",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "A museum is creating an interactive information screen for children aged 6 to 8. Describe three ways the design should suit this audience, and explain why. [3]",
+   "marks": 3,
+   "points": [
+    "Large font size – easy for young children to read",
+    "Simple language / short sentences / no jargon – matches reading level",
+    "Bright colours / lots of pictures / animations – keep them interested",
+    "Large buttons / simple navigation – easy to use for small hands / limited experience",
+    "Sound / audio narration – for children who cannot read well"
+   ],
+   "keywords": [
+    [
+     "large font",
+     "font size",
+     "big text",
+     "large text"
+    ],
+    [
+     "simple",
+     "short",
+     "jargon",
+     "easy words"
+    ],
+    [
+     "colour",
+     "picture",
+     "image",
+     "animation",
+     "cartoon"
+    ],
+    [
+     "button",
+     "navigat",
+     "easy to use"
+    ],
+    [
+     "sound",
+     "audio",
+     "narrat",
+     "voice"
+    ]
+   ],
+   "model": "Use a large, clear font because young children are still learning to read; use simple words and short sentences without jargon; and include bright colours, pictures and animations to keep them interested, with large buttons that are easy to press."
+  },
+  {
+   "id": "0417-41",
+   "t": "9",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which method helps a software company prevent its program being installed on more computers than the licence allows?",
+   "options": [
+    "Using a larger font in the manual",
+    "A unique product key (serial number) that must be activated",
+    "Saving the software as a .csv file",
+    "Using a sans-serif font"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "A product key that must be entered and activated limits the number of installations. Other methods include dongles, licence agreements and digital signatures."
+  },
+  {
+   "id": "0417-42",
+   "t": "9",
+   "ext": false,
+   "type": "text",
+   "q": "Explain what is meant by software piracy and why it is a problem for software companies. [2]",
+   "marks": 2,
+   "points": [
+    "Making / using / distributing illegal copies of software without a valid licence (breaking copyright)",
+    "The company loses income / revenue, so less money for developing new software"
+   ],
+   "keywords": [
+    [
+     "illegal",
+     "copy",
+     "copies",
+     "licence",
+     "copyright"
+    ],
+    [
+     "income",
+     "revenue",
+     "money",
+     "profit",
+     "lose"
+    ]
+   ],
+   "model": "Software piracy is copying, distributing or using software without a valid licence, which breaks copyright law. It means the company loses revenue that would pay for developing and supporting its products."
+  },
+  {
+   "id": "0417-43",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "A teacher emails 30 parents and does not want the parents to see each other's email addresses. Which field should she put their addresses in?",
+   "options": [
+    "To",
+    "CC",
+    "BCC",
+    "Subject"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Addresses in the BCC (blind carbon copy) field are hidden from the other recipients, protecting privacy."
+  },
+  {
+   "id": "0417-44",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "A student finds information for a project on a website. Describe three ways she could check whether the information is reliable. [3]",
+   "marks": 3,
+   "points": [
+    "Check who the author is / their expertise / qualifications",
+    "Check the date – is it up to date / last updated",
+    "Compare with other sources (books, other sites)",
+    "Check the domain (e.g. .gov, .ac, .edu more likely reliable)",
+    "Check for bias / advertising / whether it is trying to sell something",
+    "Check spelling/grammar and that links work"
+   ],
+   "keywords": [
+    [
+     "author",
+     "expert",
+     "qualif",
+     "who wrote"
+    ],
+    [
+     "date",
+     "up to date",
+     "updated"
+    ],
+    [
+     "other sources",
+     "compare",
+     "cross-check",
+     "cross check"
+    ],
+    [
+     ".gov",
+     ".ac",
+     ".edu",
+     "domain"
+    ],
+    [
+     "bias",
+     "advert",
+     "sell"
+    ],
+    [
+     "spelling",
+     "grammar",
+     "links"
+    ]
+   ],
+   "model": "She should check who wrote it and whether they are an expert, check when the page was last updated, and compare the information with other reliable sources such as textbooks or .gov/.ac websites."
+  },
+  {
+   "id": "0417-45",
+   "t": "10",
+   "ext": false,
+   "type": "text",
+   "q": "Give three constraints or rules a company might set for staff sending work emails. [3]",
+   "marks": 3,
+   "points": [
+    "Use acceptable / polite language (no offensive content)",
+    "Follow the law / copyright – don't attach copyrighted material without permission",
+    "Do not send confidential information / use encryption for sensitive data",
+    "Do not send personal emails / spam / chain letters",
+    "Keep emails professional – company house style / signature",
+    "Do not open suspicious attachments / links (security)"
+   ],
+   "keywords": [
+    [
+     "polite",
+     "acceptable",
+     "offensive",
+     "language"
+    ],
+    [
+     "law",
+     "copyright",
+     "legal"
+    ],
+    [
+     "confidential",
+     "encrypt",
+     "sensitive"
+    ],
+    [
+     "personal",
+     "spam",
+     "chain"
+    ],
+    [
+     "professional",
+     "house style",
+     "signature"
+    ],
+    [
+     "attachment",
+     "link",
+     "security",
+     "virus"
+    ]
+   ],
+   "model": "Staff must use polite, acceptable language; they must not send confidential information without encryption; and they must not attach copyrighted material without permission or open suspicious attachments."
+  },
+  {
+   "id": "0417-46",
+   "t": "10",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is spam?",
+   "options": [
+    "A secure email protocol",
+    "A file attached to an email",
+    "An email sent using BCC",
+    "Unsolicited bulk email sent to many people"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Spam is unwanted bulk email. It clogs inboxes and may contain phishing links or malware, so spam filters are used."
+  },
+  {
+   "id": "0417-47",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which file format is a generic format used to move table data between a spreadsheet and a database?",
+   "options": [
+    ".csv",
+    ".css",
+    ".mp3",
+    ".gif"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A .csv (comma-separated values) file stores table data as plain text and can be opened by many different applications."
+  },
+  {
+   "id": "0417-48",
+   "t": "11",
+   "ext": false,
+   "type": "mcq",
+   "q": "A logo needs a transparent background and must keep sharp edges without loss of quality. Which file format is most suitable?",
+   "options": [
+    ".jpg",
+    ".png",
+    ".txt",
+    ".rtf"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": ".png uses lossless compression and supports transparency. .jpg is lossy and does not support transparency."
+  },
+  {
+   "id": "0417-49",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why a user might compress files before emailing them. [2]",
+   "marks": 2,
+   "points": [
+    "Reduces the file size",
+    "so they upload/send faster / stay within attachment size limits / use less storage or bandwidth"
+   ],
+   "keywords": [
+    [
+     "smaller",
+     "reduce",
+     "file size"
+    ],
+    [
+     "faster",
+     "quick",
+     "limit",
+     "bandwidth",
+     "storage"
+    ]
+   ],
+   "model": "Compressing reduces the file size, so the files upload and download more quickly, use less storage and bandwidth, and stay within the email system's attachment limit."
+  },
+  {
+   "id": "0417-50",
+   "t": "11",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why generic file formats such as .rtf and .txt are useful. [2]",
+   "marks": 2,
+   "points": [
+    "They can be opened by many different applications / on different platforms",
+    "so files can be shared with people who do not have the same software"
+   ],
+   "keywords": [
+    [
+     "many",
+     "different applications",
+     "different software",
+     "any"
+    ],
+    [
+     "share",
+     "other people",
+     "exchange",
+     "transfer"
+    ]
+   ],
+   "model": "Generic formats can be opened by many different applications and operating systems, so a file can be shared with someone who does not have the same software that created it."
+  },
+  {
+   "id": "0417-51",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "A student resizes a photo by dragging only its side handle. The people in the photo now look too thin. What has she failed to do?",
+   "options": [
+    "Crop the image",
+    "Increase the colour depth",
+    "Maintain the aspect ratio",
+    "Rotate the image"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Resizing without keeping the aspect ratio (width : height) distorts the image. Locking the aspect ratio keeps proportions correct."
+  },
+  {
+   "id": "0417-52",
+   "t": "12",
+   "ext": false,
+   "type": "text",
+   "q": "Explain the difference between cropping an image and resizing it. [2]",
+   "marks": 2,
+   "points": [
+    "Cropping removes (cuts off) unwanted outer parts of the image",
+    "Resizing changes the dimensions of the whole image / makes it larger or smaller without removing any part"
+   ],
+   "keywords": [
+    [
+     "remov",
+     "cut",
+     "unwanted",
+     "trim"
+    ],
+    [
+     "whole",
+     "dimension",
+     "larger",
+     "smaller",
+     "scale"
+    ]
+   ],
+   "model": "Cropping cuts away unwanted parts at the edges of the image, keeping the remaining part at the same scale. Resizing makes the whole image larger or smaller without removing any of it."
+  },
+  {
+   "id": "0417-53",
+   "t": "12",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which change would reduce the file size of an image for a web page?",
+   "options": [
+    "Increasing the resolution",
+    "Flipping the image",
+    "Increasing the contrast",
+    "Reducing the colour depth"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Fewer bits per pixel (lower colour depth) or fewer pixels (lower resolution) reduce the file size."
+  },
+  {
+   "id": "0417-54",
+   "t": "13",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which automated field in a footer will update automatically if a document is moved to a different folder?",
+   "options": [
+    "File path",
+    "Page number",
+    "Total number of pages",
+    "Today's date"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The file path field shows the folder location and file name and updates when the file is moved or renamed (after the field is refreshed)."
+  },
+  {
+   "id": "0417-55",
+   "t": "13",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why a page break should be used to start a new section on a new page, rather than pressing the Enter key several times. [2]",
+   "marks": 2,
+   "points": [
+    "A page break always starts the following content at the top of the next page",
+    "If text is added or deleted above, blank lines move and the section may start part-way down a page / blank lines could create a blank page"
+   ],
+   "keywords": [
+    [
+     "top",
+     "always",
+     "next page",
+     "new page"
+    ],
+    [
+     "move",
+     "added",
+     "deleted",
+     "edit",
+     "blank"
+    ]
+   ],
+   "model": "A page break forces the next content to start at the top of a new page whatever happens above. Blank lines made with Enter shift if text is added or deleted earlier, so the section might start in the wrong place or leave blank pages."
+  },
+  {
+   "id": "0417-56",
+   "t": "13",
+   "ext": false,
+   "type": "mcq",
+   "q": "A booklet will be bound along its left edge. Which page setting leaves extra space for the binding?",
+   "options": [
+    "Header",
+    "Gutter margin",
+    "Line spacing",
+    "Landscape orientation"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "A gutter margin adds extra space on the binding edge so text is not hidden when the pages are bound."
+  },
+  {
+   "id": "0417-57",
+   "t": "14",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which statement describes a sans-serif font?",
+   "options": [
+    "It has small strokes (tails) at the ends of letters",
+    "It is always italic",
+    "It has no small strokes at the ends of letters",
+    "It can only be used for headings"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "'Sans' means 'without': sans-serif fonts have no serifs (small strokes at letter ends) and are often clearer on screen."
+  },
+  {
+   "id": "0417-58",
+   "t": "14",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why a company uses a corporate house style for all its documents. [3]",
+   "marks": 3,
+   "points": [
+    "Gives all documents a consistent look / same fonts, colours, logo, layout",
+    "Builds brand identity / makes documents instantly recognisable / professional image",
+    "Saves time – staff don't have to decide formatting / templates",
+    "Different staff produce documents that match"
+   ],
+   "keywords": [
+    [
+     "consistent",
+     "same"
+    ],
+    [
+     "brand",
+     "recognis",
+     "identity",
+     "professional"
+    ],
+    [
+     "time",
+     "template"
+    ],
+    [
+     "staff",
+     "different people"
+    ]
+   ],
+   "model": "A house style makes every document look consistent, using the same fonts, colours, logo and layout. This creates a professional, recognisable brand identity, and it saves staff time because they do not have to decide on formatting."
+  },
+  {
+   "id": "0417-59",
+   "t": "14",
+   "ext": false,
+   "type": "text",
+   "q": "Give two advantages of applying named styles (such as Heading 1 and Body Text) rather than formatting each paragraph by hand. [2]",
+   "marks": 2,
+   "points": [
+    "Changing the style definition updates all text using it at once – saves time",
+    "Ensures consistency of formatting throughout",
+    "Can be used to generate a table of contents / navigation"
+   ],
+   "keywords": [
+    [
+     "update",
+     "all",
+     "once",
+     "change",
+     "time"
+    ],
+    [
+     "consisten"
+    ],
+    [
+     "contents",
+     "navigat"
+    ]
+   ],
+   "model": "If the style is changed, every paragraph using that style updates automatically, saving time; and styles keep the formatting consistent throughout the document."
+  },
+  {
+   "id": "0417-60",
+   "t": "15",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is a widow in a document?",
+   "options": [
+    "The first line of a paragraph alone at the bottom of a page",
+    "A blank page at the end of a document",
+    "An image without a caption",
+    "The last line of a paragraph alone at the top of a page or column"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A widow is the last line of a paragraph left on its own at the top of a page or column. An orphan is the first line left alone at the bottom."
+  },
+  {
+   "id": "0417-61",
+   "t": "15",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why a spell checker will not always find all the errors in a document. [2]",
+   "marks": 2,
+   "points": [
+    "It may not recognise names, technical terms or other languages (flags correct words)",
+    "It cannot detect correctly spelt words used in the wrong context (e.g. 'their' for 'there') / typing errors in numbers"
+   ],
+   "keywords": [
+    [
+     "name",
+     "technical",
+     "dictionary",
+     "not recognise"
+    ],
+    [
+     "context",
+     "wrong word",
+     "their",
+     "there",
+     "correctly spelt",
+     "number"
+    ]
+   ],
+   "model": "A spell checker only compares words with its dictionary, so it may flag correct names or technical terms. It also misses real words used wrongly, such as 'form' instead of 'from', and errors in numbers or dates."
+  },
+  {
+   "id": "0417-62",
+   "t": "15",
+   "ext": false,
+   "type": "text",
+   "q": "After editing a long report, list three layout checks that should be made during manual proof-reading. [3]",
+   "marks": 3,
+   "points": [
+    "No widows or orphans",
+    "No blank pages",
+    "Tables / lists / images not split across pages or columns",
+    "Consistent line spacing / paragraph spacing",
+    "Styles / fonts applied consistently",
+    "Headers and footers correct on every page"
+   ],
+   "keywords": [
+    [
+     "widow",
+     "orphan"
+    ],
+    [
+     "blank page"
+    ],
+    [
+     "split",
+     "table",
+     "list"
+    ],
+    [
+     "spacing"
+    ],
+    [
+     "style",
+     "font",
+     "consisten"
+    ],
+    [
+     "header",
+     "footer"
+    ]
+   ],
+   "model": "Check that there are no widows or orphans, that there are no blank pages, and that no tables, lists or images are split across pages or columns. Line spacing and styles should also be consistent."
+  },
+  {
+   "id": "0417-63",
+   "t": "16",
+   "ext": false,
+   "type": "mcq",
+   "q": "A charity wants to show what percentage of its income came from each of five sources in one year. Which chart is most suitable?",
+   "options": [
+    "Pie chart",
+    "Line graph",
+    "Scatter graph",
+    "Column chart with a secondary axis"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A pie chart shows proportions of a whole, so it is ideal for showing each source's share of total income."
+  },
+  {
+   "id": "0417-64",
+   "t": "16",
+   "ext": false,
+   "type": "mcq",
+   "q": "A chart shows monthly rainfall (0–300 mm) and temperature (5–30 °C) for a city. Why is a secondary axis used?",
+   "options": [
+    "Because pie charts need two axes",
+    "Because the two data series have very different scales",
+    "To hide one of the data series",
+    "Because line graphs cannot show months"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Plotting both series on one axis would make the smaller-valued series look flat. A secondary axis gives each series its own appropriate scale."
+  },
+  {
+   "id": "0417-65",
+   "t": "16",
+   "ext": false,
+   "type": "text",
+   "q": "A column chart compares the number of students in each sports club. List four features that should be added so that the chart is easy to understand. [4]",
+   "marks": 4,
+   "points": [
+    "Chart title",
+    "x-axis (category) title / labels e.g. Club",
+    "y-axis (value) title e.g. Number of students",
+    "Suitable axis scale (start at 0, sensible increments)",
+    "Data labels showing values",
+    "Legend only if more than one series"
+   ],
+   "keywords": [
+    [
+     "title"
+    ],
+    [
+     "x-axis",
+     "category",
+     "club"
+    ],
+    [
+     "y-axis",
+     "value axis",
+     "number of students"
+    ],
+    [
+     "scale",
+     "increment",
+     "start at 0",
+     "zero"
+    ],
+    [
+     "data label",
+     "values"
+    ],
+    [
+     "legend"
+    ]
+   ],
+   "model": "Add a chart title, an x-axis title such as 'Sports club', a y-axis title such as 'Number of students', and a sensible y-axis scale starting at 0 (data labels can also help)."
+  },
+  {
+   "id": "0417-66",
+   "t": "17",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how mail merge is used to send a personalised letter to 200 customers. [4]",
+   "marks": 4,
+   "points": [
+    "Create the master document (standard letter)",
+    "Link to a data source containing customer details (e.g. database / spreadsheet)",
+    "Insert merge fields (e.g. name, address) where personal details are needed",
+    "Select / filter the required records",
+    "Merge to produce one letter per customer / print or save"
+   ],
+   "keywords": [
+    [
+     "master",
+     "standard letter",
+     "template"
+    ],
+    [
+     "data source",
+     "database",
+     "spreadsheet",
+     "link"
+    ],
+    [
+     "merge field",
+     "field",
+     "insert"
+    ],
+    [
+     "select",
+     "filter",
+     "records"
+    ],
+    [
+     "merge",
+     "print",
+     "produce"
+    ]
+   ],
+   "model": "A master letter is written containing the text common to every customer. It is linked to a data source such as a customer database, and merge fields (e.g. «Name», «Address») are inserted where the personal details should appear. Any records required are selected, then the merge produces a personalised letter for each customer, which can be printed or saved."
+  },
+  {
+   "id": "0417-67",
+   "t": "17",
+   "ext": false,
+   "type": "mcq",
+   "q": "Part of a page needs to be in two columns while the rest stays in one column. What must be inserted?",
+   "options": [
+    "A page break",
+    "A footnote",
+    "A section break",
+    "A header"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Section breaks allow different page layouts, such as a different number of columns, in different parts of the document."
+  },
+  {
+   "id": "0417-68",
+   "t": "17",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the main advantage of mail merge compared with typing each letter separately?",
+   "options": [
+    "Each letter can have a different layout",
+    "It encrypts the letters",
+    "It removes the need for a printer",
+    "It saves time and reduces typing errors"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "The common text is typed once and the personal details come from the data source, which saves time and avoids mistakes."
+  },
+  {
+   "id": "0417-69",
+   "t": "17",
+   "ext": false,
+   "type": "text",
+   "q": "State three ways of formatting a table in a word-processed document to make it easier to read. [3]",
+   "marks": 3,
+   "points": [
+    "Add/format gridlines or borders",
+    "Shade the header row / use bold headings",
+    "Align cell contents (e.g. numbers right-aligned, headings centred)",
+    "Wrap text within cells / adjust column widths so all text is visible",
+    "Merge cells for a title row"
+   ],
+   "keywords": [
+    [
+     "gridline",
+     "border"
+    ],
+    [
+     "shad",
+     "bold",
+     "heading row"
+    ],
+    [
+     "align"
+    ],
+    [
+     "wrap",
+     "column width"
+    ],
+    [
+     "merge"
+    ]
+   ],
+   "model": "Add clear gridlines, make the header row bold and shaded, and align the contents of each column consistently (for example numbers right-aligned)."
+  },
+  {
+   "id": "0417-70",
+   "t": "18",
+   "ext": false,
+   "type": "mcq",
+   "q": "In a relational database, the field CustomerID appears in the Orders table and links to the primary key of the Customers table. What is CustomerID in the Orders table?",
+   "options": [
+    "A foreign key",
+    "A primary key",
+    "A calculated field",
+    "A validation rule"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A foreign key is a field in one table that refers to the primary key in another, creating a relationship."
+  },
+  {
+   "id": "0417-71",
+   "t": "18",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which data type is most suitable for a field storing whether a member has paid their fee?",
+   "options": [
+    "Text",
+    "Boolean (Yes/No)",
+    "Date/time",
+    "Currency"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "A field with only two possible values (paid/not paid) should be Boolean."
+  },
+  {
+   "id": "0417-72",
+   "t": "18",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two advantages of using a relational database rather than a flat-file database. [2]",
+   "marks": 2,
+   "points": [
+    "Less data duplication / redundancy – details stored only once",
+    "Improved consistency / integrity – updating one record updates everywhere / fewer errors",
+    "Less storage used",
+    "Easier to maintain / flexible queries across tables"
+   ],
+   "keywords": [
+    [
+     "duplicat",
+     "redundan",
+     "once"
+    ],
+    [
+     "consisten",
+     "integrity",
+     "update"
+    ],
+    [
+     "storage",
+     "space"
+    ],
+    [
+     "maintain",
+     "flexible",
+     "query"
+    ]
+   ],
+   "model": "In a relational database each piece of data, such as a customer's address, is stored only once, reducing duplication. This means an update only needs to be made in one place, so the data stays consistent."
+  },
+  {
+   "id": "0417-73",
+   "t": "18",
+   "ext": false,
+   "type": "text",
+   "q": "A database of club members is imported from a .csv file. Explain why the field holding phone numbers such as 07700123456 should be set to text rather than a number type. [2]",
+   "marks": 2,
+   "points": [
+    "A number field would remove the leading zero",
+    "Phone numbers are not used in calculations / may contain spaces or + symbols"
+   ],
+   "keywords": [
+    [
+     "leading zero",
+     "zero",
+     "0"
+    ],
+    [
+     "calculation",
+     "spaces",
+     "+",
+     "not used"
+    ]
+   ],
+   "model": "If the field were numeric, the leading zero would be removed, changing the phone number. Phone numbers are never used in calculations and may contain spaces or a + sign, so they should be stored as text."
+  },
+  {
+   "id": "0417-74",
+   "t": "18",
+   "ext": false,
+   "type": "text",
+   "q": "A table Cars has fields Make, Colour, Price and Year. Describe the search criteria needed to find all red cars costing under $5000 made in 2015 or later. [3]",
+   "marks": 3,
+   "points": [
+    "Colour field criterion = \"Red\"",
+    "Price field criterion < 5000",
+    "Year field criterion >= 2015",
+    "Conditions combined with AND (all in same criteria row)"
+   ],
+   "keywords": [
+    [
+     "red"
+    ],
+    [
+     "5000"
+    ],
+    [
+     "2015"
+    ],
+    [
+     "and"
+    ]
+   ],
+   "model": "Set the criteria: Colour = \"Red\" AND Price < 5000 AND Year >= 2015 (all three conditions on the same criteria row so that all must be true)."
+  },
+  {
+   "id": "0417-75",
+   "t": "18",
+   "ext": false,
+   "type": "text",
+   "q": "State three features of a well-designed data entry form. [3]",
+   "marks": 3,
+   "points": [
+    "Clear title and labels for each field",
+    "Appropriate controls such as drop-down lists, radio buttons or tick boxes",
+    "Validation / error messages for invalid data",
+    "Fields in a logical order / matching the source document",
+    "Simple layout with white space / not cluttered",
+    "Navigation buttons / clear instructions"
+   ],
+   "keywords": [
+    [
+     "title",
+     "label"
+    ],
+    [
+     "drop-down",
+     "drop down",
+     "radio",
+     "tick box",
+     "check box"
+    ],
+    [
+     "validat",
+     "error message"
+    ],
+    [
+     "logical",
+     "order"
+    ],
+    [
+     "simple",
+     "white space",
+     "clutter"
+    ],
+    [
+     "navigat",
+     "button",
+     "instruction"
+    ]
+   ],
+   "model": "It should have a clear title and labels for every field, use drop-down lists or radio buttons where there are fixed choices, and include validation with helpful error messages."
+  },
+  {
+   "id": "0417-76",
+   "t": "19",
+   "ext": false,
+   "type": "mcq",
+   "q": "A company logo and slide numbers must appear in the same position on every slide. What is the most efficient way to do this?",
+   "options": [
+    "Copy and paste them on to each slide",
+    "Add them as speaker notes",
+    "Place them on the master slide",
+    "Insert them as an animation"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Items on the master slide appear on every slide based on it, and changes only need to be made once."
+  },
+  {
+   "id": "0417-77",
+   "t": "19",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why transitions and animations should be used sparingly in a business presentation. [2]",
+   "marks": 2,
+   "points": [
+    "Too many can distract the audience from the content / message",
+    "They can look unprofessional / slow down the presentation / annoy the audience"
+   ],
+   "keywords": [
+    [
+     "distract",
+     "content",
+     "message"
+    ],
+    [
+     "unprofessional",
+     "slow",
+     "annoy",
+     "time"
+    ]
+   ],
+   "model": "Excessive transitions and animations distract the audience from the message, and they can make the presentation look unprofessional and take up time."
+  },
+  {
+   "id": "0417-78",
+   "t": "19",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the difference between speaker notes and audience notes (handouts). [2]",
+   "marks": 2,
+   "points": [
+    "Speaker notes are seen/used only by the presenter as prompts for what to say",
+    "Audience notes/handouts are printed copies of the slides (e.g. 3 per page with lines) given to the audience to keep/write on"
+   ],
+   "keywords": [
+    [
+     "presenter",
+     "speaker",
+     "prompt",
+     "what to say"
+    ],
+    [
+     "printed",
+     "audience",
+     "handout",
+     "copies",
+     "per page"
+    ]
+   ],
+   "model": "Speaker notes are reminders for the presenter about what to say and are not shown to the audience. Audience notes are printed copies of the slides, often several per page with space to write, that the audience can keep."
+  },
+  {
+   "id": "0417-79",
+   "t": "20",
+   "ext": false,
+   "type": "text",
+   "q": "A spreadsheet records sales for a shop. Rows 2 to 11 each hold one product: column A = product code, column B = quantity sold, column C = price per item, column D = total sales value. Cell F1 holds the discount rate (e.g. 0.05).\nWrite the formula that should be entered in D2 to calculate the total sales value for the first product, and explain why it can be replicated down to D11 without editing. [3]",
+   "marks": 3,
+   "points": [
+    "=B2*C2",
+    "Uses relative cell references",
+    "which change automatically to B3*C3, B4*C4 … as the formula is copied down"
+   ],
+   "keywords": [
+    [
+     "b2 c2",
+     "c2 b2"
+    ],
+    [
+     "relative"
+    ],
+    [
+     "b3",
+     "change",
+     "adjust"
+    ]
+   ],
+   "model": "=B2*C2. Relative references are used, so when the formula is copied down the row numbers change automatically (=B3*C3 in D3, and so on)."
+  },
+  {
+   "id": "0417-80",
+   "t": "20",
+   "ext": false,
+   "type": "text",
+   "q": "A spreadsheet records sales for a shop. Rows 2 to 11 each hold one product: column A = product code, column B = quantity sold, column C = price per item, column D = total sales value. Cell F1 holds the discount rate (e.g. 0.05).\nWrite a formula for cell D12 to calculate the total of all the sales values. [1]",
+   "marks": 1,
+   "points": [
+    "=SUM(D2:D11)"
+   ],
+   "keywords": [
+    [
+     "sum d2 d11"
+    ]
+   ],
+   "model": "=SUM(D2:D11)"
+  },
+  {
+   "id": "0417-81",
+   "t": "20",
+   "ext": false,
+   "type": "text",
+   "q": "A spreadsheet records sales for a shop. Rows 2 to 11 each hold one product: column A = product code, column B = quantity sold, column C = price per item, column D = total sales value. Cell F1 holds the discount rate (e.g. 0.05).\nCell E2 must show the sales value after the discount in F1 is applied. The formula will be copied down to E11. Write the formula for E2. [3]",
+   "marks": 3,
+   "points": [
+    "Refers to D2 (relative)",
+    "Uses an absolute reference to the discount: $F$1",
+    "Correct calculation e.g. =D2*(1-$F$1) or =D2-D2*$F$1"
+   ],
+   "keywords": [
+    [
+     "d2"
+    ],
+    [
+     "f 1"
+    ],
+    [
+     "1- f 1",
+     "d2-d2",
+     "1-",
+     "1 -"
+    ]
+   ],
+   "model": "=D2*(1-$F$1). D2 is relative so it changes as it is copied, while $F$1 is absolute so every row uses the same discount rate."
+  },
+  {
+   "id": "0417-82",
+   "t": "20",
+   "ext": false,
+   "type": "text",
+   "q": "A spreadsheet records sales for a shop. Rows 2 to 11 each hold one product: column A = product code, column B = quantity sold, column C = price per item, column D = total sales value. Cell F1 holds the discount rate (e.g. 0.05).\nCell G2 must display Reorder if fewer than 10 items were sold, otherwise it must display OK. Write the formula for G2. [3]",
+   "marks": 3,
+   "points": [
+    "Uses the IF function",
+    "Condition B2<10",
+    "Returns \"Reorder\" when the condition is true",
+    "Returns \"OK\" otherwise (text in quotes, correct order)"
+   ],
+   "keywords": [
+    [
+     "if"
+    ],
+    [
+     "b2 10",
+     "10 b2",
+     "b2   10"
+    ],
+    [
+     "reorder"
+    ],
+    [
+     "ok"
+    ]
+   ],
+   "model": "=IF(B2<10,\"Reorder\",\"OK\")"
+  },
+  {
+   "id": "0417-83",
+   "t": "20",
+   "ext": false,
+   "type": "text",
+   "q": "A spreadsheet records sales for a shop. Rows 2 to 11 each hold one product: column A = product code, column B = quantity sold, column C = price per item, column D = total sales value. Cell F1 holds the discount rate (e.g. 0.05).\nWrite a formula to count how many products sold more than 50 items. [3]",
+   "marks": 3,
+   "points": [
+    "Uses COUNTIF",
+    "Range B2:B11",
+    "Criterion \">50\""
+   ],
+   "keywords": [
+    [
+     "countif"
+    ],
+    [
+     "b2 b11"
+    ],
+    [
+     "50"
+    ]
+   ],
+   "model": "=COUNTIF(B2:B11,\">50\")"
+  },
+  {
+   "id": "0417-84",
+   "t": "20",
+   "ext": false,
+   "type": "text",
+   "q": "A second worksheet named Prices has product codes in column A and prices in column C, in the range A2:C40. On the Sales sheet, cell C2 must look up the price for the product code in A2. Write the formula for C2 so that it can be copied down. [4]",
+   "marks": 4,
+   "points": [
+    "Uses VLOOKUP with A2 as the lookup value",
+    "Table range Prices!$A$2:$C$40 (absolute and on the Prices sheet)",
+    "Column index 3",
+    "FALSE (or 0) for an exact match"
+   ],
+   "keywords": [
+    [
+     "vlookup a2"
+    ],
+    [
+     "prices",
+     "a 2  c 40"
+    ],
+    [
+     "40 3",
+     "40  3"
+    ],
+    [
+     "false",
+     "40 3 0"
+    ]
+   ],
+   "model": "=VLOOKUP(A2,Prices!$A$2:$C$40,3,FALSE)"
+  },
+  {
+   "id": "0417-85",
+   "t": "20",
+   "ext": false,
+   "type": "text",
+   "q": "Test marks are in column B. Cell C2 must show Merit for a mark of 70 or more, Pass for a mark from 50 to 69, and Fail otherwise. Write a nested IF formula for C2. [4]",
+   "marks": 4,
+   "points": [
+    "First IF tests B2>=70 and returns \"Merit\"",
+    "Second (nested) IF tests B2>=50",
+    "Returns \"Pass\"",
+    "Otherwise returns \"Fail\""
+   ],
+   "keywords": [
+    [
+     "b2  70",
+     "70  b2"
+    ],
+    [
+     "b2  50",
+     "50  b2"
+    ],
+    [
+     "pass"
+    ],
+    [
+     "fail"
+    ]
+   ],
+   "model": "=IF(B2>=70,\"Merit\",IF(B2>=50,\"Pass\",\"Fail\"))"
+  },
+  {
+   "id": "0417-86",
+   "t": "20",
+   "ext": false,
+   "type": "text",
+   "q": "Write a formula to calculate the average of the values in C2 to C11, rounded to 1 decimal place. [3]",
+   "marks": 3,
+   "points": [
+    "ROUND function",
+    "AVERAGE(C2:C11) inside it",
+    "1 as the number of decimal places"
+   ],
+   "keywords": [
+    [
+     "round"
+    ],
+    [
+     "average c2 c11"
+    ],
+    [
+     "c11  1",
+     "c11   1"
+    ]
+   ],
+   "model": "=ROUND(AVERAGE(C2:C11),1)"
+  },
+  {
+   "id": "0417-87",
+   "t": "20",
+   "ext": false,
+   "type": "num",
+   "q": "Cells B2 to B6 contain 14, 9, 23, 17 and 11. What value is displayed by =MAX(B2:B6)-MIN(B2:B6)?",
+   "answer": 14,
+   "tol": 0,
+   "unit": "",
+   "marks": 1,
+   "explain": "MAX = 23 and MIN = 9, so 23 − 9 = 14."
+  },
+  {
+   "id": "0417-88",
+   "t": "20",
+   "ext": false,
+   "type": "num",
+   "q": "Cells B2 to B6 contain 14, 9, 23, 17 and 11. What value is displayed by =COUNTIF(B2:B6,\">12\")?",
+   "answer": 3,
+   "tol": 0,
+   "unit": "",
+   "marks": 1,
+   "explain": "Values greater than 12 are 14, 23 and 17, so the count is 3."
+  },
+  {
+   "id": "0417-89",
+   "t": "20",
+   "ext": false,
+   "type": "num",
+   "q": "What value is displayed by the formula =INT(17.8)+ROUND(2.46,1)?",
+   "answer": 19.5,
+   "tol": 0.001,
+   "unit": "",
+   "marks": 1,
+   "explain": "INT(17.8) removes the decimal part to give 17. ROUND(2.46,1) = 2.5. 17 + 2.5 = 19.5."
+  },
+  {
+   "id": "0417-90",
+   "t": "20",
+   "ext": false,
+   "type": "mcq",
+   "q": "Cell D2 contains =B2*$F$1. It is copied to D3. What formula is in D3?",
+   "options": [
+    "=B2*$F$1",
+    "=B3*$F$2",
+    "=B3*F2",
+    "=B3*$F$1"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "B2 is a relative reference and becomes B3; $F$1 is absolute and does not change."
+  },
+  {
+   "id": "0417-91",
+   "t": "20",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the difference between a formula and a function in a spreadsheet?",
+   "options": [
+    "A function is a built-in named operation such as SUM; a formula is any calculation entered by the user",
+    "A formula cannot contain cell references",
+    "A function can only add numbers",
+    "There is no difference"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A formula is a calculation the user writes, e.g. =A1*B1; a function is a predefined named formula, e.g. =SUM(A1:A10), that can be used within formulae."
+  },
+  {
+   "id": "0417-92",
+   "t": "20",
+   "ext": false,
+   "type": "text",
+   "q": "Explain two advantages of naming cell F1 as Discount_Rate and using that name in formulae. [2]",
+   "marks": 2,
+   "points": [
+    "Formulae are easier to read / understand (meaningful name)",
+    "The name acts as an absolute reference – it does not change when copied",
+    "Fewer errors when writing formulae / easier to update"
+   ],
+   "keywords": [
+    [
+     "read",
+     "understand",
+     "meaning"
+    ],
+    [
+     "absolute",
+     "does not change",
+     "fixed"
+    ],
+    [
+     "error",
+     "update",
+     "mistake"
+    ]
+   ],
+   "model": "Formulae such as =D2*Discount_Rate are easier to read and understand, and the named cell behaves like an absolute reference, so it does not change when the formula is copied."
+  },
+  {
+   "id": "0417-93",
+   "t": "20",
+   "ext": false,
+   "type": "text",
+   "q": "A spreadsheet of customers has surnames in column B. Describe how to display only customers whose surname begins with Mac and who live in the city Leeds (column D). [3]",
+   "marks": 3,
+   "points": [
+    "Use a filter (auto/advanced filter) / search",
+    "Surname criterion using a wildcard: Mac*",
+    "City criterion = Leeds, combined with AND"
+   ],
+   "keywords": [
+    [
+     "filter",
+     "search"
+    ],
+    [
+     "mac",
+     "wildcard"
+    ],
+    [
+     "leeds",
+     "and"
+    ]
+   ],
+   "model": "Apply a filter to the data. Set the Surname column to 'begins with' Mac, i.e. the wildcard criterion Mac*, and set the City column to equal Leeds, so that only rows meeting both conditions (AND) are shown."
+  },
+  {
+   "id": "0417-94",
+   "t": "20",
+   "ext": false,
+   "type": "text",
+   "q": "A spreadsheet is printed to show the formulae used. State three things that should be done so the printout is fully readable. [3]",
+   "marks": 3,
+   "points": [
+    "Display formulae (not values)",
+    "Adjust column widths so all formulae are fully visible",
+    "Show row and column headings (and gridlines)",
+    "Set orientation / fit to a set number of pages",
+    "Set the print area"
+   ],
+   "keywords": [
+    [
+     "display formula",
+     "show formula",
+     "formulae view"
+    ],
+    [
+     "column width",
+     "widen",
+     "fully visible"
+    ],
+    [
+     "heading",
+     "gridline"
+    ],
+    [
+     "orientation",
+     "landscape",
+     "fit to"
+    ],
+    [
+     "print area"
+    ]
+   ],
+   "model": "Switch to formulae view, widen the columns so that every formula is fully visible, and display the row and column headings (and gridlines), adjusting the orientation so it fits on the required number of pages."
+  },
+  {
+   "id": "0417-95",
+   "t": "21",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which layer of a web page is created using CSS?",
+   "options": [
+    "Content layer",
+    "Presentation layer",
+    "Behaviour layer",
+    "Database layer"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "HTML provides the content (structure), CSS the presentation (formatting), and scripts such as JavaScript the behaviour (interactivity)."
+  },
+  {
+   "id": "0417-96",
+   "t": "21",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why should relative file paths rather than absolute paths be used for images in a website?",
+   "options": [
+    "Absolute paths load faster",
+    "Relative paths encrypt the images",
+    "Absolute paths point to a location on one computer, so links break when the site is moved to a server",
+    "Relative paths make images larger"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "A relative path describes the location from the current page, so it still works when the whole site folder is uploaded or moved. An absolute path such as a C: drive location only exists on the original computer."
+  },
+  {
+   "id": "0417-97",
+   "t": "21",
+   "ext": false,
+   "type": "mcq",
+   "q": "In CSS, how is a class selector named note written?",
+   "options": [
+    "#note",
+    "note:",
+    "*note",
+    ".note"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Class selectors begin with a full stop (.note) and are applied with class=\"note\". A # is used for an id selector."
+  },
+  {
+   "id": "0417-98",
+   "t": "21",
+   "ext": false,
+   "type": "text",
+   "q": "Write a CSS rule for a class called note that sets the background colour to the hex colour FFFF00 and the font to Arial with a sans-serif fallback. [3]",
+   "marks": 3,
+   "points": [
+    "Selector .note with { }",
+    "background-color: #FFFF00;",
+    "font-family: Arial, sans-serif;"
+   ],
+   "keywords": [
+    [
+     ".note"
+    ],
+    [
+     "background-color",
+     "ffff00"
+    ],
+    [
+     "font-family",
+     "arial  sans-serif",
+     "sans-serif"
+    ]
+   ],
+   "model": ".note {\n   background-color: #FFFF00;\n   font-family: Arial, sans-serif;\n}"
+  },
+  {
+   "id": "0417-99",
+   "t": "21",
+   "ext": false,
+   "type": "text",
+   "q": "Write the HTML for a hyperlink with the text Latest news that opens the page news.html in a new browser window. [3]",
+   "marks": 3,
+   "points": [
+    "Anchor element with href=\"news.html\"",
+    "target=\"_blank\"",
+    "Link text Latest news between the opening and closing a tags"
+   ],
+   "keywords": [
+    [
+     "href  news.html",
+     "news.html"
+    ],
+    [
+     "blank",
+     "target"
+    ],
+    [
+     "latest news"
+    ]
+   ],
+   "model": "<a href=\"news.html\" target=\"_blank\">Latest news</a>"
+  },
+  {
+   "id": "0417-100",
+   "t": "21",
+   "ext": false,
+   "type": "text",
+   "q": "A web page has an internal style (in the head) setting h1 to blue, links to an external stylesheet setting h1 to red, and one h1 element with an inline style setting it to green. State the colour of that h1 and of the other h1 elements, and explain why. [3]",
+   "marks": 3,
+   "points": [
+    "The h1 with the inline style is green",
+    "Other h1 elements are blue (internal style)",
+    "Inline overrides internal, which overrides external (the cascade/hierarchy)"
+   ],
+   "keywords": [
+    [
+     "green"
+    ],
+    [
+     "blue"
+    ],
+    [
+     "inline",
+     "internal",
+     "override",
+     "hierarch",
+     "cascade",
+     "priority"
+    ]
+   ],
+   "model": "The h1 with the inline style is green because inline styles have the highest priority. The other h1 elements are blue, because an internal style overrides an external stylesheet."
+  },
+  {
+   "id": "0417-101",
+   "t": "21",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why the alt attribute should be included for every image on a web page. [2]",
+   "marks": 2,
+   "points": [
+    "Provides alternative text displayed if the image cannot load",
+    "Read aloud by screen readers for visually impaired users (accessibility)"
+   ],
+   "keywords": [
+    [
+     "alternative",
+     "cannot load",
+     "fail",
+     "not load",
+     "not display"
+    ],
+    [
+     "screen reader",
+     "visually impaired",
+     "blind",
+     "accessib"
+    ]
+   ],
+   "model": "The alt text is shown if the image fails to load, and screen readers read it aloud so that visually impaired users know what the image shows."
+  },
+  {
+   "id": "0417-102",
+   "t": "21",
+   "ext": false,
+   "type": "text",
+   "q": "Describe the purpose of two different meta tags that could be placed in the head section of a web page. [2]",
+   "marks": 2,
+   "points": [
+    "charset – specifies the character set (e.g. UTF-8) so text displays correctly",
+    "description / keywords – help search engines index the page",
+    "author – identifies who wrote the page",
+    "viewport – makes the page display correctly on different screen sizes (mobile)"
+   ],
+   "keywords": [
+    [
+     "charset",
+     "character set",
+     "utf"
+    ],
+    [
+     "keyword",
+     "description",
+     "search engine"
+    ],
+    [
+     "author"
+    ],
+    [
+     "viewport",
+     "screen size",
+     "mobile"
+    ]
+   ],
+   "model": "The charset meta tag specifies the character set (such as UTF-8) so characters display correctly. The viewport meta tag controls how the page is scaled so it displays correctly on devices with different screen sizes."
+  },
+  {
+   "id": "0417-103",
+   "t": "21",
+   "ext": false,
+   "type": "text",
+   "q": "A web page needs a table where the first heading cell spans across three columns. Name the HTML elements for a table row, a heading cell and a data cell, and the attribute used to make the cell span three columns. [4]",
+   "marks": 4,
+   "points": [
+    "tr – table row",
+    "th – table heading cell",
+    "td – table data cell",
+    "colspan=\"3\""
+   ],
+   "keywords": [
+    [
+     "tr"
+    ],
+    [
+     "th"
+    ],
+    [
+     "td"
+    ],
+    [
+     "colspan"
+    ]
+   ],
+   "model": "A row is created with tr, a heading cell with th, and a data cell with td. The attribute colspan=\"3\" makes the heading cell span three columns."
+  }
+ ]
+}

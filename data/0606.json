@@ -1,0 +1,718 @@
+{
+ "code": "0606",
+ "name": "Additional Mathematics",
+ "tiers": [
+  "All"
+ ],
+ "syllabusYears": "2025-2027",
+ "currentStructureFrom": 2025,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/Images/662470-2025-2027-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/709707-2025-2027-syllabus-update.pdf",
+  "https://www.cambridgeinternational.org/Images/665419-getting-ready-factsheet-for-igcse-maths-additional.pdf",
+  "https://www.cambridgeinternational.org/Images/414438-2020-2022-syllabus.pdf",
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-mathematics-additional-0606/"
+ ],
+ "unverified": [
+  "Paper structure for 2018-2019 (before the 2020 syllabus) assumed identical to 2020-2024 (2 × 2h, 80 marks, calculator) from prior knowledge; the 2020-2022 syllabus PDF was checked, the 2017-2019 one was not."
+ ],
+ "changes": [
+  "From 2025, Paper 1 is NON-CALCULATOR; Paper 2 still requires a scientific calculator. Before 2025 both papers allowed calculators, so old Paper 1s may contain arithmetic that is awkward by hand.",
+  "Durations and marks are unchanged: each paper is 2 hours, 80 marks, 50%. All questions are compulsory.",
+  "From 2025 the 'Indices and surds' topic was removed as a separate topic — it is assumed knowledge from IGCSE Maths and can still appear inside other questions.",
+  "New topic from 2025: Coordinate geometry of the circle (equation of a circle, intersections with lines and other circles, tangents). Old past papers have no questions on this, so use specimen and 2025+ papers.",
+  "The List of formulas on the paper was updated for 2025. No calculus formulas are given. Arc length and sector area formulas are NOT given.",
+  "Mark schemes from 2025 give more method marks for working; always show full working, especially on Paper 1.",
+  "If you use pre-2020 papers: Sets, Matrices and Relative velocity were removed in 2020 — skip those questions.",
+  "Untiered: grades A* to E available; there is no Core/Extended split."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Non-calculator",
+   "tier": "All",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": false,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Calculator",
+   "tier": "All",
+   "duration": "2h",
+   "minutes": 120,
+   "marks": 80,
+   "weight": "50%",
+   "calculator": true,
+   "type": "written"
+  }
+ ],
+ "legacyComponents": [
+  {
+   "paper": 1,
+   "name": "Paper 1",
+   "tier": "All",
+   "minutes": 120,
+   "marks": 80,
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Paper 2",
+   "tier": "All",
+   "minutes": 120,
+   "marks": 80,
+   "calculator": true,
+   "type": "written"
+  }
+ ],
+ "topics": [
+  {
+   "id": "1",
+   "title": "Functions",
+   "ext": false,
+   "notes": [
+    "A function maps each input to exactly one output. One-one: each output comes from one input; many-one: several inputs share an output.",
+    "Domain = set of allowed inputs; range = set of outputs. Use correct notation, e.g. f(x) ≥ 2, not x ≥ 2, for a range.",
+    "Only one-one functions have an inverse. To explain why there is no inverse, say the function is many-one on that domain (give two inputs with the same output).",
+    "To find f⁻¹: write y = f(x), swap to make x the subject, then rewrite in x. Domain of f⁻¹ = range of f, and vice versa.",
+    "fg(x) = f(g(x)): apply g first. fg and gf are usually different. f²(x) means f(f(x)).",
+    "The graph of y = f⁻¹(x) is the reflection of y = f(x) in the line y = x.",
+    "y = |f(x)|: keep the parts of the graph above the x-axis, reflect the parts below the x-axis upwards.",
+    "Restricting the domain (e.g. x ≥ 0) can make a many-one function one-one so that an inverse exists.",
+    "Common mistake: writing f⁻¹(x) = 1/f(x). The inverse is not the reciprocal."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Quadratic functions",
+   "ext": false,
+   "notes": [
+    "Complete the square: ax² + bx + c = a(x + b/2a)² + (c − b²/4a). The vertex is at (−b/2a, c − b²/4a).",
+    "If a > 0 the graph has a minimum; if a < 0 a maximum. The vertex gives the max/min value and the range.",
+    "Discriminant b² − 4ac: > 0 two distinct real roots, = 0 two equal roots, < 0 no real roots.",
+    "Line and curve: substitute the line into the curve to get a quadratic; discriminant > 0 means it cuts twice, = 0 tangent, < 0 no intersection.",
+    "Solve quadratic inequalities by finding the roots, sketching, and reading off the region: e.g. (x − 1)(x − 6) > 0 gives x < 1 or x > 6.",
+    "Write ranges such as −3 < x < 4 as one inequality; write two separate regions with 'or'.",
+    "Quadratic formula is given; on Paper 1 (non-calculator) answers are often left in surd form.",
+    "'Real roots' (b² − 4ac ≥ 0) differs from 'two distinct roots' (b² − 4ac > 0) — read carefully."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Factors of polynomials",
+   "ext": false,
+   "notes": [
+    "Remainder theorem: the remainder when p(x) is divided by (x − a) is p(a); for (ax − b) it is p(b/a).",
+    "Factor theorem: (x − a) is a factor if p(a) = 0.",
+    "To factorise a cubic: find one root by trial (try factors of the constant term), then divide or compare coefficients to get a quadratic factor.",
+    "Algebraic long division or equating coefficients both work; show the quadratic factor clearly.",
+    "Solve a cubic by setting each factor to zero; the quadratic factor may have no real roots — check its discriminant.",
+    "Unknown coefficients: use two given conditions (factor and remainder) to make simultaneous equations.",
+    "Exam trap: when dividing by (2x + 1), substitute x = −½, not x = 1 or −1."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Equations, inequalities and graphs",
+   "ext": false,
+   "notes": [
+    "|ax + b| = c gives ax + b = c or ax + b = −c (c ≥ 0).",
+    "|f(x)| = |g(x)|: solve f(x) = g(x) and f(x) = −g(x), or square both sides.",
+    "|ax + b| = cx + d: solve both cases then CHECK each answer, as some may make the right-hand side negative.",
+    "|x − a| < b means a − b < x < a + b; |x − a| > b means x < a − b or x > a + b.",
+    "Hidden quadratics: spot the substitution, e.g. let u = x^(1/3) or u = eˣ or u = ln x, solve for u, then back-substitute and reject impossible values (eˣ > 0).",
+    "Sketch cubics y = (x − a)(x − b)(x − c): mark the three x-intercepts and the y-intercept; positive x³ coefficient rises to the right.",
+    "Modulus of a cubic: reflect any part below the x-axis upwards; the graph then touches the axis at the roots.",
+    "Cubic inequalities: use the sketch to read where the curve is above or below the given value.",
+    "Accurate graphs are expected for graphical methods; label axes intercepts clearly."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Simultaneous equations",
+   "ext": false,
+   "notes": [
+    "Linear + linear: elimination or substitution.",
+    "Linear + non-linear: make x or y the subject of the linear equation and substitute into the other, giving a quadratic.",
+    "Find BOTH coordinates of each solution — pairs must match.",
+    "Look for useful substitutions like xy = k when terms like xy² appear.",
+    "If the resulting quadratic has discriminant 0, the line is a tangent to the curve.",
+    "Show your substitution step; on the non-calculator paper factorise rather than use decimals.",
+    "Check answers by substituting into the original non-linear equation."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Logarithmic and exponential functions",
+   "ext": false,
+   "notes": [
+    "y = aˣ ⇔ x = logₐ y. lg means log₁₀; ln means logₑ.",
+    "Laws: log(ab) = log a + log b; log(a/b) = log a − log b; log(aⁿ) = n log a; logₐ a = 1; logₐ 1 = 0.",
+    "Change of base: logₐ b = log_c b ÷ log_c a; so logₐ b = 1 ÷ log_b a.",
+    "Solve aˣ = b by taking logs: x = log b ÷ log a.",
+    "eˣ and ln x are inverses: e^(ln x) = x and ln(eˣ) = x. Their graphs are reflections in y = x.",
+    "y = keⁿˣ + a has horizontal asymptote y = a; y = k ln(ax + b) has vertical asymptote x = −b/a. State asymptote equations.",
+    "ln x only exists for x > 0; reject solutions that give log of zero or a negative.",
+    "Exponential models: e.g. N = 500e^(−0.2t); initial value when t = 0 is 500."
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Straight-line graphs",
+   "ext": false,
+   "notes": [
+    "y − y₁ = m(x − x₁) is a quick way to write a line through (x₁, y₁) with gradient m.",
+    "Parallel lines: equal gradients. Perpendicular: m₁ × m₂ = −1.",
+    "Perpendicular bisector of AB: goes through the midpoint of AB with gradient −1/m_AB.",
+    "Length AB = √((x₂ − x₁)² + (y₂ − y₁)²).",
+    "Area of a triangle/polygon from coordinates: use ½ × base × height with perpendicular distances, or the shoelace method.",
+    "Linearising: for y = Axⁿ, plot lg y against lg x: gradient n, intercept lg A.",
+    "For y = A bˣ, plot lg y against x: gradient lg b, intercept lg A.",
+    "From a straight-line graph of Y against X, write Y = mX + c, then substitute the actual expressions for Y and X.",
+    "Read the gradient from two points on the line far apart; do not use data points that are off the line."
+   ]
+  },
+  {
+   "id": "8",
+   "title": "Coordinate geometry of the circle",
+   "ext": false,
+   "notes": [
+    "Circle with centre (a, b) and radius r: (x − a)² + (y − b)² = r².",
+    "Expanded form x² + y² + 2gx + 2fy + c = 0 has centre (−g, −f) and radius √(g² + f² − c). Or complete the square in x and y.",
+    "Line and circle: substitute the line into the circle; discriminant > 0 two points (chord), = 0 tangent, < 0 no intersection.",
+    "A tangent is perpendicular to the radius at the point of contact: tangent gradient = −1 ÷ (gradient of radius).",
+    "The perpendicular bisector of any chord passes through the centre — use it to find a centre from two chords.",
+    "Two circles with centres distance d apart, radii r₁, r₂: d > r₁ + r₂ separate; d = r₁ + r₂ touch externally; |r₁ − r₂| < d < r₁ + r₂ intersect at two points; d = |r₁ − r₂| touch internally.",
+    "Common chord of two intersecting circles: subtract one expanded equation from the other to get a straight line.",
+    "No calculus is expected for tangents to circles in this topic."
+   ]
+  },
+  {
+   "id": "9",
+   "title": "Circular measure",
+   "ext": false,
+   "notes": [
+    "π radians = 180°. To convert degrees to radians multiply by π/180.",
+    "Arc length s = rθ (θ in radians). This formula is NOT on the formula list.",
+    "Sector area = ½r²θ (θ in radians). Also NOT on the formula list.",
+    "Segment area = sector area − triangle area = ½r²(θ − sin θ).",
+    "Perimeter of a sector = 2r + rθ — don't forget the two radii.",
+    "Compound shapes often combine sectors with triangles; use the cosine rule or right-angle trig for missing lengths.",
+    "Keep calculator in radian mode for these questions, or give answers in terms of π on Paper 1."
+   ]
+  },
+  {
+   "id": "10",
+   "title": "Trigonometry",
+   "ext": false,
+   "notes": [
+    "Six functions: sin, cos, tan, sec = 1/cos, cosec = 1/sin, cot = 1/tan = cos/sin.",
+    "Use the CAST diagram (or graph symmetry) for angles of any size: All positive 0-90°, Sin 90-180°, Tan 180-270°, Cos 270-360°.",
+    "y = a sin bx + c: amplitude a, period 360°/b (or 2π/b), shifted up by c. tan bx has period 180°/b.",
+    "For y = a tan bx + c, mark the x-coordinate of each vertical asymptote.",
+    "Identities (given on paper): sin²A + cos²A = 1; sec²A = 1 + tan²A; cosec²A = 1 + cot²A.",
+    "Solving: rearrange to one function, find the principal value, then all solutions in the domain. For sin 2x, double the domain first, then halve the answers.",
+    "Proving identities: start from one side (usually the more complicated) and transform it into the other; do not work on both sides at once.",
+    "Don't divide by a trig function that could be zero — factorise instead so no solutions are lost.",
+    "Exact values (30°, 45°, 60° and in radians π/6, π/4, π/3) are needed on the non-calculator paper."
+   ]
+  },
+  {
+   "id": "11",
+   "title": "Permutations and combinations",
+   "ext": false,
+   "notes": [
+    "n! = n × (n − 1) × … × 1, and 0! = 1.",
+    "Permutations (order matters): ⁿPᵣ = n! ÷ (n − r)!.",
+    "Combinations (order doesn't matter): ⁿCᵣ = n! ÷ (r!(n − r)!).",
+    "Arranging n different items in a line: n! ways.",
+    "Items that must be together: treat them as one block, then multiply by the arrangements inside the block.",
+    "Items that must not be together: total arrangements minus arrangements with them together.",
+    "Selections with conditions (e.g. at least one woman): add separate cases, or use total minus the unwanted case.",
+    "Not examined: repeated objects, circular arrangements, or problems mixing permutations and combinations."
+   ]
+  },
+  {
+   "id": "12",
+   "title": "Series",
+   "ext": false,
+   "notes": [
+    "Binomial expansion (a + b)ⁿ = Σ ⁿCᵣ aⁿ⁻ʳ bʳ for r = 0 to n (formula given).",
+    "General term: ⁿCᵣ aⁿ⁻ʳ bʳ. To find a specific term (e.g. independent of x), set the total power of x to the required value and solve for r.",
+    "Keep negative signs inside brackets: (2 − x)⁵ uses b = (−x).",
+    "Arithmetic progression: uₙ = a + (n − 1)d; Sₙ = n/2 (2a + (n − 1)d) = n/2 (a + l).",
+    "Geometric progression: uₙ = arⁿ⁻¹; Sₙ = a(1 − rⁿ)/(1 − r).",
+    "Sum to infinity of a GP exists only if |r| < 1: S∞ = a/(1 − r).",
+    "AP has a common difference; GP has a common ratio. Test with consecutive terms: u₂ − u₁ = u₃ − u₂ or u₂/u₁ = u₃/u₂.",
+    "Problems can be in context (savings, salaries): define n carefully (is the first year n = 1?)."
+   ]
+  },
+  {
+   "id": "13",
+   "title": "Vectors in two dimensions",
+   "ext": false,
+   "notes": [
+    "Notation: column vectors, AB with arrow, bold a, or ai + bj. Use correct notation in answers.",
+    "Position vector of A is OA. AB = OB − OA.",
+    "Magnitude of xi + yj is √(x² + y²). Unit vector in direction a = a ÷ |a|.",
+    "Equal vectors: equate i and j components to form simultaneous equations.",
+    "Vector geometry: express routes around a shape; parallel vectors are scalar multiples.",
+    "Velocity is a vector: position after time t = initial position + t × velocity vector.",
+    "Speed = magnitude of the velocity vector.",
+    "Collision problems: set the two position vectors equal and solve for t (same t in both components)."
+   ]
+  },
+  {
+   "id": "14",
+   "title": "Calculus",
+   "ext": false,
+   "notes": [
+    "d/dx(xⁿ) = nxⁿ⁻¹; d/dx(eᵃˣ⁺ᵇ) = aeᵃˣ⁺ᵇ; d/dx(ln(ax + b)) = a/(ax + b); d/dx(sin x) = cos x; d/dx(cos x) = −sin x; d/dx(tan x) = sec²x (x in radians). No calculus formulas are given.",
+    "Chain rule: dy/dx = dy/du × du/dx. Product rule: (uv)' = u'v + uv'. Quotient rule: (u/v)' = (u'v − uv')/v².",
+    "Tangent at a point: gradient from dy/dx; normal gradient = −1/(tangent gradient).",
+    "Stationary points: dy/dx = 0. Second derivative > 0 minimum, < 0 maximum; justify fully.",
+    "Connected rates: dy/dt = dy/dx × dx/dt. Small increments: δy ≈ (dy/dx) × δx.",
+    "Integration reverses differentiation; add + c for indefinite integrals. ∫xⁿ dx = xⁿ⁺¹/(n + 1) (n ≠ −1); ∫1/x dx = ln x.",
+    "∫(ax + b)ⁿ dx = (ax + b)ⁿ⁺¹ / (a(n + 1)); ∫1/(ax + b) dx = (1/a) ln(ax + b); ∫eᵃˣ⁺ᵇ dx = (1/a)eᵃˣ⁺ᵇ.",
+    "∫sin(ax + b) dx = −(1/a)cos(ax + b); ∫cos(ax + b) dx = (1/a)sin(ax + b); ∫sec²(ax + b) dx = (1/a)tan(ax + b).",
+    "Area under a curve = definite integral; area between a line and a curve = ∫(top − bottom) dx. Split areas below the axis.",
+    "Kinematics: v = ds/dt, a = dv/dt; s = ∫v dt, v = ∫a dt. 'At rest' means v = 0. Distance ≠ displacement when the particle changes direction.",
+    "Graphs: displacement-time, distance-time, velocity-time, speed-time and acceleration-time can be asked for."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "Why does f(x) = x², x ∈ ℝ, have no inverse?",
+   "a": "It is many-one: e.g. f(2) = f(−2) = 4, so an output has two inputs.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "f(x) = 3x − 4. Find f⁻¹(x).",
+   "a": "y = 3x − 4 → x = (y + 4)/3, so f⁻¹(x) = (x + 4)/3.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "f(x) = 2x + 1, g(x) = x². Find gf(2).",
+   "a": "f(2) = 5, then g(5) = 25.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "How is the graph of f⁻¹ related to f?",
+   "a": "Reflection in the line y = x.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "f(x) = e²ˣ. Find f⁻¹(x) and its domain.",
+   "a": "f⁻¹(x) = ½ ln x, for x > 0.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "How do you sketch y = |f(x)|?",
+   "a": "Draw y = f(x) and reflect any part below the x-axis in the x-axis.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Write 2x² − 12x + 7 in the form a(x + b)² + c.",
+   "a": "2(x − 3)² − 11",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Range of f(x) = (x − 3)² + 5?",
+   "a": "f(x) ≥ 5",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "For which k does x² + kx + 9 = 0 have equal roots?",
+   "a": "k² − 36 = 0, so k = ±6.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Solve x² − x − 12 > 0.",
+   "a": "(x − 4)(x + 3) > 0 → x < −3 or x > 4.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "y = 2x + k is a tangent to y = x² + 3. Find k.",
+   "a": "x² − 2x + 3 − k = 0; discriminant 4 − 4(3 − k) = 0 → k = 2.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Remainder when x³ − 2x + 5 is divided by (x − 2)?",
+   "a": "p(2) = 8 − 4 + 5 = 9",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Show (x − 1) is a factor of x³ − 6x² + 11x − 6.",
+   "a": "p(1) = 1 − 6 + 11 − 6 = 0, so (x − 1) is a factor.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Factorise x³ − 6x² + 11x − 6 fully.",
+   "a": "(x − 1)(x − 2)(x − 3)",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What value of x do you substitute to test the factor (3x − 2)?",
+   "a": "x = 2/3",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Solve |2x − 3| = 7.",
+   "a": "2x − 3 = 7 → x = 5; 2x − 3 = −7 → x = −2.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Solve |x − 2| < 5.",
+   "a": "−3 < x < 7",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Solve |x + 1| = |2x − 4|.",
+   "a": "x + 1 = 2x − 4 → x = 5; x + 1 = −(2x − 4) → x = 1.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Solve e²ˣ − 5eˣ + 6 = 0.",
+   "a": "Let u = eˣ: (u − 2)(u − 3) = 0 → x = ln 2 or ln 3.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Sketch y = (x + 1)(x − 2)(x − 4): key features?",
+   "a": "Crosses x-axis at −1, 2, 4; y-intercept (0, 8); rises to the right.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Solve y = x + 1 and x² + y² = 25.",
+   "a": "x² + (x + 1)² = 25 → x² + x − 12 = 0 → (3, 4) and (−4, −3).",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Trap in simultaneous equations answers?",
+   "a": "Pairing x and y wrongly. Substitute each x back into the linear equation to get its y.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Write 2 lg 5 + lg 4 as a single log and evaluate.",
+   "a": "lg 25 + lg 4 = lg 100 = 2",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Solve 3ˣ = 20.",
+   "a": "x = lg 20 ÷ lg 3 ≈ 2.73",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Change of base: express log₄ 9 in base 2.",
+   "a": "log₂ 9 ÷ log₂ 4 = ½ log₂ 9 = log₂ 3",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Asymptote of y = 3e⁻ˣ + 2?",
+   "a": "y = 2",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Solve ln(2x − 1) = 3.",
+   "a": "2x − 1 = e³ → x = (e³ + 1)/2 ≈ 10.5",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Equation of line through (2, −1) perpendicular to y = 3x + 4.",
+   "a": "Gradient −1/3: y + 1 = −⅓(x − 2) → 3y = −x − 1",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "y = Axⁿ: what to plot for a straight line?",
+   "a": "lg y against lg x. Gradient = n, intercept = lg A.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "y = Abˣ: what to plot for a straight line?",
+   "a": "lg y against x. Gradient = lg b, intercept = lg A.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Graph of y² against x³ is a line with gradient 2 and intercept 5. Equation?",
+   "a": "y² = 2x³ + 5",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Centre and radius of (x − 3)² + (y + 1)² = 16?",
+   "a": "Centre (3, −1), radius 4.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Centre and radius of x² + y² − 4x + 6y − 12 = 0?",
+   "a": "(x − 2)² + (y + 3)² = 25: centre (2, −3), radius 5.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "How do you find the tangent to a circle at point P?",
+   "a": "Gradient of radius CP, take negative reciprocal, then use y − y₁ = m(x − x₁) through P.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Circles: radii 3 and 5, centres 8 apart. Relationship?",
+   "a": "d = r₁ + r₂ = 8, so they touch externally.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "How do you find the common chord of two intersecting circles?",
+   "a": "Expand both equations into x² + y² + … form and subtract: the x² and y² terms cancel, leaving a line.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "How do you test if y = mx + c meets a circle?",
+   "a": "Substitute into the circle equation; discriminant > 0 chord, = 0 tangent, < 0 misses.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Convert 135° to radians.",
+   "a": "135 × π/180 = 3π/4",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Arc length and area of sector r = 6, θ = 1.2 rad.",
+   "a": "s = 7.2; area = ½ × 36 × 1.2 = 21.6",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Area of a segment, r = 10, θ = π/3.",
+   "a": "½ × 100 × (π/3 − sin π/3) ≈ 9.06",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Are the arc/sector formulas on the formula sheet?",
+   "a": "No — you must learn s = rθ and A = ½r²θ.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Amplitude and period of y = 3 sin 2x + 1?",
+   "a": "Amplitude 3, period 180° (π), shifted up 1.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Solve tan x = 1 for 0° ≤ x ≤ 360°.",
+   "a": "45°, 225°",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Write sec²θ in terms of tan θ.",
+   "a": "sec²θ = 1 + tan²θ",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Solve 2 sin²x = sin x for 0° ≤ x ≤ 360°.",
+   "a": "sin x(2 sin x − 1) = 0 → 0°, 180°, 360°, 30°, 150°. Don't divide by sin x.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Exact value of cos(π/6) and tan(π/4).",
+   "a": "cos(π/6) = √3/2; tan(π/4) = 1",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Prove (1 − cos²x)/sin x ≡ sin x.",
+   "a": "LHS = sin²x / sin x = sin x = RHS.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "How many ways can 5 different books be arranged in a row?",
+   "a": "5! = 120",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Choose a team of 3 from 8 people.",
+   "a": "⁸C₃ = 56",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Arrange letters of COMPUTE with C and E together.",
+   "a": "Treat CE as one block: 6! × 2! = 1440.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Permutation or combination: choosing a captain and vice-captain?",
+   "a": "Permutation — the roles make order matter: ⁿP₂.",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "Coefficient of x² in (1 + 2x)⁶.",
+   "a": "⁶C₂ × 2² = 15 × 4 = 60",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "Term independent of x in (x + 1/x)⁴.",
+   "a": "⁴C₂ x²(1/x)² = 6",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "AP: a = 5, d = 3. Find S₂₀.",
+   "a": "20/2 (10 + 19 × 3) = 10 × 67 = 670",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "GP: 16, 8, 4, … Find S∞.",
+   "a": "r = ½: 16/(1 − ½) = 32",
+   "ext": false
+  },
+  {
+   "t": "12",
+   "q": "Why does 2, 6, 18, … have no sum to infinity?",
+   "a": "r = 3 and |r| ≥ 1, so the series diverges.",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "Unit vector in the direction of 3i − 4j.",
+   "a": "(3i − 4j)/5",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "A at (1, 2), B at (4, 6). Find AB and |AB|.",
+   "a": "AB = 3i + 4j; |AB| = 5",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "Boat starts at 2i + j, velocity 3i − 2j km/h. Position after 4 h?",
+   "a": "2i + j + 4(3i − 2j) = 14i − 7j",
+   "ext": false
+  },
+  {
+   "t": "13",
+   "q": "How do you check if two particles collide?",
+   "a": "Write both position vectors in terms of t; they collide if both components are equal at the same t.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Differentiate (2x + 1)⁵.",
+   "a": "10(2x + 1)⁴ (chain rule)",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Differentiate x²eˣ.",
+   "a": "2xeˣ + x²eˣ (product rule)",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Differentiate ln(3x − 1).",
+   "a": "3/(3x − 1)",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Find ∫(4x³ − 2) dx.",
+   "a": "x⁴ − 2x + c",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Find ∫ e²ˣ dx.",
+   "a": "½e²ˣ + c",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Find ∫ cos 3x dx.",
+   "a": "⅓ sin 3x + c",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Evaluate ∫ from 1 to 3 of 2x dx.",
+   "a": "[x²] from 1 to 3 = 9 − 1 = 8",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Radius increases at 0.5 cm/s. Rate of change of area when r = 4?",
+   "a": "dA/dt = 2πr × dr/dt = 2π(4)(0.5) = 4π cm²/s",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "v = 3t² − 12t. When is the particle at rest?",
+   "a": "3t(t − 4) = 0 → t = 0 or t = 4.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "y = x³ − 3x. Nature of the stationary point at x = 1?",
+   "a": "d²y/dx² = 6x = 6 > 0 → minimum.",
+   "ext": false
+  },
+  {
+   "t": "14",
+   "q": "Use small increments: y = x², x changes from 5 to 5.02. Approx change in y?",
+   "a": "δy ≈ 2x δx = 10 × 0.02 = 0.2",
+   "ext": false
+  }
+ ]
+}

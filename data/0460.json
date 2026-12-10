@@ -1,0 +1,812 @@
+{
+ "code": "0460",
+ "name": "Geography",
+ "tiers": [
+  "All"
+ ],
+ "syllabusYears": "2027–2029 (version 2)",
+ "currentStructureFrom": 2027,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-geography-0460/",
+  "https://www.cambridgeinternational.org/Images/718150-2027-2029-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/721963-2027-2029-syllabus-update.pdf",
+  "https://www.cambridgeinternational.org/Images/664610-2025-2026-syllabus.pdf"
+ ],
+ "unverified": [
+  "Component 3 (coursework) has no exam duration; 'calculator' is set to null as not applicable.",
+  "Legacy structure was verified from the 2025–2026 syllabus only; how many years earlier it applied was not checked.",
+  "Detailed specific examples (case studies) are chosen by the teacher; none are named in the syllabus, so check which ones your school uses."
+ ],
+ "changes": [
+  "New syllabus for first exams in 2027 — the biggest change of the four subjects. Older past papers (2026 and before) are only partly useful.",
+  "Paper 1 is now Physical Geography (topics 1–5) and Paper 2 is Human Geography (topics 6–10). Both: 1h45, 75 marks, 36% each. Section A = one compulsory 25-mark question; Section B = choose 2 of 3 (25 marks each).",
+  "The old Paper 2 'Geographical Skills' (1h30, 60 marks, 27.5%) no longer exists — map, graph and data skills are now tested inside all papers.",
+  "Old Paper 1 'Geographical Themes' (1h45, 75 marks, 45%) mixed physical and human topics with a choice of one question from each of three themes — the new papers are different.",
+  "Paper 4 is renamed 'Geographical Investigations' (was 'Alternative to Coursework'): still 1h30, 60 marks, two compulsory 30-mark questions. Coursework (Component 3) is the alternative; both now 28% (was 27.5%). Coursework is 1,800–2,200 words and submitted online.",
+  "Topics removed: settlement (as a separate topic), water supply, and weather (weather instruments/Stevenson screen, etc.). Skip those old questions.",
+  "Topics added or reshaped: a whole new Climate change topic; the Antarctic ecosystem replaces hot deserts (tropical rainforest stays); tropical storms, coral reefs and mangroves are studied within coasts; modern farming methods (hydroponics, aeroponics, aquaponics) added; more sustainability throughout.",
+  "MEDC/LEDC terms are replaced by HICs, MICs and LICs. 'Case studies' are now called 'detailed specific examples' (recommended from 2000 onwards).",
+  "Assessment objectives: AO1 Knowledge 32%, AO2 Skills and analysis 48%, AO3 Evaluation and decision-making 20% — more evaluation than before, so practise 'evaluate the strategies' answers.",
+  "Calculators may be used in all examinations; bring pencil, eraser, ruler, protractor and calculator."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Physical Geography",
+   "tier": "All",
+   "duration": "1h 45m",
+   "minutes": 105,
+   "marks": 75,
+   "weight": "36%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Human Geography",
+   "tier": "All",
+   "duration": "1h 45m",
+   "minutes": 105,
+   "marks": 75,
+   "weight": "36%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 3,
+   "name": "Coursework (alternative to Paper 4)",
+   "tier": "All",
+   "duration": null,
+   "minutes": null,
+   "marks": 60,
+   "weight": "28%",
+   "calculator": null,
+   "type": "coursework"
+  },
+  {
+   "paper": 4,
+   "name": "Geographical Investigations (alternative to Component 3)",
+   "tier": "All",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 60,
+   "weight": "28%",
+   "calculator": true,
+   "type": "written"
+  }
+ ],
+ "legacyComponents": [
+  {
+   "paper": 1,
+   "name": "Geographical Themes (2025–2026)",
+   "tier": "All",
+   "duration": "1h 45m",
+   "minutes": 105,
+   "marks": 75,
+   "weight": "45%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Geographical Skills (2025–2026)",
+   "tier": "All",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 60,
+   "weight": "27.5%",
+   "calculator": true,
+   "type": "written"
+  },
+  {
+   "paper": 3,
+   "name": "Coursework (2025–2026)",
+   "tier": "All",
+   "duration": null,
+   "minutes": null,
+   "marks": 60,
+   "weight": "27.5%",
+   "calculator": null,
+   "type": "coursework"
+  },
+  {
+   "paper": 4,
+   "name": "Alternative to Coursework (2025–2026)",
+   "tier": "All",
+   "duration": "1h 30m",
+   "minutes": 90,
+   "marks": 60,
+   "weight": "27.5%",
+   "calculator": true,
+   "type": "written"
+  }
+ ],
+ "topics": [
+  {
+   "id": "1",
+   "title": "Changing river environments (Paper 1)",
+   "ext": false,
+   "notes": [
+    "Drainage basin = area drained by a river and its tributaries; watershed = its boundary (high ground); confluence = where two rivers join; source and mouth are the start and end.",
+    "Drainage basin as an open system in the water cycle: inputs (precipitation), stores (interception, surface, soil, groundwater), flows/transfers (infiltration, percolation, overland flow, throughflow, groundwater flow, channel flow), outputs (evaporation, transpiration, river discharge).",
+    "Discharge = cross-sectional area × velocity (cumecs, m³/s). Wetted perimeter = length of bed and banks in contact with water; larger relative to area means more friction.",
+    "Bradshaw model (downstream): discharge, width, depth, cross-sectional area, velocity and load quantity increase; gradient, load particle size and channel roughness decrease.",
+    "Erosion: hydraulic action (force of water), abrasion (load scraping bed/banks), attrition (load particles knock together, becoming smaller and rounder), solution (dissolving soluble rock).",
+    "Transport: traction (rolling large boulders), saltation (bouncing), suspension (fine particles carried), solution (dissolved). Deposition occurs when velocity falls.",
+    "Upper course landforms: V-shaped valleys, interlocking spurs, waterfalls (hard rock over soft; undercutting, plunge pool, overhang collapses, retreat forms a gorge), rapids, potholes.",
+    "Middle/lower course: meanders (fastest flow and erosion on outer bend → river cliff; slow flow and deposition on inner bend → slip-off slope), oxbow lakes (neck cut through in flood), floodplains, levées (coarse material deposited first at the bank in floods), deltas.",
+    "Flood causes — natural: intense/prolonged rain, saturated or frozen ground, snowmelt, steep slopes, impermeable rock. Human: urbanisation (impermeable surfaces), deforestation, poor drainage.",
+    "Flood management: hard engineering (dams, levées/embankments, channel straightening, flood walls) vs soft/sustainable (afforestation, floodplain zoning, wetland restoration, warning systems). Evaluate cost, effectiveness and environmental impact.",
+    "River pollution causes: untreated sewage, industrial waste, agricultural fertiliser and pesticide run-off (eutrophication), mining, plastic and litter. Management: treatment plants, regulation and fines, buffer strips, clean-up campaigns.",
+    "Learn one detailed specific example of a river flood and one of river pollution (named river, causes, impacts, management)."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Changing coastal environments (Paper 1)",
+   "ext": false,
+   "notes": [
+    "Coastal erosion: hydraulic action (air compressed in cracks), corrasion (abrasion by thrown material), corrosion (solution of rocks such as limestone), attrition (load wears smaller and rounder).",
+    "Constructive waves: low, long wavelength, gentle, strong swash and weak backwash → build beaches. Destructive waves: high, steep, frequent, weak swash and strong backwash → erode.",
+    "Longshore drift: waves approach at an angle with the prevailing wind; swash carries material up the beach diagonally, backwash returns it straight down; material zigzags along the coast.",
+    "Wave refraction: waves bend as they approach an irregular coast, concentrating energy on headlands and spreading it in bays.",
+    "Discordant coast: bands of hard and soft rock at right angles to the coast → headlands and bays. Concordant coast: bands parallel to the coast → fairly straight coastline, sometimes coves where the hard outer layer is breached.",
+    "Headland erosion sequence: crack → cave → arch → stack → stump. Cliffs retreat leaving a wave-cut platform (wave-cut notch undercuts the cliff, which collapses).",
+    "Depositional landforms: beaches, spits (longshore drift continues past a change in coastline direction; may have a hooked end), bars (spit joins two headlands, trapping a lagoon), sand dunes (wind-blown sand trapped by vegetation).",
+    "Hard engineering: sea walls, groynes, rock armour, gabions, revetments — effective but expensive and may move erosion elsewhere. Soft: beach nourishment, dune regeneration, managed retreat — cheaper, more natural, need maintenance.",
+    "Tropical storms (hurricanes, cyclones, typhoons) form over oceans above about 26–27°C, between roughly 5° and 30° from the equator; hazards: strong winds, storm surge, heavy rain, flooding, landslides. Manage via prediction, planning, protection and preparation.",
+    "Coral reefs need warm, clear, shallow, sunlit, salty water; mangroves grow in tropical intertidal mud. Both protect coasts, support fisheries and biodiversity. Threats: bleaching from warming, pollution, overfishing, clearance for tourism/aquaculture. Management: marine protected areas, replanting, fishing limits.",
+    "Learn detailed examples: coastal erosion/storm management of a named coast, and a named coral reef (importance, threats, management)."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Changing ecosystems (Paper 1)",
+   "ext": false,
+   "notes": [
+    "Ecosystem = living (biotic: plants, animals) and non-living (abiotic: climate, soil, water, sunlight) parts interacting.",
+    "Antarctic climate: extremely cold because of high latitude, low sun angle and high albedo of ice; persistent high pressure gives very low precipitation (a polar desert); strong katabatic winds.",
+    "Antarctic life: few plants (mosses, lichens and only two native flowering plants); food web based on phytoplankton and krill; penguins, seals and whales adapted with blubber, dense feathers/fur, huddling and migration.",
+    "Threats to Antarctica: climate change (ice-shelf melt, warming seas), fishing (e.g. krill, toothfish), tourism, resource exploitation interest (minerals, oil), pollution.",
+    "Antarctic management: Antarctic Treaty (1959) reserves the continent for peace and science; Madrid Protocol (1991) bans mineral mining and requires environmental impact assessment; fishing regulated internationally; tourism operators follow strict guidelines.",
+    "Tropical rainforests lie roughly between the Tropics of Cancer and Capricorn — e.g. Amazon, Congo Basin, South-East Asia.",
+    "Equatorial climate: overhead sun all year, hot (about 26–28°C) with small annual range, low pressure and daily convectional rain; over 2,000 mm a year.",
+    "Rainforest structure: emergent layer, canopy, under-canopy/understorey, shrub layer, forest floor. Adaptations: buttress roots, drip-tip leaves, lianas, epiphytes, animals that climb or fly. Nutrients cycle quickly; soils are thin and infertile once forest is removed.",
+    "Threats: logging, cattle ranching, commercial farming, mining, road and railway building, HEP dams, settlement. Impacts: biodiversity loss, soil erosion, more CO₂, loss of indigenous ways of life, but income and jobs.",
+    "Sustainable management: selective logging, replanting, protected areas/national parks, ecotourism, debt-for-nature swaps, certification of timber, agroforestry. Learn a detailed specific rainforest example."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Tectonic hazards (Paper 1)",
+   "ext": false,
+   "notes": [
+    "Earth's layers: inner core (solid), outer core (liquid), mantle (semi-molten), crust (oceanic: thin, dense; continental: thick, less dense). Lithosphere = crust + rigid upper mantle, broken into plates.",
+    "Plates move because of convection currents in the mantle, ridge push and slab pull.",
+    "Divergent/constructive: plates move apart, magma rises → shield volcanoes and gentle earthquakes (e.g. mid-ocean ridges).",
+    "Convergent/destructive: dense oceanic plate subducts under continental plate, melts → explosive strato-volcanoes and strong earthquakes, ocean trenches. Collision: two continental plates → fold mountains and earthquakes, few volcanoes.",
+    "Conservative/transform: plates slide past each other; friction builds and releases → earthquakes, no volcanoes.",
+    "Earthquake terms: focus (point of rupture underground), epicentre (point on surface directly above), seismic waves radiate outwards.",
+    "Volcano types: strato-volcano/composite (steep, layers of ash and lava, explosive), shield (gentle slopes, runny basaltic lava), cinder cone (small, steep, ash/cinders). Active, dormant, extinct.",
+    "Volcanic hazards: lava flows, ash fall, lahars (volcanic mudflows), pyroclastic flows (fast, very hot gas and rock), tephra, toxic gases.",
+    "Measurement: moment magnitude scale (energy released; now standard), Richter (logarithmic: each whole number = ten times the ground shaking), Mercalli (I–XII, observed damage), VEI (0–8, volcanic eruption size).",
+    "People live near hazards for fertile soils, geothermal energy, minerals, tourism, jobs, and because they may be poor or see risk as low.",
+    "Management: monitoring and prediction (seismometers, tiltmeters, gas sensors), protection (earthquake-resistant buildings, cross-bracing, base isolators), planning (land-use zoning, evacuation drills, emergency kits). Primary responses = immediate rescue/aid; secondary = longer-term rebuilding.",
+    "Learn a detailed specific example of an earthquake and of a volcanic eruption: causes, impacts, responses and management."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Climate change (Paper 1)",
+   "ext": false,
+   "notes": [
+    "Evidence: global temperature records, ice cores (trapped air bubbles show past CO₂ and temperature), sea-ice extent, historic writing and paintings (e.g. frost fairs, harvest dates).",
+    "Natural causes: Milankovitch cycles (changes in Earth's orbit shape, tilt and wobble), sunspot activity (more sunspots = slightly more solar energy), major volcanic eruptions (ash and sulphur aerosols block sunlight and cool the planet for a few years).",
+    "The natural greenhouse effect keeps Earth warm enough for life. The enhanced greenhouse effect is extra warming from human emissions of greenhouse gases (CO₂, methane, nitrous oxide).",
+    "Human causes: burning fossil fuels, deforestation (fewer trees absorb CO₂ and burning releases it), agriculture (methane from cattle and rice paddies, nitrous oxide from fertilisers).",
+    "Impacts: rising sea levels (thermal expansion and melting ice), more extreme weather, changing rainfall patterns, effects on food production, species migration and extinction, coral bleaching.",
+    "Mitigation reduces the causes: renewable energy, energy efficiency, carbon capture, afforestation, carbon taxes, international agreements (e.g. Kyoto Protocol 1997, Paris Agreement 2015 aiming to keep warming well below 2°C).",
+    "Adaptation reduces the effects: sea walls, flood-resistant buildings, drought-resistant crops, water conservation, early-warning systems.",
+    "Evaluate: mitigation tackles long-term causes but needs global cooperation; adaptation gives local protection but can be costly and poorer countries may not afford it.",
+    "Learn a detailed specific example of a named country or region: impacts, responses and management of climate change."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Changing populations (Paper 2)",
+   "ext": false,
+   "notes": [
+    "World population grew slowly until about 1800, then rapidly (exponential growth), now over 8 billion; growth rate is slowing.",
+    "Natural increase = birth rate − death rate (per 1,000). Population change = natural increase + net migration.",
+    "Fertility rate = average number of children per woman; about 2.1 is replacement level.",
+    "Demographic transition model: Stage 1 high BR and DR; Stage 2 DR falls (better health, water, food) → rapid growth; Stage 3 BR falls (contraception, women's education, urbanisation); Stage 4 both low; Stage 5 BR below DR → decline. Limitations: based on European experience, ignores migration, timescales differ.",
+    "Anti-natalist policies aim to reduce birth rates (e.g. China's one-child policy, 1979/80–2015). Pro-natalist policies encourage births (child payments, parental leave, childcare support).",
+    "Youthful population: high dependency on education/healthcare, future labour force, possible unemployment. Ageing population: pension and care costs, shrinking workforce, more experienced/volunteer older workers.",
+    "Dependency ratio = (people aged 0–14 + people aged 65+) ÷ people aged 15–64 × 100.",
+    "Migrant types: economic migrant (moves for work/better income), refugee (forced to flee persecution, war or disaster), asylum seeker (has applied for refugee status in another country and awaits a decision).",
+    "Push factors drive people away (war, unemployment, drought); pull factors attract (jobs, safety, services, family).",
+    "Impacts: origin country gains remittances but loses young workers (brain drain); destination gains labour and skills but may face pressure on services or tensions. Management: visas, points systems, quotas, integration programmes.",
+    "Learn detailed examples: a named country's population change and policy; a named international migration (origin, destination, push/pull, impacts, management)."
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Changing towns and cities (Paper 2)",
+   "ext": false,
+   "notes": [
+    "Urbanisation = increasing proportion of people living in urban areas. Fastest today in many LICs and MICs, much slower in HICs (which are already highly urban).",
+    "Causes of rapid urban growth in LICs: rural–urban migration (rural push: poverty, lack of services, drought, mechanisation; urban pull: jobs, schools, healthcare) and high natural increase among young migrants.",
+    "Opportunities of urban living: jobs and higher wages, education and healthcare, culture and leisure, better infrastructure.",
+    "Challenges of rapid growth: inequality, unplanned/informal settlements, lack of clean water and sanitation, unemployment and informal work, traffic congestion, air pollution, waste disposal.",
+    "Urban sprawl spreads cities into the rural–urban fringe: loss of farmland and habitats, more car use, but new housing, business parks and retail space.",
+    "Management strategies: site-and-service schemes, self-help housing upgrades, mass transit (e.g. bus rapid transit), waste recycling, green belts, brownfield redevelopment, new towns, planning laws.",
+    "Sustainable cities: public transport, cycle lanes, green spaces, renewable energy, efficient buildings, community involvement.",
+    "Learn one detailed specific example of a named urban area: causes, challenges, opportunities and management of growth."
+   ]
+  },
+  {
+   "id": "8",
+   "title": "Development (Paper 2)",
+   "ext": false,
+   "notes": [
+    "Economic indicators: GDP, GNP, GNI per capita. Social indicators: literacy rate, life expectancy, infant mortality rate, calorie intake, doctors per 1,000 people.",
+    "HDI combines life expectancy, education and income per head into one score from 0 to 1.",
+    "Single indicators can mislead (averages hide inequality; GNI ignores informal work); composite indices like HDI give a broader picture.",
+    "Standard of living = material wealth (income, housing, goods). Quality of life = wider wellbeing (health, safety, freedom, environment, happiness).",
+    "The development gap is the difference between the richest and poorest countries. Causes: physical (climate, landlocked, natural hazards, disease), economic (trade dependent on primary products, debt), social (education, health), political (conflict, corruption), historical (colonialism).",
+    "Countries are grouped as LICs, MICs and HICs (by income); categories can mislead and countries can change group.",
+    "Sustainable development meets the needs of today without stopping future generations meeting theirs.",
+    "Ways to reduce uneven development: fair trade, trade agreements, international aid (bilateral, multilateral, NGO; short-term emergency vs long-term), debt relief, microfinance, appropriate/intermediate technology, investment.",
+    "Evaluate aid: helps in emergencies and can build infrastructure, but can be tied, misused, create dependency or not reach the poorest.",
+    "Learn a detailed specific example of a named LIC or MIC: reasons for its level of development and strategies to raise it."
+   ]
+  },
+  {
+   "id": "9",
+   "title": "Changing economies (Paper 2)",
+   "ext": false,
+   "notes": [
+    "Sectors: primary (extracting raw materials), secondary (manufacturing), tertiary (services), quaternary (knowledge, research, IT).",
+    "Employment structure changes with development: LICs mostly primary; MICs growing secondary; HICs mostly tertiary and quaternary.",
+    "Industrial location factors: land, labour, raw materials, energy, transport, markets, government policy, technology, communications, containerisation.",
+    "Globalisation = growing interconnection of the world's economies and cultures. Drivers: cheaper transport, containerisation, internet and communications, trade agreements, TNCs.",
+    "TNCs (transnational corporations) operate in many countries; headquarters and research often in HICs, factories or call centres where costs are lower.",
+    "TNC benefits for host: jobs, investment, skills, infrastructure, tax, exports. Problems: low wages/poor conditions, profits leave the country, pollution, local firms out-competed, may leave suddenly.",
+    "Tourism growth: rising incomes, more holidays, cheaper flights, internet booking, improved transport, marketing.",
+    "Butler model: exploration → involvement → development → consolidation → stagnation → decline or rejuvenation. Limitation: not all resorts follow every stage or the same timing.",
+    "Tourism benefits: jobs, foreign exchange, infrastructure, cultural exchange. Problems: seasonal low-paid jobs, leakage of profits, pollution, erosion, loss of culture, water shortages.",
+    "Sustainable tourism: ecotourism, visitor limits, local ownership, environmental fees, zoning. Learn detailed examples: impacts of globalisation and a named TNC in a country; tourism in a named country/area."
+   ]
+  },
+  {
+   "id": "10",
+   "title": "Resource provision (Paper 2)",
+   "ext": false,
+   "notes": [
+    "Farming types: subsistence (food for the family) vs commercial (for sale); arable (crops), pastoral (animals), mixed (both). Modern methods: hydroponics (in nutrient solution), aeroponics (roots misted), aquaponics (fish waste fertilises plants).",
+    "Farming as a system: inputs (land, seeds, labour, machinery, fertiliser, climate), processes (ploughing, sowing, harvesting, milking), outputs (crops, animals, waste, profit).",
+    "Food security = everyone has reliable access to enough safe, nutritious food. Calorie intake is highest in HICs and lowest in parts of sub-Saharan Africa and South Asia.",
+    "Factors reducing food supply: drought, floods, pests and disease, climate change, soil erosion, conflict, poverty, poor infrastructure, land used for cash or biofuel crops.",
+    "Increasing food supply: irrigation, Green Revolution high-yield seeds, GM crops, fertilisers, mechanisation, land reclamation, controlled-environment farming. Each has costs (e.g. debt, water use, pollution).",
+    "Food aid helps short-term emergencies but can undercut local farmers and create dependency; long-term development aid (training, tools, wells) is often more sustainable.",
+    "Desertification and soil erosion management: stone lines/bunds, terracing, contour ploughing, tree planting/shelterbelts, crop rotation, reduced grazing.",
+    "Energy types: renewable (biomass, geothermal, HEP, solar, tidal, wave, wind); non-renewable (coal, oil, gas, nuclear); fuelwood can be either depending on how quickly it is replanted.",
+    "Energy demand rises with population growth, economic development and technology. Energy security = reliable, affordable supply; countries in energy deficit depend on imports.",
+    "Evaluate energy sources by cost, reliability, emissions, environmental impact, safety and location. Learn detailed examples: food supply/insecurity in a named country; the energy mix of a named country."
+   ]
+  },
+  {
+   "id": "11",
+   "title": "Geographical skills and investigations (all papers; Component 3/Paper 4)",
+   "ext": false,
+   "notes": [
+    "Grid references: give eastings (along the bottom) first, then northings (up the side). 4-figure identifies a square; 6-figure locates a point to a tenth of a square.",
+    "Scale: on 1:50 000, 2 cm = 1 km; on 1:25 000, 4 cm = 1 km. Measure curved distances with the edge of a piece of paper.",
+    "Gradient = difference in height ÷ horizontal distance (same units), often written as 1 in x. Contours close together = steep slope.",
+    "Use the 16-point compass and bearings measured clockwise from grid north.",
+    "Graphs to know include climate graphs, population pyramids, flood hydrographs, scatter graphs with best-fit lines, triangular graphs, rose charts, kite diagrams, dispersion graphs, choropleth and flow-line maps.",
+    "Describe a pattern: give the general trend, use figures from the resource with units, mention anomalies.",
+    "Route to geographical enquiry: hypothesis/question → objectives → data collection → selection/collation → presentation → analysis → conclusion and evaluation.",
+    "Sampling: random (equal chance), systematic (regular intervals), stratified (in proportion to sub-groups). A pilot survey tests methods before the main study.",
+    "Fieldwork techniques: questionnaires, interviews, traffic/pedestrian counts, land-use and environmental quality surveys, bi-polar surveys, transects, field sketches, river measurements (width, depth, velocity, bedload), beach profiles.",
+    "Evaluation: comment on accuracy, reliability, sample size, time of day/weather, equipment limitations, and suggest improvements.",
+    "Equipment in the exam: pencil, eraser, ruler, protractor and calculator. Calculators are allowed in all papers."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "Define discharge and give its formula.",
+   "a": "The volume of water passing a point in a river per second (cumecs). Discharge = cross-sectional area × velocity.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "River 8 m wide, average depth 0.5 m, velocity 1.2 m/s. Discharge?",
+   "a": "Area = 8 × 0.5 = 4 m². Discharge = 4 × 1.2 = 4.8 cumecs.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "According to the Bradshaw model, what happens downstream to gradient and to discharge?",
+   "a": "Gradient decreases; discharge increases (as do width, depth, velocity and load quantity, while load size and roughness decrease).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Name the four processes of river erosion.",
+   "a": "Hydraulic action, abrasion, attrition, solution.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Explain the formation of a waterfall.",
+   "a": "Water flows over hard rock lying on softer rock. Soft rock erodes faster, undercutting the hard rock to leave an overhang that collapses. A plunge pool forms below; repetition makes the waterfall retreat upstream, leaving a gorge.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Explain how an oxbow lake forms.",
+   "a": "Erosion on the outer bends of a meander narrows the neck. During a flood the river cuts through the neck, taking the shorter route. Deposition seals off the old bend, leaving an oxbow lake.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "How do levées form?",
+   "a": "In a flood, water spreads out and slows; the coarsest, heaviest sediment is dropped first next to the channel. Repeated floods build these deposits into raised banks (levées).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Give three human causes of flooding.",
+   "a": "Urbanisation (impermeable surfaces, drains carry water quickly), deforestation (less interception, faster run-off), building on floodplains, poor land management.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Hard vs soft flood management — one example and drawback each.",
+   "a": "Hard: a dam — very costly and traps sediment/displaces people. Soft: afforestation upstream — slow to take effect and uses land.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Give three causes of river pollution.",
+   "a": "Untreated sewage, industrial waste discharge, fertiliser/pesticide run-off from farms, mining waste, plastic litter.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Constructive vs destructive waves?",
+   "a": "Constructive: low, gentle, infrequent, strong swash, weak backwash — build beaches. Destructive: high, steep, frequent, weak swash, strong backwash — erode beaches.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Explain longshore drift.",
+   "a": "Waves approach the beach at an angle (prevailing wind). Swash moves sediment up the beach at that angle; backwash pulls it straight down by gravity. This zigzag moves material along the coast.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Describe the sequence that forms a stack.",
+   "a": "Waves erode a crack in a headland by hydraulic action and corrasion → a cave → caves on both sides meet to form an arch → the arch roof collapses leaving a stack → the stack is eroded into a stump.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "How does a spit form?",
+   "a": "Longshore drift carries sediment along the coast. Where the coastline changes direction, deposition continues out into the sea, building a ridge; changing wind direction may curve its end into a hook.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Concordant vs discordant coastline?",
+   "a": "Concordant: rock bands run parallel to the coastline, giving a smooth coast. Discordant: rock bands run at right angles, so soft rock erodes into bays and hard rock forms headlands.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Give one advantage and one disadvantage of groynes.",
+   "a": "Advantage: trap sediment moved by longshore drift, building a wider beach that absorbs wave energy. Disadvantage: starve beaches further down the coast of sediment, increasing erosion there.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Under what conditions do tropical storms form?",
+   "a": "Over warm ocean water (above about 26–27°C), roughly 5–30° from the equator, with low wind shear and enough Coriolis effect to make the storm spin.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Name the 4 Ps used to manage tropical storms.",
+   "a": "Prediction (satellites, tracking), planning (land-use zoning, evacuation routes), protection (storm-proof buildings, sea walls, shelters), preparation (drills, emergency kits).",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why are mangroves important?",
+   "a": "They protect coasts from storm surges and erosion, act as fish nurseries, store carbon, filter pollution and provide wood and livelihoods.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Give three threats to coral reefs and one management method.",
+   "a": "Threats: coral bleaching from warmer seas, ocean acidification, pollution/sediment run-off, overfishing, tourism damage. Management: marine protected areas with fishing and diving limits.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why is Antarctica so cold and dry?",
+   "a": "High latitude and low sun angle spread sunlight weakly; ice reflects most of it (high albedo); high pressure brings sinking dry air, so there is little precipitation — it is a polar desert.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Name two adaptations of Antarctic animals.",
+   "a": "Thick blubber and dense feathers/fur for insulation; huddling (emperor penguins); migration in winter; counter-current blood flow in flippers.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What are the main agreements protecting Antarctica?",
+   "a": "The Antarctic Treaty (1959) — peace and science only; the Madrid Protocol (1991) — bans mining and requires environmental impact assessment; international fishing controls.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Describe the equatorial climate.",
+   "a": "Hot all year (about 27°C) with a small temperature range; very wet (over 2,000 mm) with afternoon convectional storms; low pressure; sun nearly overhead.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Name the layers of a tropical rainforest from top to bottom.",
+   "a": "Emergent layer, canopy, under-canopy (understorey), shrub layer, forest floor.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Give three plant adaptations in the rainforest.",
+   "a": "Drip-tip leaves shed heavy rain; buttress roots support tall trees in shallow soils; lianas and epiphytes climb or perch to reach light.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why are rainforest soils infertile once trees are cleared?",
+   "a": "Most nutrients are held in vegetation and recycle rapidly; heavy rain leaches nutrients from the thin soil, and without the canopy erosion removes topsoil.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Give four impacts of deforestation.",
+   "a": "Loss of biodiversity; soil erosion and river siltation; more CO₂ released and less absorbed (climate change); loss of indigenous people's homes and culture; but jobs and export income.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Suggest three sustainable ways to manage rainforest.",
+   "a": "Selective logging with replanting, protected areas/national parks, ecotourism, agroforestry, certified timber, debt-for-nature swaps.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Describe the structure of the Earth.",
+   "a": "Inner core (solid iron/nickel), outer core (liquid), mantle (semi-molten rock moving by convection), crust (thin outer layer: oceanic and continental).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What happens at a destructive (convergent) plate boundary?",
+   "a": "Denser oceanic plate subducts beneath a continental plate, melting into magma that rises to form explosive volcanoes; friction causes powerful earthquakes; an ocean trench forms.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Why are there no volcanoes at conservative boundaries?",
+   "a": "Plates slide past each other — no crust is created or destroyed, so no magma is produced; only earthquakes occur.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Focus vs epicentre?",
+   "a": "Focus: the point underground where the rock ruptures. Epicentre: the point on the Earth's surface directly above the focus.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Shield volcano vs strato-volcano?",
+   "a": "Shield: wide, gentle slopes of runny basaltic lava, mostly non-explosive (constructive boundaries/hotspots). Strato-volcano: steep cone of alternate ash and lava layers, explosive (destructive boundaries).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What are pyroclastic flows and lahars?",
+   "a": "Pyroclastic flow: very hot, fast-moving cloud of gas, ash and rock. Lahar: volcanic mudflow of ash mixed with water (rain or melted snow).",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Richter vs Mercalli scales?",
+   "a": "Richter: logarithmic measure of magnitude from seismograph readings (each step = ten times the shaking). Mercalli: I–XII scale of intensity based on observed effects and damage.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Give four reasons people live near volcanoes.",
+   "a": "Fertile volcanic soils; geothermal energy; minerals and building materials; tourism jobs; family ties or lack of money to move.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Give three ways to reduce earthquake damage.",
+   "a": "Earthquake-resistant buildings (base isolators, cross-bracing, flexible frames), land-use planning, drills and education, early-warning systems.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Primary vs secondary responses?",
+   "a": "Primary: immediate actions — search and rescue, first aid, emergency shelter, food and water. Secondary: longer term — rebuilding homes and infrastructure, restoring services, economic recovery.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "List four pieces of evidence for climate change.",
+   "a": "Global temperature records; ice cores (past CO₂ and temperatures); shrinking sea-ice extent; historic writings and paintings; retreating glaciers.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Give three natural causes of climate change.",
+   "a": "Milankovitch cycles (orbital changes), variations in sunspot activity, large volcanic eruptions.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Explain the enhanced greenhouse effect.",
+   "a": "Human activities add extra greenhouse gases (CO₂, methane, nitrous oxide) to the atmosphere; these trap more outgoing heat radiation, raising global temperatures beyond the natural greenhouse effect.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Mitigation vs adaptation — one example each.",
+   "a": "Mitigation tackles the causes, e.g. switching to wind and solar power. Adaptation copes with the effects, e.g. building sea walls or planting drought-resistant crops.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Give four impacts of climate change.",
+   "a": "Sea-level rise and coastal flooding; more frequent extreme weather (droughts, storms); changing crop yields and food security; loss of species/coral bleaching; spread of diseases.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Birth rate 30 per 1,000; death rate 8 per 1,000. Natural increase?",
+   "a": "22 per 1,000 (2.2% per year).",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Describe stage 2 of the DTM and why it happens.",
+   "a": "Birth rate stays high but death rate falls rapidly due to better healthcare, clean water, sanitation and food supply, so population grows rapidly.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Give two limitations of the DTM.",
+   "a": "Based on European history, so may not fit other countries; ignores migration; does not predict timing; some countries may skip stages or have rates affected by policy or disease.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Pro-natalist vs anti-natalist policy — example of each.",
+   "a": "Pro-natalist encourages births (e.g. child allowances, longer paid parental leave). Anti-natalist discourages births (e.g. China's one-child policy, free contraception and education campaigns).",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Population aged 0–14: 3m; 15–64: 10m; 65+: 2m. Dependency ratio?",
+   "a": "(3 + 2) ÷ 10 × 100 = 50 (50 dependants per 100 working-age people).",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Refugee vs asylum seeker vs economic migrant?",
+   "a": "Refugee: forced to flee due to persecution, war or disaster. Asylum seeker: has applied for protection as a refugee and awaits a decision. Economic migrant: moves voluntarily for work or higher income.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Give two impacts of emigration on the country of origin.",
+   "a": "Positive: remittances sent home; less pressure on jobs and services. Negative: loss of young skilled workers (brain drain); ageing population left behind.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Give three causes of rapid urban growth in LICs.",
+   "a": "Rural–urban migration (rural push factors such as poverty and drought; urban pull factors such as jobs and services) and high natural increase in cities due to young migrants.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Give four challenges of rapid urban growth.",
+   "a": "Informal/unplanned settlements, lack of clean water and sanitation, traffic congestion and air pollution, unemployment and informal work, waste management problems.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What is urban sprawl and one impact on the rural–urban fringe?",
+   "a": "The unplanned outward spread of a city into surrounding countryside. Impact: loss of farmland and habitats, more commuting traffic.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Give three strategies to manage urban growth sustainably.",
+   "a": "Site-and-service or self-help schemes to upgrade informal housing; mass transit such as bus rapid transit; green belts and brownfield redevelopment; recycling schemes.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Name three social and one economic indicator of development.",
+   "a": "Social: life expectancy, literacy rate, infant mortality rate (also doctors per person, calorie intake). Economic: GNI (or GDP) per capita.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Why is HDI considered better than GNI per capita alone?",
+   "a": "It combines income with health (life expectancy) and education, giving a broader measure of human wellbeing rather than wealth alone.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Standard of living vs quality of life?",
+   "a": "Standard of living: material wealth such as income and possessions. Quality of life: overall wellbeing, including health, safety, freedom, environment and happiness.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Give one physical, one economic and one political cause of the development gap.",
+   "a": "Physical: being landlocked or prone to natural hazards. Economic: dependence on low-value primary exports or debt. Political: conflict or corruption.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Evaluate international aid as a way to reduce uneven development.",
+   "a": "Helps in emergencies and funds schools, clinics and infrastructure; but may be tied to donor goods, misused through corruption, create dependency or not reach the poorest. Long-term, locally-run projects are usually more effective.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Name the four sectors of industry with an example of each.",
+   "a": "Primary (farming, mining), secondary (car manufacturing), tertiary (retail, healthcare), quaternary (research, IT development).",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "How does employment structure change as a country develops?",
+   "a": "Primary employment falls; secondary rises then falls (deindustrialisation in HICs); tertiary and quaternary grow to dominate.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Give four factors influencing industrial location.",
+   "a": "Raw materials, labour supply and cost, transport links/containerisation, access to markets, energy, government policy, technology/communications.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Give two advantages and two disadvantages of a TNC for a host country.",
+   "a": "Advantages: jobs and investment; new skills and infrastructure. Disadvantages: profits sent abroad; low wages or poor working conditions and possible pollution.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Name the stages of the Butler model.",
+   "a": "Exploration, involvement, development, consolidation, stagnation, then decline or rejuvenation.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Give three ways to make tourism more sustainable.",
+   "a": "Ecotourism and visitor limits; local ownership and employment to reduce leakage; zoning and environmental fees to protect fragile areas.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Describe farming as a system.",
+   "a": "Inputs (land, labour, seeds, machinery, fertiliser, climate) → processes (ploughing, sowing, harvesting, rearing) → outputs (crops, livestock products, waste, profit or food for the family).",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "What is food security?",
+   "a": "When all people at all times have reliable access to enough safe, nutritious food for an active, healthy life.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Give three human and two natural factors reducing food supply.",
+   "a": "Human: conflict, poverty/lack of investment, land used for cash crops or biofuels. Natural: drought, floods, pests and plant disease.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Evaluate food aid.",
+   "a": "Positive: saves lives in emergencies such as famine. Negative: can lower local food prices and harm local farmers, create dependency and be stolen or delayed; long-term development aid is often more sustainable.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Give three methods to reduce desertification.",
+   "a": "Stone lines/bunds to trap water and soil, planting trees and shelterbelts, reduced grazing and crop rotation, terracing and contour ploughing.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Renewable vs non-renewable energy — two examples each.",
+   "a": "Renewable: solar, wind (also HEP, tidal, wave, geothermal, biomass). Non-renewable: coal, oil, natural gas, nuclear.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Give two advantages and two disadvantages of HEP.",
+   "a": "Advantages: renewable, low emissions once running, reservoir provides water storage/flood control. Disadvantages: high building cost; floods land and displaces people; traps sediment and affects ecosystems.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "What is energy security?",
+   "a": "Having reliable, affordable access to the energy a country needs. Countries in energy deficit rely on imports and are vulnerable to price rises or supply disruption.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "On a 1:50 000 map two points are 6 cm apart. Real distance?",
+   "a": "6 × 0.5 km = 3 km (2 cm = 1 km on 1:50 000).",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Height difference 150 m over a horizontal distance of 3 km. Gradient?",
+   "a": "3,000 ÷ 150 = 20 → gradient 1 in 20 (0.05).",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "How do you give a 6-figure grid reference?",
+   "a": "Read eastings first: the 2-digit easting line plus tenths across; then northings: the 2-digit northing line plus tenths up. 'Along the corridor, then up the stairs.'",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Random vs systematic vs stratified sampling?",
+   "a": "Random: each item has an equal chance (random numbers). Systematic: at regular intervals (every 10th person, every 5 m). Stratified: sample size per sub-group proportional to its share of the population.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "What is a pilot survey and why use one?",
+   "a": "A small trial of the data collection method before the main fieldwork, to find problems with questions, timing or equipment and improve reliability.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Name the stages of the route to geographical enquiry.",
+   "a": "Hypothesis/question; define objectives; collect data; select and collate data; present results; analyse and interpret; conclude and evaluate (with suggestions for further work).",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "How do you measure river velocity in fieldwork?",
+   "a": "Use a flow meter, or time a float over a measured distance (e.g. 10 m) several times and average: velocity = distance ÷ time. Repeat at different points across the channel.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Give three ways to improve the reliability of fieldwork data.",
+   "a": "Larger samples; repeat readings and average; collect at different times/days; use the same equipment and method throughout; carry out a pilot survey.",
+   "ext": false
+  }
+ ]
+}

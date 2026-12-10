@@ -1,0 +1,2438 @@
+{
+ "code": "0625",
+ "questions": [
+  {
+   "id": "0625-1",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "A student needs the thickness of one page of a notebook. Which method gives the most accurate value using a 30 cm ruler?",
+   "options": [
+    "Measure the thickness of 150 pages pressed together and divide by 150",
+    "Measure one page directly with the ruler",
+    "Measure the length of one page and divide by 100",
+    "Measure 2 pages and divide by 2"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "One page is far thinner than the smallest ruler division. Measuring many pages together makes the reading much larger than the reading error, and dividing gives an accurate average thickness."
+  },
+  {
+   "id": "0625-2",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which list contains only vector quantities?",
+   "options": [
+    "mass, speed, energy",
+    "force, velocity, acceleration",
+    "distance, time, force",
+    "energy, weight, temperature"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Force, velocity and acceleration all have a direction as well as a size. Mass, speed, energy, distance, time and temperature are scalars."
+  },
+  {
+   "id": "0625-3",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "A distance–time graph for a cyclist has a section that is a horizontal straight line. What is the cyclist doing during this section?",
+   "options": [
+    "Moving at constant speed",
+    "Accelerating",
+    "Stationary",
+    "Decelerating"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The gradient of a distance–time graph is speed. A horizontal line has zero gradient, so the distance is not changing: the cyclist is at rest."
+  },
+  {
+   "id": "0625-4",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "A plank is balanced on a pivot at its centre. A box of weight 30 N is placed 2.0 m to the left of the pivot. How far to the right of the pivot must a box of weight 40 N be placed to balance the plank?",
+   "options": [
+    "0.67 m",
+    "1.5 m",
+    "2.0 m",
+    "2.7 m"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Clockwise moment = anticlockwise moment: 40 × d = 30 × 2.0 = 60 N m, so d = 60 ÷ 40 = 1.5 m."
+  },
+  {
+   "id": "0625-5",
+   "t": "1",
+   "ext": true,
+   "type": "mcq",
+   "q": "A trolley of mass 2.0 kg moving at 3.0 m/s collides with a stationary trolley of mass 1.0 kg. The trolleys stick together. What is their speed just after the collision?",
+   "options": [
+    "1.0 m/s",
+    "1.5 m/s",
+    "2.0 m/s",
+    "3.0 m/s"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Momentum before = 2.0 × 3.0 = 6.0 kg m/s. Momentum is conserved, so after: 3.0 kg × v = 6.0, v = 2.0 m/s."
+  },
+  {
+   "id": "0625-6",
+   "t": "1",
+   "ext": true,
+   "type": "mcq",
+   "q": "An object moves in a horizontal circle at constant speed. Which change requires a larger force towards the centre?",
+   "options": [
+    "Decreasing the mass of the object",
+    "Increasing the radius of the circle",
+    "Decreasing the speed of the object",
+    "Increasing the speed of the object"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "The centripetal force must be larger for a greater mass, a greater speed or a smaller radius. Only increasing the speed fits."
+  },
+  {
+   "id": "0625-7",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "A model rocket is held with its spring launcher compressed, ready to fire. In which energy store is most of the energy before launch?",
+   "options": [
+    "Elastic (strain) store",
+    "Kinetic store",
+    "Nuclear store",
+    "Gravitational potential store"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A compressed (or stretched) spring stores energy in its elastic store. This is transferred to the kinetic store when the spring is released."
+  },
+  {
+   "id": "0625-8",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "A diver swims down from 2 m below the surface of a lake to 10 m below the surface. What happens to the pressure of the water on the diver?",
+   "options": [
+    "It decreases",
+    "It stays the same",
+    "It falls to zero",
+    "It increases"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Pressure in a liquid increases with depth, because there is a greater weight of liquid above each unit area."
+  },
+  {
+   "id": "0625-9",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which energy resource is renewable AND can supply electricity at any time of day in any weather?",
+   "options": [
+    "Geothermal",
+    "Solar cells",
+    "Wind turbines",
+    "Natural gas"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Geothermal energy uses heat from hot rocks underground, which is available continuously. Wind and solar depend on the weather/time of day; natural gas is not renewable."
+  },
+  {
+   "id": "0625-10",
+   "t": "1",
+   "ext": false,
+   "type": "mcq",
+   "q": "An astronaut takes a rock of mass 3.0 kg from the Earth to the Moon. Which statement is correct?",
+   "options": [
+    "The mass and weight of the rock both decrease",
+    "The mass stays the same but the weight decreases",
+    "The mass decreases but the weight stays the same",
+    "Both the mass and the weight stay the same"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Mass is the amount of matter and does not depend on location. Weight = mg, and g on the Moon is smaller, so the weight decreases."
+  },
+  {
+   "id": "0625-11",
+   "t": "1",
+   "ext": true,
+   "type": "mcq",
+   "q": "A skydiver falls at terminal velocity. Which statement is correct?",
+   "options": [
+    "The air resistance is greater than the weight",
+    "The air resistance is zero",
+    "The air resistance is equal to the weight",
+    "The weight is greater than the air resistance"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "At terminal velocity the resultant force is zero, so the speed is constant. This happens when drag (air resistance) equals weight."
+  },
+  {
+   "id": "0625-12",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "A runner completes a 400 m lap in 52 s. Calculate her average speed. Give your answer in m/s.",
+   "answer": 7.692308,
+   "tol": 0.05,
+   "unit": "m/s",
+   "marks": 2,
+   "explain": "average speed = total distance ÷ total time = 400 ÷ 52 = 7.69 m/s (7.7 m/s)."
+  },
+  {
+   "id": "0625-13",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "A car's speed increases steadily from 4.0 m/s to 22 m/s in 6.0 s. Calculate its acceleration. Give your answer in m/s².",
+   "answer": 3,
+   "tol": 0.05,
+   "unit": "m/s²",
+   "marks": 2,
+   "explain": "a = Δv ÷ Δt = (22 − 4.0) ÷ 6.0 = 18 ÷ 6.0 = 3.0 m/s²."
+  },
+  {
+   "id": "0625-14",
+   "t": "1",
+   "ext": true,
+   "type": "num",
+   "q": "A van of mass 1200 kg accelerates at 2.5 m/s². Calculate the resultant force on the van. Give your answer in N.",
+   "answer": 3000,
+   "tol": 10,
+   "unit": "N",
+   "marks": 2,
+   "explain": "F = ma = 1200 × 2.5 = 3000 N."
+  },
+  {
+   "id": "0625-15",
+   "t": "1",
+   "ext": true,
+   "type": "num",
+   "q": "A load of 6.0 N stretches a spring by 4.0 cm without passing the limit of proportionality. Calculate the spring constant. Give your answer in N/m.",
+   "answer": 150,
+   "tol": 1,
+   "unit": "N/m",
+   "marks": 2,
+   "explain": "Convert extension: 4.0 cm = 0.040 m. k = F ÷ x = 6.0 ÷ 0.040 = 150 N/m."
+  },
+  {
+   "id": "0625-16",
+   "t": "1",
+   "ext": true,
+   "type": "num",
+   "q": "A cricket ball of mass 0.16 kg is thrown at 25 m/s. Calculate its kinetic energy. Give your answer in J.",
+   "answer": 50,
+   "tol": 0.5,
+   "unit": "J",
+   "marks": 2,
+   "explain": "Ek = ½mv² = 0.5 × 0.16 × 25² = 0.5 × 0.16 × 625 = 50 J."
+  },
+  {
+   "id": "0625-17",
+   "t": "1",
+   "ext": true,
+   "type": "num",
+   "q": "Water has a density of 1000 kg/m³. Calculate the increase in pressure when a submarine descends by 12 m in water. Take g = 9.8 N/kg. Give your answer in Pa.",
+   "answer": 117600,
+   "tol": 200,
+   "unit": "Pa",
+   "marks": 2,
+   "explain": "Δp = ρgΔh = 1000 × 9.8 × 12 = 117 600 Pa (about 1.2 × 10⁵ Pa)."
+  },
+  {
+   "id": "0625-18",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "An electric motor is supplied with 800 J of energy and does 560 J of useful work. Calculate its efficiency as a percentage. Give your answer in %.",
+   "answer": 70,
+   "tol": 0.5,
+   "unit": "%",
+   "marks": 2,
+   "explain": "efficiency = useful output ÷ total input × 100% = 560 ÷ 800 × 100% = 70%."
+  },
+  {
+   "id": "0625-19",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "A small metal block has a mass of 54 g. When lowered into a measuring cylinder the water level rises from 30.0 cm³ to 50.0 cm³. Calculate the density of the metal. Give your answer in g/cm³.",
+   "answer": 2.7,
+   "tol": 0.02,
+   "unit": "g/cm³",
+   "marks": 3,
+   "explain": "Volume = 50.0 − 30.0 = 20.0 cm³ (displacement). ρ = m ÷ V = 54 ÷ 20.0 = 2.7 g/cm³."
+  },
+  {
+   "id": "0625-20",
+   "t": "1",
+   "ext": true,
+   "type": "num",
+   "q": "A footballer's boot exerts an average force of 250 N on a ball for 0.040 s. Calculate the impulse on the ball. Give your answer in N s.",
+   "answer": 10,
+   "tol": 0.1,
+   "unit": "N s",
+   "marks": 2,
+   "explain": "impulse = FΔt = 250 × 0.040 = 10 N s (equal to the change in momentum of the ball)."
+  },
+  {
+   "id": "0625-21",
+   "t": "1",
+   "ext": false,
+   "type": "num",
+   "q": "A crane lifts a load of weight 500 N through a height of 3.0 m in 4.0 s. Calculate the useful power output of the crane. Give your answer in W.",
+   "answer": 375,
+   "tol": 2,
+   "unit": "W",
+   "marks": 3,
+   "explain": "Work done = F × d = 500 × 3.0 = 1500 J. P = W ÷ t = 1500 ÷ 4.0 = 375 W."
+  },
+  {
+   "id": "0625-22",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "A student uses a stopwatch to find the time for one swing of a pendulum. Explain why she times 20 complete swings rather than one swing. [2]",
+   "marks": 2,
+   "points": [
+    "The reaction time error (starting/stopping the watch) is the same for one or many swings",
+    "so it is a much smaller fraction of the total time / the percentage uncertainty is reduced",
+    "Divide the total time by 20 to get one period"
+   ],
+   "keywords": [
+    [
+     "reaction",
+     "human error",
+     "start",
+     "stop"
+    ],
+    [
+     "fraction",
+     "percentage",
+     "smaller",
+     "reduce",
+     "less"
+    ],
+    [
+     "divide",
+     "20"
+    ]
+   ],
+   "model": "Starting and stopping the stopwatch involves a reaction-time error that is about the same however long is timed. Timing 20 swings makes this error a much smaller fraction of the measured time; dividing the total by 20 then gives a more accurate time for one swing."
+  },
+  {
+   "id": "0625-23",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how a student could find the density of a small irregularly shaped stone. Name the apparatus and state how the density is calculated. [4]",
+   "marks": 4,
+   "points": [
+    "Measure the mass with a (top-pan) balance",
+    "Part-fill a measuring cylinder with water and record the volume",
+    "Lower the stone in fully and record the new volume / use a displacement can",
+    "Volume of stone = rise in water level (difference in readings)",
+    "density = mass ÷ volume"
+   ],
+   "keywords": [
+    [
+     "balance",
+     "mass"
+    ],
+    [
+     "measuring cylinder",
+     "water"
+    ],
+    [
+     "lower",
+     "submerge",
+     "displacement",
+     "new reading"
+    ],
+    [
+     "difference",
+     "rise",
+     "subtract"
+    ],
+    [
+     "mass divided by volume",
+     "divide",
+     "density   mass",
+     "mass over volume"
+    ]
+   ],
+   "model": "Find the mass of the stone using a top-pan balance. Pour water into a measuring cylinder and read the volume, then gently lower the stone in until it is completely covered and read the new volume. The volume of the stone is the difference between the readings. Density = mass ÷ volume."
+  },
+  {
+   "id": "0625-24",
+   "t": "1",
+   "ext": true,
+   "type": "text",
+   "q": "A skydiver jumps from a hovering helicopter. Describe and explain how her speed changes from the moment she jumps until she reaches terminal velocity. [3]",
+   "marks": 3,
+   "points": [
+    "At first only weight acts / air resistance is small, so she accelerates (at about 9.8 m/s²)",
+    "As her speed increases, air resistance increases",
+    "Resultant force decreases so acceleration decreases",
+    "When air resistance equals weight the resultant force is zero and she falls at constant (terminal) speed"
+   ],
+   "keywords": [
+    [
+     "accelerat",
+     "weight"
+    ],
+    [
+     "air resistance increas",
+     "drag increas",
+     "friction increas"
+    ],
+    [
+     "resultant",
+     "acceleration decreas"
+    ],
+    [
+     "equal",
+     "balanced",
+     "constant",
+     "zero"
+    ]
+   ],
+   "model": "When she first jumps her speed is low so air resistance is small; weight is the main force and she accelerates downwards. As her speed increases the air resistance increases, so the resultant force and therefore her acceleration decrease. Eventually air resistance equals her weight, the resultant force is zero and she falls at a constant terminal velocity."
+  },
+  {
+   "id": "0625-25",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "State the two conditions needed for an object to be in equilibrium. [2]",
+   "marks": 2,
+   "points": [
+    "There is no resultant force (forces balanced)",
+    "There is no resultant moment (clockwise moments = anticlockwise moments)"
+   ],
+   "keywords": [
+    [
+     "resultant force",
+     "forces balanced",
+     "no net force",
+     "force"
+    ],
+    [
+     "moment",
+     "clockwise"
+    ]
+   ],
+   "model": "The resultant force on the object must be zero, and the resultant moment about any point must be zero (the sum of clockwise moments equals the sum of anticlockwise moments)."
+  },
+  {
+   "id": "0625-26",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "A tall vase on a shelf can easily be knocked over. Suggest two changes to the design of the vase that would make it more stable, and explain why. [3]",
+   "marks": 3,
+   "points": [
+    "Make the base wider",
+    "Lower the centre of gravity (e.g. heavier base, make it shorter)",
+    "The vase must tilt further before its centre of gravity (line of action of weight) passes outside the base",
+    "so the weight produces a moment that returns it to upright for larger tilts"
+   ],
+   "keywords": [
+    [
+     "wider",
+     "wide base",
+     "larger base"
+    ],
+    [
+     "centre of gravity",
+     "centre of mass",
+     "lower",
+     "heavier base",
+     "shorter"
+    ],
+    [
+     "outside the base",
+     "beyond the base",
+     "tilt further"
+    ],
+    [
+     "moment",
+     "return",
+     "restor"
+    ]
+   ],
+   "model": "Give the vase a wider base and lower its centre of gravity, for example by putting extra mass in the base. The vase then has to tilt through a larger angle before the line of action of its weight passes outside the base, so for small knocks the weight provides a moment that turns it back upright."
+  },
+  {
+   "id": "0625-27",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Wind turbines are being built to generate electricity. Give two advantages and one disadvantage of using wind energy compared with burning coal. [3]",
+   "marks": 3,
+   "points": [
+    "Renewable / will not run out",
+    "No carbon dioxide (greenhouse gas) emitted while generating / no air pollution",
+    "No fuel costs",
+    "Unreliable – depends on wind / not available on demand",
+    "Visual or noise pollution / need a large area / harm to birds"
+   ],
+   "keywords": [
+    [
+     "renewable",
+     "run out"
+    ],
+    [
+     "carbon dioxide",
+     "co2",
+     "greenhouse",
+     "pollut"
+    ],
+    [
+     "fuel cost",
+     "free"
+    ],
+    [
+     "unreliable",
+     "depend",
+     "wind speed",
+     "not always"
+    ],
+    [
+     "noise",
+     "visual",
+     "eyesore",
+     "area",
+     "bird"
+    ]
+   ],
+   "model": "Advantages: wind is renewable so it will not run out, and turbines release no carbon dioxide or other polluting gases while generating; the 'fuel' is free. Disadvantage: the output is unreliable because it depends on the wind speed, so electricity cannot always be supplied when it is needed."
+  },
+  {
+   "id": "0625-28",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "Explain, in terms of pressure, why a sharp knife cuts bread more easily than a blunt knife when the same force is applied. [2]",
+   "marks": 2,
+   "points": [
+    "A sharp knife has a smaller area of contact (edge)",
+    "pressure = force ÷ area, so the pressure is greater"
+   ],
+   "keywords": [
+    [
+     "smaller",
+     "small area",
+     "less area",
+     "thin"
+    ],
+    [
+     "greater pressure",
+     "higher pressure",
+     "more pressure",
+     "pressure increas"
+    ]
+   ],
+   "model": "The edge of a sharp knife has a much smaller contact area. Since pressure = force ÷ area, the same force produces a much greater pressure on the bread, so it cuts more easily."
+  },
+  {
+   "id": "0625-29",
+   "t": "1",
+   "ext": true,
+   "type": "text",
+   "q": "Cars are designed with crumple zones at the front. Use ideas about momentum to explain how a crumple zone reduces the force on passengers in a crash. [3]",
+   "marks": 3,
+   "points": [
+    "The car's change in momentum in the crash is the same",
+    "The crumple zone increases the time taken for the car to stop",
+    "Force = change in momentum ÷ time (rate of change of momentum), so the force is smaller"
+   ],
+   "keywords": [
+    [
+     "change in momentum",
+     "momentum"
+    ],
+    [
+     "time",
+     "longer",
+     "increas"
+    ],
+    [
+     "rate",
+     "smaller force",
+     "less force",
+     "force decreas",
+     "force reduc"
+    ]
+   ],
+   "model": "In a crash the car (and passengers) must lose the same amount of momentum. The crumple zone deforms and so increases the time over which the car comes to rest. Because force equals rate of change of momentum (FΔt = Δp), a longer time means a smaller force."
+  },
+  {
+   "id": "0625-30",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Smoke particles in air are viewed through a microscope. They move about randomly. What is the cause of this motion?",
+   "options": [
+    "Convection currents in the air",
+    "The smoke particles are hot and expanding",
+    "Attraction between the smoke particles",
+    "Collisions with fast-moving air molecules"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "This is Brownian motion: the smoke particles are hit unevenly by invisible, fast-moving air molecules, so they jiggle randomly."
+  },
+  {
+   "id": "0625-31",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why does evaporation cause a liquid to cool?",
+   "options": [
+    "The most energetic particles escape from the surface",
+    "The least energetic particles escape from the surface",
+    "The particles in the liquid get bigger",
+    "Air above the liquid is always colder"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "The fastest-moving (most energetic) particles escape from the surface, so the average kinetic energy of the particles left behind falls, and so does the temperature."
+  },
+  {
+   "id": "0625-32",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Four identical cans contain the same mass of hot water. Each can has a different outer surface. Which can cools fastest?",
+   "options": [
+    "Shiny silver",
+    "Dull black",
+    "Shiny white",
+    "Dull silver"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Dull black surfaces are the best emitters of infrared radiation, so that can loses thermal energy fastest."
+  },
+  {
+   "id": "0625-33",
+   "t": "2",
+   "ext": true,
+   "type": "mcq",
+   "q": "A fixed mass of gas is kept at constant temperature. Its volume is reduced to one third of the original. What happens to the pressure?",
+   "options": [
+    "It falls to one third",
+    "It stays the same",
+    "It becomes three times larger",
+    "It doubles"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "At constant temperature pV = constant. If V is divided by 3, p must be multiplied by 3."
+  },
+  {
+   "id": "0625-34",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the temperature 27 °C in kelvin?",
+   "options": [
+    "−246 K",
+    "246 K",
+    "300 K",
+    "327 K"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "T(K) = θ(°C) + 273 = 27 + 273 = 300 K."
+  },
+  {
+   "id": "0625-35",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "A radiator heats a room. Why does warm air rise above the radiator?",
+   "options": [
+    "Heat rises",
+    "The warm air becomes more dense",
+    "The particles in warm air become lighter",
+    "The warm air becomes less dense than the surrounding air"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Air near the radiator expands when heated, so its density decreases; the less dense warm air rises and cooler, denser air sinks to replace it – a convection current. 'Heat rises' is not a scientific explanation."
+  },
+  {
+   "id": "0625-36",
+   "t": "2",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which statement about a gas compared with a solid of the same substance is correct?",
+   "options": [
+    "Gas particles are far apart and move randomly",
+    "Gas particles vibrate about fixed positions",
+    "Gas particles are closer together",
+    "Gas particles are arranged in a regular pattern"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "In a gas the particles are far apart and move quickly in random directions; regular arrangement and vibrating about fixed positions describe a solid."
+  },
+  {
+   "id": "0625-37",
+   "t": "2",
+   "ext": true,
+   "type": "num",
+   "q": "The specific heat capacity of water is 4200 J/(kg °C). Calculate the energy needed to heat 2.0 kg of water from 20 °C to 35 °C. Give your answer in J.",
+   "answer": 126000,
+   "tol": 100,
+   "unit": "J",
+   "marks": 2,
+   "explain": "ΔE = mcΔθ = 2.0 × 4200 × (35 − 20) = 2.0 × 4200 × 15 = 126 000 J."
+  },
+  {
+   "id": "0625-38",
+   "t": "2",
+   "ext": true,
+   "type": "num",
+   "q": "The specific latent heat of fusion of ice is 3.34 × 10⁵ J/kg. Calculate the energy needed to melt 0.50 kg of ice at 0 °C. Give your answer in J.",
+   "answer": 167000,
+   "tol": 500,
+   "unit": "J",
+   "marks": 2,
+   "explain": "E = mL = 0.50 × 3.34 × 10⁵ = 1.67 × 10⁵ J (167 000 J)."
+  },
+  {
+   "id": "0625-39",
+   "t": "2",
+   "ext": true,
+   "type": "num",
+   "q": "A syringe contains 2.5 cm³ of air at a pressure of 120 kPa. The plunger is pushed in slowly, at constant temperature, until the volume is 1.5 cm³. Calculate the new pressure. Give your answer in kPa.",
+   "answer": 200,
+   "tol": 1,
+   "unit": "kPa",
+   "marks": 2,
+   "explain": "p₁V₁ = p₂V₂ → 120 × 2.5 = p₂ × 1.5 → p₂ = 300 ÷ 1.5 = 200 kPa."
+  },
+  {
+   "id": "0625-40",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "A sealed metal can contains air. The can is heated, but its volume does not change. Explain, in terms of particles, why the pressure of the air increases. [3]",
+   "marks": 3,
+   "points": [
+    "The air particles gain kinetic energy / move faster",
+    "They hit the walls more often (more frequent collisions)",
+    "They hit the walls harder / with greater force",
+    "so greater force on the walls per unit area = higher pressure"
+   ],
+   "keywords": [
+    [
+     "faster",
+     "kinetic energy",
+     "speed"
+    ],
+    [
+     "more often",
+     "frequent",
+     "more collisions"
+    ],
+    [
+     "harder",
+     "greater force",
+     "more force"
+    ],
+    [
+     "per unit area",
+     "force on the wall",
+     "area"
+    ]
+   ],
+   "model": "Heating gives the air particles more kinetic energy so they move faster. They collide with the walls of the can more often and each collision is harder, so the total force on each unit area of wall increases – the pressure rises."
+  },
+  {
+   "id": "0625-41",
+   "t": "2",
+   "ext": true,
+   "type": "text",
+   "q": "State two differences between boiling and evaporation. [2]",
+   "marks": 2,
+   "points": [
+    "Boiling happens at a fixed temperature (boiling point); evaporation at any temperature (below boiling point)",
+    "Boiling happens throughout the liquid (bubbles form); evaporation only at the surface",
+    "Boiling needs continuous heating; evaporation cools the liquid"
+   ],
+   "keywords": [
+    [
+     "boiling point",
+     "any temperature",
+     "fixed temperature",
+     "below"
+    ],
+    [
+     "throughout",
+     "bubbles",
+     "surface"
+    ],
+    [
+     "cool",
+     "heating",
+     "energy supplied"
+    ]
+   ],
+   "model": "Boiling takes place only at the boiling point, but evaporation happens at any temperature. Boiling occurs throughout the liquid, forming bubbles of vapour, whereas evaporation only takes place at the surface."
+  },
+  {
+   "id": "0625-42",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Railway lines are laid with small gaps between lengths of steel rail. Explain why. [2]",
+   "marks": 2,
+   "points": [
+    "On hot days the steel expands / rails get longer",
+    "Without gaps the rails would push against each other and buckle / bend"
+   ],
+   "keywords": [
+    [
+     "expand",
+     "longer",
+     "expansion"
+    ],
+    [
+     "buckle",
+     "bend",
+     "warp",
+     "push"
+    ]
+   ],
+   "model": "In hot weather the steel rails expand and become slightly longer. The gaps leave room for this expansion; without them the rails would push against each other and buckle."
+  },
+  {
+   "id": "0625-43",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Describe an experiment to compare how well a dull black surface and a shiny silver surface emit infrared radiation. Include how you make it a fair test. [4]",
+   "marks": 4,
+   "points": [
+    "Use a container (e.g. Leslie cube/can) with one dull black face and one shiny silver face",
+    "Fill with hot water (from the same source) so both faces are at the same temperature",
+    "Place an infrared detector / thermometer at the same distance from each face",
+    "Compare the readings – the higher reading shows the better emitter (black)",
+    "Alternative: two identical cans of equal volume of hot water, measure temperature drop over same time"
+   ],
+   "keywords": [
+    [
+     "leslie",
+     "cube",
+     "can",
+     "container"
+    ],
+    [
+     "hot water",
+     "same temperature",
+     "boiling water"
+    ],
+    [
+     "detector",
+     "thermometer",
+     "same distance",
+     "sensor"
+    ],
+    [
+     "compare",
+     "higher",
+     "reading",
+     "black"
+    ],
+    [
+     "same volume",
+     "identical",
+     "temperature drop",
+     "same time"
+    ]
+   ],
+   "model": "Fill a metal cube that has a dull black face and a shiny silver face with very hot water, so both faces are at the same temperature. Place an infrared detector the same distance from each face in turn and record the readings. The face giving the higher reading (dull black) is the better emitter. The distance, detector and water temperature are kept the same for a fair test."
+  },
+  {
+   "id": "0625-44",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why metals are much better thermal conductors than non-metals such as plastic. [2]",
+   "marks": 2,
+   "points": [
+    "Metals contain free (delocalised) electrons",
+    "Free electrons move quickly through the metal and carry energy to cooler parts (in addition to lattice vibrations)",
+    "Non-metals transfer energy only by (slower) lattice vibrations between neighbouring particles"
+   ],
+   "keywords": [
+    [
+     "free electron",
+     "delocalised",
+     "mobile electron"
+    ],
+    [
+     "carry",
+     "transfer",
+     "move"
+    ],
+    [
+     "vibrat",
+     "neighbour"
+    ]
+   ],
+   "model": "Metals contain free electrons that can move through the whole structure. They gain kinetic energy at the hot end and move quickly to cooler parts, transferring energy. Non-metals rely only on vibrations passed between neighbouring particles, which is much slower."
+  },
+  {
+   "id": "0625-45",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which of these is a longitudinal wave?",
+   "options": [
+    "Light from a lamp",
+    "Sound in air",
+    "Ripples on a pond",
+    "Microwaves"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Sound waves consist of compressions and rarefactions; the air particles vibrate parallel to the direction of travel, so sound is longitudinal. The others are transverse."
+  },
+  {
+   "id": "0625-46",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "A ray of light strikes a plane mirror. The angle between the incident ray and the mirror surface is 35°. What is the angle of reflection?",
+   "options": [
+    "35°",
+    "55°",
+    "70°",
+    "110°"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Angles are measured from the normal. The angle of incidence = 90° − 35° = 55°, and the angle of reflection equals the angle of incidence: 55°."
+  },
+  {
+   "id": "0625-47",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Water waves of wavelength 2 cm pass through a gap in a barrier. For which gap width will the waves spread out most?",
+   "options": [
+    "2 cm",
+    "10 cm",
+    "20 cm",
+    "50 cm"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Diffraction is greatest when the gap width is similar to the wavelength."
+  },
+  {
+   "id": "0625-48",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which list of electromagnetic waves is in order of increasing frequency?",
+   "options": [
+    "radio, ultraviolet, infrared, X-rays",
+    "X-rays, ultraviolet, infrared, radio",
+    "infrared, radio, X-rays, ultraviolet",
+    "radio, infrared, ultraviolet, X-rays"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "The order of increasing frequency (decreasing wavelength) is radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma."
+  },
+  {
+   "id": "0625-49",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which type of electromagnetic radiation is used to sterilise surgical instruments?",
+   "options": [
+    "Microwaves",
+    "Infrared",
+    "Gamma rays",
+    "Radio waves"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Gamma rays have very high frequency and energy and kill bacteria, so they are used to sterilise medical equipment and food."
+  },
+  {
+   "id": "0625-50",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is the frequency of ultrasound?",
+   "options": [
+    "Below 20 Hz",
+    "Between 20 Hz and 2000 Hz",
+    "Between 2 kHz and 20 kHz",
+    "Above 20 kHz"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Ultrasound is sound with a frequency above the upper limit of human hearing, 20 kHz."
+  },
+  {
+   "id": "0625-51",
+   "t": "3",
+   "ext": true,
+   "type": "mcq",
+   "q": "Glass has a refractive index of 1.5. Light travels inside a glass block towards the glass–air boundary. When does total internal reflection occur?",
+   "options": [
+    "When the angle of incidence is greater than 42°",
+    "When the angle of incidence is less than 42°",
+    "At all angles of incidence",
+    "Only when the angle of incidence is 0°"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "sin c = 1 ÷ n = 1 ÷ 1.5 so c ≈ 42°. Total internal reflection happens when light in the denser medium meets the boundary at an angle greater than the critical angle."
+  },
+  {
+   "id": "0625-52",
+   "t": "3",
+   "ext": false,
+   "type": "mcq",
+   "q": "A girl stands 2.0 m in front of a plane mirror. Which describes her image?",
+   "options": [
+    "Real, upright, 2.0 m behind the mirror",
+    "Virtual, upright, 2.0 m behind the mirror",
+    "Virtual, inverted, 4.0 m behind the mirror",
+    "Real, inverted, 2.0 m in front of the mirror"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "A plane-mirror image is virtual, upright, the same size, and as far behind the mirror as the object is in front."
+  },
+  {
+   "id": "0625-53",
+   "t": "3",
+   "ext": true,
+   "type": "mcq",
+   "q": "Which type of lens is used to correct short sight?",
+   "options": [
+    "A thick converging lens",
+    "A converging lens",
+    "A diverging lens",
+    "A plane glass sheet"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "A short-sighted eye focuses light from distant objects in front of the retina. A diverging lens spreads the rays out so the image forms on the retina."
+  },
+  {
+   "id": "0625-54",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "A wave on a rope has a frequency of 3.0 Hz and a wavelength of 0.40 m. Calculate the speed of the wave. Give your answer in m/s.",
+   "answer": 1.2,
+   "tol": 0.02,
+   "unit": "m/s",
+   "marks": 2,
+   "explain": "v = fλ = 3.0 × 0.40 = 1.2 m/s."
+  },
+  {
+   "id": "0625-55",
+   "t": "3",
+   "ext": true,
+   "type": "num",
+   "q": "A ray of light enters a plastic block from air. The angle of incidence is 40° and the angle of refraction is 25°. Calculate the refractive index of the plastic. Give your answer to 2 decimal places.",
+   "answer": 1.520965,
+   "tol": 0.02,
+   "unit": "",
+   "marks": 2,
+   "explain": "n = sin i ÷ sin r = sin 40° ÷ sin 25° = 0.643 ÷ 0.423 = 1.52."
+  },
+  {
+   "id": "0625-56",
+   "t": "3",
+   "ext": true,
+   "type": "num",
+   "q": "A type of glass has a refractive index of 1.60. Calculate its critical angle. Give your answer in degrees.",
+   "answer": 38.682187,
+   "tol": 0.3,
+   "unit": "°",
+   "marks": 2,
+   "explain": "sin c = 1 ÷ n = 1 ÷ 1.60 = 0.625; c = sin⁻¹(0.625) = 38.7°."
+  },
+  {
+   "id": "0625-57",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "A ship sends a sound pulse straight down to the sea bed. The echo returns 1.2 s later. The speed of sound in sea water is 1500 m/s. Calculate the depth of the sea. Give your answer in m.",
+   "answer": 900,
+   "tol": 2,
+   "unit": "m",
+   "marks": 3,
+   "explain": "Total distance travelled = v × t = 1500 × 1.2 = 1800 m. The pulse travels down and back, so depth = 1800 ÷ 2 = 900 m."
+  },
+  {
+   "id": "0625-58",
+   "t": "3",
+   "ext": false,
+   "type": "num",
+   "q": "A radio station broadcasts at a frequency of 100 MHz. Radio waves travel at 3.0 × 10⁸ m/s. Calculate the wavelength. Give your answer in m.",
+   "answer": 3,
+   "tol": 0.05,
+   "unit": "m",
+   "marks": 2,
+   "explain": "λ = v ÷ f = 3.0 × 10⁸ ÷ (100 × 10⁶) = 3.0 m."
+  },
+  {
+   "id": "0625-59",
+   "t": "3",
+   "ext": true,
+   "type": "text",
+   "q": "Explain how light is able to travel along a curved optical fibre. [3]",
+   "marks": 3,
+   "points": [
+    "Light hits the inside of the fibre wall (glass–air/cladding boundary)",
+    "at an angle of incidence greater than the critical angle",
+    "so total internal reflection occurs (repeatedly) and no light escapes"
+   ],
+   "keywords": [
+    [
+     "boundary",
+     "wall",
+     "side",
+     "surface",
+     "cladding"
+    ],
+    [
+     "greater than the critical angle",
+     "bigger than the critical angle",
+     "exceeds the critical angle",
+     "critical angle"
+    ],
+    [
+     "total internal reflection",
+     "tir",
+     "reflected"
+    ]
+   ],
+   "model": "Light inside the fibre strikes the boundary with the outer layer at an angle of incidence greater than the critical angle. It is therefore totally internally reflected, and this happens again and again along the fibre so the light follows the curve without escaping."
+  },
+  {
+   "id": "0625-60",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "A converging lens is used as a magnifying glass to read small print. State where the print must be placed and describe the image formed. [3]",
+   "marks": 3,
+   "points": [
+    "Print (object) is closer to the lens than the principal focus / within the focal length",
+    "Image is virtual",
+    "Image is upright and magnified/enlarged",
+    "Image is on the same side of the lens as the object"
+   ],
+   "keywords": [
+    [
+     "focal length",
+     "principal focus",
+     "closer",
+     "inside",
+     "within"
+    ],
+    [
+     "virtual"
+    ],
+    [
+     "upright",
+     "magnif",
+     "enlarged",
+     "larger",
+     "bigger"
+    ],
+    [
+     "same side"
+    ]
+   ],
+   "model": "The print must be placed between the lens and its principal focus (closer than one focal length). The image is virtual, upright and magnified, and it is on the same side of the lens as the print."
+  },
+  {
+   "id": "0625-61",
+   "t": "3",
+   "ext": true,
+   "type": "text",
+   "q": "Describe the structure of a sound wave travelling through air. Use the words compression and rarefaction. [3]",
+   "marks": 3,
+   "points": [
+    "Air particles vibrate parallel to (backwards and forwards along) the direction the wave travels",
+    "Compression: region where particles are closer together / higher pressure",
+    "Rarefaction: region where particles are further apart / lower pressure"
+   ],
+   "keywords": [
+    [
+     "parallel",
+     "same direction",
+     "backwards and forwards",
+     "longitudinal"
+    ],
+    [
+     "closer",
+     "high pressure",
+     "higher pressure",
+     "squash"
+    ],
+    [
+     "further apart",
+     "spread",
+     "low pressure",
+     "lower pressure"
+    ]
+   ],
+   "model": "Sound is a longitudinal wave: air particles vibrate backwards and forwards parallel to the direction of travel. This produces compressions, where the particles are pushed closer together and the pressure is higher, alternating with rarefactions, where the particles are further apart and the pressure is lower."
+  },
+  {
+   "id": "0625-62",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "Ultraviolet radiation and X-rays are both used in everyday life. For each, state one use and one hazard. [4]",
+   "marks": 4,
+   "points": [
+    "UV use: security marking / detecting fake banknotes / sterilising water / sun-tanning",
+    "UV hazard: damage to skin cells – sunburn, skin cancer / eye damage",
+    "X-ray use: medical imaging (bones) / airport security scanners",
+    "X-ray hazard: damage cells / DNA (mutation) leading to cancer"
+   ],
+   "keywords": [
+    [
+     "security",
+     "banknote",
+     "fake",
+     "steriliz",
+     "sterilis",
+     "water",
+     "tann",
+     "fluoresc"
+    ],
+    [
+     "skin cancer",
+     "sunburn",
+     "eye",
+     "skin"
+    ],
+    [
+     "bone",
+     "medical",
+     "scan",
+     "security",
+     "airport",
+     "imaging"
+    ],
+    [
+     "cancer",
+     "mutation",
+     "dna",
+     "cell damage",
+     "damage cell"
+    ]
+   ],
+   "model": "Ultraviolet is used for security marking and checking banknotes; it can damage skin cells, causing sunburn and skin cancer. X-rays are used to produce images of bones and in airport baggage scanners; they are ionising and can damage cells and DNA, leading to cancer."
+  },
+  {
+   "id": "0625-63",
+   "t": "3",
+   "ext": false,
+   "type": "text",
+   "q": "White light passes through a glass prism and a spectrum is seen on a screen. Explain why the colours separate. [2]",
+   "marks": 2,
+   "points": [
+    "Each colour (frequency) is refracted by a different amount / travels at a different speed in glass",
+    "Violet is refracted (deviated) most and red least"
+   ],
+   "keywords": [
+    [
+     "different amount",
+     "different angle",
+     "different speed",
+     "refract"
+    ],
+    [
+     "violet",
+     "red",
+     "most",
+     "least"
+    ]
+   ],
+   "model": "Different colours (frequencies) of light travel at slightly different speeds in glass, so they are refracted by different amounts. Violet is deviated the most and red the least, so the colours spread out into a spectrum – dispersion."
+  },
+  {
+   "id": "0625-64",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "A plastic rod becomes negatively charged when rubbed with a cloth. What has happened?",
+   "options": [
+    "Protons moved from the rod to the cloth",
+    "Neutrons moved from the cloth to the rod",
+    "Electrons moved from the rod to the cloth",
+    "Electrons moved from the cloth to the rod"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Only electrons move when objects are charged by friction. The rod gains extra electrons from the cloth, so it becomes negative."
+  },
+  {
+   "id": "0625-65",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Two resistors of 4 Ω and 12 Ω are connected in parallel. Which statement about their combined resistance is correct?",
+   "options": [
+    "It is less than 4 Ω",
+    "It is 16 Ω",
+    "It is between 4 Ω and 12 Ω",
+    "It is more than 12 Ω"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Adding a parallel branch gives the current another path, so the combined resistance is always less than the smallest individual resistance (here it is 3 Ω)."
+  },
+  {
+   "id": "0625-66",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "A light-dependent resistor (LDR) is moved from a dark cupboard into bright sunlight. What happens to its resistance?",
+   "options": [
+    "It increases",
+    "It decreases",
+    "It stays the same",
+    "It becomes zero"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "The resistance of an LDR falls as the light intensity increases."
+  },
+  {
+   "id": "0625-67",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Why is a fuse placed in the live wire of a plug?",
+   "options": [
+    "To make the appliance more efficient",
+    "To earth the metal case",
+    "To melt and break the circuit if the current becomes too large",
+    "To step down the voltage"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "If the current exceeds the fuse rating the fuse wire heats up and melts, disconnecting the live supply and preventing overheating or fire."
+  },
+  {
+   "id": "0625-68",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which device is used to increase the voltage of an alternating supply?",
+   "options": [
+    "A step-down transformer",
+    "A diode",
+    "A fuse",
+    "A step-up transformer"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A step-up transformer has more turns on the secondary coil than the primary, so the output voltage is greater."
+  },
+  {
+   "id": "0625-69",
+   "t": "4",
+   "ext": true,
+   "type": "mcq",
+   "q": "A diode is connected in series with a lamp and an a.c. supply. What does the diode do?",
+   "options": [
+    "Allows current in one direction only",
+    "Increases the current",
+    "Allows current in both directions equally",
+    "Changes a.c. into a higher voltage"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A diode has a very high resistance in one direction and low in the other, so it allows current to flow only one way (rectification)."
+  },
+  {
+   "id": "0625-70",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "In a d.c. electric motor, what is the purpose of the split-ring commutator?",
+   "options": [
+    "To increase the strength of the magnetic field",
+    "To reverse the current in the coil every half turn",
+    "To convert d.c. into a.c.",
+    "To stop the coil from rotating too fast"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Reversing the current every half turn keeps the turning forces on the coil acting in the same rotational direction, so the coil keeps spinning."
+  },
+  {
+   "id": "0625-71",
+   "t": "4",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which material is most suitable for the core of an electromagnet that is switched on and off frequently?",
+   "options": [
+    "Steel",
+    "Copper",
+    "Soft iron",
+    "Aluminium"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "Soft iron is magnetised easily and loses its magnetism as soon as the current is switched off (temporary magnet). Steel stays magnetised; copper and aluminium are not magnetic."
+  },
+  {
+   "id": "0625-72",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "A current of 0.25 A flows through a resistor when the potential difference across it is 6.0 V. Calculate the resistance. Give your answer in Ω.",
+   "answer": 24,
+   "tol": 0.1,
+   "unit": "Ω",
+   "marks": 2,
+   "explain": "R = V ÷ I = 6.0 ÷ 0.25 = 24 Ω."
+  },
+  {
+   "id": "0625-73",
+   "t": "4",
+   "ext": true,
+   "type": "num",
+   "q": "Calculate the combined resistance of a 6.0 Ω resistor and a 12 Ω resistor connected in parallel. Give your answer in Ω.",
+   "answer": 4,
+   "tol": 0.05,
+   "unit": "Ω",
+   "marks": 2,
+   "explain": "1/R = 1/6.0 + 1/12 = 2/12 + 1/12 = 3/12, so R = 12 ÷ 3 = 4.0 Ω."
+  },
+  {
+   "id": "0625-74",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "A kettle connected to a 230 V supply draws a current of 9.0 A. Calculate its power. Give your answer in W.",
+   "answer": 2070,
+   "tol": 5,
+   "unit": "W",
+   "marks": 2,
+   "explain": "P = IV = 9.0 × 230 = 2070 W (about 2.1 kW)."
+  },
+  {
+   "id": "0625-75",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "A 2.0 kW heater is used for 3.0 hours. Electricity costs 25 cents per kW h. Calculate the cost of using the heater. Give your answer in cents.",
+   "answer": 150,
+   "tol": 0.5,
+   "unit": "cents",
+   "marks": 2,
+   "explain": "Energy = power × time = 2.0 kW × 3.0 h = 6.0 kW h. Cost = 6.0 × 25 = 150 cents."
+  },
+  {
+   "id": "0625-76",
+   "t": "4",
+   "ext": false,
+   "type": "num",
+   "q": "A transformer has 4600 turns on its primary coil and 240 turns on its secondary coil. The primary voltage is 230 V. Calculate the secondary voltage. Give your answer in V.",
+   "answer": 12,
+   "tol": 0.1,
+   "unit": "V",
+   "marks": 2,
+   "explain": "Vs = Vp × Ns ÷ Np = 230 × 240 ÷ 4600 = 12 V."
+  },
+  {
+   "id": "0625-77",
+   "t": "4",
+   "ext": true,
+   "type": "num",
+   "q": "A current of 0.40 A flows through a lamp for 3.0 minutes. Calculate the charge that passes through the lamp. Give your answer in C.",
+   "answer": 72,
+   "tol": 0.5,
+   "unit": "C",
+   "marks": 2,
+   "explain": "t = 3.0 × 60 = 180 s. Q = It = 0.40 × 180 = 72 C."
+  },
+  {
+   "id": "0625-78",
+   "t": "4",
+   "ext": true,
+   "type": "num",
+   "q": "A potential divider consists of a 2.0 kΩ resistor in series with a 1.0 kΩ resistor across a 9.0 V battery. Calculate the potential difference across the 1.0 kΩ resistor. Give your answer in V.",
+   "answer": 3,
+   "tol": 0.05,
+   "unit": "V",
+   "marks": 2,
+   "explain": "The p.d. divides in proportion to resistance: V = 9.0 × 1.0 ÷ (2.0 + 1.0) = 3.0 V."
+  },
+  {
+   "id": "0625-79",
+   "t": "4",
+   "ext": true,
+   "type": "num",
+   "q": "A current of 50 A flows through a transmission cable of resistance 4.0 Ω. Calculate the power wasted as heat in the cable. Give your answer in W.",
+   "answer": 10000,
+   "tol": 10,
+   "unit": "W",
+   "marks": 2,
+   "explain": "P = I²R = 50² × 4.0 = 2500 × 4.0 = 10 000 W."
+  },
+  {
+   "id": "0625-80",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Electricity is transmitted across the country at a very high voltage. Explain why. [3]",
+   "marks": 3,
+   "points": [
+    "For the same power, a higher voltage means a lower current (P = IV)",
+    "Lower current means less heating of the cables / less energy lost (P = I²R)",
+    "so transmission is more efficient / thinner cables can be used / cheaper"
+   ],
+   "keywords": [
+    [
+     "lower current",
+     "smaller current",
+     "less current",
+     "current is low",
+     "reduces the current"
+    ],
+    [
+     "heat",
+     "energy loss",
+     "energy lost",
+     "less loss",
+     "i²r",
+     "i2r"
+    ],
+    [
+     "efficien",
+     "thinner",
+     "cheaper",
+     "cost"
+    ]
+   ],
+   "model": "Transformers step the voltage up so that, for the same power transmitted (P = IV), the current in the cables is much smaller. Less current means much less thermal energy is wasted in the resistance of the cables (P = I²R), so transmission is more efficient and cheaper."
+  },
+  {
+   "id": "0625-81",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "A coil of wire is connected to a sensitive ammeter. Describe how a bar magnet can be used to produce a current in the coil, and state two ways of making the current larger. [4]",
+   "marks": 4,
+   "points": [
+    "Move the magnet into or out of the coil (relative motion)",
+    "An e.m.f. is induced, so a current flows / ammeter deflects (only while moving)",
+    "Move the magnet faster",
+    "Use a stronger magnet",
+    "Use more turns on the coil"
+   ],
+   "keywords": [
+    [
+     "move",
+     "push",
+     "pull",
+     "into",
+     "out of"
+    ],
+    [
+     "induce",
+     "deflect",
+     "e.m.f",
+     "emf"
+    ],
+    [
+     "faster",
+     "quick",
+     "speed"
+    ],
+    [
+     "stronger magnet",
+     "strong magnet"
+    ],
+    [
+     "more turns",
+     "more coils"
+    ]
+   ],
+   "model": "Push the bar magnet into the coil (or pull it out). The changing magnetic field through the coil induces an e.m.f., so a current flows and the ammeter deflects – but only while the magnet is moving. The current is larger if the magnet is moved faster, a stronger magnet is used, or the coil has more turns."
+  },
+  {
+   "id": "0625-82",
+   "t": "4",
+   "ext": true,
+   "type": "text",
+   "q": "A magnet's north pole is pushed towards one end of a coil connected in a complete circuit. State and explain the magnetic pole induced at that end of the coil. [2]",
+   "marks": 2,
+   "points": [
+    "A north pole is induced at that end",
+    "because the induced current opposes the change producing it (Lenz's law) / it repels the approaching magnet"
+   ],
+   "keywords": [
+    [
+     "north"
+    ],
+    [
+     "oppose",
+     "repel",
+     "lenz"
+    ]
+   ],
+   "model": "A north pole is induced at the end of the coil facing the magnet. By Lenz's law the induced current flows in a direction that opposes the change causing it, so the coil repels the approaching north pole."
+  },
+  {
+   "id": "0625-83",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "A toaster has a metal case. Explain how the earth wire and the fuse together protect the user if the live wire touches the case. [3]",
+   "marks": 3,
+   "points": [
+    "The earth wire provides a low-resistance path to earth from the case",
+    "A large current flows (through the live and earth wires)",
+    "The fuse melts / blows and disconnects the live supply",
+    "so the case is not live / the user does not get an electric shock"
+   ],
+   "keywords": [
+    [
+     "low resistance",
+     "path",
+     "earth"
+    ],
+    [
+     "large current",
+     "high current",
+     "surge"
+    ],
+    [
+     "melt",
+     "blow",
+     "break"
+    ],
+    [
+     "shock",
+     "not live",
+     "safe"
+    ]
+   ],
+   "model": "If the live wire touches the case, current flows straight to earth through the low-resistance earth wire. This causes a very large current which makes the fuse melt, breaking the circuit to the live wire. The case is then no longer live, so the user does not receive an electric shock."
+  },
+  {
+   "id": "0625-84",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Describe how the current–voltage (I–V) graph of a filament lamp differs from that of a fixed resistor, and explain the difference. [3]",
+   "marks": 3,
+   "points": [
+    "Fixed resistor: straight line through the origin (I ∝ V)",
+    "Lamp: curve – gradient decreases as voltage increases",
+    "As current increases the filament gets hotter",
+    "so the resistance of the lamp increases"
+   ],
+   "keywords": [
+    [
+     "straight line",
+     "proportional",
+     "through the origin"
+    ],
+    [
+     "curve",
+     "gradient decreas",
+     "levels off",
+     "bends"
+    ],
+    [
+     "hotter",
+     "temperature",
+     "heat"
+    ],
+    [
+     "resistance increas",
+     "greater resistance",
+     "higher resistance"
+    ]
+   ],
+   "model": "For a fixed resistor the graph is a straight line through the origin because its resistance is constant. For a filament lamp the graph curves, getting less steep at higher voltages. A larger current makes the filament hotter, and its resistance increases with temperature."
+  },
+  {
+   "id": "0625-85",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "Suggest three ways to increase the strength of an electromagnet made from a coil wrapped around an iron nail. [3]",
+   "marks": 3,
+   "points": [
+    "Increase the current",
+    "Increase the number of turns on the coil",
+    "Use a soft iron core (instead of no core/steel)",
+    "Wind the turns closer together"
+   ],
+   "keywords": [
+    [
+     "current",
+     "voltage",
+     "more cells",
+     "battery"
+    ],
+    [
+     "turns",
+     "coils",
+     "loops"
+    ],
+    [
+     "soft iron",
+     "iron core"
+    ],
+    [
+     "closer"
+    ]
+   ],
+   "model": "Increase the current in the coil, increase the number of turns of wire, and make sure the core is made of soft iron."
+  },
+  {
+   "id": "0625-86",
+   "t": "4",
+   "ext": true,
+   "type": "text",
+   "q": "State the direction of an electric field around an isolated positive point charge and explain what is meant by the direction of an electric field. [2]",
+   "marks": 2,
+   "points": [
+    "Field lines point radially outwards (away from the charge)",
+    "The direction of the field is the direction of the force on a (small) positive charge"
+   ],
+   "keywords": [
+    [
+     "outward",
+     "away",
+     "radial"
+    ],
+    [
+     "positive charge",
+     "force"
+    ]
+   ],
+   "model": "The field lines point radially outwards from the positive charge. The direction of an electric field at a point is the direction of the force that a small positive charge would experience there."
+  },
+  {
+   "id": "0625-87",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which type of radiation is the most strongly ionising?",
+   "options": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "All are equally ionising"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Alpha particles are relatively large, slow and doubly charged, so they ionise strongly and are stopped by a sheet of paper."
+  },
+  {
+   "id": "0625-88",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Two atoms are isotopes of the same element. What do they have in common?",
+   "options": [
+    "The same number of neutrons",
+    "The same nucleon number",
+    "The same mass",
+    "The same number of protons"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Isotopes have the same proton number but different numbers of neutrons, so different nucleon numbers and masses."
+  },
+  {
+   "id": "0625-89",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "A radioactive sample has a half-life of 5 days. Its corrected count rate is 800 counts/min. What will the corrected count rate be after 15 days?",
+   "options": [
+    "400 counts/min",
+    "200 counts/min",
+    "100 counts/min",
+    "50 counts/min"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "15 days = 3 half-lives. 800 → 400 → 200 → 100 counts/min."
+  },
+  {
+   "id": "0625-90",
+   "t": "5",
+   "ext": true,
+   "type": "mcq",
+   "q": "Alpha, beta and gamma radiation pass between two charged plates. Which row describes their paths?",
+   "options": [
+    "All three are deflected in the same direction",
+    "Alpha and beta are deflected in opposite directions; gamma is not deflected",
+    "Only gamma is deflected",
+    "Alpha and gamma are deflected in opposite directions; beta is not deflected"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Alpha (positive) and beta (negative) are deflected in opposite directions, beta more strongly because its mass is much smaller. Gamma rays are uncharged so are undeflected."
+  },
+  {
+   "id": "0625-91",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which is the largest source of background radiation for most people?",
+   "options": [
+    "Mobile phones",
+    "Nuclear power stations",
+    "Microwave ovens",
+    "Radon gas from rocks and buildings"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "Radon gas, released from rocks such as granite and building materials, contributes the largest share of background radiation for most people."
+  },
+  {
+   "id": "0625-92",
+   "t": "5",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which radiation would be used to monitor the thickness of paper being made in a factory?",
+   "options": [
+    "Beta, because the amount absorbed changes noticeably with paper thickness",
+    "Alpha, because it is stopped by paper",
+    "Gamma, because it is not absorbed by paper",
+    "Visible light, because it is not ionising"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "Alpha would be completely stopped and gamma would pass through almost unchanged. Beta is partly absorbed, and the amount absorbed changes with thickness, so the count rate shows the thickness."
+  },
+  {
+   "id": "0625-93",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "The corrected count rate from a radioactive source falls from 640 counts/s to 40 counts/s in 24 hours. Calculate the half-life of the source. Give your answer in hours.",
+   "answer": 6,
+   "tol": 0.1,
+   "unit": "hours",
+   "marks": 2,
+   "explain": "640 → 320 → 160 → 80 → 40 is 4 half-lives. Half-life = 24 ÷ 4 = 6.0 hours."
+  },
+  {
+   "id": "0625-94",
+   "t": "5",
+   "ext": false,
+   "type": "num",
+   "q": "A nucleus of uranium has a nucleon number of 238 and a proton number of 92. Calculate the number of neutrons in the nucleus.",
+   "answer": 146,
+   "tol": 0,
+   "unit": "",
+   "marks": 1,
+   "explain": "neutrons = nucleon number − proton number = 238 − 92 = 146."
+  },
+  {
+   "id": "0625-95",
+   "t": "5",
+   "ext": true,
+   "type": "num",
+   "q": "A nucleus of radium-226 (proton number 88) emits an alpha particle. Calculate the nucleon number of the nucleus produced.",
+   "answer": 222,
+   "tol": 0,
+   "unit": "",
+   "marks": 1,
+   "explain": "Alpha decay removes 2 protons and 2 neutrons, so A falls by 4: 226 − 4 = 222 (the product is radon with Z = 86)."
+  },
+  {
+   "id": "0625-96",
+   "t": "5",
+   "ext": true,
+   "type": "text",
+   "q": "In the alpha-particle scattering experiment, alpha particles were fired at thin gold foil. State two observations and what each showed about the structure of the atom. [4]",
+   "marks": 4,
+   "points": [
+    "Most alpha particles passed straight through",
+    "so most of the atom is empty space",
+    "A few were deflected through large angles / some bounced back",
+    "so the nucleus is very small, dense / contains most of the mass and is positively charged"
+   ],
+   "keywords": [
+    [
+     "straight through",
+     "undeflected",
+     "passed through"
+    ],
+    [
+     "empty space",
+     "mostly empty"
+    ],
+    [
+     "large angle",
+     "bounced back",
+     "deflected",
+     "reflected back"
+    ],
+    [
+     "small",
+     "dense",
+     "positive",
+     "mass",
+     "concentrated"
+    ]
+   ],
+   "model": "Most alpha particles passed straight through the foil, showing that most of the atom is empty space. A very small number were deflected through large angles or bounced back, showing that the atom has a tiny, dense, positively charged nucleus containing almost all of its mass."
+  },
+  {
+   "id": "0625-97",
+   "t": "5",
+   "ext": true,
+   "type": "text",
+   "q": "Describe the process of nuclear fission of uranium-235. [3]",
+   "marks": 3,
+   "points": [
+    "A (slow) neutron is absorbed by a U-235 nucleus",
+    "The nucleus becomes unstable and splits into two smaller nuclei (daughter nuclei)",
+    "Two or three neutrons are released (which can cause further fissions – chain reaction)",
+    "Energy is released (as kinetic energy of the products / gamma)"
+   ],
+   "keywords": [
+    [
+     "neutron absorb",
+     "absorbs a neutron",
+     "neutron hits",
+     "neutron is absorbed",
+     "neutron"
+    ],
+    [
+     "split",
+     "two smaller",
+     "daughter"
+    ],
+    [
+     "neutrons released",
+     "2 or 3 neutrons",
+     "more neutrons",
+     "chain"
+    ],
+    [
+     "energy"
+    ]
+   ],
+   "model": "A uranium-235 nucleus absorbs a slow-moving neutron and becomes unstable. It splits into two smaller daughter nuclei and releases two or three more neutrons, which can go on to cause further fissions in a chain reaction. A large amount of energy is released, mostly as kinetic energy of the products."
+  },
+  {
+   "id": "0625-98",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "A technician handles a radioactive source. State three precautions that reduce her exposure to radiation. [3]",
+   "marks": 3,
+   "points": [
+    "Handle the source with long tongs / keep it at a distance",
+    "Minimise the time of exposure",
+    "Store the source in a lead-lined box when not in use / use shielding",
+    "Never point the source at people / wear a dosimeter badge"
+   ],
+   "keywords": [
+    [
+     "tongs",
+     "distance",
+     "away from"
+    ],
+    [
+     "time",
+     "short",
+     "quickly"
+    ],
+    [
+     "lead",
+     "shield",
+     "box"
+    ],
+    [
+     "point",
+     "badge",
+     "dosimeter"
+    ]
+   ],
+   "model": "Use long-handled tongs so the source is kept as far from the body as possible, keep the time of exposure as short as possible, and keep the source in a lead-lined container when it is not being used."
+  },
+  {
+   "id": "0625-99",
+   "t": "5",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why a gamma-emitting source with a short half-life is chosen as a medical tracer injected into a patient. [2]",
+   "marks": 2,
+   "points": [
+    "Gamma can pass out of the body to be detected outside / is weakly ionising",
+    "Short half-life means the activity falls quickly so the patient receives a low dose / less damage to cells"
+   ],
+   "keywords": [
+    [
+     "pass out",
+     "penetrat",
+     "detected outside",
+     "weakly ionising",
+     "leave the body"
+    ],
+    [
+     "short half-life",
+     "decays quickly",
+     "falls quickly",
+     "low dose",
+     "less damage"
+    ]
+   ],
+   "model": "Gamma radiation is very penetrating, so it passes out of the body and can be detected outside, and it is only weakly ionising. A short half-life means the activity falls quickly, so the patient is exposed to radiation for only a short time, reducing damage to cells."
+  },
+  {
+   "id": "0625-100",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "What causes the seasons on Earth?",
+   "options": [
+    "The changing distance between the Earth and the Sun",
+    "The tilt of the Earth's axis as it orbits the Sun",
+    "The Moon orbiting the Earth",
+    "The Earth spinning on its axis"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Because Earth's axis is tilted, each hemisphere is tilted towards the Sun for part of the year (summer: longer days, more direct sunlight) and away for another part (winter)."
+  },
+  {
+   "id": "0625-101",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Which planet is fifth in order from the Sun?",
+   "options": [
+    "Mars",
+    "Saturn",
+    "Jupiter",
+    "Uranus"
+   ],
+   "answer": 2,
+   "marks": 1,
+   "explain": "The order is Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune, so Jupiter is fifth."
+  },
+  {
+   "id": "0625-102",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "What is a light-year?",
+   "options": [
+    "The time light takes to reach Earth from the Sun",
+    "The brightness of a star seen from Earth",
+    "The time for the Earth to orbit the Sun",
+    "The distance light travels in one year"
+   ],
+   "answer": 3,
+   "marks": 1,
+   "explain": "A light-year is a unit of distance: the distance light travels through space in one year (about 9.5 × 10¹⁵ m)."
+  },
+  {
+   "id": "0625-103",
+   "t": "6",
+   "ext": true,
+   "type": "mcq",
+   "q": "What will a star with a mass similar to the Sun eventually become?",
+   "options": [
+    "A white dwarf surrounded by a planetary nebula",
+    "A neutron star",
+    "A black hole",
+    "A supernova"
+   ],
+   "answer": 0,
+   "marks": 1,
+   "explain": "A Sun-sized star becomes a red giant and then sheds its outer layers as a planetary nebula, leaving a white dwarf. Only much more massive stars become supernovae, neutron stars or black holes."
+  },
+  {
+   "id": "0625-104",
+   "t": "6",
+   "ext": false,
+   "type": "mcq",
+   "q": "Light from a distant galaxy is redshifted. What does this show?",
+   "options": [
+    "The galaxy is moving towards us",
+    "The galaxy is moving away from us",
+    "The galaxy is very hot",
+    "The galaxy is made only of hydrogen"
+   ],
+   "answer": 1,
+   "marks": 1,
+   "explain": "Redshift is an increase in the observed wavelength of light, which shows the galaxy is moving away from us. This is evidence that the Universe is expanding."
+  },
+  {
+   "id": "0625-105",
+   "t": "6",
+   "ext": true,
+   "type": "num",
+   "q": "The Earth orbits the Sun in a near-circular orbit of radius 1.5 × 10¹¹ m. One orbit takes 3.2 × 10⁷ s. Calculate the orbital speed of the Earth. Give your answer in m/s.",
+   "answer": 29452.431127,
+   "tol": 300,
+   "unit": "m/s",
+   "marks": 2,
+   "explain": "v = 2πr ÷ T = 2 × π × 1.5 × 10¹¹ ÷ 3.2 × 10⁷ = 2.9 × 10⁴ m/s (about 29 500 m/s)."
+  },
+  {
+   "id": "0625-106",
+   "t": "6",
+   "ext": false,
+   "type": "num",
+   "q": "Mars is 2.3 × 10¹¹ m from the Sun. Light travels at 3.0 × 10⁸ m/s. Calculate the time for light from the Sun to reach Mars. Give your answer in s.",
+   "answer": 766.666667,
+   "tol": 3,
+   "unit": "s",
+   "marks": 2,
+   "explain": "time = distance ÷ speed = 2.3 × 10¹¹ ÷ 3.0 × 10⁸ = 767 s (about 13 minutes)."
+  },
+  {
+   "id": "0625-107",
+   "t": "6",
+   "ext": true,
+   "type": "num",
+   "q": "A galaxy is 4.0 × 10²⁴ m away and moving away from us at 8.8 × 10⁶ m/s. Calculate a value for the Hubble constant H₀ from these data. Give your answer in units of 10⁻¹⁸ per second (e.g. enter 3.1 for 3.1 × 10⁻¹⁸ s⁻¹).",
+   "answer": 2.2,
+   "tol": 0.05,
+   "unit": "× 10⁻¹⁸ s⁻¹",
+   "marks": 2,
+   "explain": "H₀ = v ÷ d = 8.8 × 10⁶ ÷ 4.0 × 10²⁴ = 2.2 × 10⁻¹⁸ s⁻¹, so enter 2.2."
+  },
+  {
+   "id": "0625-108",
+   "t": "6",
+   "ext": true,
+   "type": "text",
+   "q": "Describe the forces acting on a stable (main-sequence) star and explain why the star does not change size. [2]",
+   "marks": 2,
+   "points": [
+    "Gravity pulls the material of the star inwards",
+    "Outward pressure from the hot gas / energy released by fusion balances gravity (forces in equilibrium)"
+   ],
+   "keywords": [
+    [
+     "gravity",
+     "gravitational",
+     "inward"
+    ],
+    [
+     "pressure",
+     "outward",
+     "fusion",
+     "balance"
+    ]
+   ],
+   "model": "Gravity pulls all the material of the star inwards. Fusion of hydrogen into helium in the core keeps the gas very hot, producing an outward pressure. In a stable star these two effects balance, so the star stays the same size."
+  },
+  {
+   "id": "0625-109",
+   "t": "6",
+   "ext": true,
+   "type": "text",
+   "q": "State two pieces of evidence that support the Big Bang theory and explain how each supports it. [4]",
+   "marks": 4,
+   "points": [
+    "Redshift of light from distant galaxies",
+    "shows galaxies are moving away / Universe is expanding (further galaxies faster)",
+    "Cosmic microwave background radiation (CMBR) detected from all directions",
+    "is radiation produced shortly after the Big Bang, stretched into microwaves as the Universe expanded"
+   ],
+   "keywords": [
+    [
+     "redshift",
+     "red shift",
+     "red-shift"
+    ],
+    [
+     "moving away",
+     "expand",
+     "receding"
+    ],
+    [
+     "cosmic microwave",
+     "cmbr",
+     "background radiation",
+     "microwave"
+    ],
+    [
+     "after the big bang",
+     "stretched",
+     "early universe",
+     "expanded",
+     "all directions"
+    ]
+   ],
+   "model": "Light from distant galaxies is redshifted, and the further away the galaxy the greater the redshift. This shows galaxies are moving away from us and the Universe is expanding, as if from a single point. Also, cosmic microwave background radiation is detected from every direction; it is radiation released shortly after the Big Bang whose wavelength has been stretched into the microwave region as the Universe expanded."
+  },
+  {
+   "id": "0625-110",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Explain why the inner planets are small and rocky while the outer planets are large gas giants, using the accretion model of the Solar System. [3]",
+   "marks": 3,
+   "points": [
+    "The Solar System formed from a rotating cloud of gas and dust collapsing under gravity into a disc",
+    "Near the hot young Sun only rocky/metallic materials (high melting point) could condense – lighter gases were too hot/blown away",
+    "Further out it was cold enough for gases/ices to condense, so large planets gathered lots of gas"
+   ],
+   "keywords": [
+    [
+     "cloud",
+     "dust",
+     "disc",
+     "collapse",
+     "gravity"
+    ],
+    [
+     "hot",
+     "rock",
+     "metal",
+     "condense",
+     "close to the sun",
+     "near the sun"
+    ],
+    [
+     "cold",
+     "further",
+     "gas",
+     "ice",
+     "outer"
+    ]
+   ],
+   "model": "The Solar System formed from a rotating cloud of gas and dust that collapsed under gravity into a disc around the young Sun. Close to the Sun it was so hot that only rocky and metallic materials could condense, forming small rocky planets. Further out it was cold enough for gases and ices to collect, so large gas giants formed."
+  },
+  {
+   "id": "0625-111",
+   "t": "6",
+   "ext": false,
+   "type": "text",
+   "q": "Explain how the motion of the Earth causes day and night and why the Sun appears to move across the sky. [2]",
+   "marks": 2,
+   "points": [
+    "The Earth spins (rotates) on its axis once every 24 hours",
+    "The side facing the Sun has day and the side facing away has night; as Earth spins the Sun appears to move east to west"
+   ],
+   "keywords": [
+    [
+     "spin",
+     "rotat",
+     "axis",
+     "24"
+    ],
+    [
+     "facing",
+     "day",
+     "night",
+     "east",
+     "west"
+    ]
+   ],
+   "model": "The Earth rotates on its axis once about every 24 hours. The half facing the Sun has daytime and the half facing away has night. As we are carried round by the rotation, the Sun appears to rise in the east, move across the sky and set in the west."
+  },
+  {
+   "id": "0625-112",
+   "t": "1",
+   "ext": false,
+   "type": "text",
+   "q": "A ball is dropped from rest. Describe the energy transfers that take place as it falls, hits the ground and comes to rest. [3]",
+   "marks": 3,
+   "points": [
+    "As it falls energy is transferred from the gravitational potential store to the kinetic store",
+    "On impact energy goes to the elastic store / is transferred by sound",
+    "Eventually all the energy ends up in the internal (thermal) store of the ball, ground and surroundings",
+    "Total energy is conserved throughout"
+   ],
+   "keywords": [
+    [
+     "gravitational",
+     "potential",
+     "kinetic"
+    ],
+    [
+     "elastic",
+     "sound"
+    ],
+    [
+     "thermal",
+     "internal",
+     "heat",
+     "surroundings"
+    ],
+    [
+     "conserv"
+    ]
+   ],
+   "model": "As the ball falls, energy is transferred from its gravitational potential store to its kinetic store. When it hits the ground some energy is briefly stored elastically and some is carried away by sound. Finally all of the energy has been dissipated to the internal (thermal) stores of the ball, ground and surroundings; the total energy is conserved."
+  },
+  {
+   "id": "0625-113",
+   "t": "2",
+   "ext": false,
+   "type": "text",
+   "q": "On a sunny day a breeze blows from the sea towards the land. Land heats up faster than the sea. Explain how this causes the sea breeze. [3]",
+   "marks": 3,
+   "points": [
+    "Air above the (hotter) land is heated, expands and becomes less dense",
+    "The warm, less dense air rises",
+    "Cooler (denser) air from above the sea moves in to replace it – a convection current"
+   ],
+   "keywords": [
+    [
+     "expand",
+     "less dense",
+     "density"
+    ],
+    [
+     "rise"
+    ],
+    [
+     "cool",
+     "replace",
+     "moves in",
+     "convection"
+    ]
+   ],
+   "model": "The land warms more quickly than the sea, so the air above the land is heated, expands and becomes less dense. This warm air rises, and cooler, denser air from above the sea flows in to take its place, creating a convection current felt as a sea breeze."
+  },
+  {
+   "id": "0625-114",
+   "t": "3",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why radio waves of long wavelength can be received behind a hill but signals of very short wavelength cannot. [2]",
+   "marks": 2,
+   "points": [
+    "Long-wavelength waves diffract (spread) around the hill",
+    "Diffraction is greater when the wavelength is longer / comparable to the size of the obstacle; short wavelengths diffract very little"
+   ],
+   "keywords": [
+    [
+     "diffract",
+     "spread",
+     "bend around"
+    ],
+    [
+     "longer wavelength",
+     "long wavelength",
+     "comparable",
+     "similar",
+     "short wavelength",
+     "very little"
+    ]
+   ],
+   "model": "Radio waves with long wavelengths diffract around the edge of the hill and so reach the receiver behind it. Diffraction is much greater for longer wavelengths (similar to the size of the obstacle); waves of very short wavelength diffract very little and so the hill casts a shadow."
+  },
+  {
+   "id": "0625-115",
+   "t": "4",
+   "ext": false,
+   "type": "text",
+   "q": "A wire carrying a current is placed between the poles of a magnet and it moves. State two ways of reversing the direction of the force on the wire and two ways of increasing the size of the force. [4]",
+   "marks": 4,
+   "points": [
+    "Reverse the direction of the current",
+    "Reverse the direction of the magnetic field (swap the poles)",
+    "Increase the current",
+    "Use a stronger magnet / stronger magnetic field",
+    "Increase the length of wire in the field"
+   ],
+   "keywords": [
+    [
+     "reverse the current",
+     "reversing the current",
+     "current direction",
+     "swap the battery",
+     "reverse current",
+     "direction of the current"
+    ],
+    [
+     "swap the poles",
+     "swapping the",
+     "reverse the field",
+     "reversing the magnetic field",
+     "reversing the field",
+     "reverse the magnet",
+     "turn the magnet"
+    ],
+    [
+     "increase the current",
+     "increasing the current",
+     "larger current",
+     "more current",
+     "bigger current"
+    ],
+    [
+     "stronger"
+    ],
+    [
+     "length",
+     "longer"
+    ]
+   ],
+   "model": "The force is reversed by reversing the current or by reversing the magnetic field (swapping the magnet's poles). The force is increased by increasing the current or by using a stronger magnetic field."
+  },
+  {
+   "id": "0625-116",
+   "t": "6",
+   "ext": true,
+   "type": "text",
+   "q": "Explain why a comet in an elliptical orbit moves fastest when it is closest to the Sun. [2]",
+   "marks": 2,
+   "points": [
+    "As it moves towards the Sun, gravitational potential energy is transferred to kinetic energy",
+    "so its kinetic energy and speed are greatest where it is nearest the Sun (energy is conserved)"
+   ],
+   "keywords": [
+    [
+     "gravitational potential",
+     "gpe",
+     "potential"
+    ],
+    [
+     "kinetic",
+     "speed",
+     "fastest",
+     "greatest"
+    ]
+   ],
+   "model": "As the comet falls inwards towards the Sun, energy is transferred from its gravitational potential store to its kinetic store. Its total energy is conserved, so it has the least potential energy and therefore the most kinetic energy, and greatest speed, when it is closest to the Sun."
+  }
+ ]
+}

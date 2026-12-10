@@ -1,0 +1,709 @@
+{
+ "code": "0457",
+ "name": "Global Perspectives",
+ "tiers": [
+  "All"
+ ],
+ "syllabusYears": "2025–2027 (version 2, April 2025)",
+ "currentStructureFrom": 2025,
+ "marchSeries": true,
+ "sources": [
+  "https://www.cambridgeinternational.org/Images/662457-2025-2027-syllabus.pdf",
+  "https://www.cambridgeinternational.org/Images/674932-2025-2027-syllabus-update.pdf",
+  "https://www.cambridgeinternational.org/Images/764255-2029-syllabus.pdf",
+  "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-global-perspectives-0457/",
+  "https://www.cambridgeinternational.org/Images/758464-global-perspectives-0457-march-2026-grade-threshold-table.pdf"
+ ],
+ "unverified": [
+  "Legacy (2024 and earlier) Written Examination details (1h 15m, 70 marks, 35%) come from secondary sources; the official 2022–2024 syllabus PDF could not be fetched (Cloudflare 520).",
+  "Per-question marks in the pre-2025 Written Examination and the old Team Project mark split were not confirmed.",
+  "The first exam year of the previous structure (believed to be 2018) was not confirmed.",
+  "No 0457 syllabus document specific to 2028 was found; the 2029 syllabus states no significant changes, so 2028 is assumed similar."
+ ],
+ "changes": [
+  "Syllabus for 2025, 2026 and 2027 exams (version 2, April 2025, only clarified the Written Exam skills wording). It applies to May/June 2027.",
+  "Written Exam (Component 1) was lengthened from 1h 15m to 1h 25m from 2025; still 70 marks and 35%. Marks per question changed to Q1 18, Q2 16, Q3 16, Q4 20, so pre-2025 papers have a different mark split and less time.",
+  "One topic list of 22 topics now serves all three components (older syllabuses had a separate list for each component).",
+  "Team Project: team outputs renamed Explanation of Research and Planning (now 300–400 words) and Evidence of Action; Team Element now worth more (25 of 70) and the Reflective Paper less (45). Collaboration now gives a team mark and an individual mark.",
+  "Old past papers are still good practice for skills; just adjust timing (about 1 minute per mark) and do not rely on the old mark allocations.",
+  "Exams sit in June and November; a March series is available in India only.",
+  "The 2029 syllabus keeps the same structure (Paper 1 1h 25m, 70 marks) with no significant teaching changes."
+ ],
+ "components": [
+  {
+   "paper": 1,
+   "name": "Written Exam",
+   "tier": "All",
+   "duration": "1h 25m",
+   "minutes": 85,
+   "marks": 70,
+   "weight": "35%",
+   "calculator": null,
+   "type": "written"
+  },
+  {
+   "paper": 2,
+   "name": "Individual Report",
+   "tier": "All",
+   "duration": null,
+   "minutes": null,
+   "marks": 60,
+   "weight": "30%",
+   "calculator": null,
+   "type": "coursework"
+  },
+  {
+   "paper": 3,
+   "name": "Team Project",
+   "tier": "All",
+   "duration": null,
+   "minutes": null,
+   "marks": 70,
+   "weight": "35%",
+   "calculator": null,
+   "type": "coursework"
+  }
+ ],
+ "legacyComponents": [
+  {
+   "paper": 1,
+   "name": "Written Examination (up to 2024)",
+   "tier": "All",
+   "duration": "1h 15m",
+   "minutes": 75,
+   "marks": 70,
+   "weight": "35%",
+   "calculator": null,
+   "type": "written"
+  }
+ ],
+ "topics": [
+  {
+   "id": "1",
+   "title": "Key ideas: issues, perspectives and types of statement",
+   "ext": false,
+   "notes": [
+    "An issue is a problem or question that people disagree about; a perspective is a point of view on it that rests on reasons and evidence.",
+    "Perspectives can be personal (your own), local or national (a community or country) and global (across countries or humanity as a whole).",
+    "A fact can be checked and shown true or false; an opinion is a personal view that cannot be proved.",
+    "A claim is a statement presented as true that may or may not be supported; a prediction is a claim about what will happen in future.",
+    "A value is a belief about what matters or is right (e.g. fairness, freedom); values often explain why perspectives differ.",
+    "A generalisation applies a point about some cases to all or most cases, often without enough evidence.",
+    "Bias is a one-sided presentation; a vested interest is something a person or group gains if others accept their view.",
+    "The Written Exam rewards spotting these features in sources and explaining their effect on how far you can trust a statement.",
+    "Different perspectives need not be opposite, but they must be clearly different.",
+    "Knowledge of the topic itself is not assessed; skills are."
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Research skills and testing claims",
+   "ext": false,
+   "notes": [
+    "Research is a planned, systematic search for evidence that helps you understand an issue.",
+    "Primary research: you collect the data yourself (survey, interview, observation, experiment). Secondary research: you use data others have published.",
+    "A good research plan states the question, the method, who or what will be sampled, how many, and how results will be measured.",
+    "Larger, varied and randomly chosen samples give results that are more representative.",
+    "Closed questions give easy-to-compare numbers; open questions give richer reasons but are harder to compare.",
+    "To test a claim, decide what result would support it and what would weaken it, then gather evidence that could show either.",
+    "Comparisons need a fair test: a group with the change and a similar group without it, measured the same way.",
+    "Ethics matter: consent, anonymity, no harm, honest reporting.",
+    "Search with precise keywords, check several independent sources and note full references as you go."
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Analysing information, causes and consequences",
+   "ext": false,
+   "notes": [
+    "Analysis means breaking an issue into parts: what is happening, why (causes) and what results (consequences).",
+    "Causes can be economic, social, political, environmental, technological or cultural; most issues have several.",
+    "Consequences may be short- or long-term, local or global, intended or unintended, positive or negative.",
+    "Identify who is affected and how; the same change can help one group and harm another.",
+    "When reading sources, pick out the main claim, the evidence used and the perspective of the author.",
+    "Data in tables or graphs should be described accurately: trends, highest and lowest values, exceptions.",
+    "Link points with connectives such as because, therefore, as a result, which leads to.",
+    "Avoid simply copying a source; select and explain the relevant part in your own words."
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Evaluating sources and evidence",
+   "ext": false,
+   "notes": [
+    "Credibility asks: should I believe this source? Reliability asks: would the evidence be consistent if checked again?",
+    "Check the author: expertise, qualifications, reputation, and any vested interest.",
+    "Check the publisher and purpose: to inform, persuade, sell or entertain.",
+    "Check currency: is the information recent enough for the issue?",
+    "Check the evidence: is it named, measured and checkable, or vague and anecdotal?",
+    "Check methods: sample size, how participants were chosen, how long the study lasted, where it took place.",
+    "Corroboration: does other independent evidence agree?",
+    "Balanced language suggests objectivity; emotive or loaded words suggest persuasion.",
+    "Always reach a judgement: weigh strengths against weaknesses and say how far the source can be trusted.",
+    "Personal testimony is vivid but may not be typical."
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Arguments: structure, reasoning and language",
+   "ext": false,
+   "notes": [
+    "An argument is a set of reasons and evidence that support a conclusion or claim.",
+    "Strong reasoning is logical: each step follows from the last, and the evidence actually supports the conclusion.",
+    "An assumption is an unstated idea the argument relies on; weak arguments hide doubtful assumptions.",
+    "Common flaws: sweeping generalisation, false cause (assuming one thing caused another), slippery slope, appeal to emotion, attacking the person, false choice of only two options.",
+    "Counter-arguments test an argument; a strong writer considers and answers them.",
+    "Look at language: emotive words, exaggeration, rhetorical questions and vague terms can hide weak support.",
+    "Judging an argument: consider quality of evidence, logic, balance and how well it reaches its conclusion.",
+    "Comparing two arguments: decide which is more convincing and explain why with specific examples."
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Courses of action and sustainability",
+   "ext": false,
+   "notes": [
+    "A course of action is a proposed response to an issue by an individual, group, government or organisation.",
+    "Assess an action by effectiveness (does it solve the problem?), feasibility (cost, time, resources), acceptability (who supports or opposes it) and consequences.",
+    "Consider side effects and who might lose out.",
+    "Sustainability means meeting present needs without damaging the ability of future generations to meet theirs; think environmental, social and economic.",
+    "Short-term fixes may fail long-term; durable actions often tackle root causes.",
+    "Actions can be combined; but a judgement must still say which is best and why.",
+    "Use evidence from sources to support a recommendation and explain how success could be measured."
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Written Exam technique (Component 1)",
+   "ext": false,
+   "notes": [
+    "Component 1: 1 hour 25 minutes, 70 marks, 35% of the grade; four compulsory questions on a source insert; reading time is inside the 85 minutes.",
+    "Question 1 (18 marks): three or four short parts analysing information, arguments and perspectives across several sources.",
+    "Question 2 (16 marks): two parts; evaluate a source describing research or evidence, then plan how to research or test a related claim.",
+    "Question 3 (16 marks): extended answer judging the quality of different arguments in one source and deciding which is stronger.",
+    "Question 4 (20 marks): extended answer using all sources to assess actions in response to the issue and justify a judgement.",
+    "Rough time plan: about 1 minute per mark after a short read of the insert.",
+    "Use mark values to guide length; for 2-mark parts give two precise points, for long answers build a balanced argument with a judgement.",
+    "Quote or refer briefly to the source, then explain; do not rely on outside knowledge.",
+    "Know the command words: identify, explain, analyse, evaluate, compare, justify, suggest."
+   ]
+  },
+  {
+   "id": "8",
+   "title": "Individual Report (Component 2)",
+   "ext": false,
+   "notes": [
+    "Component 2: 60 marks, 30%; 1500–2000 words of continuous text; set in school, marked by Cambridge.",
+    "Choose a topic from the list and a global issue that divides opinion and has present-day impact.",
+    "Write your own global research question as the title; it should allow several perspectives.",
+    "Include local and/or national perspectives and global perspectives, and explain why people hold them.",
+    "Analyse causes and consequences in depth.",
+    "Consider several courses of action, then propose one, explaining how it would work and its likely impact.",
+    "Evaluate your sources (reliability, credibility, usefulness) within the report.",
+    "Reflect on your own perspective, how research changed your thinking, and answer your question in the conclusion.",
+    "Cite every source in the text and give a reference list; the bibliography is outside the word count.",
+    "Work must be your own; teachers may only give general feedback."
+   ]
+  },
+  {
+   "id": "9",
+   "title": "Team Project (Component 3)",
+   "ext": false,
+   "notes": [
+    "Component 3: 70 marks, 35%; internally assessed, externally moderated; teams of 2 to 5.",
+    "The team chooses a topic from the list and a local issue, researches different perspectives, then plans and carries out an action.",
+    "Team Element (25 marks): Explanation of Research and Planning (300–400 words, 10 marks), Evidence of Action (5 marks), Collaboration (10 marks: 5 team, 5 individual).",
+    "Each team member researches a different aspect, such as a different perspective.",
+    "The plan states roles, how the action will be evidenced and how success will be measured, and is updated with changes at the end.",
+    "Evidence of Action shows the action itself (poster, leaflet, website, event photos, video up to 10 minutes), not the research.",
+    "Personal Element (45 marks): an individual Reflective Paper of 750–1000 words.",
+    "The Reflective Paper summarises your research and how it was used, reflects on learning about the issue, teamwork and yourself, and evaluates the action and the team.",
+    "Keep a log of meetings, tasks and contributions to use when writing reflection.",
+    "Words beyond the limits are not credited."
+   ]
+  },
+  {
+   "id": "10",
+   "title": "Reflection, collaboration and communication",
+   "ext": false,
+   "notes": [
+    "Reflection means thinking honestly about what happened, why, what you learned and what you would change.",
+    "Good reflection is specific: name an event, explain its effect, and draw a lesson.",
+    "Explain how meeting other perspectives changed or strengthened your own view, with reasons.",
+    "Collaboration skills: clear communication, sharing ideas, agreeing deadlines, solving problems, flexibility, dividing tasks fairly, supporting others.",
+    "Disagreement handled well (listening, compromise, voting, evidence) is a strength to reflect on.",
+    "Communication: structure work with a clear introduction, logical paragraphs and a conclusion.",
+    "Cite sources in the text and list full references; using others' work without credit is plagiarism.",
+    "Use the first person in reflective writing."
+   ]
+  },
+  {
+   "id": "11",
+   "title": "The topic list",
+   "ext": false,
+   "notes": [
+    "There is one list of 22 topics used for all three components (since 2025).",
+    "Arts in society; Change in culture and communities; Climate change, energy and resources; Conflict and peace.",
+    "Development, trade and aid; Digital world; Education for all; Employment.",
+    "Environment, pollution and conservation; Globalisation; Health and wellbeing; Law and criminality.",
+    "Media and communication; Migration and urbanisation; Political power and action; Poverty and inequality.",
+    "Social identity and inclusion; Sport and recreation; Technology, industry and innovation.",
+    "Transport, travel and tourism; Values and beliefs; Water, food and agriculture.",
+    "The exam uses one topic as context, but no topic knowledge is assessed.",
+    "Any topic can be explored through a sustainability lens."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "t": "1",
+   "q": "What is an issue in Global Perspectives?",
+   "a": "An important problem or question that people disagree about and that needs discussion.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What is a perspective?",
+   "a": "A viewpoint on an issue that is backed by evidence and reasoning, not just a feeling.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Name the three levels of perspective.",
+   "a": "Personal (your own), local/national (a community or country) and global (across the world).",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Fact vs opinion?",
+   "a": "A fact can be checked and proved true or false. An opinion is a personal belief or judgement that cannot be proved.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What is a claim?",
+   "a": "A statement put forward as true. It may or may not be supported by evidence, so it should be tested.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What is a prediction?",
+   "a": "A claim about what will happen in the future; it cannot yet be checked, so its basis must be judged.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What is a value?",
+   "a": "A belief about what is important or right, such as equality, freedom or tradition. Values help explain why people disagree.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What is a generalisation?",
+   "a": "A statement that applies something true of some cases to all or most cases, often with too little evidence, e.g. 'teenagers never read'.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What is bias?",
+   "a": "Presenting an issue in a one-sided way, leaving out or downplaying other views or evidence.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "What is a vested interest?",
+   "a": "Something a person or group stands to gain (money, power, reputation) if others accept their view. It can make a source less trustworthy.",
+   "ext": false
+  },
+  {
+   "t": "1",
+   "q": "Must different perspectives be opposites?",
+   "a": "No. They must be clearly different, but can overlap or differ in degree.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Primary vs secondary research?",
+   "a": "Primary: data you collect yourself (survey, interview, observation). Secondary: data already gathered and published by others.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why use a large sample?",
+   "a": "Results are less affected by unusual individuals, so findings are more likely to represent the wider population.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why choose a random or varied sample?",
+   "a": "It reduces the chance that one type of person dominates, making results more representative.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Closed vs open survey questions?",
+   "a": "Closed questions give fixed answers that are easy to count and compare. Open questions give reasons and detail but are harder to analyse.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Key parts of a plan to test a claim?",
+   "a": "State what you will measure, the method, who/what you will sample and how many, over what time, how you will compare results, and what result would support or weaken the claim.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "What is a fair test or comparison?",
+   "a": "Comparing a group that has the change with a similar group that does not, measured the same way, so other factors are controlled.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Name three ethical rules in research.",
+   "a": "Get informed consent, keep participants anonymous/confidential, avoid harm, and report results honestly.",
+   "ext": false
+  },
+  {
+   "t": "2",
+   "q": "Why use several independent sources?",
+   "a": "To check facts agree (corroboration) and to capture different perspectives.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What does analysis mean in GP?",
+   "a": "Breaking an issue down into causes, consequences and perspectives, and explaining how they connect.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Give four categories of causes or consequences.",
+   "a": "Economic, social, political, environmental (also technological and cultural).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Why consider who is affected?",
+   "a": "The same change can benefit some groups and harm others; this explains why perspectives differ.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "How should you describe data in a graph?",
+   "a": "State the overall trend, highest and lowest values, notable changes or exceptions, and quote figures with units.",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "Short- vs long-term consequence example?",
+   "a": "A new factory gives jobs quickly (short-term) but may cause pollution affecting health over decades (long-term).",
+   "ext": false
+  },
+  {
+   "t": "3",
+   "q": "What is an unintended consequence?",
+   "a": "An outcome nobody planned, e.g. a ban on plastic bags leading to more use of thicker bags.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Credibility vs reliability?",
+   "a": "Credibility: whether the source deserves belief (author, expertise, motive). Reliability: whether the evidence would be consistent and accurate if checked again.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Five checks for evaluating a source?",
+   "a": "Author expertise, purpose/vested interest, date, quality of evidence/method, and whether other sources agree.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Why does the date of a source matter?",
+   "a": "Old data may no longer reflect the situation, especially for fast-changing issues like technology.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Why can a small study be weak evidence?",
+   "a": "Few participants may not represent the wider population, so results may be due to chance.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What makes personal testimony useful and limited?",
+   "a": "Useful: shows real experience and feelings. Limited: one person, may be untypical or emotional, hard to verify.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What is corroboration?",
+   "a": "Support from another independent source that agrees, which increases confidence in the evidence.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "How can language reveal bias?",
+   "a": "Emotive, loaded or exaggerated words, one-sided examples and missing counter-views suggest the writer is persuading rather than informing.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "Why is a company study on its own product questionable?",
+   "a": "The company has a vested interest in a positive result, so it may design or report the study selectively.",
+   "ext": false
+  },
+  {
+   "t": "4",
+   "q": "What should an evaluation always end with?",
+   "a": "A judgement on how far the source or evidence can be trusted, weighing strengths against weaknesses.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is an argument?",
+   "a": "A series of reasons and evidence leading to a conclusion about an issue.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is an assumption?",
+   "a": "An idea the argument relies on but does not state. If it is doubtful, the argument weakens.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is a false cause flaw?",
+   "a": "Assuming that because two things happen together or in sequence, one caused the other.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is a slippery slope flaw?",
+   "a": "Claiming one small step will inevitably lead to extreme results without evidence for each step.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is an appeal to emotion?",
+   "a": "Trying to persuade by stirring feelings (fear, pity, anger) instead of giving evidence.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "What is a false choice?",
+   "a": "Presenting only two options when others exist.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Why do counter-arguments strengthen an argument?",
+   "a": "Answering opposing views shows balance and makes the conclusion harder to reject.",
+   "ext": false
+  },
+  {
+   "t": "5",
+   "q": "Criteria to judge which argument is stronger?",
+   "a": "Quality and relevance of evidence, logic of reasoning, balance, use of language, and whether the conclusion actually follows.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "What is a course of action?",
+   "a": "A proposed response to an issue by a person, group, organisation or government.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Four tests for a course of action?",
+   "a": "Effectiveness, feasibility (cost, time, resources), acceptability to those affected, and consequences including side effects.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Define sustainability.",
+   "a": "Meeting today's needs without harming the ability of future generations to meet theirs, considering environment, society and economy.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "Why tackle root causes?",
+   "a": "Actions on symptoms may give short-term relief, but the problem returns unless its cause changes.",
+   "ext": false
+  },
+  {
+   "t": "6",
+   "q": "How can success of an action be measured?",
+   "a": "Compare a measurable indicator before and after (e.g. litter counted, survey responses, money raised, numbers attending).",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Component 1 duration, marks and weight?",
+   "a": "1 hour 25 minutes, 70 marks, 35% of the qualification.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Marks for Questions 1–4 in the Written Exam?",
+   "a": "Q1 18, Q2 16, Q3 16, Q4 20.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What does Question 2 ask you to do?",
+   "a": "Evaluate a source describing research or evidence, and suggest how to research or test a related claim.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What does Question 3 ask you to do?",
+   "a": "Analyse and evaluate different arguments in a source and judge which is better reasoned and supported.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "What does Question 4 ask you to do?",
+   "a": "Use all the sources to assess possible actions on the issue and justify which is best.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Is topic knowledge needed for the exam?",
+   "a": "No. Only skills are assessed; use the sources, not outside facts.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Is there separate reading time?",
+   "a": "No. Reading the insert is included in the 1 hour 25 minutes.",
+   "ext": false
+  },
+  {
+   "t": "7",
+   "q": "Simple timing rule for the Written Exam?",
+   "a": "Roughly one minute per mark, leaving a few minutes to read the sources first.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Component 2 word count, marks and weight?",
+   "a": "1500–2000 words, 60 marks, 30%. References do not count towards the words.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What makes a good report title?",
+   "a": "A global research question about an issue that divides opinion and allows several perspectives, e.g. 'Should rich countries limit air travel to cut emissions?'",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "Which perspectives must the report include?",
+   "a": "Local and/or national perspectives plus global perspectives, with reasons why people hold them.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "What must the report propose?",
+   "a": "One chosen course of action, explained in detail: how it would be carried out and its likely impact.",
+   "ext": false
+  },
+  {
+   "t": "8",
+   "q": "How should the report end?",
+   "a": "With your own reflective view, how research and others' views shaped it, and a direct answer to your question.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Team size for the Team Project?",
+   "a": "Two to five students.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Team Element marks breakdown?",
+   "a": "Explanation of Research and Planning 10, Evidence of Action 5, Collaboration 10 (5 team, 5 individual) = 25.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Word limit for the Explanation of Research and Planning?",
+   "a": "300–400 words; anything after 400 words is not credited.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What counts as Evidence of Action?",
+   "a": "Something produced during the action itself, e.g. a poster, leaflet, website or event photos; video up to 10 minutes. Not research notes.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Reflective Paper length and marks?",
+   "a": "750–1000 words, 45 marks, written individually.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "What goes into the Reflective Paper?",
+   "a": "Your research and how it was used, learning about the issue, teamwork and yourself, and evaluation of the action and the team's work.",
+   "ext": false
+  },
+  {
+   "t": "9",
+   "q": "Is the Team Project issue global or local?",
+   "a": "Local: the team picks a local issue linked to a topic from the list.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "What makes reflection good rather than descriptive?",
+   "a": "It explains why things happened, what you learned and what you would do differently, with specific examples.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Name four collaboration skills.",
+   "a": "Clear communication, sharing ideas, agreeing deadlines, solving problems, flexibility, dividing tasks fairly, supporting others.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "What is plagiarism?",
+   "a": "Presenting someone else's words or ideas as your own without citing them.",
+   "ext": false
+  },
+  {
+   "t": "10",
+   "q": "Why keep a project log?",
+   "a": "It records meetings, tasks and contributions, giving precise evidence for your reflection.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "How many topics are on the list and which components use it?",
+   "a": "22 topics; one list for all three components.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Name four topics from the list.",
+   "a": "E.g. Digital world; Health and wellbeing; Poverty and inequality; Water, food and agriculture.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Can any topic be studied through sustainability?",
+   "a": "Yes; sustainability can be applied to every topic.",
+   "ext": false
+  },
+  {
+   "t": "11",
+   "q": "Which topic covers moving to cities?",
+   "a": "Migration and urbanisation.",
+   "ext": false
+  }
+ ]
+}
