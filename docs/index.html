@@ -2454,7 +2454,8 @@ async function indexDriveZip(id, size) {
   let n = 0;
   zipEntries(cd, d.off, d.off >= tail ? tail : d.off, d.total).forEach(x => {
     const st = x.name.toLowerCase().endsWith('.pdf') && stemOf(x.name);
-    if (st && (x.m === 0 || x.m === 8)) { S.dfiles[st] = [id, x.o, x.n, x.m, x.fl]; S.pdfs[st] = 1; n++; }
+    const cur = S.dfiles[st];
+    if (st && (x.m === 0 || x.m === 8) && !(cur && cur.length === 1)) { S.dfiles[st] = [id, x.o, x.n, x.m, x.fl]; S.pdfs[st] = 1; n++; } // a separate PDF wins over a copy in a zip
   });
   return n;
 }
@@ -2525,31 +2526,57 @@ async function fbLoad() {
   catch (e) { FB.err = e.message; }
   modal(folderModalHtml());
 }
+// run fn over items, `n` at a time
+async function pool(items, n, fn) {
+  let i = 0;
+  await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => { while (i < items.length) await fn(items[i++]); }));
+}
 async function scanFolder(quiet) {
   const F = S.paperFolder; if (!F) return;
   S.indexed = S.indexed || {};
-  const queue = [{ id: F.id, depth: 0 }];
-  let added = 0, zips = 0, checked = 0;
-  U.scan = { n: 0 }; paintScan();
-  while (queue.length) {
-    const { id, depth } = queue.shift();
-    for (const f of await listChildren(id)) {
-      if (f.mimeType === FOLDER_MIME) { if (depth < 5) queue.push({ id: f.id, depth: depth + 1 }); continue; }
-      const key = f.id + '@' + (f.modifiedTime || '');
-      if (/\.pdf$/i.test(f.name)) { const st = stemOf(f.name); if (st && !S.dfiles[st]) { S.dfiles[st] = [f.id]; S.pdfs[st] = 1; added++; } }
-      else if (/\.zip$/i.test(f.name) && S.indexed[f.id] !== key) {
-        try { const before = Object.keys(S.dfiles).length; await indexDriveZip(f.id, +f.size || 0); added += Object.keys(S.dfiles).length - before; S.indexed[f.id] = key; zips++; }
-        catch (e) { if (e.auth) throw e; }
+  let added = 0;
+  U.scan = { files: 0, zipsDone: 0, zips: 0 }; paintScan();
+  // 1. list every folder (several at a time)
+  const files = [];
+  let level = [F.id];
+  for (let depth = 0; level.length && depth <= 5; depth++) {
+    const next = [];
+    await pool(level, 6, async id => {
+      for (const f of await listChildren(id)) {
+        if (f.mimeType === FOLDER_MIME) next.push(f.id); else files.push(f);
       }
-      U.scan.n = ++checked; paintScan();
-    }
+      U.scan.files = files.length; paintScan();
+    });
+    level = next;
   }
+  // 2. loose PDFs: no download needed
+  files.filter(f => /\.pdf$/i.test(f.name)).forEach(f => {
+    const st = stemOf(f.name); if (!st) return;
+    const cur = S.dfiles[st];
+    if (!cur) added++;
+    if (!cur || cur.length > 1) { S.dfiles[st] = [f.id]; S.pdfs[st] = 1; }
+  });
+  // 3. zips not read before (each needs one small download of the zip's table of contents)
+  const zips = files.filter(f => /\.zip$/i.test(f.name) && S.indexed[f.id] !== f.id + '@' + (f.modifiedTime || ''));
+  U.scan.zips = zips.length; paintScan();
+  await pool(zips, 6, async f => {
+    try {
+      const before = Object.keys(S.dfiles).length;
+      await indexDriveZip(f.id, +f.size || 0);
+      added += Object.keys(S.dfiles).length - before;
+      S.indexed[f.id] = f.id + '@' + (f.modifiedTime || '');
+    } catch (e) { if (e.auth) throw e; }
+    U.scan.zipsDone++; paintScan();
+  });
   S.paperFolder.scanned = Date.now(); U.scan = null; paintScan();
   save(); rerender();
   if (!quiet || added) toast(added ? `Found ${added} new papers in “${F.name}”` : `No new papers in “${F.name}”`);
   return added;
 }
-function paintScan() { document.querySelectorAll('[data-scanline]').forEach(el => { el.textContent = U.scan ? `Looking through your folder… ${U.scan.n} files checked` : ''; }); }
+function paintScan() {
+  const t = !U.scan ? '' : U.scan.zips ? `Reading zips… ${U.scan.zipsDone} of ${U.scan.zips}` : `Looking through your folder… ${U.scan.files} files found`;
+  document.querySelectorAll('[data-scanline]').forEach(el => { el.textContent = t; });
+}
 
 /* ---------------- Google Picker ---------------- */
 async function loadPicker() {
