@@ -22,7 +22,7 @@
 <p>Nothing is sent anywhere unless you sign in with Google. You can erase all of it in Settings → Erase all my data, or by clearing your browser's data for this site.</p>
 
 <h2>If you sign in with Google</h2>
-<p>Signing in is optional. It lets you use the app on several devices. When you sign in, the app asks Google for one permission:</p>
+<p>Signing in is optional. It lets you use the app on several devices. When you sign in, the app asks Google for this permission:</p>
 <ul>
 <li><b>See, edit, create and delete only the specific Google Drive files you use with this app</b> (<code>drive.file</code>).</li>
 </ul>
@@ -33,7 +33,17 @@
 <li>reads past paper files that <b>you choose</b> with the Google file picker</li>
 <li>reads your Google account name, email address and profile picture, to show you which account is signed in</li>
 </ul>
-<p>The app <b>cannot</b> see any other files in your Google Drive, your Gmail or anything else in your Google account.</p>
+<p>With only this permission, the app <b>cannot</b> see any other files in your Google Drive, your Gmail or anything else in your Google account.</p>
+<h3>Optional: your papers folder</h3>
+<p>If you choose <b>Choose your papers folder in Google Drive</b>, the app also asks for:</p>
+<ul><li><b>See and download all your Google Drive files</b> (<code>drive.readonly</code>).</li></ul>
+<p>The app uses this permission only to:</p>
+<ul>
+<li>show you your folder names, so you can choose a folder</li>
+<li>list the files inside the folder you chose and its subfolders</li>
+<li>download the past papers in it when you open them</li>
+</ul>
+<p>It never changes or deletes anything with this permission, and it doesn't open files outside that folder. If you never choose a folder, the app never asks for it.</p>
 <p>All of this happens directly between your browser and Google. Your data is never sent to the developer or to any other server. The sign-in token Google gives the app is stored only in your browser and expires after about an hour.</p>
 
 <h2>How Google user data is used</h2>

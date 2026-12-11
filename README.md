@@ -34,6 +34,7 @@ It opens full-screen with its own icon and works offline. On Android you can als
 Sign in on the welcome screen or in **Settings → Account & sync**. The app saves your progress to a folder called `IGCSE-Study` in your own Google Drive.
 - **Every device you sign in on** merges its progress with that copy. Flashcard reviews, scores and notes from different devices are combined, not overwritten.
 - **Sign-ins last about an hour.** After that the app shows a **Sync** button: one tap and you're synced again.
+- **Choose your papers folder:** tap **Choose your papers folder in Google Drive** and pick the folder where you keep the paperfetch zips or PDFs. Every paper inside it, including in subfolders, is added, and papers you add to it later appear automatically. This asks Google for read-only access to your Drive. The app only uses it on that folder.
 - **Your past papers stay in your Drive.** Make the zips with [paperfetch](paperfetch/) on a computer and put them in Google Drive. Then tap **Choose zips from Google Drive** (on the Papers page or in Settings). Each paper is read straight out of its zip the first time you open it, then kept on that device for offline use. **Save my papers on this device for offline** downloads all of them at once.
 - **Importing a zip from the device while signed in** copies it to your Drive once, so your other devices get it too.
 

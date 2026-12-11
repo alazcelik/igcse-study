@@ -11,6 +11,8 @@
 const ACC_KEY = 'igcse-account', GCFG_KEY = 'igcse-gcfg', SYNC_NAME = 'igcse-study-sync.json';
 const DRIVE = 'https://www.googleapis.com/drive/v3/', UPLOAD = 'https://www.googleapis.com/upload/drive/v3/';
 const SCOPE = 'https://www.googleapis.com/auth/drive.file';
+const SCOPE_RO = 'https://www.googleapis.com/auth/drive.readonly'; // only once a papers folder is chosen
+const FOLDER_MIME = 'application/vnd.google-apps.folder';
 const lsGet = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || 'null') || d; } catch (e) { return d; } };
 let ACC = lsGet(ACC_KEY, null);
 let GCFG = lsGet(GCFG_KEY, {});
@@ -40,14 +42,15 @@ const gd = {
     if (window.google && google.accounts && google.accounts.oauth2) return Promise.resolve();
     return this._gis || (this._gis = loadScript('https://accounts.google.com/gsi/client').catch(e => { this._gis = null; throw e; }));
   },
-  async signIn() {
+  async signIn(wantRO) {
     const cid = cfgVal('googleClientId');
     if (!cid) throw new Error('Google sign-in isn\'t set up for this site yet. See Settings → Account.');
     await this.loadGis();
     const known = signedIn() ? ACC.email : '';
+    const ro = !!(wantRO || S.paperFolder), scope = ro ? SCOPE + ' ' + SCOPE_RO : SCOPE;
     const r = await new Promise((res, rej) => {
       const tc = google.accounts.oauth2.initTokenClient({
-        client_id: cid, scope: SCOPE, callback: res,
+        client_id: cid, scope, callback: res, include_granted_scopes: true,
         error_callback: e => rej(new Error(
           e && e.type === 'popup_closed' ? 'Sign-in was cancelled.' :
           e && e.type === 'popup_failed_to_open' ? 'Your browser blocked the sign-in window. Allow pop-ups for this site and try again.' :
@@ -59,11 +62,13 @@ const gd = {
     });
     if (r.error) throw new Error(r.error === 'access_denied' ? 'You need to allow access to Google Drive to sign in.' : (r.error_description || r.error));
     if (!google.accounts.oauth2.hasGrantedAllScopes(r, SCOPE)) throw new Error('Tick the Google Drive box on the Google screen so the app can save your progress.');
+    const gotRO = ro && google.accounts.oauth2.hasGrantedAllScopes(r, SCOPE_RO);
+    if (wantRO && !gotRO) throw new Error('To use a folder, tick “See and download all your Google Drive files” on the Google screen.');
     const prev = ACC || {};
     ACC = { token: r.access_token, exp: Date.now() + (r.expires_in || 3600) * 1000 };
     const u = (await (await this.api('about?fields=user(displayName,emailAddress,photoLink)')).json()).user || {};
     if (prev.email && prev.email === u.emailAddress) ACC = Object.assign({}, prev, ACC);
-    Object.assign(ACC, { email: u.emailAddress || 'Google account', name: u.displayName || '', photo: u.photoLink || '' });
+    Object.assign(ACC, { email: u.emailAddress || 'Google account', name: u.displayName || '', photo: u.photoLink || '', ro: gotRO });
     accSave();
   },
   signOut() {
@@ -143,6 +148,7 @@ function mergeState(L, R) {
   o.topics = Object.assign({}, B.topics);
   Object.entries(A.topics || {}).forEach(([k, v]) => { const w = o.topics[k] || { r: 0, w: 0 }; o.topics[k] = { r: Math.max(w.r, v.r || 0), w: Math.max(w.w, v.w || 0) }; });
   o.dfiles = Object.assign({}, B.dfiles, A.dfiles);
+  o.indexed = Object.assign({}, B.indexed, A.indexed);
   o.notes = Object.assign({}, B.notes, A.notes);
   o.exams = Object.assign({}, B.exams, A.exams);
   if ((B.newToday || {}).d === (A.newToday || {}).d) o.newToday = { d: A.newToday.d, n: Math.max(A.newToday.n || 0, B.newToday.n || 0) };
@@ -281,7 +287,9 @@ async function getPdfBlob(file) {
   if (U.pdfMem.has(file)) return U.pdfMem.get(file);
   try { const b = await idb.get(file); if (b) return b; } catch (e) {}
   if (!S.dfiles[file]) return null;
-  const b = await driveBlob(file); // throws authErr when the sign-in has expired
+  let b;
+  try { b = await driveBlob(file); } // throws authErr when the sign-in has expired
+  catch (e) { if (!e.auth && S.paperFolder && !ACC.ro) throw authErr('Tap “Allow access” at the top of the page to open papers from your Drive folder.'); throw e; }
   if (b) { U.pdfMem.set(file, b); idb.put(file, b).catch(() => {}); }
   return b;
 }
@@ -298,6 +306,59 @@ async function uploadZipToDrive(file, entries) {
   entries.forEach(x => { const st = stemOf(x.name); if (st && x.o !== undefined) { S.dfiles[st] = [r.id, x.o, x.n, x.m, x.fl]; n++; } });
   return n;
 }
+
+/* ---------------- papers folder in Google Drive ---------------- */
+async function listChildren(id, foldersOnly) {
+  const out = []; let pt = '';
+  do {
+    const q = encodeURIComponent(`'${id}' in parents and trashed=false` + (foldersOnly ? ` and mimeType='${FOLDER_MIME}'` : ''));
+    const d = await (await gd.api(`files?q=${q}&fields=nextPageToken,files(id,name,mimeType,size,modifiedTime)&orderBy=folder,name&pageSize=1000${pt ? '&pageToken=' + encodeURIComponent(pt) : ''}`)).json();
+    out.push(...(d.files || [])); pt = d.nextPageToken || '';
+  } while (pt);
+  return out;
+}
+const FB = { path: [], items: null, err: '' };
+function folderModalHtml() {
+  const cur = FB.path[FB.path.length - 1];
+  const crumbs = [{ id: 'root', name: 'My Drive' }].concat(FB.path).map((f, i) => i === FB.path.length ? `<b>${esc(f.name)}</b>` : `<button class="btn sm ghost" data-act="fbup" data-i="${i}">${esc(f.name)}</button>`).join(' › ');
+  const list = FB.err ? `<p class="sm" style="color:var(--red)">${esc(FB.err)}</p>` : !FB.items ? '<p class="mu sm">Loading…</p>' :
+    FB.items.length ? `<div class="list">${FB.items.map(f => `<button class="li" style="width:100%;text-align:left;background:none;border:0;cursor:pointer" data-act="fbopen" data-id="${f.id}" data-n="${esc(f.name)}">📁 <span class="grow">${esc(f.name)}</span> ›</button>`).join('')}</div>` : '<p class="mu sm">No folders in here.</p>';
+  return `<div class="row sp" style="margin-bottom:10px"><h2>Choose your papers folder</h2><button class="ib" data-act="close" aria-label="Close">${ic('x')}</button></div>
+    <p class="xs mu" style="margin-bottom:8px">${crumbs}</p>
+    ${cur ? `<button class="btn pri blk" data-act="fbuse" style="margin-bottom:12px">Use “${esc(cur.name)}”</button>` : '<p class="sm mu" style="margin-bottom:10px">Open the folder that holds your papers (subfolders are included).</p>'}
+    <div style="max-height:55vh;overflow:auto">${list}</div>`;
+}
+async function fbLoad() {
+  FB.items = null; FB.err = ''; modal(folderModalHtml());
+  try { const cur = FB.path[FB.path.length - 1]; FB.items = await listChildren(cur ? cur.id : 'root', true); }
+  catch (e) { FB.err = e.message; }
+  modal(folderModalHtml());
+}
+async function scanFolder(quiet) {
+  const F = S.paperFolder; if (!F) return;
+  S.indexed = S.indexed || {};
+  const queue = [{ id: F.id, depth: 0 }];
+  let added = 0, zips = 0, checked = 0;
+  U.scan = { n: 0 }; paintScan();
+  while (queue.length) {
+    const { id, depth } = queue.shift();
+    for (const f of await listChildren(id)) {
+      if (f.mimeType === FOLDER_MIME) { if (depth < 5) queue.push({ id: f.id, depth: depth + 1 }); continue; }
+      const key = f.id + '@' + (f.modifiedTime || '');
+      if (/\.pdf$/i.test(f.name)) { const st = stemOf(f.name); if (st && !S.dfiles[st]) { S.dfiles[st] = [f.id]; S.pdfs[st] = 1; added++; } }
+      else if (/\.zip$/i.test(f.name) && S.indexed[f.id] !== key) {
+        try { const before = Object.keys(S.dfiles).length; await indexDriveZip(f.id, +f.size || 0); added += Object.keys(S.dfiles).length - before; S.indexed[f.id] = key; zips++; }
+        catch (e) { if (e.auth) throw e; }
+      }
+      U.scan.n = ++checked; paintScan();
+    }
+  }
+  S.paperFolder.scanned = Date.now(); U.scan = null; paintScan();
+  save(); rerender();
+  if (!quiet || added) toast(added ? `Found ${added} new papers in “${F.name}”` : `No new papers in “${F.name}”`);
+  return added;
+}
+function paintScan() { document.querySelectorAll('[data-scanline]').forEach(el => { el.textContent = U.scan ? `Looking through your folder… ${U.scan.n} files checked` : ''; }); }
 
 /* ---------------- Google Picker ---------------- */
 async function loadPicker() {
@@ -351,6 +412,7 @@ function paintOffline() { const el = document.getElementById('offline-prog'); if
 
 /* ---------------- UI ---------------- */
 function gdReconnectBanner() {
+  if (signedIn() && S.paperFolder && !ACC.ro && SYNC.state !== 'expired') return `<div id="syncbar" class="alert blu row sp wrap" style="margin-bottom:14px"><span class="sm">Your past papers are in the Drive folder <b>${esc(S.paperFolder.name)}</b>. Allow access once on this device to open them.</span><button class="btn sm pri" data-act="accrescan">Allow access</button></div>`;
   if (!signedIn() || SYNC.state !== 'expired') return '<span id="syncbar" class="hide"></span>';
   return `<div id="syncbar" class="alert blu row sp wrap" style="margin-bottom:14px"><span class="sm">Signed in as <b>${esc(ACC.name || ACC.email)}</b>. Tap Sync to get your latest progress from your other devices.</span><button class="btn sm pri" data-act="accsync">${ic('cloud', 'width="16" height="16"')} Sync</button></div>`;
 }
@@ -360,6 +422,14 @@ function googleBtn(label, extra = '') {
 function paperCount() { const cs = U.pick && !S.onboarded ? Object.keys(U.pick) : my(); return Object.keys(S.pdfs).filter(k => cs.includes(k.slice(0, 4))).length; }
 function addPapersHtml() {
   const tool = '<a href="https://github.com/alazcelik/igcse-study/tree/main/paperfetch" target="_blank" rel="noopener">paperfetch</a>';
+  if (signedIn()) {
+    const F = S.paperFolder;
+    return `${F ? `<div class="row sp wrap" style="gap:8px"><p class="sm">📁 <b>${esc(F.name)}</b> <span class="xs mu">· checked ${ago(F.scanned)}</span></p><div class="row" style="gap:6px"><button class="btn sm" data-act="accrescan">Check for new papers</button><button class="btn sm ghost" data-act="accfolder">Change</button></div></div>`
+      : `<button class="btn pri blk" data-act="accfolder">${ic('cloud', 'width="18" height="18"')} Choose your papers folder in Google Drive</button>`}
+    <p class="xs mu" data-scanline></p>
+    <p class="xs mu" style="line-height:1.5">${F ? 'Papers you add to this folder later appear automatically.' : `Pick the folder where you keep the zips or PDFs from ${tool}. Every paper inside it, including in subfolders, is added. Google will ask to let the app <b>see</b> your Drive files; it only reads that folder and never changes anything.`}</p>
+    <details class="xs mu"><summary style="cursor:pointer">Other ways to add papers ▾</summary><div class="row wrap" style="gap:8px;margin-top:8px">${canPick() ? '<button class="btn sm" data-act="accpick">Pick individual files</button>' : ''}<button class="btn sm" data-act="import">Import from this device</button></div></details>`;
+  }
   if (signedIn() && canPick()) return `<button class="btn pri blk" data-act="accpick">${ic('cloud', 'width="18" height="18"')} Choose zips from Google Drive</button>
     <p class="xs mu" style="line-height:1.5">Pick the zips that ${tool} made (you can select several at once). Papers stay in your Drive and open on every device you sign in on.</p>`;
   if (signedIn()) return `<button class="btn pri blk" data-act="import">${ic('up', 'width="18" height="18"')} Import zips or PDFs</button>
@@ -436,6 +506,23 @@ Object.assign(ACT, {
     if (!confirm('Sign out of Google on this device? Your progress stays on this device, and it\'s also saved in your Google Drive.')) return;
     gd.signOut(); rerender(); toast('Signed out');
   },
+  accfolder: async () => {
+    try {
+      if (!gd.isConnected() || !ACC.ro) { await gd.signIn(true); }
+      FB.path = []; fbLoad();
+    } catch (e) { toast(e.message); }
+  },
+  fbopen: el => { FB.path.push({ id: el.dataset.id, name: el.dataset.n }); fbLoad(); },
+  fbup: el => { FB.path = FB.path.slice(0, +el.dataset.i); fbLoad(); },
+  fbuse: async () => {
+    const cur = FB.path[FB.path.length - 1]; if (!cur) return;
+    S.paperFolder = { id: cur.id, name: cur.name, scanned: 0 }; S.indexed = {};
+    closeModal(); save(); rerender();
+    try { await scanFolder(); } catch (e) { toast(e.message); }
+  },
+  accrescan: async () => {
+    try { if (!gd.isConnected() || !ACC.ro) await gd.signIn(true); await scanFolder(); } catch (e) { toast(e.message); }
+  },
   accpick: async () => {
     try {
       if (!canPick()) { $('#fileIn').click(); return; }
@@ -462,7 +549,10 @@ Object.assign(ACT, {
 /* ---------------- start-up ---------------- */
 if (signedIn()) {
   gd.loadGis().catch(() => {});
-  if (gd.isConnected()) setTimeout(() => syncNow({ full: true }), 300);
+  if (gd.isConnected()) setTimeout(async () => {
+    await syncNow({ full: true });
+    if (S.paperFolder && ACC.ro && Date.now() - (S.paperFolder.scanned || 0) > 12 * 3600e3) scanFolder(true).catch(() => {});
+  }, 300);
   else SYNC.state = 'expired';
 }
 document.addEventListener('visibilitychange', () => {
