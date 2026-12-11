@@ -440,7 +440,7 @@ async function importPdfs(files) {
     const isZip = raw.name.toLowerCase().endsWith('.zip') && !U.attachTo;
     if (isZip) toast(`Adding ${raw.name}…`);
     for (const f of entries) {
-      const m = f.name.toLowerCase().match(/(\d{4})_([msw])(\d{2})_(qp|ms|er|in|gt|ci)(?:_(\d{1,2}))?/);
+      const m = f.name.toLowerCase().match(STEM_RE);
       const target = U.attachTo || (m ? (m[4] === 'er' || m[4] === 'gt' ? `${m[1]}_${m[2]}${m[3]}_${m[4]}` : `${m[1]}_${m[2]}${m[3]}_${m[4]}_${m[5] || ''}`) : null);
       if (!target) { bad.push(f.name); continue; }
       try {

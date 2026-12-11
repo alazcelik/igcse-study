@@ -482,7 +482,7 @@ async function importPdfs(files) {
     const isZip = raw.name.toLowerCase().endsWith('.zip') && !U.attachTo;
     if (isZip) toast(`Adding ${raw.name}…`);
     for (const f of entries) {
-      const m = f.name.toLowerCase().match(/(\d{4})_([msw])(\d{2})_(qp|ms|er|in|gt|ci)(?:_(\d{1,2}))?/);
+      const m = f.name.toLowerCase().match(STEM_RE);
       const target = U.attachTo || (m ? (m[4] === 'er' || m[4] === 'gt' ? `${m[1]}_${m[2]}${m[3]}_${m[4]}` : `${m[1]}_${m[2]}${m[3]}_${m[4]}_${m[5] || ''}`) : null);
       if (!target) { bad.push(f.name); continue; }
       try {
@@ -2421,7 +2421,7 @@ function paintSync() {
 }
 
 /* ---------------- reading papers from Drive ---------------- */
-const STEM_RE = /(\d{4})_([msw])(\d{2})_(qp|ms|er|in|gt|ci)(?:_(\d{1,2}))?/;
+const STEM_RE = /(\d{4})[_\-. ]+([msw])(\d{2})[_\-. ]+(qp|ms|er|in|gt|ci)(?:[_\-. ]*(\d{1,2}))?/;
 function stemOf(name) {
   const m = String(name).toLowerCase().match(STEM_RE);
   if (!m) return null;
@@ -2453,6 +2453,7 @@ async function indexDriveZip(id, size) {
   let n = 0;
   zipEntries(cd, d.off, d.off >= tail ? tail : d.off, d.total).forEach(x => {
     const st = x.name.toLowerCase().endsWith('.pdf') && stemOf(x.name);
+    if (!st && U.scan && /\.pdf$/i.test(x.name)) U.scan.bad.push(x.name);
     const cur = S.dfiles[st];
     if (st && (x.m === 0 || x.m === 8) && !(cur && cur.length === 1)) { S.dfiles[st] = [id, x.o, x.n, x.m, x.fl]; S.pdfs[st] = 1; n++; } // a separate PDF wins over a copy in a zip
   });
@@ -2534,7 +2535,7 @@ async function scanFolder(quiet) {
   const F = S.paperFolder; if (!F) return;
   S.indexed = S.indexed || {};
   let added = 0;
-  U.scan = { files: 0, zipsDone: 0, zips: 0 }; paintScan();
+  U.scan = { files: 0, zipsDone: 0, zips: 0, bad: [] }; paintScan();
   // 1. list every folder (several at a time)
   const files = [];
   let level = [F.id];
@@ -2550,7 +2551,7 @@ async function scanFolder(quiet) {
   }
   // 2. loose PDFs: no download needed
   files.filter(f => /\.pdf$/i.test(f.name)).forEach(f => {
-    const st = stemOf(f.name); if (!st) return;
+    const st = stemOf(f.name); if (!st) { U.scan.bad.push(f.name); return; }
     const cur = S.dfiles[st];
     if (!cur) added++;
     if (!cur || cur.length > 1) { S.dfiles[st] = [f.id]; S.pdfs[st] = 1; }
@@ -2567,7 +2568,10 @@ async function scanFolder(quiet) {
     } catch (e) { if (e.auth) throw e; }
     U.scan.zipsDone++; paintScan();
   });
-  S.paperFolder.scanned = Date.now(); U.scan = null; paintScan();
+  const others = files.filter(f => !/\.(pdf|zip)$/i.test(f.name)).map(f => f.name);
+  S.paperFolder.scanned = Date.now();
+  S.paperFolder.report = { files: files.length, bad: U.scan.bad.length + others.length, examples: U.scan.bad.concat(others).slice(0, 6) };
+  U.scan = null; paintScan();
   save(); rerender();
   if (!quiet || added) toast(added ? `Found ${added} new papers in “${F.name}”` : `No new papers in “${F.name}”`);
   return added;
@@ -2636,6 +2640,15 @@ function gdReconnectBanner() {
 function googleBtn(label, extra = '') {
   return `<button class="btn blk gbtn" data-act="accsignin" ${extra}><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.5l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.6 5.4 2.6 13.2l7.8 6C12.3 13.4 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4 7.1-10 7.1-17.5z"/><path fill="#FBBC05" d="M10.4 28.8c-.5-1.4-.8-3-.8-4.8s.3-3.3.8-4.8l-7.8-6C1 16.5 0 20.1 0 24s1 7.5 2.6 10.8l7.8-6z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.8 2.3-8.4 2.3-6.3 0-11.7-4-13.6-9.7l-7.8 6C6.6 42.6 14.6 48 24 48z"/></svg> ${label}</button>`;
 }
+function folderReportHtml() {
+  const cs = my().length ? my() : Object.keys(U.pick || {});
+  const k = Object.keys(S.pdfs).filter(x => cs.includes(x.slice(0, 4)));
+  const qp = k.filter(x => x.includes('_qp_')).length, ms = k.filter(x => x.includes('_ms_')).length;
+  const r = S.paperFolder.report;
+  return `<p class="sm">For your subjects: <b>${qp}</b> question papers · <b>${ms}</b> mark schemes</p>
+    ${qp && ms < qp / 2 ? '<p class="xs" style="color:var(--amb);line-height:1.5">Most mark schemes are missing. They should be named like <code>0580_s24_ms_42.pdf</code> and be in the same folder (or a subfolder of it).</p>' : ''}
+    ${r && r.bad ? `<p class="xs mu" style="line-height:1.5">${r.bad} file${r.bad > 1 ? 's' : ''} in the folder weren't recognised as Cambridge papers, e.g. ${r.examples.map(n => `<code>${esc(n)}</code>`).join(', ')}</p>` : ''}`;
+}
 function paperCount() { const cs = U.pick && !S.onboarded ? Object.keys(U.pick) : my(); return Object.keys(S.pdfs).filter(k => cs.includes(k.slice(0, 4))).length; }
 function addPapersHtml() {
   const tool = '<a href="https://github.com/alazcelik/igcse-study/tree/main/paperfetch" target="_blank" rel="noopener">paperfetch</a>';
@@ -2643,7 +2656,7 @@ function addPapersHtml() {
     const F = S.paperFolder;
     return `${F ? `<div class="row sp wrap" style="gap:8px"><p class="sm">📁 <b>${esc(F.name)}</b> <span class="xs mu">· checked ${ago(F.scanned)}</span></p><div class="row" style="gap:6px"><button class="btn sm" data-act="accrescan">Check for new papers</button><button class="btn sm ghost" data-act="accfolder">Change</button></div></div>`
       : `<button class="btn pri blk" data-act="accfolder">${ic('cloud', 'width="18" height="18"')} Choose your papers folder in Google Drive</button>`}
-    <p class="xs mu" data-scanline></p>
+    <p class="xs mu" data-scanline></p>${F ? folderReportHtml() : ''}
     <p class="xs mu" style="line-height:1.5">${F ? 'Papers you add to this folder later appear automatically.' : `Pick the folder where you keep the zips or PDFs from ${tool}. Every paper inside it, including in subfolders, is added. Google will ask to let the app <b>see</b> your Drive files; it only reads that folder and never changes anything.`}</p>
     <details class="xs mu"><summary style="cursor:pointer">Other ways to add papers ▾</summary><div class="row wrap" style="gap:8px;margin-top:8px">${canPick() ? '<button class="btn sm" data-act="accpick">Pick individual files</button>' : ''}<button class="btn sm" data-act="import">Import from this device</button></div></details>`;
   }
