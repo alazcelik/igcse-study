@@ -180,6 +180,7 @@ body.noscroll{overflow:hidden}
 .part textarea.in{min-height:64px}
 .ib.sm{width:36px;height:36px;border-radius:10px;font-size:18px;font-weight:700}
 .msbox{background:var(--s2);border-radius:12px;padding:12px}
+.amfb{border-left:3px solid var(--pri,#2f6fed);background:var(--s2);border-radius:8px;padding:8px 10px;margin:8px 0}.amfb.ai{border-left-color:#7c4dff}.amfb p{margin:2px 0;line-height:1.45}.ampts{list-style:none;margin:6px 0 0;padding:0;font-size:12px;line-height:1.5;color:var(--mu,#667)}.ampts li.ok{color:var(--grn)}
 .msbox.good{background:var(--grnbg);color:var(--grn)}.msbox.badbox{background:var(--redbg);color:var(--red)}
 .msbox.good .sm,.msbox.badbox .sm{color:var(--tx)}
 .qtext{font-size:18px;line-height:1.55;white-space:pre-wrap;font-weight:500}
@@ -843,6 +844,7 @@ function vSettings() {
     <button class="btn" data-act="editsubj">Add or remove subjects</button></div>
   ${gdCardHtml()}
   <div class="card col"><h2>Appearance</h2><label class="f">Theme<select class="in" data-chg="theme">${[['light', 'Light (Calm Focus)'], ['dark', 'Dark'], ['auto', 'Match my device']].map(([v, l]) => `<option value="${v}" ${st.theme === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label></div>
+  ${aiCardHtml()}
   <div class="card col"><h2>Studying</h2>
     <label class="f">Study minutes per day<input class="in" type="number" min="10" max="600" data-chg="set" data-k="dailyMin" value="${st.dailyMin}"></label>
     <label class="f">New flashcards per day<input class="in" type="number" min="0" max="200" data-chg="set" data-k="newPerDay" value="${st.newPerDay}"></label>
@@ -973,6 +975,7 @@ const ACT = {
   reset: () => { if (confirm('Erase ALL your progress, cards and settings on this device? (The copy in your Google Drive is kept.)') && confirm('Are you sure? This cannot be undone.')) { localStorage.removeItem(KEY); try { if (signedIn()) gd.signOut(); } catch (e) {} try { indexedDB.deleteDatabase('igcse-pdfs'); } catch (e) {} location.hash = ''; location.reload(); } }
 };
 /*__WORKSPACE__*/
+/*__AUTOMARK__*/
 /*__PRACTICE__*/
 /*__DOWNLOADER__*/
 /*__ACCOUNT__*/

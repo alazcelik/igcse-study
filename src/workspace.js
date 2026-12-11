@@ -264,7 +264,7 @@ function renderPanel() {
       if (ws.check) { max += p.max || 0; score += +mk || 0; }
       return `<div class="part"><div class="row sp"><p class="b">Q${esc(id)}</p>${p.max ? `<span class="tag">${p.max} mark${p.max > 1 ? 's' : ''}</span>` : ''}</div>
       <textarea class="in" rows="2" data-inp="wsans" data-l="${esc(id)}" placeholder="Your answer (or write it on the paper)">${esc(a)}</textarea>
-      ${ws.check ? `${p.a ? `<div class="msbox"><p class="lbl">Mark scheme</p><p class="sm" style="white-space:pre-wrap">${esc(p.a)}</p>${p.g ? `<p class="xs mu" style="margin-top:6px;white-space:pre-wrap">${esc(p.g)}</p>` : ''}</div>` : '<p class="xs mu">Compare with the Mark scheme tab.</p>'}
+      ${ws.check ? `${p.a ? `<div class="msbox"><p class="lbl">Mark scheme</p><p class="sm" style="white-space:pre-wrap">${esc(p.a)}</p>${p.g ? `<p class="xs mu" style="margin-top:6px;white-space:pre-wrap">${esc(p.g)}</p>` : ''}</div>` : '<p class="xs mu">Compare with the Mark scheme tab.</p>'}${autoFbHtml(w, p)}
       <div class="row" style="gap:8px"><span class="sm mu">Your marks</span><button class="ib sm" data-act="wsmark" data-l="${esc(id)}" data-d="-1" aria-label="One mark less">−</button><b style="min-width:42px;text-align:center">${mk ?? '–'}${p.max ? ' / ' + p.max : ''}</b><button class="ib sm" data-act="wsmark" data-l="${esc(id)}" data-d="1" data-max="${p.max || 99}" aria-label="One mark more">+</button></div>` : ''}
     </div>`;
     }).join('') : `<p class="sm mu" style="line-height:1.5">${ws.qpParts === null && S.pdfs[ws.qp] ? 'Reading the paper to find the questions…' : 'Add the question numbers you answer, or add the question paper and the questions appear here automatically.'}</p>`;
@@ -274,7 +274,11 @@ function renderPanel() {
   el.innerHTML = `<div class="wsph"><h3>Answer sheet</h3>${score !== null ? `<span class="tag ${max && score / max >= .7 ? 'grn' : max && score / max >= .5 ? 'amb' : 'red'}">${score} / ${max}${max ? ' · ' + Math.round(score / max * 100) + '%' : ''}</span>` : `<span class="xs mu">${ws.mcq ? Object.keys(w.mcq).length + ' answered' : 'saved automatically'}</span>`}</div>
   ${keyMissing ? `<div class="alert" style="margin-bottom:10px">Couldn't read the answers from this mark scheme. Type the key instead (e.g. BCDA…):<input class="in" id="wskey" style="margin-top:8px" placeholder="BCDAAB…"><button class="btn sm" data-act="wskey" style="margin-top:8px">Use this key</button></div>` : ''}
   ${ws.check && !ws.mcq && ws.msRes && !ws.msRes.parts && S.pdfs[ws.ms] ? '<div class="alert blu" style="margin-bottom:10px">This mark scheme is a layout the app can\'t split by question — open the Mark scheme tab and give yourself marks below.</div>' : ''}
+  ${ws.check && !ws.mcq && ws.aiBusy ? '<div class="alert blu" style="margin-bottom:10px">The AI examiner is marking your answers… (the offline marks below are shown until it\'s done)</div>' : ''}
+  ${ws.check && !ws.mcq && ws.aiNote ? `<div class="alert" style="margin-bottom:10px">${esc(ws.aiNote)}</div>` : ''}
+  ${ws.check && !ws.mcq && !aiOn() && ws.msRes && ws.msRes.parts ? '<p class="xs mu" style="margin-bottom:10px;line-height:1.5">Marked automatically by matching key points. For more accurate marking of written answers, turn on the AI examiner in Settings → Automatic marking.</p>' : ''}
   ${body}
+  ${ws.check && !ws.mcq && ws.msRes && ws.msRes.parts ? `<button class="btn sm blk" data-act="wsremark" style="margin-top:10px" ${ws.aiBusy ? 'disabled' : ''}>Mark all again</button>` : ''}
   <div class="wsfoot">${ws.check ? `<button class="btn blk" data-act="wsuncheck">Back to answering</button><button class="btn pri blk" data-act="wsfinish">Finish &amp; save score</button>` : `<button class="btn pri blk" data-act="wscheck">${ic('info', 'width="16" height="16"')} Check with the mark scheme</button>`}</div>`;
 }
 async function wsCheck() {
@@ -284,15 +288,8 @@ async function wsCheck() {
   ws.check = true; w.checked = true; save();
   const el = document.getElementById('wspanel'); if (el) el.innerHTML = '<div class="empty">Reading the mark scheme…</div>';
   const res = await loadMS(true);
-  if (!ws.mcq && res && res.parts) {
-    wsParts().forEach(p => {
-      if (w.marks[p.l] !== undefined || !p.a || !p.max) return;
-      const want = numIn(p.a.split('\n')[0]), got = numIn(w.ans[p.l]);
-      if (want.length && got.length && want.some(x => got.some(y => Math.abs(x - y) < 1e-9))) w.marks[p.l] = p.max;
-    });
-    save();
-  }
   if (!ws.panel && innerWidth < 900) ws.panel = true;
+  if (!ws.mcq && res && res.parts) { const run = autoMarkPaper(false); renderWS(); await run; return; }
   renderWS();
 }
 function wsFinish() {

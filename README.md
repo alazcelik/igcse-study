@@ -109,3 +109,13 @@ These were checked against Cambridge's syllabus documents in December 2026. Full
 
 - Notes, flashcards and practice questions are original summaries and questions written for this app. They are not copied from Cambridge or any revision website. Check anything important with your teacher.
 - Past papers are © Cambridge University Press & Assessment. The app never includes them in its repository — PDFs stay privately in your Google Drive or local device.
+
+
+## Automatic marking
+
+When you tap **Check with the mark scheme** on a past paper, every written answer is marked for you:
+
+- **Offline (always on):** number answers are compared with the mark scheme to 3 significant figures, and written answers are checked for the mark scheme's key points. You see which points were found.
+- **AI examiner (optional, more accurate):** in **Settings → Automatic marking**, choose Google Gemini (free key from aistudio.google.com) or Claude (Anthropic API key), paste your key and tap **Test**. The key is stored only on that device and is never synced. The app sends that paper's mark scheme text and your answers to the provider you chose, and gets back marks and feedback for each part.
+
+You can still change any mark with − / +, and **Mark all again** re-marks the whole paper.
