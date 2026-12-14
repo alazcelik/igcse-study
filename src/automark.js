@@ -7,9 +7,16 @@
       student's answers for one paper, and gets back marks + short feedback. */
 
 const AI_LS = 'igcse-ai';
-function aiCfg() { try { return JSON.parse(localStorage.getItem(AI_LS)) || {}; } catch (e) { return {}; } }
-function aiSet(o) { localStorage.setItem(AI_LS, JSON.stringify(Object.assign(aiCfg(), o))); }
+// Stored in the app state, so it syncs through the student's own (private) Google Drive file.
+// Never in the code or the public repository.
+function aiCfg() {
+  if (S.ai) return S.ai;
+  try { const old = JSON.parse(localStorage.getItem(AI_LS)); if (old && old.key) { S.ai = old; localStorage.removeItem(AI_LS); save(); return S.ai; } } catch (e) {}
+  return {};
+}
+function aiSet(o) { S.ai = Object.assign({}, aiCfg(), o); save(); }
 const AI_DEF = { claude: 'claude-opus-5-5', gemini: 'gemini-flash-latest' };
+const GEMINI_CHAIN = ['gemini-flash-latest', 'gemini-3.5-flash', 'gemini-flash-lite-latest', 'gemini-3.5-flash-lite'];
 function aiOn() { const c = aiCfg(); return !!(c.prov && c.prov !== 'off' && c.key); }
 
 /* ---------- offline marker ---------- */
@@ -20,7 +27,7 @@ function amWords(s) { return kwNorm(s).trim().split(' ').filter(w => w && (w.len
 function amPoints(ms) {
   // Marking points: one per line or ';'. Alternatives inside a point: ' OR ', '/'.
   const lines = String(ms || '').split(/\n|;|•/).map(s => s.replace(/\[[^\]]*\]|\([^)]*marks?\)/gi, ' ')).filter(s => s.trim());
-  return lines.map(l => {
+  return lines.filter(l => !/\b(any|total of)\b[^:]*\bfrom\b|^\s*(similarities|differences)\b|\bmax(imum)?\s*\d/i.test(l) && l.replace(/\([^)]*\)/g, '').trim()).map(l => l.replace(/^\s*(?:MP)?\d{1,2}\s+(?=[a-z(])/i, '')).map(l => {
     const alts = l.split(/\s+OR\s+|\s\/\s|\/(?=[a-z])/i).map(a => a.replace(AM_CODES, ' ').trim()).filter(a => a && amWords(a).length);
     return { t: l.replace(AM_CODES, ' ').replace(/\s+/g, ' ').trim(), alts };
   }).filter(p => p.alts.length);
@@ -72,7 +79,7 @@ const AI_SCHEMA = {
 const AI_SYS = 'You are a strict, fair Cambridge IGCSE examiner. Mark each student answer only against the mark scheme given for that part: award a mark for each marking point the answer clearly makes (accept equivalent wording and correct alternative methods the scheme allows; follow its guidance column, including "ecf", "oe", "ignore" and "reject" notes). Never exceed the maximum marks for a part. An empty answer scores 0. For each part give one or two short sentences of feedback addressed to the student: what earned marks and exactly what was missing. Reply only with the JSON.';
 function aiPrompt(meta, items) {
   return `Paper: ${meta}\n\nMark each part. Return JSON {"parts":[{"label","marks","feedback"}]} with one entry per part, in the same order.\n\n` +
-    items.map(it => `### Part ${it.label} (maximum ${it.max} mark${it.max > 1 ? 's' : ''})\nMark scheme:\n${it.ms}${it.g ? `\nGuidance: ${it.g}` : ''}\nStudent answer:\n${it.ans || '(no answer)'}`).join('\n\n');
+    items.map(it => `### Part ${it.label} (maximum ${it.max} mark${it.max > 1 ? 's' : ''})${it.q ? `\nQuestion (from the paper; may include earlier context): ${it.q}` : ''}\nMark scheme:\n${it.ms}${it.g ? `\nGuidance: ${it.g}` : ''}\nStudent answer:\n${it.ans || '(no answer)'}`).join('\n\n');
 }
 let anthropicMod = null;
 async function aiClaude(c, meta, items) {
@@ -93,7 +100,16 @@ async function aiClaude(c, meta, items) {
   return JSON.parse(txt);
 }
 async function aiGemini(c, meta, items) {
-  const model = c.model || AI_DEF.gemini;
+  // Busy or retired models fall through to the next one in the chain.
+  const chain = c.model ? [c.model].concat(GEMINI_CHAIN.filter(m => m !== c.model)) : GEMINI_CHAIN;
+  let last;
+  for (const model of chain) {
+    try { return await aiGeminiOne(c, model, meta, items); }
+    catch (e) { last = e; if (!e.retry) throw e; }
+  }
+  throw last;
+}
+async function aiGeminiOne(c, model, meta, items) {
   const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
     method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': c.key },
     body: JSON.stringify({
@@ -103,7 +119,7 @@ async function aiGemini(c, meta, items) {
     })
   });
   const j = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error((j.error && j.error.message) || 'Gemini error ' + r.status);
+  if (!r.ok) { const e = new Error((j.error && j.error.message) || 'Gemini error ' + r.status); e.retry = [404, 429, 500, 503].includes(r.status) || /no longer available|not found/i.test(e.message); throw e; }
   const txt = ((((j.candidates || [])[0] || {}).content || {}).parts || []).map(p => p.text || '').join('');
   if (!txt) throw new Error('Gemini sent an empty reply.');
   return JSON.parse(txt);
@@ -138,7 +154,7 @@ async function autoMarkPaper(force) {
   if (!aiOn() || !answered.length) return;
   ws.aiBusy = true; if (U.ws === ws) renderPanel();
   try {
-    const items = answered.map(p => ({ label: p.l, max: p.max, ms: p.a.slice(0, 1500), g: (p.g || '').slice(0, 600), ans: String(w.ans[p.l]).slice(0, 2000) }));
+    const items = answered.map(p => ({ label: p.l, max: p.max, q: (p.t || '').slice(-600), ms: p.a.slice(0, 1500), g: (p.g || '').slice(0, 600), ans: String(w.ans[p.l]).slice(0, 2000) }));
     const meta = `${ws.comp && ws.comp.name ? ws.comp.name + ' — ' : ''}${ws.k}`;
     const res = {};
     for (let i = 0; i < items.length; i += 25) Object.assign(res, await aiMark(meta, items.slice(i, i + 25)));
@@ -160,9 +176,9 @@ function autoFbHtml(w, p) {
 
 /* ---------- settings ---------- */
 function aiCardHtml() {
-  const c = aiCfg(), prov = c.prov || 'off';
+  const c = aiCfg(), prov = c.prov || 'gemini';
   return `<div class="card col" id="aicard"><h2>Automatic marking</h2>
-  <p class="sm mu" style="line-height:1.5">When you tap <b>Check with the mark scheme</b>, every answer is marked for you. Number answers and key points are matched offline. For written answers, an AI examiner marks much more accurately: add your own API key below. The key stays on this device only and is never synced or uploaded anywhere else.</p>
+  <p class="sm mu" style="line-height:1.5">When you tap <b>Check with the mark scheme</b>, every answer is marked for you. Number answers and key points are matched offline. For written answers, an AI examiner marks much more accurately: add your own API key below. The key is saved in your own private Google Drive sync file (if you're signed in), so you only paste it once for all your devices. It is never put on the website or GitHub, and isn't in exported backup files.</p>
   <label class="f">AI examiner<select class="in" id="aiprov">${[['off', 'Off — offline marking only'], ['gemini', 'Google Gemini (free key)'], ['claude', 'Claude (Anthropic API key)']].map(([v, l]) => `<option value="${v}" ${prov === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
   <label class="f">API key<input class="in" id="aikey" type="password" autocomplete="off" placeholder="${prov === 'claude' ? 'sk-ant-…' : 'AIza…'}" value="${esc(c.key || '')}"></label>
   <details><summary class="sm">Model (optional)</summary><label class="f">Model name<input class="in" id="aimodel" placeholder="${prov === 'claude' ? AI_DEF.claude : AI_DEF.gemini}" value="${esc(c.model || '')}"></label></details>

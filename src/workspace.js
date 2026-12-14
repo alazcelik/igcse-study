@@ -19,12 +19,15 @@ async function loadPdf(file) {
 }
 async function pdfLines(doc) {
   const pages = [];
+  const lib = await pdfjs();
   for (let i = 1; i <= doc.numPages; i++) {
     const pg = await doc.getPage(i), tc = await pg.getTextContent(), vw = pg.getViewport({ scale: 1 });
     const items = [];
     tc.items.forEach(it => {
       if (!it.str || !it.str.trim()) return;
-      const x0 = it.transform[4], y = it.transform[5], parts = it.str.trim().split(/\s+/), cw = (it.width || 0) / Math.max(1, it.str.length);
+      // Map into the page as displayed (handles landscape pages stored rotated); y kept "up" for sorting.
+      const t = lib.Util.transform(vw.transform, it.transform);
+      const x0 = t[4], y = vw.height - t[5], parts = it.str.trim().split(/\s+/), cw = (it.width || 0) / Math.max(1, it.str.length);
       let off = it.str.length - it.str.trimStart().length;
       parts.forEach(p => { const at = it.str.indexOf(p, off); items.push({ x: x0 + Math.max(0, at) * cw, y, s: p }); off = at + p.length; });
     });
@@ -38,13 +41,16 @@ async function pdfLines(doc) {
 }
 const ROMAN = '(?:i|ii|iii|iv|v|vi|vii|viii|ix|x)';
 function parseQP(pages) {
-  const parts = []; let q = 0, a = '', r = '';
-  const add = m => { if (!q) return; const l = `${q}${a ? `(${a})` : ''}${r ? `(${r})` : ''}`; const p = parts.find(x => x.l === l); if (p) p.max += m; else parts.push({ l, max: m }); };
+  const parts = []; let q = 0, a = '', r = '', buf = '';
+  const add = m => { if (!q) return; const l = `${q}${a ? `(${a})` : ''}${r ? `(${r})` : ''}`; let p = parts.find(x => x.l === l); if (p) p.max += m; else parts.push(p = { l, max: m, t: '' }); p.t = (p.t + ' ' + buf).replace(/\s+/g, ' ').trim().slice(-900); buf = ''; };
   pages.forEach((pg, pi) => {
     if (pi === 0) return;
     pg.lines.forEach(L => {
       const it = L.items, f = it[0];
-      if (f && f.x < pg.w * 0.16 && /^\d{1,2}$/.test(f.s) && +f.s === q + 1) { q++; a = ''; r = ''; }
+      if (f && f.x < pg.w * 0.13 && /^\d{1,2}$/.test(f.s) && +f.s === q + 1 && !(it[1] && /^[.…_]{3,}/.test(it[1].s))) { q++; a = ''; r = ''; }
+      // Question wording (for the AI examiner): skip answer lines, page furniture and blank-space notes.
+      const txt = it.map(t => t.s).filter(w => !/^[.…_]{3,}/.test(w) && !/^\[\d{1,2}\]$/.test(w)).join(' ');
+      if (txt && !/UCLES|DO NOT WRITE|BLANK PAGE|Turn over|^\d{1,2}$/i.test(txt)) buf += ' ' + txt;
       it.forEach(t => {
         let m;
         if ((m = t.s.match(new RegExp(`^\\((${ROMAN})\\)$`))) && a && t.x < pg.w * 0.32) r = m[1];
@@ -66,34 +72,59 @@ function parseMS(pages) {
       if (/^\d{1,2}$/.test(toks[i]) && n >= 1 && n <= 60 && /^[A-D]$/.test(toks[i + 1]) && !key[n]) key[n] = toks[i + 1];
     }
   }));
-  const parts = []; let hdr = null, cur = null, qn = '';
-  pages.forEach(pg => {
-    pg.lines.forEach(L => {
-      const it = L.items;
-      const hq = it.find(t => /^question$/i.test(t.s)), ha = it.find(t => /^answers?$/i.test(t.s)), hm = it.find(t => /^marks?$/i.test(t.s));
-      if (hq && ha && hm) { const hg = it.find(t => /^(guidance|partial|additional)/i.test(t.s) && t.x > hm.x); hdr = { a: ha.x - 6, m: hm.x - 14, g: hg ? hg.x - 8 : hm.x + 50 }; return; }
-      if (!hdr) return;
-      const lab = it.filter(t => t.x < hdr.a).map(t => t.s).join('').replace(/\s+/g, '');
-      const ans = it.filter(t => t.x >= hdr.a && t.x < hdr.m).map(t => t.s).join(' ');
-      const mk = it.filter(t => t.x >= hdr.m && t.x < hdr.g).map(t => t.s).join(' ');
-      const gd = it.filter(t => t.x >= hdr.g).map(t => t.s).join(' ');
-      let m;
-      if (lab && (m = lab.match(new RegExp(`^(\\d{1,2})((?:\\([a-h]\\))?(?:\\(${ROMAN}\\))?)$`, 'i')))) {
-        qn = m[1]; const l = (m[1] + m[2]).toLowerCase();
-        cur = parts.find(p => p.l === l); if (!cur) { cur = { l, max: 0, a: '', g: '' }; parts.push(cur); }
-      } else if (lab && qn && (m = lab.match(new RegExp(`^((?:\\([a-h]\\))?(?:\\(${ROMAN}\\))?)$`, 'i'))) && m[1]) {
-        const base = cur ? cur.l.match(/^\d+(\([a-h]\))?/i) : null;
-        const l = (/^\([a-h]\)/i.test(m[1]) ? qn + m[1] : (base ? base[0] : qn) + m[1]).toLowerCase();
-        cur = parts.find(p => p.l === l); if (!cur) { cur = { l, max: 0, a: '', g: '' }; parts.push(cur); }
-      }
-      if (!cur) return;
-      if (ans) cur.a += (cur.a ? '\n' : '') + ans;
-      if (gd) cur.g += (cur.g ? ' ' : '') + gd;
-      const nums = (mk.match(/\b\d{1,2}\b/g) || []).map(Number).filter(n => n > 0 && n <= 30);
-      if (nums.length) cur.max += nums[0];
-    });
+  // Written parts. Cambridge mark schemes are a table: Question | Answer | Marks | Guidance.
+  // Column headings are centred, so the columns are worked out from the rows themselves.
+  const FULL = new RegExp(`^(\\d{1,2})((?:\\([a-h]\\))?(?:\\(${ROMAN}\\))?(?:\\([a-z]\\))?)$`, 'i');
+  const SUB = new RegExp(`^((?:\\([a-h]\\))?(?:\\(${ROMAN}\\))?)$`, 'i');
+  const junk = L => L.items.some(t => t.s === '©' || /^PUBLISHED$/.test(t.s)) || (L.items.length <= 8 && L.items.some(t => /^Page$/.test(t.s)) && L.items.some(t => /^of$/.test(t.s))) || (L.items.length <= 9 && L.items.some(t => /^Scheme$/.test(t.s)) && L.items.some(t => /^(Mark|IGCSE)$/.test(t.s)));
+  const isHdr = L => { const w = L.items.map(t => t.s.toLowerCase()); return w.includes('question') && w.some(x => /^answers?$/.test(x)) && w.some(x => /^marks?$/.test(x)); };
+  const rows = []; let on = false;
+  pages.forEach(pg => pg.lines.forEach(L => {
+    if (isHdr(L)) { on = true; rows.push({ hdr: true }); return; }
+    if (!on || junk(L)) return;
+    rows.push({ L, w: pg.w });
+  }));
+  const mode = (arr, tol = 6) => { if (!arr.length) return null; let best = null, bc = 0; arr.forEach(x => { const c = arr.filter(y => Math.abs(y - x) <= tol).length; if (c > bc) { bc = c; best = x; } }); return bc ? arr.filter(y => Math.abs(y - best) <= tol).reduce((a, b) => a + b, 0) / bc : null; };
+  // 1. label column: lines whose first token is a full label like 3(b)(ii)
+  const strong = rows.filter(r => r.L && /^\d{1,2}\(/.test(r.L.items[0].s) && FULL.test(r.L.items[0].s) && r.L.items[0].x < r.w * 0.25);
+  const bareish = rows.filter(r => r.L && FULL.test(r.L.items[0].s) && r.L.items[0].x < r.w * 0.25);
+  const labX = mode((strong.length >= 3 ? strong : bareish).map(r => r.L.items[0].x), 10);
+  if (labX === null) return { key: Object.keys(key).length >= 10 ? key : null, parts: null };
+  const isLab = r => { const f = r.L.items[0]; return Math.abs(f.x - labX) <= 14 && (FULL.test(f.s) || (SUB.test(f.s) && f.s.startsWith('('))); };
+  const labRows = rows.filter(r => r.L && isLab(r));
+  // 2. answer column: where the text after the label starts; 3. marks column: the small whole numbers lined up in one column
+  const ansX = mode(labRows.filter(r => r.L.items[1]).map(r => r.L.items[1].x), 8) || labX + 40;
+  const markCands = [];
+  // Marks are plain numbers (maths, biology) or codes like B1 / M1 / A2 / C1 (physics).
+  const MK = /^(?:\d{1,2}|[BMAC]\d{1,2})$/;
+  labRows.forEach(r => r.L.items.slice(1).forEach(t => { if (MK.test(t.s) && +t.s.replace(/\D/g, '') > 0 && +t.s.replace(/\D/g, '') <= 20 && t.x > ansX + 20) markCands.push(t.x); }));
+  const markX = mode(markCands, 7);
+  const parts = []; let cur = null, qn = '';
+  const partFor = l => { let p = parts.find(x => x.l === l); if (!p) { p = { l, max: 0, a: '', g: '', num: 0, code: 0 }; parts.push(p); } return p; };
+  rows.forEach(r => {
+    if (r.hdr || !r.L) return;
+    let it = r.L.items;
+    if (isLab(r)) {
+      const f = it[0].s.replace(/\s+/g, ''); let m;
+      if ((m = f.match(FULL))) { qn = m[1]; cur = partFor((m[1] + m[2]).toLowerCase()); }
+      else if (qn) { const base = cur ? (cur.l.match(/^\d+(\([a-h]\))?/i) || [qn])[0] : qn; cur = partFor((/^\([a-h]\)/i.test(f) ? qn + f : base + f).toLowerCase()); }
+      it = it.slice(1);
+    }
+    if (!cur) return;
+    const inMark = t => markX !== null && Math.abs(t.x - markX) <= 14;
+    const ans = it.filter(t => t.x < (markX !== null ? markX - 14 : 1e9)).map(t => t.s).join(' ');
+    const gd = it.filter(t => markX !== null && t.x > markX + 14).map(t => t.s).join(' ');
+    const mk = it.filter(inMark).map(t => t.s);
+    if (ans) cur.a += (cur.a ? '\n' : '') + ans;
+    if (gd) cur.g += (cur.g ? '\n' : '') + gd;
+    // C marks are "compensation" marks already included in the A mark, so they don't add to the total.
+    // Maths: a plain number is the part's total; otherwise add up the B/M/A marks of each line.
+    const tok = mk.find(t => MK.test(t) && !/^C/.test(t));
+    if (tok) { const n = +tok.replace(/\D/g, ''); if (n > 0 && n <= 20) { if (/^\d/.test(tok)) cur.num += n; else cur.code += n; } }
   });
-  return { key: Object.keys(key).length >= 10 ? key : null, parts: parts.filter(p => p.max > 0).length >= 2 ? parts.filter(p => p.max > 0) : null };
+  parts.forEach(p => { p.max = p.num || p.code; delete p.num; delete p.code; });
+  const good = parts.filter(p => p.max > 0);
+  return { key: Object.keys(key).length >= 10 ? key : null, parts: good.length >= 2 ? good : null };
 }
 
 /* ---------- workspace state ---------- */
@@ -126,7 +157,7 @@ function closeWS() {
 function renderWS() {
   const ws = U.ws, { o, comp } = ws;
   document.body.classList.add('noscroll');
-  wsEl().innerHTML = `<div class="ws ${ws.panel ? 'panel-open' : ''}" id="wsroot">
+  wsEl().innerHTML = `<div class="ws ${ws.panel ? 'panel-open' : ''} ${penSeen() && isIOS() ? 'pencil' : ''}" id="wsroot">
   <header class="wsh">
     <button class="ib" data-act="wsclose" aria-label="Close paper">${ic('back')}</button>
     <div class="grow" style="min-width:0"><p class="b sm ell">${esc(SUBJ[o.c].name)} · ${SESS[o.s]} ${o.y} · Paper ${o.pv}</p><button class="xs mu ell tbtn" id="wstimer" data-act="wstimerbtn" aria-label="Start or pause the timer">${fmtMin(comp.minutes || 90)}</button></div>
@@ -197,28 +228,54 @@ function drawInk(cv, p) {
 }
 let inkT = null;
 function saveInk() { clearTimeout(inkT); const ws = U.ws; inkT = setTimeout(() => { if (ws) idb.put('ink:' + ws.k, ws.ink).catch(() => {}); }, 500); }
+/* Apple Pencil / stylus: the pen always draws; once a pen has been seen, fingers and palms
+   only scroll (palm rejection). iPadOS: preventDefault on stylus touches stops Safari from
+   selecting, dragging or scrolling the page under the Pencil. */
+const isIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+function penSeen() { return !!(S.settings && S.settings.penSeen); }
+function markPenSeen() {
+  if (penSeen()) return;
+  S.settings.penSeen = true; save();
+  const r = document.getElementById('wsroot'); if (r && isIOS()) r.classList.add('pencil');
+  toast('Apple Pencil found: the Pencil writes, your fingers scroll');
+}
+let penDownAt = 0;
 function bindInk(cv, p) {
-  let cur = null, rect = null;
+  let cur = null, rect = null, pid = null;
   const pt = e => [(e.clientX - rect.left) / rect.width, (e.clientY - rect.top) / rect.height];
   const erase = xy => { const st = U.ws.ink[p] || [], r = 0.018; const keep = st.filter(s => { for (let i = 0; i < s.p.length; i += 2) if (Math.hypot(s.p[i] - xy[0], (s.p[i + 1] - xy[1]) * cv.height / cv.width) < r) return false; return true; }); if (keep.length !== st.length) { U.ws.ink[p] = keep; drawInk(cv, p); } };
+  const stylusTouch = e => [...e.changedTouches].some(t => t.touchType === 'stylus');
+  // iPad: stop the long-press selection / drag / scroll that Safari starts under the Pencil.
+  cv.addEventListener('touchstart', e => { if (stylusTouch(e)) { e.preventDefault(); markPenSeen(); } }, { passive: false });
+  cv.addEventListener('touchmove', e => { if (stylusTouch(e) || (cur && pid !== null)) e.preventDefault(); }, { passive: false });
   cv.addEventListener('pointerdown', e => {
-    if (!U.ws || U.ws.tool === 'scroll') return;
-    e.preventDefault(); rect = cv.getBoundingClientRect(); try { cv.setPointerCapture(e.pointerId); } catch (x) {}
-    if (U.ws.tool === 'erase') { cur = 'erase'; erase(pt(e)); return; }
-    cur = { c: U.ws.color, w: (e.pointerType === 'pen' ? 2.2 : 2.6) / rect.width * (e.pressure > 0 && e.pointerType === 'pen' ? 0.6 + e.pressure : 1), p: pt(e) };
+    if (!U.ws || cur) return;
+    const pen = e.pointerType === 'pen';
+    if (pen) { markPenSeen(); penDownAt = Date.now(); }
+    const tool = U.ws.tool;
+    if (!pen) {
+      // Fingers: draw only before any pen has been used, and only with the pen/eraser tool selected.
+      if (tool === 'scroll' || penSeen() || Date.now() - penDownAt < 600) return;
+    }
+    e.preventDefault(); rect = cv.getBoundingClientRect(); pid = e.pointerId;
+    try { cv.setPointerCapture(e.pointerId); } catch (x) {}
+    if (tool === 'erase' || (pen && e.button === 5)) { cur = 'erase'; erase(pt(e)); return; }   // button 5 = stylus eraser end
+    const pr = pen && e.pressure > 0 ? 0.55 + e.pressure * 0.9 : 1;
+    cur = { c: U.ws.color, w: (pen ? 2.0 : 2.6) / rect.width * pr, p: pt(e) };
     (U.ws.ink[p] = U.ws.ink[p] || []).push(cur); (U.ws.inkHist = U.ws.inkHist || []).push(p); drawInk(cv, p);
   });
   cv.addEventListener('pointermove', e => {
-    if (!cur) return; e.preventDefault();
+    if (!cur || e.pointerId !== pid) return; e.preventDefault();
     if (cur === 'erase') { erase(pt(e)); return; }
     const evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [e];
-    const ctx = cv.getContext('2d'); ctx.strokeStyle = cur.c; ctx.lineWidth = cur.w * cv.width; ctx.lineCap = 'round'; ctx.beginPath();
+    const ctx = cv.getContext('2d'); ctx.strokeStyle = cur.c; ctx.lineWidth = cur.w * cv.width; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.beginPath();
     ctx.moveTo(cur.p[cur.p.length - 2] * cv.width, cur.p[cur.p.length - 1] * cv.height);
     evs.forEach(ev => { const q = pt(ev); cur.p.push(q[0], q[1]); ctx.lineTo(q[0] * cv.width, q[1] * cv.height); });
     ctx.stroke();
   });
-  const end = () => { if (cur) { cur = null; saveInk(); } };
+  const end = e => { if (e.pointerId !== pid) return; if (e.pointerType === 'pen') penDownAt = Date.now(); if (cur) { cur = null; saveInk(); } pid = null; };
   cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+  ['contextmenu', 'selectstart', 'dragstart'].forEach(t => cv.addEventListener(t, e => e.preventDefault()));
 }
 
 /* ---------- mark scheme ---------- */
@@ -238,6 +295,7 @@ function wsParts() {
   let parts = (ws.qpParts && ws.qpParts.length ? ws.qpParts : null) || (ws.msRes && ws.msRes.parts) || null;
   parts = parts ? parts.map(p => Object.assign({}, p)) : [];
   if (ws.msRes && ws.msRes.parts) parts.forEach(p => { const m = ws.msRes.parts.find(x => x.l === p.l); if (m) { p.a = m.a; p.g = m.g; if (!p.max) p.max = m.max; } });
+  if (ws.qpParts) parts.forEach(p => { const q = ws.qpParts.find(x => x.l === p.l); if (q && q.t) p.t = q.t; });
   w.manual.forEach(l => { if (!parts.find(p => p.l === l)) parts.push({ l, max: 0, manual: true }); });
   return parts;
 }
