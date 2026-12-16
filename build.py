@@ -125,6 +125,9 @@ for _n in ("privacy.html", "terms.html"):
     os.makedirs(site, exist_ok=True)
     open(os.path.join(site, _n), "w", encoding="utf-8").write(_h)
 shutil.copy(os.path.join(ROOT, "src", "logo-120.png"), os.path.join(site, "logo-120.png"))
+_apk = os.path.join(ROOT, "android", "dist", "IGCSE-Study.apk")
+if os.path.exists(_apk):
+    shutil.copy(_apk, os.path.join(site, "IGCSE-Study.apk"))
 os.makedirs(site, exist_ok=True)
 head_site = ('<link rel="manifest" href="manifest.webmanifest">\n'
              '<link rel="apple-touch-icon" href="icon-180.png">\n<link rel="icon" href="icon-192.png">')
@@ -142,6 +145,7 @@ self.addEventListener('install',e=>{{e.waitUntil(caches.open(C).then(c=>c.addAll
 self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))));self.clients.claim();}});
 self.addEventListener('fetch',e=>{{const u=new URL(e.request.url);
   if(e.request.method!=='GET')return;
+  if(u.origin===location.origin&&u.pathname.endsWith('.apk'))return;
   if(u.origin===location.origin){{e.respondWith(fetch(e.request).then(r=>{{const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp));return r;}}).catch(()=>caches.match(e.request).then(r=>r||caches.match('index.html'))));}}
   else if(u.host.includes('fonts.g')){{e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(res=>{{const cp=res.clone();caches.open(C).then(c=>c.put(e.request,cp));return res;}})));}}
 }});

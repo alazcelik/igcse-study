@@ -1,0 +1,35 @@
+plugins { id 'com.android.application' }
+
+// The app opens the website full screen in Chrome (a Trusted Web Activity), so Google
+// sign-in, offline mode and sync work exactly as on the website.
+def siteHost = 'alazcelik.github.io'
+def startUrl = 'https://alazcelik.github.io/igcse-study/'
+
+android {
+    namespace 'io.github.alazcelik.igcsestudy'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'io.github.alazcelik.igcsestudy'
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+        manifestPlaceholders = [hostName: siteHost, defaultUrl: startUrl]
+        resValue 'string', 'app_name', 'IGCSE Study'
+        resValue 'color', 'brand', '#3B5BDB'
+        resValue 'color', 'bg', '#F7F8FB'
+    }
+    signingConfigs {
+        release {
+            // The signing key is never committed. Point these at your own keystore.
+            storeFile file(System.getenv('IGCSE_KEYSTORE') ?: 'release.keystore')
+            storePassword System.getenv('IGCSE_KEYSTORE_PASS') ?: ''
+            keyAlias 'igcse'
+            keyPassword System.getenv('IGCSE_KEYSTORE_PASS') ?: ''
+        }
+    }
+    buildTypes { release { minifyEnabled false; signingConfig signingConfigs.release } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+dependencies { implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0' }
