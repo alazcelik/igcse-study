@@ -324,15 +324,17 @@ function folderModalHtml() {
   const cur = FB.path[FB.path.length - 1];
   const crumbs = [{ id: 'root', name: 'My Drive' }].concat(FB.path).map((f, i) => i === FB.path.length ? `<b>${esc(f.name)}</b>` : `<button class="btn sm ghost" data-act="fbup" data-i="${i}">${esc(f.name)}</button>`).join(' › ');
   const list = FB.err ? `<p class="sm" style="color:var(--red)">${esc(FB.err)}</p>` : !FB.items ? '<p class="mu sm">Loading…</p>' :
-    FB.items.length ? `<div class="list">${FB.items.map(f => `<button class="li" style="width:100%;text-align:left;background:none;border:0;cursor:pointer" data-act="fbopen" data-id="${f.id}" data-n="${esc(f.name)}">📁 <span class="grow">${esc(f.name)}</span> ›</button>`).join('')}</div>` : '<p class="mu sm">No folders in here.</p>';
-  return `<div class="row sp" style="margin-bottom:10px"><h2>Choose your papers folder</h2><button class="ib" data-act="close" aria-label="Close">${ic('x')}</button></div>
+    FB.items.length ? `<div class="list">${FB.items.map(f => f.mimeType === FOLDER_MIME
+      ? `<button class="li" style="width:100%;text-align:left;background:none;border:0;cursor:pointer" data-act="fbopen" data-id="${f.id}" data-n="${esc(f.name)}">📁 <span class="grow">${esc(f.name)}</span> ›</button>`
+      : `<button class="li" style="width:100%;text-align:left;background:none;border:0;cursor:pointer" data-act="fbzip" data-id="${f.id}" data-n="${esc(f.name)}">🗜️ <span class="grow">${esc(f.name)}</span><span class="tag ac">Use this zip</span></button>`).join('')}</div>` : '<p class="mu sm">No folders or zip files in here.</p>';
+  return `<div class="row sp" style="margin-bottom:10px"><h2>Choose your papers folder or zip</h2><button class="ib" data-act="close" aria-label="Close">${ic('x')}</button></div>
     <p class="xs mu" style="margin-bottom:8px">${crumbs}</p>
-    ${cur ? `<button class="btn pri blk" data-act="fbuse" style="margin-bottom:12px">Use “${esc(cur.name)}”</button>` : '<p class="sm mu" style="margin-bottom:10px">Open the folder that holds your papers (subfolders are included).</p>'}
+    ${cur ? `<button class="btn pri blk" data-act="fbuse" style="margin-bottom:12px">Use “${esc(cur.name)}”</button>` : '<p class="sm mu" style="margin-bottom:10px">Open the folder that holds your papers (subfolders are included), or tap a single zip file to use just that zip.</p>'}
     <div style="max-height:55vh;overflow:auto">${list}</div>`;
 }
 async function fbLoad() {
   FB.items = null; FB.err = ''; modal(folderModalHtml());
-  try { const cur = FB.path[FB.path.length - 1]; FB.items = await listChildren(cur ? cur.id : 'root', true); }
+  try { const cur = FB.path[FB.path.length - 1]; FB.items = (await listChildren(cur ? cur.id : 'root')).filter(f => f.mimeType === FOLDER_MIME || /\.zip$/i.test(f.name) || /zip/.test(f.mimeType || '')); }
   catch (e) { FB.err = e.message; }
   modal(folderModalHtml());
 }
@@ -348,7 +350,8 @@ async function scanFolder(quiet) {
   U.scan = { files: 0, zipsDone: 0, zips: 0, bad: [] }; paintScan();
   // 1. list every folder (several at a time)
   const files = [];
-  let level = [F.id];
+  let level = F.zip ? [] : [F.id];
+  if (F.zip) files.push(await (await gd.api(`files/${F.id}?fields=id,name,mimeType,size,modifiedTime`)).json());
   for (let depth = 0; level.length && depth <= 5; depth++) {
     const next = [];
     await pool(level, 6, async id => {
@@ -464,7 +467,7 @@ function addPapersHtml() {
   const tool = '<a href="https://github.com/alazcelik/igcse-study/tree/main/paperfetch" target="_blank" rel="noopener">paperfetch</a>';
   if (signedIn()) {
     const F = S.paperFolder;
-    return `${F ? `<div class="row sp wrap" style="gap:8px"><p class="sm">📁 <b>${esc(F.name)}</b> <span class="xs mu">· checked ${ago(F.scanned)}</span></p><div class="row" style="gap:6px"><button class="btn sm" data-act="accrescan">Check for new papers</button><button class="btn sm ghost" data-act="accfolder">Change</button></div></div>`
+    return `${F ? `<div class="row sp wrap" style="gap:8px"><p class="sm">${F.zip ? "🗜️" : "📁"} <b>${esc(F.name)}</b> <span class="xs mu">· checked ${ago(F.scanned)}</span></p><div class="row" style="gap:6px"><button class="btn sm" data-act="accrescan">Check for new papers</button><button class="btn sm ghost" data-act="accfolder">Change</button></div></div>`
       : `<button class="btn pri blk" data-act="accfolder">${ic('cloud', 'width="18" height="18"')} Choose your papers folder in Google Drive</button>`}
     <p class="xs mu" data-scanline></p>${F ? folderReportHtml() : ''}
     <p class="xs mu" style="line-height:1.5">${F ? 'Papers you add to this folder later appear automatically.' : `Pick the folder where you keep the zips or PDFs from ${tool}. Every paper inside it, including in subfolders, is added. Google will ask to let the app <b>see</b> your Drive files; it only reads that folder and never changes anything.`}</p>
@@ -554,6 +557,11 @@ Object.assign(ACT, {
   },
   fbopen: el => { FB.path.push({ id: el.dataset.id, name: el.dataset.n }); fbLoad(); },
   fbup: el => { FB.path = FB.path.slice(0, +el.dataset.i); fbLoad(); },
+  fbzip: async el => {
+    S.paperFolder = { id: el.dataset.id, name: el.dataset.n, zip: true, scanned: 0 }; S.indexed = {};
+    closeModal(); save(); rerender();
+    try { await scanFolder(); } catch (e) { toast(e.message); }
+  },
   fbuse: async () => {
     const cur = FB.path[FB.path.length - 1]; if (!cur) return;
     S.paperFolder = { id: cur.id, name: cur.name, scanned: 0 }; S.indexed = {};

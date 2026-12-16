@@ -100,7 +100,7 @@ data = {
 }
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 tpl = open(os.path.join(ROOT, "src", "app.html"), encoding="utf-8").read()
-for mark, fn in (("/*__WORKSPACE__*/", "workspace.js"), ("/*__AUTOMARK__*/", "automark.js"), ("/*__LOOK__*/", "look.js"), ("/*__PRACTICE__*/", "practice.js"), ("/*__DOWNLOADER__*/", "downloader.js"), ("/*__ACCOUNT__*/", "account.js")):
+for mark, fn in (("/*__WORKSPACE__*/", "workspace.js"), ("/*__AUTOMARK__*/", "automark.js"), ("/*__LOOK__*/", "look.js"), ("/*__LEARN__*/", "learn.js"), ("/*__PRACTICE__*/", "practice.js"), ("/*__DOWNLOADER__*/", "downloader.js"), ("/*__ACCOUNT__*/", "account.js")):
     tpl = tpl.replace(mark, open(os.path.join(ROOT, "src", fn), encoding="utf-8").read())
 pdf_lib = open(os.path.join(ROOT, "src", "pdf.min.mjs"), encoding="utf-8").read()
 pdf_wk = open(os.path.join(ROOT, "src", "pdf.worker.min.mjs"), encoding="utf-8").read()
@@ -134,7 +134,7 @@ head_site = ('<link rel="manifest" href="manifest.webmanifest">\n'
 open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(html.replace("<!--__HEAD__-->", head_site))
 json.dump({
     "name": "IGCSE Study", "short_name": "IGCSE", "start_url": "./", "scope": "./",
-    "display": "standalone", "background_color": "#0e1116", "theme_color": "#0e1116",
+    "display": "standalone", "shortcuts": [{"name": "Learn", "url": "./?go=learn", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}, {"name": "Past papers", "url": "./?go=papers", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}, {"name": "Flashcards", "url": "./?go=review", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}], "background_color": "#0e1116", "theme_color": "#0e1116",
     "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
               {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]
 }, open(os.path.join(site, "manifest.webmanifest"), "w"), indent=1)
